@@ -1,0 +1,22 @@
+name: "I'd pay for the full country CSV"
+description: "One click to tell us a full country spreadsheet (all sectors, every award since Oct 2023, incumbent index) would be worth paying for. Nothing is sold yet."
+title: "Would pay: full country CSV"
+labels: ["would-pay"]
+body:
+  - type: markdown
+    attributes:
+      value: "Thanks. Just submit: this issue is the count. Everything below is optional."
+  - type: dropdown
+    id: country
+    attributes:
+      label: Country
+      options: [Belgium, Netherlands, Luxembourg, France, Germany, Another EU country]
+    validations:
+      required: false
+  - type: textarea
+    id: use
+    attributes:
+      label: What would you use it for? (optional)
+      placeholder: "e.g. finding contracts my company could bid on next year"
+    validations:
+      required: false

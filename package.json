@@ -1,0 +1,13 @@
+{
+  "name": "retender-radar",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "EU public contracts ending soon (from TED award notices), with the incumbent: static pages, CSV and .ics calendar feeds per country and CPV sector.",
+  "license": "MIT",
+  "scripts": {
+    "test": "node --test test/*.test.js",
+    "fetch": "node bin/radar.js fetch",
+    "build": "node bin/radar.js build"
+  }
+}

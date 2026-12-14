@@ -1,0 +1,98 @@
+# Weekly refresh: pull TED award notices per country, rebuild the site, check it against last week, publish it as a
+# new commit on gh-pages (no force push).
+# Triggers: Mondays 05:00 UTC, by hand (Actions → Refresh site → Run workflow), and on a push to main that changes
+# the code or this file (so a fix goes live without waiting for Monday).
+name: Refresh site
+on:
+  schedule:
+    - cron: '0 5 * * 1'
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['src/**', 'bin/**', '.github/workflows/refresh.yml']
+permissions:
+  contents: write
+  issues: write   # only to create the would-pay label
+concurrency:
+  group: refresh
+  cancel-in-progress: false
+
+env:
+  COUNTRIES: BEL,NLD,LUX,FRA,DEU
+
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    strategy:
+      fail-fast: true
+      max-parallel: 2   # TED rate-limits; two pulls at a time ran fine on 14 Dec 2026
+      matrix:
+        country: [BEL, NLD, LUX, FRA, DEU]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      # Fails (and stops the publish) if TED returns fewer than 95 % of the notices it announced.
+      - run: node bin/radar.js fetch ${{ matrix.country }}
+      - uses: actions/upload-artifact@v4
+        with:
+          name: data-${{ matrix.country }}
+          path: data/${{ matrix.country }}.json
+          retention-days: 7
+
+  build:
+    needs: fetch
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: npm test
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: data-*
+          path: data
+          merge-multiple: true
+      - name: Build
+        env:
+          PACK_URL: ${{ vars.PACK_URL }}       # empty = free "I'd pay" signal instead of a pack link
+          GOATCOUNTER: ${{ vars.GOATCOUNTER }} # GoatCounter site code; empty = no analytics
+        run: |
+          ls -la data
+          node bin/radar.js build --months 18 --base "https://${GITHUB_REPOSITORY_OWNER,,}.github.io/${GITHUB_REPOSITORY#*/}/" ${PACK_URL:+--pack-url "$PACK_URL"} ${GOATCOUNTER:+--goatcounter "$GOATCOUNTER"}
+          test -s site/index.html && test -s site/sitemap.xml && test -s site/method.html
+      - name: Check against last week (fails on a drop > 30 % or a missing country)
+        run: |
+          if git ls-remote --exit-code --heads origin gh-pages >/dev/null; then
+            git fetch --depth 1 origin gh-pages
+            git show FETCH_HEAD:stats.json > prev-stats.json 2>/dev/null || rm -f prev-stats.json
+          fi
+          node bin/radar.js check prev-stats.json site/stats.json --max-drop 0.3 --expect "$COUNTRIES"
+      - name: Make sure the would-pay label exists (counts "I'd pay" issues)
+        continue-on-error: true
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh label create would-pay --color 0b5cad --description "Would pay for the full country CSV" --force -R "$GITHUB_REPOSITORY"
+      - name: Publish to gh-pages (new commit, never forced)
+        if: ${{ !github.event.repository.private }}
+        run: |
+          git config user.name "retender-radar bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          if git ls-remote --exit-code --heads origin gh-pages >/dev/null; then
+            git fetch --depth 1 origin gh-pages
+            git worktree add pub FETCH_HEAD
+            git -C pub checkout -B gh-pages
+          else
+            git worktree add --detach pub
+            git -C pub checkout --orphan gh-pages
+          fi
+          find pub -mindepth 1 -maxdepth 1 ! -name .git -exec rm -rf {} +
+          cp -r site/. pub/
+          git -C pub add -A
+          if git -C pub diff --cached --quiet; then echo "No change"; exit 0; fi
+          git -C pub commit -qm "Refresh $(date -u +%F): TED award notices"
+          git -C pub push origin gh-pages
