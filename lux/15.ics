@@ -1,0 +1,30 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ArvtekEarn//Re-tender Radar//EN
+CALSCALE:GREGORIAN
+X-WR-CALNAME:Re-tender Radar: Food\, beverages and tobacco (Luxembourg)
+BEGIN:VEVENT
+UID:581554-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20260701
+DTEND;VALUE=DATE:20260702
+SUMMARY:Watch for re-tender: Produits alimentaires
+DESCRIPTION:Contract ends (estimate): 2026-12-31 (end date in notice)\nBuye
+ r: Bouneweger Lycée Luxembourg\, Bonnevoie\nIncumbent: La Provencale SARL
+ \nAwarded value: EUR 165 k\nAward notice: https://ted.europa.eu/en/notice/
+ -/detail/581554-2026
+URL:https://ted.europa.eu/en/notice/-/detail/581554-2026
+END:VEVENT
+BEGIN:VEVENT
+UID:599516-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20260701
+DTEND;VALUE=DATE:20260702
+SUMMARY:Watch for re-tender: Produits alimentaires
+DESCRIPTION:Contract ends (estimate): 2026-12-31 (end date in notice)\nBuye
+ r: École d'Hôtellerie et de Tourisme du Luxembourg\, Diekirch\nIncumbent
+ : La Provencale Sàrl\nAwarded value: EUR 311 k\nAward notice: https://ted
+ .europa.eu/en/notice/-/detail/599516-2026
+URL:https://ted.europa.eu/en/notice/-/detail/599516-2026
+END:VEVENT
+END:VCALENDAR

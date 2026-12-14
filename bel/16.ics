@@ -1,0 +1,116 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ArvtekEarn//Re-tender Radar//EN
+CALSCALE:GREGORIAN
+X-WR-CALNAME:Re-tender Radar: Agricultural machinery (Belgium)
+BEGIN:VEVENT
+UID:657554-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20260620
+DTEND;VALUE=DATE:20260621
+SUMMARY:Watch for re-tender: Aankoop van een tractor\, kiepwagen en turbine
+  met ombouw maaiarm Herder
+DESCRIPTION:Contract ends (estimate): 2026-12-20 (end date in notice)\nBuye
+ r: Gemeente Brasschaat\, Brasschaat\nIncumbent: Briton\nAwarded value: EUR
+  358 k\nAward notice: https://ted.europa.eu/en/notice/-/detail/657554-2026
+URL:https://ted.europa.eu/en/notice/-/detail/657554-2026
+END:VEVENT
+BEGIN:VEVENT
+UID:751904-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20260825
+DTEND;VALUE=DATE:20260826
+SUMMARY:Watch for re-tender: Achats véhicules spéciaux Travaux - Acquisit
+ ion d'un tracteur et accessoires - Projet 20260017 - 2.073.537
+DESCRIPTION:Contract ends (estimate): 2027-02-25 (start + duration)\nBuyer:
+  Commune de Lasne\, Lasne\nIncumbent: GEVAGRI SA\nAwarded value: EUR 287 k
+ \nAward notice: https://ted.europa.eu/en/notice/-/detail/751904-2026
+URL:https://ted.europa.eu/en/notice/-/detail/751904-2026
+END:VEVENT
+BEGIN:VEVENT
+UID:692729-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20260929
+DTEND;VALUE=DATE:20260930
+SUMMARY:Watch for re-tender: Aankoop en levering van twee nieuwe landbouwtr
+ actoren
+DESCRIPTION:Contract ends (estimate): 2027-03-29 (start + duration)\nBuyer:
+  Vlaamse Overheid\, Brussel\nIncumbent: MJC\nAwarded value: EUR 268 k\nAwa
+ rd notice: https://ted.europa.eu/en/notice/-/detail/692729-2026
+URL:https://ted.europa.eu/en/notice/-/detail/692729-2026
+END:VEVENT
+BEGIN:VEVENT
+UID:319729-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20261014
+DTEND;VALUE=DATE:20261015
+SUMMARY:Watch for re-tender: Service travaux : acquisition d'un tracteur av
+ ec équipements
+DESCRIPTION:Contract ends (estimate): 2027-04-14 (start + duration)\nBuyer:
+  Commune de Saint-Léger\, Saint-Léger (Lux.)\nIncumbent: ETABLISSEMENTS 
+ MOLITOR ET FILS\nAwarded value: EUR 297 k\nAward notice: https://ted.europ
+ a.eu/en/notice/-/detail/319729-2026
+URL:https://ted.europa.eu/en/notice/-/detail/319729-2026
+END:VEVENT
+BEGIN:VEVENT
+UID:151635-2024@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20261102
+DTEND;VALUE=DATE:20261103
+SUMMARY:Watch for re-tender: Achat d’une moissonneuse batteuse pour parce
+ lles d’expérimentation
+DESCRIPTION:Contract ends (estimate): 2027-05-02 (start + duration (unit gu
+ essed))\nBuyer: Université de Liège\, Liège\nIncumbent: not published\n
+ Award notice: https://ted.europa.eu/en/notice/-/detail/151635-2024
+URL:https://ted.europa.eu/en/notice/-/detail/151635-2024
+END:VEVENT
+BEGIN:VEVENT
+UID:611889-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20261104
+DTEND;VALUE=DATE:20261105
+SUMMARY:Watch for re-tender: Raamovereenkomst voor het in stand houden van 
+ huidig machinepark van het merk Stihl
+DESCRIPTION:Contract ends (estimate): 2027-05-04 (end date in notice)\nBuye
+ r: stad Brugge\, Brugge\nIncumbent: Rik Cobbaert bvba\nAwarded value: EUR 
+ 1.8 M\nFramework agreement\nAward notice: https://ted.europa.eu/en/notice/
+ -/detail/611889-2026
+URL:https://ted.europa.eu/en/notice/-/detail/611889-2026
+END:VEVENT
+BEGIN:VEVENT
+UID:493329-2024@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20261221
+DTEND;VALUE=DATE:20261222
+SUMMARY:Watch for re-tender: Aankoop van compacte landbouwtractor met achte
+ rgedragen arm met klepelmaaier
+DESCRIPTION:Contract ends (estimate): 2027-06-21 (end date in notice)\nBuye
+ r: Gemeente Herent\, Herent\nIncumbent: Millon nv\nAwarded value: EUR 171 
+ k\nAward notice: https://ted.europa.eu/en/notice/-/detail/493329-2024
+URL:https://ted.europa.eu/en/notice/-/detail/493329-2024
+END:VEVENT
+BEGIN:VEVENT
+UID:151629-2024@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270701
+DTEND;VALUE=DATE:20270702
+SUMMARY:Watch for re-tender: Aankoop van compacte landbouwtractor met achte
+ rgedragen arm en klepelmaaier
+DESCRIPTION:Contract ends (estimate): 2027-12-31 (end date in notice)\nBuye
+ r: Gemeente Herent\, Herent\nIncumbent: not published\nAward notice: https
+ ://ted.europa.eu/en/notice/-/detail/151629-2024
+URL:https://ted.europa.eu/en/notice/-/detail/151629-2024
+END:VEVENT
+BEGIN:VEVENT
+UID:722318-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20271014
+DTEND;VALUE=DATE:20271015
+SUMMARY:Watch for re-tender: Fourniture\, livraison et mise en service d'un
+  tracteur électrique pour la faculté de Gembloux
+DESCRIPTION:Contract ends (estimate): 2028-04-14 (start + duration)\nBuyer:
+  Université de Liège\, Liège\nIncumbent: PHILAGRI\nAwarded value: EUR 2
+ 08 k\nAward notice: https://ted.europa.eu/en/notice/-/detail/722318-2026
+URL:https://ted.europa.eu/en/notice/-/detail/722318-2026
+END:VEVENT
+END:VCALENDAR

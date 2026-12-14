@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ArvtekEarn//Re-tender Radar//EN
+CALSCALE:GREGORIAN
+X-WR-CALNAME:Re-tender Radar: Sewage\, refuse\, cleaning and environmental 
+ services (Luxembourg)
+BEGIN:VEVENT
+UID:527629-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:Watch for re-tender: CFT- 1827 Purchasing of certified carbon credi
+ ts for EIB Group’s residual internal greenhouse gas emissions in 2024-20
+ 25
+DESCRIPTION:Contract ends (estimate): 2027-07-15 (start + duration)\nBuyer:
+  European Investment Bank\, Luxembourg\nIncumbent: Kommunalkredit Public C
+ onsulting GmbH\nAwarded value: EUR 103 k\nAward notice: https://ted.europa
+ .eu/en/notice/-/detail/527629-2026
+URL:https://ted.europa.eu/en/notice/-/detail/527629-2026
+END:VEVENT
+END:VCALENDAR

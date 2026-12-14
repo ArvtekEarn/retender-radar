@@ -1,0 +1,199 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ArvtekEarn//Re-tender Radar//EN
+CALSCALE:GREGORIAN
+X-WR-CALNAME:Re-tender Radar: Architectural\, engineering\, construction an
+ d inspection services (Luxembourg)
+BEGIN:VEVENT
+UID:565027-2024@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20260804
+DTEND;VALUE=DATE:20260805
+SUMMARY:Watch for re-tender: Advisory Support to PAS Team under PASSA with 
+ MTI and Advisory support to PAS Team under PASSA with MIEP
+DESCRIPTION:Contract ends (estimate): 2027-02-04 (start + duration)\nBuyer:
+  European Investment Bank\, Luxembourg\nIncumbent: Adnet Jean-Michel LWA P
+ FA\, TEODORESCU C. GABRIEL VALENTIN P.F.A.\, GEORGESCU SIMONA – FELICIA 
+ P.F.A.\, Sph3ra Management Solutions SRL\, Cringas Gh. Adrian Gabriel PFA\
+ , Musuroaea Oana Magdalena PFA\nAwarded value: EUR 2.1 M\nAward notice: ht
+ tps://ted.europa.eu/en/notice/-/detail/565027-2024
+URL:https://ted.europa.eu/en/notice/-/detail/565027-2024
+END:VEVENT
+BEGIN:VEVENT
+UID:131180-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20261213
+DTEND;VALUE=DATE:20261214
+SUMMARY:Watch for re-tender: Public Sector Loan Facility (PSLF) Grant Appli
+ cation Advisory Support
+DESCRIPTION:Contract ends (estimate): 2027-06-13 (start + duration)\nBuyer:
+  European Investment Bank\, Luxembourg\nIncumbent: UAB Civitta\nAwarded va
+ lue: EUR 600 k\nAward notice: https://ted.europa.eu/en/notice/-/detail/131
+ 180-2026
+URL:https://ted.europa.eu/en/notice/-/detail/131180-2026
+END:VEVENT
+BEGIN:VEVENT
+UID:146597-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:Watch for re-tender: Advisory Support on Climate Adaptation\, Resil
+ ience and Nature-based Solutions in Environmental Sectors
+DESCRIPTION:Contract ends (estimate): 2027-07-01 (start + duration)\nBuyer:
+  European Investment Bank\, Luxembourg\nIncumbent: Stantec sa/nv\nAwarded 
+ value: EUR 5.2 M\nAward notice: https://ted.europa.eu/en/notice/-/detail/1
+ 46597-2026
+URL:https://ted.europa.eu/en/notice/-/detail/146597-2026
+END:VEVENT
+BEGIN:VEVENT
+UID:611876-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270103
+DTEND;VALUE=DATE:20270104
+SUMMARY:Watch for re-tender: Advisory Services for Reus City: European Ener
+ gy Efficiency Fund Technical Assistance Facility
+DESCRIPTION:Contract ends (estimate): 2027-07-03 (start + duration)\nBuyer:
+  European Energy Efficiency Fund (eeef)\, Bertrange\nIncumbent: SINLOC –
+  Sistema Iniziative Locali S.p.a\nAwarded value: EUR 380 k\nAward notice: 
+ https://ted.europa.eu/en/notice/-/detail/611876-2026
+URL:https://ted.europa.eu/en/notice/-/detail/611876-2026
+END:VEVENT
+BEGIN:VEVENT
+UID:560275-2024@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270104
+DTEND;VALUE=DATE:20270105
+SUMMARY:Watch for re-tender: Technical Assistance for Implementation Suppor
+ t to the Southern Region Water Board for the Water Supply and Sanitation P
+ rogramme
+DESCRIPTION:Contract ends (estimate): 2027-07-04 (start + duration)\nBuyer:
+  European Investment Bank\, Luxembourg\nIncumbent: Artelia SAS\nAwarded va
+ lue: EUR 1.8 M\nAward notice: https://ted.europa.eu/en/notice/-/detail/560
+ 275-2024
+URL:https://ted.europa.eu/en/notice/-/detail/560275-2024
+END:VEVENT
+BEGIN:VEVENT
+UID:775115-2024@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270306
+DTEND;VALUE=DATE:20270307
+SUMMARY:Watch for re-tender: Erlebnis Europa Projekt München - Generalplan
+ ungsleistungen
+DESCRIPTION:Contract ends (estimate): 2027-09-06 (start + duration)\nBuyer:
+  European Parliament\, INLO - Directorate-General for Infrastructure and L
+ ogistics\, Luxembourg\nIncumbent: ATP MÜNCHEN Planungs GmbH\nAwarded valu
+ e: EUR 492 k\nAward notice: https://ted.europa.eu/en/notice/-/detail/77511
+ 5-2024
+URL:https://ted.europa.eu/en/notice/-/detail/775115-2024
+END:VEVENT
+BEGIN:VEVENT
+UID:601466-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270414
+DTEND;VALUE=DATE:20270415
+SUMMARY:Watch for re-tender: Technical Assistance for Offshore Wind Feasibi
+ lity Study
+DESCRIPTION:Contract ends (estimate): 2027-10-14 (start + duration)\nBuyer:
+  European Investment Bank\, Luxembourg\nIncumbent: OWC (Aqualis) GmbH\, PH
+ ENIXA\, Gaia - terre bleue\, NOVEC\, GINGER SOFRECO\nAwarded value: EUR 2.
+ 0 M\nAward notice: https://ted.europa.eu/en/notice/-/detail/601466-2026
+URL:https://ted.europa.eu/en/notice/-/detail/601466-2026
+END:VEVENT
+BEGIN:VEVENT
+UID:570939-2024@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270430
+DTEND;VALUE=DATE:20270501
+SUMMARY:Watch for re-tender: Advisory Support for Corporate Climate Action 
+ and Sustainability
+DESCRIPTION:Contract ends (estimate): 2027-10-30 (start + duration)\nBuyer:
+  European Investment Bank\, Luxembourg\nIncumbent: AtkinsRéalis UK Intern
+ ational Ltd\nAwarded value: EUR 1.9 M\nAward notice: https://ted.europa.eu
+ /en/notice/-/detail/570939-2024
+URL:https://ted.europa.eu/en/notice/-/detail/570939-2024
+END:VEVENT
+BEGIN:VEVENT
+UID:659889-2025@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270430
+DTEND;VALUE=DATE:20270501
+SUMMARY:Watch for re-tender: EduRenov - Financial Advisory to Local Public 
+ Authorities
+DESCRIPTION:Contract ends (estimate): 2027-10-30 (start + duration)\nBuyer:
+  European Investment Bank\, Luxembourg\nIncumbent: Services Conseil Expert
+ ise Territoires SA (SCET)\, PARTENAIRES FINANCES LOCALES\, WelcomEurope\nA
+ warded value: EUR 1.8 M\nAward notice: https://ted.europa.eu/en/notice/-/d
+ etail/659889-2025
+URL:https://ted.europa.eu/en/notice/-/detail/659889-2025
+END:VEVENT
+BEGIN:VEVENT
+UID:275387-2025@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270701
+DTEND;VALUE=DATE:20270702
+SUMMARY:Watch for re-tender: Skills & Education Advisory Programme
+DESCRIPTION:Contract ends (estimate): 2027-12-31 (end date in notice)\nBuye
+ r: European Investment Bank\, Luxembourg\nIncumbent: PwC EU Services EESV\
+ nAwarded value: EUR 1.9 M\nAward notice: https://ted.europa.eu/en/notice/-
+ /detail/275387-2025
+URL:https://ted.europa.eu/en/notice/-/detail/275387-2025
+END:VEVENT
+BEGIN:VEVENT
+UID:466075-2024@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270726
+DTEND;VALUE=DATE:20270727
+SUMMARY:Watch for re-tender: CFT-1725 Consultancy Services for the Environm
+ ental and Natural Resources Sectors
+DESCRIPTION:Contract ends (estimate): 2028-01-26 (start + duration)\nBuyer:
+  European Investment Bank EIB\, Luxembourg\nIncumbent: COWI BELGIUM SPRL\,
+  ENVIROPLAN MELETITIKI -SYMVOULOI ANAPTYKSIAKON & TEXNIKON ERGON ANONYMI E
+ TAIREIA - ENVIROPLAN SA\, POSCH & PARTNER GMBH\, EXARCHOU NIKOLOPOULOS BEN
+ SASSON CONSULTING ENGINEERS SA\, TÉCNICA Y PROYECTOS S.A. (TYPSA)\, AGRER
+  S.A.-N.V.\, JBA CONSULTING ENGINEERS AND SCIENTISTS LTD\, AENOR CONFIA\, 
+ S.A.U.\, AENOR INTERNACIONAL SAU\, Canaest\, S.L\, Inter-American Institut
+ e for Cooperation on Agriculture\, IBF IMPACT SRL\nAwarded value: EUR 10 M
+ \nFramework agreement\nAward notice: https://ted.europa.eu/en/notice/-/det
+ ail/466075-2024
+URL:https://ted.europa.eu/en/notice/-/detail/466075-2024
+END:VEVENT
+BEGIN:VEVENT
+UID:178787-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270901
+DTEND;VALUE=DATE:20270902
+SUMMARY:Watch for re-tender: Framework Agreement to support EIB Advisory Ac
+ tivities - Public and Infrastructure Finance
+DESCRIPTION:Contract ends (estimate): 2028-03-01 (start + duration)\nBuyer:
+  European Investment Bank\, Luxembourg\nIncumbent: Deloitte Tax & Consulti
+ ng SARL\nAwarded value: EUR 25 M\nFramework agreement\nAward notice: https
+ ://ted.europa.eu/en/notice/-/detail/178787-2026
+URL:https://ted.europa.eu/en/notice/-/detail/178787-2026
+END:VEVENT
+BEGIN:VEVENT
+UID:15787-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270930
+DTEND;VALUE=DATE:20271001
+SUMMARY:Watch for re-tender: PASSA with MEF GREECE
+DESCRIPTION:Contract ends (estimate): 2028-03-30 (start + duration)\nBuyer:
+  European Investment Bank\, 98-10 Boulevard Konrad Adenauer\nIncumbent: W7
+ 1 Single Member Private Company\, Athanasios Zarogiannis\, GREEN DODO s.m.
+ p.c.\, Argyro Giakoumi\nAwarded value: EUR 1.4 M\nAward notice: https://te
+ d.europa.eu/en/notice/-/detail/15787-2026
+URL:https://ted.europa.eu/en/notice/-/detail/15787-2026
+END:VEVENT
+BEGIN:VEVENT
+UID:530486-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20271013
+DTEND;VALUE=DATE:20271014
+SUMMARY:Watch for re-tender: EIB Project Advisory Support Team in Greece
+DESCRIPTION:Contract ends (estimate): 2028-04-13 (start + duration)\nBuyer:
+  European Investment Bank\, Luxembourg\nIncumbent: E. KOTSAKI KAI SIA L.P.
+ \, NTT DATA BELGIQUE\, CHRISTINA MARIA NIKOLAKOPOULOU SINGLE MEMBER PC\nAw
+ arded value: EUR 934 k\nAward notice: https://ted.europa.eu/en/notice/-/de
+ tail/530486-2026
+URL:https://ted.europa.eu/en/notice/-/detail/530486-2026
+END:VEVENT
+END:VCALENDAR

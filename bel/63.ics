@@ -1,0 +1,149 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ArvtekEarn//Re-tender Radar//EN
+CALSCALE:GREGORIAN
+X-WR-CALNAME:Re-tender Radar: Supporting transport services\, travel agenci
+ es (Belgium)
+BEGIN:VEVENT
+UID:391412-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20261001
+DTEND;VALUE=DATE:20261002
+SUMMARY:Watch for re-tender: Désignation d’une agence de voyages pour l
+ ’organisation de déplacements professionnels et didactiques des membres
+  du personnel et des étudiants de l'ULiège
+DESCRIPTION:Contract ends (estimate): 2027-03-31 (end date in notice)\nBuye
+ r: Université de Liège\, Liège\nIncumbent: AXON TRAVEL nv\nAwarded valu
+ e: EUR 44 M\nFramework agreement\nAward notice: https://ted.europa.eu/en/n
+ otice/-/detail/391412-2026
+URL:https://ted.europa.eu/en/notice/-/detail/391412-2026
+END:VEVENT
+BEGIN:VEVENT
+UID:9092-2025@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20261001
+DTEND;VALUE=DATE:20261002
+SUMMARY:Watch for re-tender: Services d’agence de voyages
+DESCRIPTION:Contract ends (estimate): 2027-04-01 (start + duration)\nBuyer:
+  bpost\, Bruxelles\nIncumbent: not published\nFramework agreement\nAward n
+ otice: https://ted.europa.eu/en/notice/-/detail/9092-2025
+URL:https://ted.europa.eu/en/notice/-/detail/9092-2025
+END:VEVENT
+BEGIN:VEVENT
+UID:282065-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20261024
+DTEND;VALUE=DATE:20261025
+SUMMARY:Watch for re-tender: Overheidsopdracht betreffende de opslag van ma
+ geremelkpoeder in het kader van de openbare interventie
+DESCRIPTION:Contract ends (estimate): 2027-04-24 (start + duration)\nBuyer:
+  Vlaamse Overheid\, Schaarbeek\nIncumbent: not published\nAward notice: ht
+ tps://ted.europa.eu/en/notice/-/detail/282065-2026
+URL:https://ted.europa.eu/en/notice/-/detail/282065-2026
+END:VEVENT
+BEGIN:VEVENT
+UID:447685-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20261204
+DTEND;VALUE=DATE:20261205
+SUMMARY:Watch for re-tender: Overheidsopdracht betreffende de opslag van ma
+ geremelkpoeder in het kader van de openbare interventie
+DESCRIPTION:Contract ends (estimate): 2027-06-04 (start + duration)\nBuyer:
+  Vlaamse Overheid\, Schaarbeek\nIncumbent: KATOEN NATIE FOOD SOLUTIONS\nAw
+ arded value: EUR 602 k\nAward notice: https://ted.europa.eu/en/notice/-/de
+ tail/447685-2026
+URL:https://ted.europa.eu/en/notice/-/detail/447685-2026
+END:VEVENT
+BEGIN:VEVENT
+UID:274797-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20261216
+DTEND;VALUE=DATE:20261217
+SUMMARY:Watch for re-tender: Thema Mens. Dienst Samenleving. Raamovereenkom
+ st voor het takelen en bewaren van voertuigen voor een periode van maximum
+  4 jaar.
+DESCRIPTION:Contract ends (estimate): 2027-06-16 (end date in notice)\nBuye
+ r: Stad Aalst\, Aalst\nIncumbent: Takeldienst Van den Eeckhaudt bv\nAwarde
+ d value: EUR 660 k\nFramework agreement\nAward notice: https://ted.europa.
+ eu/en/notice/-/detail/274797-2026
+URL:https://ted.europa.eu/en/notice/-/detail/274797-2026
+END:VEVENT
+BEGIN:VEVENT
+UID:698758-2025@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270315
+DTEND;VALUE=DATE:20270316
+SUMMARY:Watch for re-tender: Boeken van dienstreizen en seminaries
+DESCRIPTION:Contract ends (estimate): 2027-09-15 (start + duration)\nBuyer:
+  Fluvius System Operator cv (Speciale Sectoren)\, Melle\nIncumbent: Uniglo
+ be Southwest travel\nAwarded value: EUR 4.0 M\nFramework agreement\nAward 
+ notice: https://ted.europa.eu/en/notice/-/detail/698758-2025
+URL:https://ted.europa.eu/en/notice/-/detail/698758-2025
+END:VEVENT
+BEGIN:VEVENT
+UID:774115-2024@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270613
+DTEND;VALUE=DATE:20270614
+SUMMARY:Watch for re-tender: Marché de service relatif à la location d’
+ un espace logistique de stockage réfrigéré pour les besoins de la Cuisi
+ ne Centrale de Bertrix
+DESCRIPTION:Contract ends (estimate): 2027-12-13 (start + duration)\nBuyer:
+  Vivalia\, Bastogne\nIncumbent: Transports Bodson\nAwarded value: EUR 306 
+ k\nAward notice: https://ted.europa.eu/en/notice/-/detail/774115-2024
+URL:https://ted.europa.eu/en/notice/-/detail/774115-2024
+END:VEVENT
+BEGIN:VEVENT
+UID:10769-2024@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270731
+DTEND;VALUE=DATE:20270801
+SUMMARY:Watch for re-tender: Accord cadre pour l’organisation logistique 
+ des missions économiques conjointes et des Visites d’État 2024 - 2027
+DESCRIPTION:Contract ends (estimate): 2028-01-31 (start + duration (unit gu
+ essed))\nBuyer: Agence pour le Commerce Extérieur\, Bruxelles / Brussel\n
+ Incumbent: not published\nFramework agreement\nAward notice: https://ted.e
+ uropa.eu/en/notice/-/detail/10769-2024
+URL:https://ted.europa.eu/en/notice/-/detail/10769-2024
+END:VEVENT
+BEGIN:VEVENT
+UID:775265-2023@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270801
+DTEND;VALUE=DATE:20270802
+SUMMARY:Watch for re-tender: Raamovereenkomst voor organisatie van zakenrei
+ zen voor de Associatie KU Leuven vzw\, UZ Leuven en Instituut Tropische Ge
+ neeskunde
+DESCRIPTION:Contract ends (estimate): 2028-02-01 (start + duration (unit gu
+ essed))\nBuyer: Katholieke Universiteit te Leuven\, Leuven\nIncumbent: not
+  published\nFramework agreement\nAward notice: https://ted.europa.eu/en/no
+ tice/-/detail/775265-2023
+URL:https://ted.europa.eu/en/notice/-/detail/775265-2023
+END:VEVENT
+BEGIN:VEVENT
+UID:177473-2024@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270921
+DTEND;VALUE=DATE:20270922
+SUMMARY:Watch for re-tender: Exploitatie van een regionaal deelwagensysteem
+DESCRIPTION:Contract ends (estimate): 2028-03-21 (start + duration (unit gu
+ essed))\nBuyer: Veneco\, Heusden\nIncumbent: OPTIMOBIL VLAANDEREN\nFramewo
+ rk agreement\nAward notice: https://ted.europa.eu/en/notice/-/detail/17747
+ 3-2024
+URL:https://ted.europa.eu/en/notice/-/detail/177473-2024
+END:VEVENT
+BEGIN:VEVENT
+UID:518133-2024@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20271206
+DTEND;VALUE=DATE:20271207
+SUMMARY:Watch for re-tender: Services de logistique d'entreposage et de ges
+ tion de biens mobiliers et activités complémentaires
+DESCRIPTION:Contract ends (estimate): 2028-06-06 (start + duration)\nBuyer:
+  Commission européenne\, OIB - Office for Infrastructure and Logistics in
+  Brussels\, Brussels\nIncumbent: BELEX AIR FREIGHT SA\nAwarded value: EUR 
+ 7.5 M\nFramework agreement\nAward notice: https://ted.europa.eu/en/notice/
+ -/detail/518133-2024
+URL:https://ted.europa.eu/en/notice/-/detail/518133-2024
+END:VEVENT
+END:VCALENDAR

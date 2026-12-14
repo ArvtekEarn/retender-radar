@@ -1,0 +1,805 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ArvtekEarn//Re-tender Radar//EN
+CALSCALE:GREGORIAN
+X-WR-CALNAME:Re-tender Radar: Research and development services (Netherland
+ s)
+BEGIN:VEVENT
+UID:771929-2025@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20260620
+DTEND;VALUE=DATE:20260621
+SUMMARY:Watch for re-tender: Opstellen Soortenmanagementplan 2025
+DESCRIPTION:Contract ends (estimate): 2026-12-20 (start + duration)\nBuyer:
+  Gemeente Roermond\, Roermond\nIncumbent: Nationaal Soorten Management B.V
+ .\nAwarded value: EUR 850 k\nAward notice: https://ted.europa.eu/en/notice
+ /-/detail/771929-2025
+URL:https://ted.europa.eu/en/notice/-/detail/771929-2025
+END:VEVENT
+BEGIN:VEVENT
+UID:126180-2025@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20260630
+DTEND;VALUE=DATE:20260701
+SUMMARY:Watch for re-tender: Communicatieonderzoeken
+DESCRIPTION:Contract ends (estimate): 2026-12-30 (end date in notice)\nBuye
+ r: De Nederlandsche Bank N.V.\, Amsterdam\nIncumbent: Mantle Netherlands B
+ .V.\nAwarded value: EUR 600 k\nAward notice: https://ted.europa.eu/en/noti
+ ce/-/detail/126180-2025
+URL:https://ted.europa.eu/en/notice/-/detail/126180-2025
+END:VEVENT
+BEGIN:VEVENT
+UID:389491-2024@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20260630
+DTEND;VALUE=DATE:20260701
+SUMMARY:Watch for re-tender: Vrijwillige transparantie onderzoek preventie 
+ alcohol- en drugsgebruik
+DESCRIPTION:Contract ends (estimate): 2026-12-30 (end date in notice)\nBuye
+ r: Ministerie van Defensie\, 's-Gravenhage\nIncumbent: Trimbos-instituut\n
+ Awarded value: EUR 1.2 M\nAward notice: https://ted.europa.eu/en/notice/-/
+ detail/389491-2024
+URL:https://ted.europa.eu/en/notice/-/detail/389491-2024
+END:VEVENT
+BEGIN:VEVENT
+UID:164319-2025@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20260701
+DTEND;VALUE=DATE:20260702
+SUMMARY:Watch for re-tender: 31144758: het ontwikkelen\, testen & valideren
+  en implementeren van innovaties in het reguliere kustonderhoud
+DESCRIPTION:Contract ends (estimate): 2026-12-31 (end date in notice)\nBuye
+ r: Rijkswaterstaat Programma's\, Projecten en Onderhoud\, Utrecht\nIncumbe
+ nt: Jan de Nul n.v.\nAwarded value: EUR 9.9 M\nAward notice: https://ted.e
+ uropa.eu/en/notice/-/detail/164319-2025
+URL:https://ted.europa.eu/en/notice/-/detail/164319-2025
+END:VEVENT
+BEGIN:VEVENT
+UID:266359-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20260701
+DTEND;VALUE=DATE:20260702
+SUMMARY:Watch for re-tender: Warmteprogramma
+DESCRIPTION:Contract ends (estimate): 2026-12-31 (end date in notice)\nBuye
+ r: Gemeente Helmond\, Helmond\nIncumbent: Sweco Nederland B.V.\nAwarded va
+ lue: EUR 275 k\nAward notice: https://ted.europa.eu/en/notice/-/detail/266
+ 359-2026
+URL:https://ted.europa.eu/en/notice/-/detail/266359-2026
+END:VEVENT
+BEGIN:VEVENT
+UID:419659-2024@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20260701
+DTEND;VALUE=DATE:20260702
+SUMMARY:Watch for re-tender: SoortenManagementPlan gemeente Goirle\, Hilvar
+ enbeek en Oisterwijk
+DESCRIPTION:Contract ends (estimate): 2026-12-31 (end date in notice)\nBuye
+ r: Gemeente Oisterwijk\, Oisterwijk\nIncumbent: not published\nAward notic
+ e: https://ted.europa.eu/en/notice/-/detail/419659-2024
+URL:https://ted.europa.eu/en/notice/-/detail/419659-2024
+END:VEVENT
+BEGIN:VEVENT
+UID:546301-2025@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20260701
+DTEND;VALUE=DATE:20260702
+SUMMARY:Watch for re-tender: Opstellen Soortenmanagementplan
+DESCRIPTION:Contract ends (estimate): 2026-12-31 (end date in notice)\nBuye
+ r: Gemeente Roermond\, Roermond\nIncumbent: not published\nAward notice: h
+ ttps://ted.europa.eu/en/notice/-/detail/546301-2025
+URL:https://ted.europa.eu/en/notice/-/detail/546301-2025
+END:VEVENT
+BEGIN:VEVENT
+UID:649506-2024@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20260701
+DTEND;VALUE=DATE:20260702
+SUMMARY:Watch for re-tender: Soortenmanagementplan
+DESCRIPTION:Contract ends (estimate): 2026-12-31 (end date in notice)\nBuye
+ r: Gemeente Edam-Volendam\, Volendam\nIncumbent: not published\nAward noti
+ ce: https://ted.europa.eu/en/notice/-/detail/649506-2024
+URL:https://ted.europa.eu/en/notice/-/detail/649506-2024
+END:VEVENT
+BEGIN:VEVENT
+UID:677781-2025@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20260701
+DTEND;VALUE=DATE:20260702
+SUMMARY:Watch for re-tender: EA - Ondersteuning programma Verbeteren en Ver
+ breden van de Toets op het Basispakket (VVTB)
+DESCRIPTION:Contract ends (estimate): 2026-12-31 (end date in notice)\nBuye
+ r: Ministerie van Volksgezondheid\, Welzijn en Sport\, Den Haag\nIncumbent
+ : IQVIA Solutions BV\nAwarded value: EUR 1.5 M\nAward notice: https://ted.
+ europa.eu/en/notice/-/detail/677781-2025
+URL:https://ted.europa.eu/en/notice/-/detail/677781-2025
+END:VEVENT
+BEGIN:VEVENT
+UID:76076-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20260701
+DTEND;VALUE=DATE:20260702
+SUMMARY:Watch for re-tender: Hollandse Luchten 2026
+DESCRIPTION:Contract ends (estimate): 2026-12-31 (end date in notice)\nBuye
+ r: Provincie Noord-Holland\, Haarlem\nIncumbent: GGD Amsterdam\nAwarded va
+ lue: EUR 55 k\nAward notice: https://ted.europa.eu/en/notice/-/detail/7607
+ 6-2026
+URL:https://ted.europa.eu/en/notice/-/detail/76076-2026
+END:VEVENT
+BEGIN:VEVENT
+UID:766404-2024@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20260701
+DTEND;VALUE=DATE:20260702
+SUMMARY:Watch for re-tender: Coördinatie herintroductie en bijplaatsen pla
+ nten droge heischrale omstandigheden Veluwe
+DESCRIPTION:Contract ends (estimate): 2026-12-31 (end date in notice)\nBuye
+ r: Provincie Gelderland\, Arnhem\nIncumbent: Coöperatie Bosgroep Midden N
+ ederland U.A.\nAwarded value: EUR 600 k\nAward notice: https://ted.europa.
+ eu/en/notice/-/detail/766404-2024
+URL:https://ted.europa.eu/en/notice/-/detail/766404-2024
+END:VEVENT
+BEGIN:VEVENT
+UID:83438-2025@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20260701
+DTEND;VALUE=DATE:20260702
+SUMMARY:Watch for re-tender: VWS EA Landelijk ondersteuningsprogramma laagd
+ rempelige steunpunten IZA (2)
+DESCRIPTION:Contract ends (estimate): 2026-12-31 (end date in notice)\nBuye
+ r: Ministerie van Volksgezondheid\, Welzijn en Sport dtv RIS\, Den Haag\nI
+ ncumbent: Significant Groep bv\nAwarded value: EUR 656 k\nAward notice: ht
+ tps://ted.europa.eu/en/notice/-/detail/83438-2025
+URL:https://ted.europa.eu/en/notice/-/detail/83438-2025
+END:VEVENT
+BEGIN:VEVENT
+UID:132233-2025@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20260701
+DTEND;VALUE=DATE:20260702
+SUMMARY:Watch for re-tender: Raamovereenkomst Ecologische Waterkwaliteit
+DESCRIPTION:Contract ends (estimate): 2027-01-01 (start + duration)\nBuyer:
+  waterschap Hoogheemraadschap De Stichtse Rijnlanden\, HOUTEN\nIncumbent: 
+ HaskoningDHV Nederland B.V.\, Witteveen+Bos Raadgevende ingenieurs B.V.\, 
+ Bureau Waardenburg B.V.\nAwarded value: EUR 900 k\nFramework agreement\nAw
+ ard notice: https://ted.europa.eu/en/notice/-/detail/132233-2025
+URL:https://ted.europa.eu/en/notice/-/detail/132233-2025
+END:VEVENT
+BEGIN:VEVENT
+UID:868219-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20260701
+DTEND;VALUE=DATE:20260702
+SUMMARY:Watch for re-tender: Startup in Residence Achterhoek 2025
+DESCRIPTION:Contract ends (estimate): 2027-01-01 (start + duration)\nBuyer:
+  Stichting Startup Achterhoek\, Doetinchem\nIncumbent: Aanmakers\, Regioli
+ nk B.V.\, Edumersive\, 1BackPack B.V.\, ÇAĞAN KILINÇ\, Navbea B.V.\nAwa
+ rded value: EUR 60 k\nAward notice: https://ted.europa.eu/en/notice/-/deta
+ il/868219-2026
+URL:https://ted.europa.eu/en/notice/-/detail/868219-2026
+END:VEVENT
+BEGIN:VEVENT
+UID:98120-2024@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20260801
+DTEND;VALUE=DATE:20260802
+SUMMARY:Watch for re-tender: SZW EA Monitor transitie Wet toekomst pensioen
+ en
+DESCRIPTION:Contract ends (estimate): 2027-02-01 (end date in notice)\nBuye
+ r: Ministerie van SZW\, Den Haag\nIncumbent: EY Advisory Netherlands LLP\n
+ Awarded value: EUR 625 k\nAward notice: https://ted.europa.eu/en/notice/-/
+ detail/98120-2024
+URL:https://ted.europa.eu/en/notice/-/detail/98120-2024
+END:VEVENT
+BEGIN:VEVENT
+UID:738656-2025@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20260805
+DTEND;VALUE=DATE:20260806
+SUMMARY:Watch for re-tender: KEM-54 Interactions between salt storage caver
+ ns
+DESCRIPTION:Contract ends (estimate): 2027-02-05 (start + duration)\nBuyer:
+  Ministerie van Economische Zaken\, Den Haag\nIncumbent: Brouard Consultin
+ g SARL\nAwarded value: EUR 350 k\nAward notice: https://ted.europa.eu/en/n
+ otice/-/detail/738656-2025
+URL:https://ted.europa.eu/en/notice/-/detail/738656-2025
+END:VEVENT
+BEGIN:VEVENT
+UID:118750-2025@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20260818
+DTEND;VALUE=DATE:20260819
+SUMMARY:Watch for re-tender: SZW EA Meerjarige monitor programma Simpel Swi
+ tchen
+DESCRIPTION:Contract ends (estimate): 2027-02-18 (end date in notice)\nBuye
+ r: Ministerie van Sociale Zaken en Werkgelegenheid\, Den Haag\nIncumbent: 
+ KWIZ BV\nAwarded value: EUR 265 k\nAward notice: https://ted.europa.eu/en/
+ notice/-/detail/118750-2025
+URL:https://ted.europa.eu/en/notice/-/detail/118750-2025
+END:VEVENT
+BEGIN:VEVENT
+UID:164961-2025@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20260826
+DTEND;VALUE=DATE:20260827
+SUMMARY:Watch for re-tender: Soortenmanagementplan
+DESCRIPTION:Contract ends (estimate): 2027-02-26 (start + duration)\nBuyer:
+  Gemeente Medemblik\, WOGNUM\nIncumbent: Vonk Advies B.V.\nAwarded value: 
+ EUR 1.4 M\nAward notice: https://ted.europa.eu/en/notice/-/detail/164961-2
+ 025
+URL:https://ted.europa.eu/en/notice/-/detail/164961-2025
+END:VEVENT
+BEGIN:VEVENT
+UID:128097-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20260828
+DTEND;VALUE=DATE:20260829
+SUMMARY:Watch for re-tender: Samenleven in Nederland 2026
+DESCRIPTION:Contract ends (estimate): 2027-02-28 (end date in notice)\nBuye
+ r: Ministerie van Volksgezondheid\, Welzijn en Sport\, Den Haag\nIncumbent
+ : Onderzoeksbureau Labyrinth B.V.\nAwarded value: EUR 1.2 M\nAward notice:
+  https://ted.europa.eu/en/notice/-/detail/128097-2026
+URL:https://ted.europa.eu/en/notice/-/detail/128097-2026
+END:VEVENT
+BEGIN:VEVENT
+UID:282320-2024@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20260918
+DTEND;VALUE=DATE:20260919
+SUMMARY:Watch for re-tender: Veranderingen in voedselkwaliteit voor herbivo
+ re dieren
+DESCRIPTION:Contract ends (estimate): 2027-03-18 (start + duration (unit gu
+ essed))\nBuyer: BIJ12 namens IPO\, Den Haag\nIncumbent: Stichting Bargerve
+ en\nAwarded value: EUR 289 k\nAward notice: https://ted.europa.eu/en/notic
+ e/-/detail/282320-2024
+URL:https://ted.europa.eu/en/notice/-/detail/282320-2024
+END:VEVENT
+BEGIN:VEVENT
+UID:146649-2024@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20261001
+DTEND;VALUE=DATE:20261002
+SUMMARY:Watch for re-tender: Adviseren\, lerend beheren gebiedsontwikkeling
+  Buytenland van Rhoon
+DESCRIPTION:Contract ends (estimate): 2027-04-01 (end date in notice)\nBuye
+ r: Provincie Zuid-Holland / Gebiedscoöperatie Buijtenland van Rhoon U.A.\
+ , 's-Gravenhage / Rhoon\nIncumbent: CLM Onderzoek en Advies BV\, Verenigin
+ g Nederlands Cultuurlandschap\nAwarded value: EUR 2.3 M\nFramework agreeme
+ nt\nAward notice: https://ted.europa.eu/en/notice/-/detail/146649-2024
+URL:https://ted.europa.eu/en/notice/-/detail/146649-2024
+END:VEVENT
+BEGIN:VEVENT
+UID:356423-2025@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20261001
+DTEND;VALUE=DATE:20261002
+SUMMARY:Watch for re-tender: Soortenmanagementplan
+DESCRIPTION:Contract ends (estimate): 2027-04-01 (end date in notice)\nBuye
+ r: gemeente Schouwen-Duiveland\, Zierikzee\nIncumbent: not published\nAwar
+ d notice: https://ted.europa.eu/en/notice/-/detail/356423-2025
+URL:https://ted.europa.eu/en/notice/-/detail/356423-2025
+END:VEVENT
+BEGIN:VEVENT
+UID:263790-2024@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20261101
+DTEND;VALUE=DATE:20261102
+SUMMARY:Watch for re-tender: Expert support on wind and water investigation
+ s for Various Site 1 and Various Site 2 for offshore wind development.
+DESCRIPTION:Contract ends (estimate): 2027-05-01 (end date in notice)\nBuye
+ r: Ministerie van Economische Zaken en Klimaat\, Rijksdienst voor Ondernem
+ end Nederland (RVO)\, Den Haag\nIncumbent: Aktis Hydraulics B.V.\nAwarded 
+ value: EUR 1.3 M\nAward notice: https://ted.europa.eu/en/notice/-/detail/2
+ 63790-2024
+URL:https://ted.europa.eu/en/notice/-/detail/263790-2024
+END:VEVENT
+BEGIN:VEVENT
+UID:404448-2025@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20261130
+DTEND;VALUE=DATE:20261201
+SUMMARY:Watch for re-tender: SPACE4Cities ­Pre-Commercial Procurement (PCP
+ ) Call for Tenders: opening satellite data for city planning
+DESCRIPTION:Contract ends (estimate): 2027-05-30 (end date in notice)\nBuye
+ r: Forum Virium Helsinki / Gemeente Amsterdam / District09 / Open & Agile 
+ Smart Cities / Regional Development Fund of Attica / Município de Guimar
+ ães\, Helsinki / Amsterdam / Gent / Brussels / Athens / Guimarães\nIncum
+ bent: CGI Nederland\, BitaGreen\, ASITIS\, Latitudo 40\, Sensar\, OPTIM.AI
+ ZE\, Detektia\, Avoin Map Oy\, Singularlogic\, Vexiza\, CEiiA\, Zero Gravi
+ ty\nAwarded value: EUR 376 k\nFramework agreement\nAward notice: https://t
+ ed.europa.eu/en/notice/-/detail/404448-2025
+URL:https://ted.europa.eu/en/notice/-/detail/404448-2025
+END:VEVENT
+BEGIN:VEVENT
+UID:867884-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20261205
+DTEND;VALUE=DATE:20261206
+SUMMARY:Watch for re-tender: Startup in Residence Achterhoek 2026
+DESCRIPTION:Contract ends (estimate): 2027-06-05 (start + duration)\nBuyer:
+  Stichting Startup Achterhoek\, Doetinchem\nIncumbent: FluxBolwerk\, Piotr
+  Kalarus Skalar United Innovations\, Mastory B.V.\, Eventhub\, Stichting E
+ lemental Foundation\, Stichting Grondstoffen Collectief Nederland\, Lars v
+ an Midden B.V.\nAwarded value: EUR 70 k\nAward notice: https://ted.europa.
+ eu/en/notice/-/detail/867884-2026
+URL:https://ted.europa.eu/en/notice/-/detail/867884-2026
+END:VEVENT
+BEGIN:VEVENT
+UID:377871-2025@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20261210
+DTEND;VALUE=DATE:20261211
+SUMMARY:Watch for re-tender: Soortenmanagementplan
+DESCRIPTION:Contract ends (estimate): 2027-06-10 (start + duration)\nBuyer:
+  Gemeente Krimpen aan den IJssel\, KRIMPEN AAN DEN IJSSEL\nIncumbent: Blom
+  Ecologie B.V.\nAwarded value: EUR 300 k\nAward notice: https://ted.europa
+ .eu/en/notice/-/detail/377871-2025
+URL:https://ted.europa.eu/en/notice/-/detail/377871-2025
+END:VEVENT
+BEGIN:VEVENT
+UID:616233-2024@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270114
+DTEND;VALUE=DATE:20270115
+SUMMARY:Watch for re-tender: SZW EA - Onderzoek en Advies Professionals voo
+ r Maatwerk Multiproblematiek (PMM)
+DESCRIPTION:Contract ends (estimate): 2027-07-14 (end date in notice)\nBuye
+ r: Ministerie van SZW\, Den Haag\nIncumbent: Pluut & Partners\nAwarded val
+ ue: EUR 360 k\nAward notice: https://ted.europa.eu/en/notice/-/detail/6162
+ 33-2024
+URL:https://ted.europa.eu/en/notice/-/detail/616233-2024
+END:VEVENT
+BEGIN:VEVENT
+UID:792567-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
+SUMMARY:Watch for re-tender: Aankondiging van vrijwillige transparantie voo
+ raf als bedoeld in Art. 2.32 lid 1 sub b van de aanbestedingswet - bij aan
+ besteding van kosten-batenmethodiek voor maatregelen tegen 
+DESCRIPTION:Contract ends (estimate): 2027-07-31 (end date in notice)\nBuye
+ r: Ministerie van Infrastructuur en Waterstaat\, Den Haag\nIncumbent: Stic
+ hting Deltares\nAwarded value: EUR 226 k\nAward notice: https://ted.europa
+ .eu/en/notice/-/detail/792567-2026
+URL:https://ted.europa.eu/en/notice/-/detail/792567-2026
+END:VEVENT
+BEGIN:VEVENT
+UID:22841-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270205
+DTEND;VALUE=DATE:20270206
+SUMMARY:Watch for re-tender: Vraagspecificatie ‘Impact en kosten (dreigen
+ de) zoetwatertekorten en mogelijke handelingsperspectieven’
+DESCRIPTION:Contract ends (estimate): 2027-08-05 (start + duration)\nBuyer:
+  Rijkswaterstaat Water\, Verkeer en Leefomgeving\, Rijswijk\nIncumbent: Be
+ renschot\nAwarded value: EUR 506 k\nAward notice: https://ted.europa.eu/en
+ /notice/-/detail/22841-2026
+URL:https://ted.europa.eu/en/notice/-/detail/22841-2026
+END:VEVENT
+BEGIN:VEVENT
+UID:563588-2025@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270303
+DTEND;VALUE=DATE:20270304
+SUMMARY:Watch for re-tender: Ecologisch onderzoek en advies
+DESCRIPTION:Contract ends (estimate): 2027-08-31 (end date in notice)\nBuye
+ r: Gemeente Nijmegen\, Nijmegen\nIncumbent: Bureau Waardenburg B.V.\nAward
+ ed value: EUR 1\nFramework agreement\nAward notice: https://ted.europa.eu/
+ en/notice/-/detail/563588-2025
+URL:https://ted.europa.eu/en/notice/-/detail/563588-2025
+END:VEVENT
+BEGIN:VEVENT
+UID:700374-2025@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270303
+DTEND;VALUE=DATE:20270304
+SUMMARY:Watch for re-tender: GreenDense
+DESCRIPTION:Contract ends (estimate): 2027-08-31 (end date in notice)\nBuye
+ r: Gemeente Dordrecht | servicegemeente Dordrecht\, DORDRECHT\nIncumbent: 
+ Bax Innovation Consulting\, SL\nAwarded value: EUR 185 k\nAward notice: ht
+ tps://ted.europa.eu/en/notice/-/detail/700374-2025
+URL:https://ted.europa.eu/en/notice/-/detail/700374-2025
+END:VEVENT
+BEGIN:VEVENT
+UID:509485-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270301
+DTEND;VALUE=DATE:20270302
+SUMMARY:Watch for re-tender: Kennismontage en handelingsplan toepassing buf
+ ferstoffen in droge verzuringsgevoelige ecosystemen
+DESCRIPTION:Contract ends (estimate): 2027-09-01 (start + duration)\nBuyer:
+  Vereniging van Bos- en natuurterreineigenaren (VBNE)\, Driebergen\nIncumb
+ ent: Stichting Bargerveen\nAwarded value: EUR 72 k\nAward notice: https://
+ ted.europa.eu/en/notice/-/detail/509485-2026
+URL:https://ted.europa.eu/en/notice/-/detail/509485-2026
+END:VEVENT
+BEGIN:VEVENT
+UID:224452-2025@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270305
+DTEND;VALUE=DATE:20270306
+SUMMARY:Watch for re-tender: Wetenschappelijk onderzoek en doorontwikkeling
+  dialectherkenningssysteem Arabische dialecten
+DESCRIPTION:Contract ends (estimate): 2027-09-05 (end date in notice)\nBuye
+ r: Inkoop Uitvoeringscentrum Dienst Justitiële Inrichtingen (IUC DJI)\, D
+ en Haag\nIncumbent: Lancaster University\nAwarded value: EUR 950 k\nAward 
+ notice: https://ted.europa.eu/en/notice/-/detail/224452-2025
+URL:https://ted.europa.eu/en/notice/-/detail/224452-2025
+END:VEVENT
+BEGIN:VEVENT
+UID:31556-2025@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270315
+DTEND;VALUE=DATE:20270316
+SUMMARY:Watch for re-tender: Team Stadadviseurs
+DESCRIPTION:Contract ends (estimate): 2027-09-15 (end date in notice)\nBuye
+ r: Gemeente Den Haag\, 's-Gravenhage\nIncumbent: MIXST urbanisme\, Kicksta
+ d B.V.\nAwarded value: EUR 1.3 M\nAward notice: https://ted.europa.eu/en/n
+ otice/-/detail/31556-2025
+URL:https://ted.europa.eu/en/notice/-/detail/31556-2025
+END:VEVENT
+BEGIN:VEVENT
+UID:678078-2025@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270401
+DTEND;VALUE=DATE:20270402
+SUMMARY:Watch for re-tender: SZW-EA Monitor Arbeidsmarktpakket
+DESCRIPTION:Contract ends (estimate): 2027-10-01 (end date in notice)\nBuye
+ r: Ministerie van Sociale Zaken en Werkgelegenheid\, Den Haag\nIncumbent: 
+ SEO Economisch Onderzoek\nAwarded value: EUR 580 k\nAward notice: https://
+ ted.europa.eu/en/notice/-/detail/678078-2025
+URL:https://ted.europa.eu/en/notice/-/detail/678078-2025
+END:VEVENT
+BEGIN:VEVENT
+UID:770882-2024@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270402
+DTEND;VALUE=DATE:20270403
+SUMMARY:Watch for re-tender: Zaaknr. 31186224 Advies over en onderzoek van 
+ de Nautische veiligheid 2023 t/m 2027
+DESCRIPTION:Contract ends (estimate): 2027-10-02 (end date in notice)\nBuye
+ r: Rijkswaterstaat Water Verkeer en Leefomgeving\, Lelystad\nIncumbent: no
+ t published\nAward notice: https://ted.europa.eu/en/notice/-/detail/770882
+ -2024
+URL:https://ted.europa.eu/en/notice/-/detail/770882-2024
+END:VEVENT
+BEGIN:VEVENT
+UID:841269-2025@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270417
+DTEND;VALUE=DATE:20270418
+SUMMARY:Watch for re-tender: Raamovereenkomst beleidsgericht onderzoek onde
+ rwijs 2026 (ROK BGOO 2026)
+DESCRIPTION:Contract ends (estimate): 2027-10-17 (start + duration)\nBuyer:
+  Ministerie van Onderwijs\, Cultuur en Wetenschap\, Den Haag\nIncumbent: R
+ egioplan Beleidsonderzoek B.V.\, Oberon B.V.\, Berenschot\, KBA Nijmegen\,
+  Stichting SEO Economisch Onderzoek\, CINOP B.V.\, Andersson Elffers Felix
+ \, Dialogic Innovatie & Interactie\, Technopolis B.V.\, Stichting Centerda
+ ta\, Sira Consulting B.V.\nAwarded value: EUR 42 M\nFramework agreement\nA
+ ward notice: https://ted.europa.eu/en/notice/-/detail/841269-2025
+URL:https://ted.europa.eu/en/notice/-/detail/841269-2025
+END:VEVENT
+BEGIN:VEVENT
+UID:123336-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270501
+DTEND;VALUE=DATE:20270502
+SUMMARY:Watch for re-tender: Stikstofanalyses & beleidsmatig advies
+DESCRIPTION:Contract ends (estimate): 2027-11-01 (start + duration)\nBuyer:
+  Provincie Noord-Brabant\, 's-Hertogenbosch\nIncumbent: TAUW bv\nAwarded v
+ alue: EUR 2.0 M\nFramework agreement\nAward notice: https://ted.europa.eu/
+ en/notice/-/detail/123336-2026
+URL:https://ted.europa.eu/en/notice/-/detail/123336-2026
+END:VEVENT
+BEGIN:VEVENT
+UID:41472-2024@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270515
+DTEND;VALUE=DATE:20270516
+SUMMARY:Watch for re-tender: Onderzoek en ontwikkeling social cost of carbo
+ n (SCC) (prijs)methoden
+DESCRIPTION:Contract ends (estimate): 2027-11-15 (start + duration (unit gu
+ essed))\nBuyer: Provincie Utrecht\, Utrecht\nIncumbent: St. Klimaatverbond
+  Nederland\nAwarded value: EUR 215 k\nAward notice: https://ted.europa.eu/
+ en/notice/-/detail/41472-2024
+URL:https://ted.europa.eu/en/notice/-/detail/41472-2024
+END:VEVENT
+BEGIN:VEVENT
+UID:671040-2025@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270530
+DTEND;VALUE=DATE:20270531
+SUMMARY:Watch for re-tender: Doorontwikkeling van de Bouwemissietool (www.b
+ ouwemissies.nl)
+DESCRIPTION:Contract ends (estimate): 2027-11-30 (end date in notice)\nBuye
+ r: Nederlandse Organisatie voor toegepast-natuurwetenschappelijk onderzoek
+  TNO\, Den Haag\nIncumbent: not published\nAward notice: https://ted.europ
+ a.eu/en/notice/-/detail/671040-2025
+URL:https://ted.europa.eu/en/notice/-/detail/671040-2025
+END:VEVENT
+BEGIN:VEVENT
+UID:33114-2024@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270604
+DTEND;VALUE=DATE:20270605
+SUMMARY:Watch for re-tender: Raamovereenkomst Adviesdiensten
+DESCRIPTION:Contract ends (estimate): 2027-12-04 (start + duration (unit gu
+ essed))\nBuyer: Stichting Regionale Publieke Omroep\, HILVERSUM\nIncumbent
+ : Boer & Croon Management Solutions\, Frappe Advies B.V.\, Rijers IM&C\, T
+ haesis B.V.\, Cozimo\, Houthuijzen en partners B.V.\nAwarded value: EUR 18
+  M\nFramework agreement\nAward notice: https://ted.europa.eu/en/notice/-/d
+ etail/33114-2024
+URL:https://ted.europa.eu/en/notice/-/detail/33114-2024
+END:VEVENT
+BEGIN:VEVENT
+UID:393654-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270610
+DTEND;VALUE=DATE:20270611
+SUMMARY:Watch for re-tender: Panelonderzoek meerkosten van mensen met een c
+ hronische ziekte of beperking
+DESCRIPTION:Contract ends (estimate): 2027-12-10 (end date in notice)\nBuye
+ r: Ministerie van Volksgezondheid\, Welzijn en Sport\, Den Haag\nIncumbent
+ : Stichting Nederlands Instituut voor Onderzoek van de Gezondheidszorg\nAw
+ arded value: EUR 175 k\nAward notice: https://ted.europa.eu/en/notice/-/de
+ tail/393654-2026
+URL:https://ted.europa.eu/en/notice/-/detail/393654-2026
+END:VEVENT
+BEGIN:VEVENT
+UID:225735-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270630
+DTEND;VALUE=DATE:20270701
+SUMMARY:Watch for re-tender: PreCommercial Procurement for the Customisatio
+ n/Preoperationalisation of Water management Innovations from Space for Eur
+ opean Climate Resilience
+DESCRIPTION:Contract ends (estimate): 2027-12-30 (end date in notice)\nBuye
+ r: Het Waterschapshuis (hWh) / STICHTING TOEGEPAST ONDERZOEK WATERBEHEER (
+ STOWA) / FORUM VIRIUM HELSINKI OY (FVHelsinki) / MINISTERSTVO VNUTRA SLOVE
+ NSKEJ REPUBLIKY (Ministry of Interior Slovakia - Mol) / GEMEENTE HAARLEM (
+ CITY OF HAARLEM) / BUNDESANSTALT TECHNISCHES HILFSWERK (THW) / REGION OF C
+ ENTRAL MACEDONIA (RCM) / FORENINGEN KLIMATORIUM (KLIMATORIUM) / BENEGO –
+  GRENSPARK KALMTHOUTSE HEIDE / INSTITUT CARTOGRAFIC I GEOLOGIC DE CATALUNY
+ A (ICGC) / GEMEENTE ROTTERDAM (City of Rotterdam) / SLOVENSKA AGENTURA ZIV
+ OTNEHO PROSTREDIA (SLOVAK ENVIRONMENTAL AGENCY) (SEA)\, Amersfoort / Amers
+ foort / Helsinki / Bratislava / Haarlem / Bonn / Thessaloniki / Lemvig / E
+ ssen / Barcelona / Rotterdam / Banska Bystrica\nIncumbent: HydroLogic Syst
+ ems B.V.\, Arup B.V.\, SINGULARLOGIC INFORMATION SYSTEMS AND SOFTWARE TECH
+ NOLOGY SINGLE MEMBER S.A.\, Planetek Italia S.r.l.\, Sitowise Oy\nAwarded 
+ value: EUR 4.2 M\nFramework agreement\nAward notice: https://ted.europa.eu
+ /en/notice/-/detail/225735-2026
+URL:https://ted.europa.eu/en/notice/-/detail/225735-2026
+END:VEVENT
+BEGIN:VEVENT
+UID:385443-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270701
+DTEND;VALUE=DATE:20270702
+SUMMARY:Watch for re-tender: Dementie in Kaart
+DESCRIPTION:Contract ends (estimate): 2027-12-31 (end date in notice)\nBuye
+ r: Ministerie van Volksgezondheid\, Welzijn en Sport\, Den Haag\nIncumbent
+ : ABF Research B.V.\nAwarded value: EUR 1.5 M\nAward notice: https://ted.e
+ uropa.eu/en/notice/-/detail/385443-2026
+URL:https://ted.europa.eu/en/notice/-/detail/385443-2026
+END:VEVENT
+BEGIN:VEVENT
+UID:414229-2025@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270701
+DTEND;VALUE=DATE:20270702
+SUMMARY:Watch for re-tender: A04.85A.2024 Opstellen Soortenmanagementplan Z
+ oeterwoude
+DESCRIPTION:Contract ends (estimate): 2027-12-31 (end date in notice)\nBuye
+ r: Gemeente Leiden\, Leiden\nIncumbent: KP Adviseurs BV\nAwarded value: EU
+ R 231 k\nAward notice: https://ted.europa.eu/en/notice/-/detail/414229-202
+ 5
+URL:https://ted.europa.eu/en/notice/-/detail/414229-2025
+END:VEVENT
+BEGIN:VEVENT
+UID:4713-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270701
+DTEND;VALUE=DATE:20270702
+SUMMARY:Watch for re-tender: Soortenmanagementplan
+DESCRIPTION:Contract ends (estimate): 2027-12-31 (end date in notice)\nBuye
+ r: Gemeente Edam-Volendam\, Volendam\nIncumbent: GL Ecologie B.V.\nAwarded
+  value: EUR 1\nAward notice: https://ted.europa.eu/en/notice/-/detail/4713
+ -2026
+URL:https://ted.europa.eu/en/notice/-/detail/4713-2026
+END:VEVENT
+BEGIN:VEVENT
+UID:65510-2024@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270701
+DTEND;VALUE=DATE:20270702
+SUMMARY:Watch for re-tender: VWS - NEN EGIZ
+DESCRIPTION:Contract ends (estimate): 2027-12-31 (end date in notice)\nBuye
+ r: RIS / ministerie van Volksgezondheid\, Welzijn en Sport\, Den Haag / De
+ n Haag\nIncumbent: not published\nAwarded value: EUR 1.1 M\nAward notice: 
+ https://ted.europa.eu/en/notice/-/detail/65510-2024
+URL:https://ted.europa.eu/en/notice/-/detail/65510-2024
+END:VEVENT
+BEGIN:VEVENT
+UID:793419-2024@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270701
+DTEND;VALUE=DATE:20270702
+SUMMARY:Watch for re-tender: 3 x jaarlijkse Update Multi-Modaal Verkeersmod
+ el Groene Metropoolregio Arnhem-Nijmegen
+DESCRIPTION:Contract ends (estimate): 2027-12-31 (end date in notice)\nBuye
+ r: Provincie Gelderland\, Arnhem\nIncumbent: Goudappel B.V.\nAward notice:
+  https://ted.europa.eu/en/notice/-/detail/793419-2024
+URL:https://ted.europa.eu/en/notice/-/detail/793419-2024
+END:VEVENT
+BEGIN:VEVENT
+UID:836968-2025@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270701
+DTEND;VALUE=DATE:20270702
+SUMMARY:Watch for re-tender: Leernetwerk gemeenten ‘versterken preventiev
+ e aanpak antidiscriminatiebeleid op grond van huidskleur\, religie en herk
+ omst’
+DESCRIPTION:Contract ends (estimate): 2027-12-31 (end date in notice)\nBuye
+ r: Ministerie van Sociale Zaken en Werkgelegenheid\, Den Haag\nIncumbent: 
+ Stichting Movisie\nAwarded value: EUR 440 k\nAward notice: https://ted.eur
+ opa.eu/en/notice/-/detail/836968-2025
+URL:https://ted.europa.eu/en/notice/-/detail/836968-2025
+END:VEVENT
+BEGIN:VEVENT
+UID:36368-2025@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270701
+DTEND;VALUE=DATE:20270702
+SUMMARY:Watch for re-tender: Hoofdonderzoek onderzoeks- en verbetercultuurt
+ rajecten in Ontwikkelkracht
+DESCRIPTION:Contract ends (estimate): 2028-01-01 (start + duration (unit gu
+ essed))\nBuyer: Nederlandse organisatie voor wetenschappelijk onderzoek (N
+ WO)\, 's-Gravenhage\nIncumbent: Oberon B.V.\nAwarded value: EUR 1.3 M\nAwa
+ rd notice: https://ted.europa.eu/en/notice/-/detail/36368-2025
+URL:https://ted.europa.eu/en/notice/-/detail/36368-2025
+END:VEVENT
+BEGIN:VEVENT
+UID:669961-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270701
+DTEND;VALUE=DATE:20270702
+SUMMARY:Watch for re-tender: 31212867 Inspectie ontwikkeling zuigerstangen 
+ Oosterscheldekering
+DESCRIPTION:Contract ends (estimate): 2028-01-01 (end date in notice)\nBuye
+ r: Rijkswaterstaat Programma's\, Projecten en Onderhoud\, Utrecht\nIncumbe
+ nt: Valcon B.V.\nAwarded value: EUR 700 k\nAward notice: https://ted.europ
+ a.eu/en/notice/-/detail/669961-2026
+URL:https://ted.europa.eu/en/notice/-/detail/669961-2026
+END:VEVENT
+BEGIN:VEVENT
+UID:117968-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270816
+DTEND;VALUE=DATE:20270817
+SUMMARY:Watch for re-tender: Levensvatbaarheidsonderzoeken
+DESCRIPTION:Contract ends (estimate): 2028-02-16 (start + duration)\nBuyer:
+  Gemeente Rotterdam\, Rotterdam\nIncumbent: FBA Adviesgroep B.V.\, Gripvol
+ \, IMK Levensvatbaar B.V.\, Dinela\, IMK Sherpa B.V.\, Solvid Ondernemen\n
+ Awarded value: EUR 3.1 M\nFramework agreement\nAward notice: https://ted.e
+ uropa.eu/en/notice/-/detail/117968-2026
+URL:https://ted.europa.eu/en/notice/-/detail/117968-2026
+END:VEVENT
+BEGIN:VEVENT
+UID:49998-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270818
+DTEND;VALUE=DATE:20270819
+SUMMARY:Watch for re-tender: Advies van Strategische Adviseurs Technische K
+ aders & Richtlijnen
+DESCRIPTION:Contract ends (estimate): 2028-02-18 (end date in notice)\nBuye
+ r: Ministerie van Economische Zaken en Klimaat\, Rijksdienst voor Ondernem
+ end Nederland\, Den Haag\nIncumbent: P.C. van Staalduinen Advies\, Cohere 
+ Consultants\, Arcadis Nederland B.V.\, DaeD Ingenieurs\, Witteveen+Bos Raa
+ dgevende ingenieurs B.V.\, Jongejan Risk Management Consulting B.V.\nAward
+ ed value: EUR 4.8 M\nFramework agreement\nAward notice: https://ted.europa
+ .eu/en/notice/-/detail/49998-2026
+URL:https://ted.europa.eu/en/notice/-/detail/49998-2026
+END:VEVENT
+BEGIN:VEVENT
+UID:181211-2024@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270912
+DTEND;VALUE=DATE:20270913
+SUMMARY:Watch for re-tender: Zaaknr. 31191578 Monitoring gebruik apparatuur
+ \, gordel en kinderzitje bestuurders motorvoertuigen\, helm en licht fiets
+ ers 2024 t/m 2027
+DESCRIPTION:Contract ends (estimate): 2028-03-12 (start + duration (unit gu
+ essed))\nBuyer: Rijkswaterstaat Water Verkeer en Leefomgeving\, Lelystad\n
+ Incumbent: Goudappel B.V.\nAwarded value: EUR 1.0 M\nAward notice: https:/
+ /ted.europa.eu/en/notice/-/detail/181211-2024
+URL:https://ted.europa.eu/en/notice/-/detail/181211-2024
+END:VEVENT
+BEGIN:VEVENT
+UID:181669-2024@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270914
+DTEND;VALUE=DATE:20270915
+SUMMARY:Watch for re-tender: Zaaknr. 31191577 Monitoring alcohol-/druggebru
+ ik bestuurders motorvoertuigen 2024 t/m 2027
+DESCRIPTION:Contract ends (estimate): 2028-03-14 (start + duration (unit gu
+ essed))\nBuyer: Rijkswaterstaat Water Verkeer en Leefomgeving\, Lelystad\n
+ Incumbent: I&O Research B.V.\nAwarded value: EUR 236 k\nAward notice: http
+ s://ted.europa.eu/en/notice/-/detail/181669-2024
+URL:https://ted.europa.eu/en/notice/-/detail/181669-2024
+END:VEVENT
+BEGIN:VEVENT
+UID:24005-2025@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20271001
+DTEND;VALUE=DATE:20271002
+SUMMARY:Watch for re-tender: Project vergroening Teylingen
+DESCRIPTION:Contract ends (estimate): 2028-03-31 (end date in notice)\nBuye
+ r: Gemeente Teylingen\, Sassenheim\nIncumbent: Bomenwacht Nederland B.V.\n
+ Awarded value: EUR 342 k\nAward notice: https://ted.europa.eu/en/notice/-/
+ detail/24005-2025
+URL:https://ted.europa.eu/en/notice/-/detail/24005-2025
+END:VEVENT
+BEGIN:VEVENT
+UID:662093-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20271001
+DTEND;VALUE=DATE:20271002
+SUMMARY:Watch for re-tender: Uitvoering van lerende monitoring van de extra
+  Rijksinzet voor gebieden
+DESCRIPTION:Contract ends (estimate): 2028-03-31 (end date in notice)\nBuye
+ r: Ministerie van Landbouw\, Visserij\, Voedselzekerheid en Natuur\, Den H
+ aag\nIncumbent: Twynstra Gudde Holding B.V.\nAwarded value: EUR 430 k\nAwa
+ rd notice: https://ted.europa.eu/en/notice/-/detail/662093-2026
+URL:https://ted.europa.eu/en/notice/-/detail/662093-2026
+END:VEVENT
+BEGIN:VEVENT
+UID:328361-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20271111
+DTEND;VALUE=DATE:20271112
+SUMMARY:Watch for re-tender: Rivierkreeftenpilots
+DESCRIPTION:Contract ends (estimate): 2028-05-11 (start + duration)\nBuyer:
+  Hoogheemraadschap De Stichtse Rijnlanden\, HOUTEN\nIncumbent: Witteveen+B
+ os Raadgevende ingenieurs B.V.\nAwarded value: EUR 2.0 M\nFramework agreem
+ ent\nAward notice: https://ted.europa.eu/en/notice/-/detail/328361-2026
+URL:https://ted.europa.eu/en/notice/-/detail/328361-2026
+END:VEVENT
+BEGIN:VEVENT
+UID:367836-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20271114
+DTEND;VALUE=DATE:20271115
+SUMMARY:Watch for re-tender: Rivierkreeftenmonitoring
+DESCRIPTION:Contract ends (estimate): 2028-05-14 (start + duration)\nBuyer:
+  Waterschap Amstel\, Gooi en Vecht\, Amsterdam\nIncumbent: ATKB B.V.\nAwar
+ ded value: EUR 2.3 M\nFramework agreement\nAward notice: https://ted.europ
+ a.eu/en/notice/-/detail/367836-2026
+URL:https://ted.europa.eu/en/notice/-/detail/367836-2026
+END:VEVENT
+BEGIN:VEVENT
+UID:517550-2025@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20271201
+DTEND;VALUE=DATE:20271202
+SUMMARY:Watch for re-tender: Onderzoeks- en adviesdiensten t.b.v. Rijksinsp
+ ectie Digitale Infrastructuur (RDI)
+DESCRIPTION:Contract ends (estimate): 2028-06-01 (start + duration)\nBuyer:
+  Ministerie van Economische Zaken\, Rijksdienst voor Ondernemend Nederland
+  (RVO)\, Den Haag\nIncumbent: Dialogic Innovatie & Interactie\, Stratix B.
+ V.\, InnoValor Advies B.V.\, Berenschot\, Stichting Rand Europe NL\, Techn
+ opolis B.V.\, Revnext B.V.\nAwarded value: EUR 1.3 M\nFramework agreement\
+ nAward notice: https://ted.europa.eu/en/notice/-/detail/517550-2025
+URL:https://ted.europa.eu/en/notice/-/detail/517550-2025
+END:VEVENT
+BEGIN:VEVENT
+UID:750060-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20271201
+DTEND;VALUE=DATE:20271202
+SUMMARY:Watch for re-tender: Medewerkersonderzoek
+DESCRIPTION:Contract ends (estimate): 2028-06-01 (start + duration)\nBuyer:
+  N.V. Nederlandse Gasunie\, Groningen\nIncumbent: Effectory B.V.\nAwarded 
+ value: EUR 2.0 M\nFramework agreement\nAward notice: https://ted.europa.eu
+ /en/notice/-/detail/750060-2026
+URL:https://ted.europa.eu/en/notice/-/detail/750060-2026
+END:VEVENT
+END:VCALENDAR

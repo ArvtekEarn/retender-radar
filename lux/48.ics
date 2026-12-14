@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ArvtekEarn//Re-tender Radar//EN
+CALSCALE:GREGORIAN
+X-WR-CALNAME:Re-tender Radar: Software packages and information systems (Lu
+ xembourg)
+BEGIN:VEVENT
+UID:828141-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270519
+DTEND;VALUE=DATE:20270520
+SUMMARY:Watch for re-tender: Configuration informatique pour l'INLL
+DESCRIPTION:Contract ends (estimate): 2027-11-19 (end date in notice)\nBuye
+ r: Ministère de l’Éducation nationale\, de l’Enfance et de la Jeunes
+ se\, Luxembourg\nIncumbent: ODOO LU S.A.\nAwarded value: EUR 215 k\nAward 
+ notice: https://ted.europa.eu/en/notice/-/detail/828141-2026
+URL:https://ted.europa.eu/en/notice/-/detail/828141-2026
+END:VEVENT
+END:VCALENDAR

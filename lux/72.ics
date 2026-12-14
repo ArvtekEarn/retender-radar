@@ -1,0 +1,62 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ArvtekEarn//Re-tender Radar//EN
+CALSCALE:GREGORIAN
+X-WR-CALNAME:Re-tender Radar: IT services (Luxembourg)
+BEGIN:VEVENT
+UID:823901-2025@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20261121
+DTEND;VALUE=DATE:20261122
+SUMMARY:Watch for re-tender: Marché public de services relatif à l'accomp
+ agnement à la rédaction du cahier des charges et à la passation du marc
+ hé public pour le "Dossier de Soins Partagé - Nouvelle Génératio
+DESCRIPTION:Contract ends (estimate): 2027-05-21 (start + duration)\nBuyer:
+  Agence eSanté G.I.E.\, Strassen\nIncumbent: PriceWaterhouseCoopers Tax A
+ dvisory Luxembourg\, Theodo\, NautaDutilh Avocats Luxembourg S.à.r.l.\nAw
+ arded value: EUR 3 k\nAward notice: https://ted.europa.eu/en/notice/-/deta
+ il/823901-2025
+URL:https://ted.europa.eu/en/notice/-/detail/823901-2025
+END:VEVENT
+BEGIN:VEVENT
+UID:562726-2025@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270520
+DTEND;VALUE=DATE:20270521
+SUMMARY:Watch for re-tender: COMPETITION PROSERV - 0007 EIB CloudForge
+DESCRIPTION:Contract ends (estimate): 2027-11-20 (start + duration)\nBuyer:
+  European Commission\, DG DIGIT - Digital Services / European Investment B
+ ank\, Brussels / Luxembourg\nIncumbent: ACCENTURE SA\nAwarded value: EUR 3
+ .6 M\nAward notice: https://ted.europa.eu/en/notice/-/detail/562726-2025
+URL:https://ted.europa.eu/en/notice/-/detail/562726-2025
+END:VEVENT
+BEGIN:VEVENT
+UID:118629-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270701
+DTEND;VALUE=DATE:20270702
+SUMMARY:Watch for re-tender: Analyse structurelle du domaine de l'éducatio
+ n non formelle dans le cadre des missions de l'OEJQS
+DESCRIPTION:Contract ends (estimate): 2027-12-31 (end date in notice)\nBuye
+ r: Ministère de l’Éducation nationale\, de l’Enfance et de la Jeunes
+ se\, Luxembourg\nIncumbent: Luxmbourg Institute of Socio-Economic Research
+ \nAwarded value: EUR 141 k\nAward notice: https://ted.europa.eu/en/notice/
+ -/detail/118629-2026
+URL:https://ted.europa.eu/en/notice/-/detail/118629-2026
+END:VEVENT
+BEGIN:VEVENT
+UID:179074-2025@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270814
+DTEND;VALUE=DATE:20270815
+SUMMARY:Watch for re-tender: 2024-CSO-PDC-002 - Provision of consultancy an
+ d co-sourcing services for Project Management and Innovation Support for t
+ he delivery of the EIF Digital Transformation Programme
+DESCRIPTION:Contract ends (estimate): 2028-02-14 (start + duration)\nBuyer:
+  European Investment Fund / European Commission\, Luxembourg / Brussels\nI
+ ncumbent: Accenture SARL\, Joint tender led by DELOITTE TAX & CONSULTING\n
+ Awarded value: EUR 12 M\nFramework agreement\nAward notice: https://ted.eu
+ ropa.eu/en/notice/-/detail/179074-2025
+URL:https://ted.europa.eu/en/notice/-/detail/179074-2025
+END:VEVENT
+END:VCALENDAR

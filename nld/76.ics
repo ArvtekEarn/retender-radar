@@ -1,0 +1,31 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ArvtekEarn//Re-tender Radar//EN
+CALSCALE:GREGORIAN
+X-WR-CALNAME:Re-tender Radar: Oil and gas industry services (Netherlands)
+BEGIN:VEVENT
+UID:176443-2025@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20260701
+DTEND;VALUE=DATE:20260702
+SUMMARY:Watch for re-tender: ABG251 - Raamovereenkomst Boringen 2025-2028
+DESCRIPTION:Contract ends (estimate): 2026-12-31 (end date in notice)\nBuye
+ r: Provincie Gelderland\, Arnhem\nIncumbent: Arnhem-Diamant B.V.\nAwarded 
+ value: EUR 760 k\nFramework agreement\nAward notice: https://ted.europa.eu
+ /en/notice/-/detail/176443-2025
+URL:https://ted.europa.eu/en/notice/-/detail/176443-2025
+END:VEVENT
+BEGIN:VEVENT
+UID:406191-2025@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261221
+SUMMARY:Watch for re-tender: Offshore Grid NL - Client Representative Servi
+ ces at Sea
+DESCRIPTION:Contract ends (estimate): 2027-06-20 (start + duration)\nBuyer:
+  TenneT TSO B.V.\, Arnhem\nIncumbent: Akira Energy B.V.\, Taylor Hopkinson
+  Limited\nAwarded value: EUR 56 M\nFramework agreement\nAward notice: http
+ s://ted.europa.eu/en/notice/-/detail/406191-2025
+URL:https://ted.europa.eu/en/notice/-/detail/406191-2025
+END:VEVENT
+END:VCALENDAR

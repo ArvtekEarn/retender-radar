@@ -1,0 +1,36 @@
+{
+ "generated": "2026-12-14",
+ "until": "2028-06-14",
+ "countries": {
+  "BEL": {
+   "notices": 18403,
+   "total": 18403,
+   "dated": 13250,
+   "ending": 2641
+  },
+  "DEU": {
+   "notices": 184532,
+   "total": 184532,
+   "dated": 135010,
+   "ending": 38556
+  },
+  "FRA": {
+   "notices": 103609,
+   "total": 103609,
+   "dated": 53337,
+   "ending": 13121
+  },
+  "LUX": {
+   "notices": 2431,
+   "total": 2431,
+   "dated": 456,
+   "ending": 48
+  },
+  "NLD": {
+   "notices": 27518,
+   "total": 27518,
+   "dated": 19979,
+   "ending": 5314
+  }
+ }
+}

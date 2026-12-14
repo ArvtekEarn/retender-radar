@@ -1,0 +1,70 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ArvtekEarn//Re-tender Radar//EN
+CALSCALE:GREGORIAN
+X-WR-CALNAME:Re-tender Radar: Collected and purified water (Germany)
+BEGIN:VEVENT
+UID:22650-2024@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20260701
+DTEND;VALUE=DATE:20260702
+SUMMARY:Watch for re-tender: ASG/12/287 Betrieb und Wartung der Grundwasser
+ sanierung 2024-2026/27
+DESCRIPTION:Contract ends (estimate): 2026-12-31 (end date in notice)\nBuye
+ r: HIM GmbH\, Bereich Altlastensanierung - HIM-ASG -\, Biebesheim\nIncumbe
+ nt: PWT Wasser- und Abwassertechnik GmbH\nAward notice: https://ted.europa
+ .eu/en/notice/-/detail/22650-2024
+URL:https://ted.europa.eu/en/notice/-/detail/22650-2024
+END:VEVENT
+BEGIN:VEVENT
+UID:661453-2024@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270429
+DTEND;VALUE=DATE:20270430
+SUMMARY:Watch for re-tender: ASG/13/289 Betrieb und Wartung GWRA Ffm\, Doll
+ bergen 10/2024 - 09/2027 zzgl. Option bis 09/2028
+DESCRIPTION:Contract ends (estimate): 2027-10-29 (end date in notice)\nBuye
+ r: HIM GmbH\, Bereich Altlastensanierung - HIM-ASG -\, Biebesheim\nIncumbe
+ nt: Sax + Klee GmbH Bauunternehmung\nAward notice: https://ted.europa.eu/e
+ n/notice/-/detail/661453-2024
+URL:https://ted.europa.eu/en/notice/-/detail/661453-2024
+END:VEVENT
+BEGIN:VEVENT
+UID:330378-2025@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270701
+DTEND;VALUE=DATE:20270702
+SUMMARY:Watch for re-tender: Wartung und Lieferung von CO2 Flaschen\, Nachf
+ üllung sowie Zubehör für Grohe-Armaturen
+DESCRIPTION:Contract ends (estimate): 2027-12-31 (end date in notice)\nBuye
+ r: AOK NordWest - Die Gesundheitskasse.\, Hagen\nIncumbent: Jakob Wasserte
+ chnik GmbH & Co.KG\nFramework agreement\nAward notice: https://ted.europa.
+ eu/en/notice/-/detail/330378-2025
+URL:https://ted.europa.eu/en/notice/-/detail/330378-2025
+END:VEVENT
+BEGIN:VEVENT
+UID:731521-2023@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270829
+DTEND;VALUE=DATE:20270830
+SUMMARY:Watch for re-tender: Fällmitteleinkauf Kläranlage Landau Mörlhei
+ m
+DESCRIPTION:Contract ends (estimate): 2028-02-29 (end date in notice)\nBuye
+ r: Entsorgungs- und Wirtschaftsbetrieb (EWL)\, Landau in der Pfalz\nIncumb
+ ent: not published\nAward notice: https://ted.europa.eu/en/notice/-/detail
+ /731521-2023
+URL:https://ted.europa.eu/en/notice/-/detail/731521-2023
+END:VEVENT
+BEGIN:VEVENT
+UID:366883-2024@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20271201
+DTEND;VALUE=DATE:20271202
+SUMMARY:Watch for re-tender: Trinkwasser
+DESCRIPTION:Contract ends (estimate): 2028-05-31 (end date in notice)\nBuye
+ r: Deutscher Bundestag\, Referat ZR 3\, Vergaben\, Berlin\nIncumbent: Aval
+ ess GmbH\nAwarded value: EUR 106 k\nFramework agreement\nAward notice: htt
+ ps://ted.europa.eu/en/notice/-/detail/366883-2024
+URL:https://ted.europa.eu/en/notice/-/detail/366883-2024
+END:VEVENT
+END:VCALENDAR

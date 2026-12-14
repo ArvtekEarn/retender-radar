@@ -1,0 +1,81 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ArvtekEarn//Re-tender Radar//EN
+CALSCALE:GREGORIAN
+X-WR-CALNAME:Re-tender Radar: Installation services (Belgium)
+BEGIN:VEVENT
+UID:521904-2024@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20260731
+DTEND;VALUE=DATE:20260801
+SUMMARY:Watch for re-tender: Création d'un projet d'illumination festive d
+ e rues et places commerçantes de la ville de Liège en 2024\, 2025\, 2026
+ \, comprenant la conception\, la pose des décors\, le raccordement 
+DESCRIPTION:Contract ends (estimate): 2027-01-31 (end date in notice)\nBuye
+ r: Liège\, Liège\nIncumbent: BLACHERE ILLUMINATION BELGIQUE S.A.\nAward 
+ notice: https://ted.europa.eu/en/notice/-/detail/521904-2024
+URL:https://ted.europa.eu/en/notice/-/detail/521904-2024
+END:VEVENT
+BEGIN:VEVENT
+UID:533800-2025@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270212
+DTEND;VALUE=DATE:20270213
+SUMMARY:Watch for re-tender: Retrofit "Den Engel"
+DESCRIPTION:Contract ends (estimate): 2027-08-12 (start + duration)\nBuyer:
+  De Vlaamse Waterweg nv\, Hasselt\nIncumbent: BATIA MOSA SHIPYARD ANDENNE\
+ nAwarded value: EUR 978 k\nAward notice: https://ted.europa.eu/en/notice/-
+ /detail/533800-2025
+URL:https://ted.europa.eu/en/notice/-/detail/533800-2025
+END:VEVENT
+BEGIN:VEVENT
+UID:656481-2025@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270328
+DTEND;VALUE=DATE:20270329
+SUMMARY:Watch for re-tender: SE 2.2 -Etude des services à la batellerie su
+ r le réseau navigable de Wallonie.
+DESCRIPTION:Contract ends (estimate): 2027-09-28 (start + duration)\nBuyer:
+  Service public de wallonie\, Châtelet\nIncumbent: Bureau d'Etudes POLY-T
+ ECH Engineering SA\nAwarded value: EUR 613 k\nAward notice: https://ted.eu
+ ropa.eu/en/notice/-/detail/656481-2025
+URL:https://ted.europa.eu/en/notice/-/detail/656481-2025
+END:VEVENT
+BEGIN:VEVENT
+UID:765210-2023@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270829
+DTEND;VALUE=DATE:20270830
+SUMMARY:Watch for re-tender: Location et maintenance de copiers et / ou imp
+ rimante numériques pour l'administration communale d'Eupen et pour le CPA
+ S d'Eupen
+DESCRIPTION:Contract ends (estimate): 2028-02-29 (end date in notice)\nBuye
+ r: Eupen\, Eupen\nIncumbent: CANON BELGIUM\nAward notice: https://ted.euro
+ pa.eu/en/notice/-/detail/765210-2023
+URL:https://ted.europa.eu/en/notice/-/detail/765210-2023
+END:VEVENT
+BEGIN:VEVENT
+UID:304545-2024@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20271201
+DTEND;VALUE=DATE:20271202
+SUMMARY:Watch for re-tender: ONDERHOUD VAN BRANDINSTALLATIES
+DESCRIPTION:Contract ends (estimate): 2028-05-31 (end date in notice)\nBuye
+ r: Woonmaatschappij Rivierenland Bv\, Mechelen\nIncumbent: Relaitron\nAwar
+ ded value: EUR 386 k\nFramework agreement\nAward notice: https://ted.europ
+ a.eu/en/notice/-/detail/304545-2024
+URL:https://ted.europa.eu/en/notice/-/detail/304545-2024
+END:VEVENT
+BEGIN:VEVENT
+UID:343285-2024@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20271201
+DTEND;VALUE=DATE:20271202
+SUMMARY:Watch for re-tender: Raamovereenkomst laadinfrastructuur
+DESCRIPTION:Contract ends (estimate): 2028-05-31 (end date in notice)\nBuye
+ r: Lantis (de naam waaronder BAM nv van publiek recht handelt)\, Antwerpen
+ \nIncumbent: Lightwell B.V.\nAwarded value: EUR 626 k\nFramework agreement
+ \nAward notice: https://ted.europa.eu/en/notice/-/detail/343285-2024
+URL:https://ted.europa.eu/en/notice/-/detail/343285-2024
+END:VEVENT
+END:VCALENDAR

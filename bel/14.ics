@@ -1,0 +1,45 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ArvtekEarn//Re-tender Radar//EN
+CALSCALE:GREGORIAN
+X-WR-CALNAME:Re-tender Radar: Mining and basic metals (Belgium)
+BEGIN:VEVENT
+UID:409727-2024@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20260711
+DTEND;VALUE=DATE:20260712
+SUMMARY:Watch for re-tender: Raamovereenkomst voor de levering van zeezand 
+ en kalksteengranulaat
+DESCRIPTION:Contract ends (estimate): 2027-01-11 (end date in notice)\nBuye
+ r: Vlaamse Dienst voor Arbeidsbemiddeling en Beroepsopleiding - Extern Ver
+ zelfstandigd Agentschap\, Brussel\nIncumbent: DC Resources NV\nAwarded val
+ ue: EUR 968 k\nFramework agreement\nAward notice: https://ted.europa.eu/en
+ /notice/-/detail/409727-2024
+URL:https://ted.europa.eu/en/notice/-/detail/409727-2024
+END:VEVENT
+BEGIN:VEVENT
+UID:224095-2025@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270701
+DTEND;VALUE=DATE:20270702
+SUMMARY:Watch for re-tender: Accord-cadre d'acquisition de sables\, calcair
+ es et enrochements nécessaires à divers services techniques de la Ville 
+ de Liège
+DESCRIPTION:Contract ends (estimate): 2027-12-31 (end date in notice)\nBuye
+ r: Liège\, Liège\nIncumbent: ENTREPRISE MARCEL BAGUETTE\nFramework agree
+ ment\nAward notice: https://ted.europa.eu/en/notice/-/detail/224095-2025
+URL:https://ted.europa.eu/en/notice/-/detail/224095-2025
+END:VEVENT
+BEGIN:VEVENT
+UID:378642-2024@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270701
+DTEND;VALUE=DATE:20270702
+SUMMARY:Watch for re-tender: Raamovereenkomst voor steenslag\, zand en vald
+ emping speelpleinen (2024-2027)
+DESCRIPTION:Contract ends (estimate): 2027-12-31 (end date in notice)\nBuye
+ r: stad Brugge\, Brugge\nIncumbent: not published\nFramework agreement\nAw
+ ard notice: https://ted.europa.eu/en/notice/-/detail/378642-2024
+URL:https://ted.europa.eu/en/notice/-/detail/378642-2024
+END:VEVENT
+END:VCALENDAR

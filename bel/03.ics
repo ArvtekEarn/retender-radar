@@ -1,0 +1,122 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ArvtekEarn//Re-tender Radar//EN
+CALSCALE:GREGORIAN
+X-WR-CALNAME:Re-tender Radar: Agriculture\, farming\, fishing and forestry 
+ products (Belgium)
+BEGIN:VEVENT
+UID:864829-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20260801
+DTEND;VALUE=DATE:20260802
+SUMMARY:Watch for re-tender: Marché de fournitures relatif à l’acquisit
+ ion de 5 chambres froides solaires pour produits maraichers et Installatio
+ n de hangars de protection en Mauritanie
+DESCRIPTION:Contract ends (estimate): 2027-02-01 (start + duration)\nBuyer:
+  Enabel\, Bruxelles\nIncumbent: CPVR\nAwarded value: EUR 299 k\nAward noti
+ ce: https://ted.europa.eu/en/notice/-/detail/864829-2026
+URL:https://ted.europa.eu/en/notice/-/detail/864829-2026
+END:VEVENT
+BEGIN:VEVENT
+UID:133879-2025@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20260820
+DTEND;VALUE=DATE:20260821
+SUMMARY:Watch for re-tender: Pièces spéciales en AZOBE
+DESCRIPTION:Contract ends (estimate): 2027-02-20 (end date in notice)\nBuye
+ r: Infrabel sa\, Sint-Gillis\nIncumbent: RAIL EUROPE\nFramework agreement\
+ nAward notice: https://ted.europa.eu/en/notice/-/detail/133879-2025
+URL:https://ted.europa.eu/en/notice/-/detail/133879-2025
+END:VEVENT
+BEGIN:VEVENT
+UID:498707-2025@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270303
+DTEND;VALUE=DATE:20270304
+SUMMARY:Watch for re-tender: Raamovereenkomst voor het leveren van vis 2025
+ -2027
+DESCRIPTION:Contract ends (estimate): 2027-08-31 (end date in notice)\nBuye
+ r: AZ Sint-Lucas Brugge vzw\, Brugge\nIncumbent: MOWI BELGIUM NV\nAwarded 
+ value: EUR 770 k\nFramework agreement\nAward notice: https://ted.europa.eu
+ /en/notice/-/detail/498707-2025
+URL:https://ted.europa.eu/en/notice/-/detail/498707-2025
+END:VEVENT
+BEGIN:VEVENT
+UID:679665-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270330
+DTEND;VALUE=DATE:20270331
+SUMMARY:Watch for re-tender: Raamovereenkomst met meerdere begunstigden voo
+ r de aankoop van plantgoed 2026-2027 voor het Agentschap voor Natuur en Bo
+ s
+DESCRIPTION:Contract ends (estimate): 2027-09-30 (start + duration)\nBuyer:
+  Vlaamse Overheid\, Brussel\nIncumbent: Boomkwekerij Schepers BV\, Sylva B
+ V\, Van Hulle B&C BV\, Etn. (Etablissementen) A. (Armand) Op de Beeck Boom
+ kwekerijen BV\nAwarded value: EUR 485 k\nFramework agreement\nAward notice
+ : https://ted.europa.eu/en/notice/-/detail/679665-2026
+URL:https://ted.europa.eu/en/notice/-/detail/679665-2026
+END:VEVENT
+BEGIN:VEVENT
+UID:420118-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270731
+DTEND;VALUE=DATE:20270801
+SUMMARY:Watch for re-tender: Aankoop vis 2026 - 2028
+DESCRIPTION:Contract ends (estimate): 2028-01-31 (end date in notice)\nBuye
+ r: WELZIJNSVERENIGING RUDDERSSTOVE\, Brugge\nIncumbent: GEFRA BV\nAwarded 
+ value: EUR 775 k\nFramework agreement\nAward notice: https://ted.europa.eu
+ /en/notice/-/detail/420118-2026
+URL:https://ted.europa.eu/en/notice/-/detail/420118-2026
+END:VEVENT
+BEGIN:VEVENT
+UID:73871-2024@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270829
+DTEND;VALUE=DATE:20270830
+SUMMARY:Watch for re-tender: Accord-cadre pour la fourniture de fruits et l
+ égumes
+DESCRIPTION:Contract ends (estimate): 2028-02-29 (end date in notice)\nBuye
+ r: A.S.B.L Cité de l'espoir\, Andrimont\nIncumbent: MAISON PEPINSTER PRIM
+ EURS\nAwarded value: EUR 144 k\nFramework agreement\nAward notice: https:/
+ /ted.europa.eu/en/notice/-/detail/73871-2024
+URL:https://ted.europa.eu/en/notice/-/detail/73871-2024
+END:VEVENT
+BEGIN:VEVENT
+UID:129164-2024@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270919
+DTEND;VALUE=DATE:20270920
+SUMMARY:Watch for re-tender: Raamovereenkomst voor het leveren van houtmate
+ rialen uit duurzaam bosbeheer en plafondtegels
+DESCRIPTION:Contract ends (estimate): 2028-03-19 (end date in notice)\nBuye
+ r: Stad Gent\, Gent\nIncumbent: Hanssens Hout nv\nAwarded value: EUR 2.2 M
+ \nFramework agreement\nAward notice: https://ted.europa.eu/en/notice/-/det
+ ail/129164-2024
+URL:https://ted.europa.eu/en/notice/-/detail/129164-2024
+END:VEVENT
+BEGIN:VEVENT
+UID:429356-2024@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20271001
+DTEND;VALUE=DATE:20271002
+SUMMARY:Watch for re-tender: Marché des viandes\, Poissons et charcuteries
+  2023-2027
+DESCRIPTION:Contract ends (estimate): 2028-04-01 (end date in notice)\nBuye
+ r: Centre Hospitalier Régional de Huy\, Huy\nIncumbent: DELVAUX J.-J. SA\
+ , MECO\nAwarded value: EUR 1.7 M\nFramework agreement\nAward notice: https
+ ://ted.europa.eu/en/notice/-/detail/429356-2024
+URL:https://ted.europa.eu/en/notice/-/detail/429356-2024
+END:VEVENT
+BEGIN:VEVENT
+UID:262419-2024@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20271202
+DTEND;VALUE=DATE:20271203
+SUMMARY:Watch for re-tender: Vis
+DESCRIPTION:Contract ends (estimate): 2028-06-02 (end date in notice)\nBuye
+ r: Vzw Curando OLV 7Weeën\, Ruiselede\nIncumbent: Mowi Pieters NV\nAwarde
+ d value: EUR 806 k\nFramework agreement\nAward notice: https://ted.europa.
+ eu/en/notice/-/detail/262419-2024
+URL:https://ted.europa.eu/en/notice/-/detail/262419-2024
+END:VEVENT
+END:VCALENDAR

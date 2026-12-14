@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ArvtekEarn//Re-tender Radar//EN
+CALSCALE:GREGORIAN
+X-WR-CALNAME:Re-tender Radar: Office and computing machinery (Luxembourg)
+BEGIN:VEVENT
+UID:428274-2024@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
+SUMMARY:Watch for re-tender: Acquisition\, Delivery\, Installation and Hard
+ ware and Software Maintenance to Upgrade the Discoverer Supercomputer
+DESCRIPTION:Contract ends (estimate): 2027-07-10 (start + duration)\nBuyer:
+  European High-Performance Computing Joint Undertaking\, Luxembourg\nIncum
+ bent: MTEL ~ A1 BULGARIA EAD\, EVIDEN\nAwarded value: EUR 1.5 M\nAward not
+ ice: https://ted.europa.eu/en/notice/-/detail/428274-2024
+URL:https://ted.europa.eu/en/notice/-/detail/428274-2024
+END:VEVENT
+END:VCALENDAR

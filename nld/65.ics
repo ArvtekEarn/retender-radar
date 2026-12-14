@@ -1,0 +1,45 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ArvtekEarn//Re-tender Radar//EN
+CALSCALE:GREGORIAN
+X-WR-CALNAME:Re-tender Radar: Public utilities (Netherlands)
+BEGIN:VEVENT
+UID:781139-2024@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20260701
+DTEND;VALUE=DATE:20260702
+SUMMARY:Watch for re-tender: Schouwen beeldgerelateerde werkzaamheden
+DESCRIPTION:Contract ends (estimate): 2027-01-01 (end date in notice)\nBuye
+ r: Gemeente Amersfoort\, Amersfoort\nIncumbent: TerraSpect\nAwarded value:
+  EUR 210 k\nAward notice: https://ted.europa.eu/en/notice/-/detail/781139-
+ 2024
+URL:https://ted.europa.eu/en/notice/-/detail/781139-2024
+END:VEVENT
+BEGIN:VEVENT
+UID:406979-2025@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20260820
+DTEND;VALUE=DATE:20260821
+SUMMARY:Watch for re-tender: Zakelijk recht vestiging en/of rentmeesterwerk
+ zaamheden
+DESCRIPTION:Contract ends (estimate): 2027-02-20 (end date in notice)\nBuye
+ r: Vitens N.V.\, Zwolle\nIncumbent: Hack Rentmeesters B.V.\, Van Ameyde Wa
+ arderingen B.V.\, LBP Sight B.V.\nAwarded value: EUR 12 M\nFramework agree
+ ment\nAward notice: https://ted.europa.eu/en/notice/-/detail/406979-2025
+URL:https://ted.europa.eu/en/notice/-/detail/406979-2025
+END:VEVENT
+BEGIN:VEVENT
+UID:27390-2025@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20260911
+DTEND;VALUE=DATE:20260912
+SUMMARY:Watch for re-tender: Leveren\, plaatsen en exploiteren publieke opl
+ aadinfrastructuur MRA-Elektrisch
+DESCRIPTION:Contract ends (estimate): 2027-03-11 (start + duration)\nBuyer:
+  Provincie Noord-Holland\, Haarlem\nIncumbent: Vattenfall Customers & Solu
+ tions Netherlands N.V.\, TotalEnergies Charging Solutions Nederland B.V.\,
+  ubitricity\nAwarded value: EUR 1230 M\nFramework agreement\nAward notice:
+  https://ted.europa.eu/en/notice/-/detail/27390-2025
+URL:https://ted.europa.eu/en/notice/-/detail/27390-2025
+END:VEVENT
+END:VCALENDAR

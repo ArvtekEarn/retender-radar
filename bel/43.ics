@@ -1,0 +1,71 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ArvtekEarn//Re-tender Radar//EN
+CALSCALE:GREGORIAN
+X-WR-CALNAME:Re-tender Radar: Mining and construction machinery (Belgium)
+BEGIN:VEVENT
+UID:565689-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20261116
+DTEND;VALUE=DATE:20261117
+SUMMARY:Watch for re-tender: Web processing machine for IO based monitoring
+ \, control and design routines for motion systems at high web speeds (HWPM
+ 1)
+DESCRIPTION:Contract ends (estimate): 2027-05-16 (start + duration)\nBuyer:
+  Universiteit Gent\, Gent\nIncumbent: MATTHYS\nAwarded value: EUR 676 k\nA
+ ward notice: https://ted.europa.eu/en/notice/-/detail/565689-2026
+URL:https://ted.europa.eu/en/notice/-/detail/565689-2026
+END:VEVENT
+BEGIN:VEVENT
+UID:821479-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20261207
+DTEND;VALUE=DATE:20261208
+SUMMARY:Watch for re-tender: Acquisition d'une pelle sur pneus pour le serv
+ ice voirie
+DESCRIPTION:Contract ends (estimate): 2027-06-07 (end date in notice)\nBuye
+ r: Ville de Nivelles\, Nivelles\nIncumbent: not published\nAward notice: h
+ ttps://ted.europa.eu/en/notice/-/detail/821479-2026
+URL:https://ted.europa.eu/en/notice/-/detail/821479-2026
+END:VEVENT
+BEGIN:VEVENT
+UID:362534-2025@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20261230
+DTEND;VALUE=DATE:20261231
+SUMMARY:Watch for re-tender: Produceren\, leveren en plaatsen van recreatie
+ ve infrastructuur in het Grenspark Groot Saeftinghe
+DESCRIPTION:Contract ends (estimate): 2027-06-30 (end date in notice)\nBuye
+ r: Vlaamse Overheid\, Brussel\nIncumbent: Van Hese Hout- & Waterbouw B.V.\
+ nAwarded value: EUR 1.3 M\nAward notice: https://ted.europa.eu/en/notice/-
+ /detail/362534-2025
+URL:https://ted.europa.eu/en/notice/-/detail/362534-2025
+END:VEVENT
+BEGIN:VEVENT
+UID:603443-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270412
+DTEND;VALUE=DATE:20270413
+SUMMARY:Watch for re-tender: Development and purchase of BGC-Argo float pro
+ totypes
+DESCRIPTION:Contract ends (estimate): 2027-10-12 (end date in notice)\nBuye
+ r: Universiteit Gent\, Gent\nIncumbent: nke Instrumentation\nAwarded value
+ : EUR 406 k\nAward notice: https://ted.europa.eu/en/notice/-/detail/603443
+ -2026
+URL:https://ted.europa.eu/en/notice/-/detail/603443-2026
+END:VEVENT
+BEGIN:VEVENT
+UID:458499-2024@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20271121
+DTEND;VALUE=DATE:20271122
+SUMMARY:Watch for re-tender: Fourniture\, installation et mise en service d
+ e plusieurs plateformes analytiques et technologique dans le cadre du port
+ efeuille PHENIX (Plateformes tecHnologiquEs et aNalytIques d
+DESCRIPTION:Contract ends (estimate): 2028-05-21 (start + duration (unit gu
+ essed))\nBuyer: Université de Liège\, Liège\nIncumbent: SYSMEX BELGIUM\
+ , EPPENDORF BELGIUM nv/sa\nAwarded value: EUR 374 k\nAward notice: https:/
+ /ted.europa.eu/en/notice/-/detail/458499-2024
+URL:https://ted.europa.eu/en/notice/-/detail/458499-2024
+END:VEVENT
+END:VCALENDAR

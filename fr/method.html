@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Comment Re-tender Radar estime la fin d’un marché public</title>
+<meta name="description" content="Source, méthode et limites des dates de fin estimées : avis d’attribution TED, date de fin ou début + durée, reconductions et résiliations anticipées.">
+<link rel="canonical" href="https://arvtekearn.github.io/retender-radar/fr/method.html">
+<link rel="alternate" hreflang="en" href="https://arvtekearn.github.io/retender-radar/method.html">
+<link rel="alternate" hreflang="fr" href="https://arvtekearn.github.io/retender-radar/fr/method.html">
+<link rel="alternate" hreflang="nl" href="https://arvtekearn.github.io/retender-radar/nl/method.html">
+<link rel="alternate" hreflang="de" href="https://arvtekearn.github.io/retender-radar/de/method.html">
+<link rel="alternate" hreflang="x-default" href="https://arvtekearn.github.io/retender-radar/method.html">
+<meta property="og:title" content="Comment Re-tender Radar estime la fin d’un marché public"><meta property="og:description" content="Source, méthode et limites des dates de fin estimées : avis d’attribution TED, date de fin ou début + durée, reconductions et résiliations anticipées."><meta property="og:type" content="website">
+<link rel="stylesheet" href="../style.css"></head><body>
+<header><a href="../fr/index.html">Re-tender Radar</a> · les marchés publics qui expirent bientôt, pour préparer la réponse avant l’appel d’offres<span class="lang"><a href="../method.html" hreflang="en" lang="en" title="English">EN</a> <b>FR</b> <a href="../nl/method.html" hreflang="nl" lang="nl" title="Nederlands">NL</a> <a href="../de/method.html" hreflang="de" lang="de" title="Deutsch">DE</a></span></header>
+<main>
+<h1>Comment la date de fin est estimée</h1>
+<div class="intro">
+<h2>Source</h2>
+<p>Les avis d’attribution publiés sur <a href="https://ted.europa.eu">TED</a> (Tenders Electronic Daily) au format eForms, donc depuis le 25 octobre 2023, selon le pays de l’acheteur. Seules les procédures au-dessus des seuils européens sont sur TED : les marchés publiés uniquement sur les plateformes nationales n’y sont pas. Les données sont mises à jour chaque lundi.</p>
+<h2>L’estimation</h2>
+<ol>
+<li>Si l’avis donne une <b>date de fin</b> du marché, nous la prenons. Quand une procédure a plusieurs lots, la date la plus tardive l’emporte.</li>
+<li>Sinon nous prenons la <b>date de début</b> (ou, à défaut, la date de conclusion du marché) et ajoutons la <b>durée</b>. Quand l’avis donne une durée sans unité, 10 ou moins est lu en années et 11 à 120 en mois.</li>
+<li>Les durées de plus de 12 ans sont écartées comme probables erreurs de saisie. Les avis sans date de fin ni durée sont laissés de côté : environ un tiers des avis d’attribution, davantage dans certains pays.</li>
+</ol>
+<p>La date « à surveiller dès », utilisée dans les calendriers, est 6 mois avant la fin estimée : les acheteurs publient en général le nouvel appel 3 à 9 mois avant la fin d’un marché.</p>
+<p>Nous avons comparé des échantillons au XML des avis en Belgique, en France et en Allemagne : 9 sur 9 concordent.</p>
+<h2>Limites : vérifiez toujours l’avis</h2>
+<ul>
+<li><b>Reconductions et prolongations.</b> L’avis d’attribution donne la durée initiale. Beaucoup de marchés peuvent être reconduits (la colonne <code>max_renewals</code> du CSV l’indique quand l’avis le précise) ou prolongés par avenant : la fin réelle peut être plus tardive.</li>
+<li><b>Résiliation anticipée.</b> Un acheteur peut mettre fin au marché plus tôt ou relancer avant la fin : le nouvel appel peut arriver plus tôt.</li>
+<li><b>Accords-cadres</b> : la valeur publiée est souvent le plafond, pas le montant dépensé. Nous la montrons telle quelle et ne faisons jamais de totaux.</li>
+<li>Les <b>lots</b> d’une même procédure sont fusionnés en une ligne, avec tous les titulaires.</li>
+<li>Les données TED sont celles publiées par l’acheteur : noms, dates et montants peuvent contenir des erreurs.</li>
+</ul>
+<p>Re-tender Radar est un outil indépendant, non affilié à l’Union européenne. Chaque ligne renvoie à son avis sur TED.</p></div></main>
+<footer>Données : avis d’attribution <a href="https://ted.europa.eu">TED</a> (eForms, publiés depuis le 25 oct. 2023), © Union européenne, réutilisés conformément à la <a href="https://eur-lex.europa.eu/eli/dec/2011/833/oj">décision 2011/833/UE de la Commission</a>. Les dates de fin sont estimées à partir de l’avis (date de fin, ou début + durée) ; vérifiez l’avis. Site non affilié à l’UE. <a href="../fr/method.html">Comment la date de fin est estimée</a>.</footer>
+</body></html>

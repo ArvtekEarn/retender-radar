@@ -1,0 +1,438 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ArvtekEarn//Re-tender Radar//EN
+CALSCALE:GREGORIAN
+X-WR-CALNAME:Re-tender Radar: Electrical machinery and lighting (Netherland
+ s)
+BEGIN:VEVENT
+UID:501770-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20260614
+DTEND;VALUE=DATE:20260615
+SUMMARY:Watch for re-tender: Verledden van de gebiedsontsluitingswegen geme
+ ente Den Helder 2026
+DESCRIPTION:Contract ends (estimate): 2026-12-14 (end date in notice)\nBuye
+ r: Gemeente Den Helder\, Den Helder\nIncumbent: Klaver Infratechniek B.V.\
+ nAwarded value: EUR 330 k\nAward notice: https://ted.europa.eu/en/notice/-
+ /detail/501770-2026
+URL:https://ted.europa.eu/en/notice/-/detail/501770-2026
+END:VEVENT
+BEGIN:VEVENT
+UID:168983-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20260701
+DTEND;VALUE=DATE:20260702
+SUMMARY:Watch for re-tender: Leveren armaturen Vathorst
+DESCRIPTION:Contract ends (estimate): 2026-12-31 (end date in notice)\nBuye
+ r: Gemeente Amersfoort\, Amersfoort\nIncumbent: Schréder B.V.\nAwarded va
+ lue: EUR 968 k\nAward notice: https://ted.europa.eu/en/notice/-/detail/168
+ 983-2026
+URL:https://ted.europa.eu/en/notice/-/detail/168983-2026
+END:VEVENT
+BEGIN:VEVENT
+UID:32905-2024@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20260701
+DTEND;VALUE=DATE:20260702
+SUMMARY:Watch for re-tender: WFRL-11-31016 Elektronische schakelkasten
+DESCRIPTION:Contract ends (estimate): 2026-12-31 (end date in notice)\nBuye
+ r: Wetterskip Fryslân\, Leeuwarden\nIncumbent: Koopmans en Zwart Elektrot
+ echniek B.V.\nAward notice: https://ted.europa.eu/en/notice/-/detail/32905
+ -2024
+URL:https://ted.europa.eu/en/notice/-/detail/32905-2024
+END:VEVENT
+BEGIN:VEVENT
+UID:364832-2025@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20260701
+DTEND;VALUE=DATE:20260702
+SUMMARY:Watch for re-tender: Het leveren en installeren van LED-verlichting
+ sarmaturen voor rijksmonument De Doelen.
+DESCRIPTION:Contract ends (estimate): 2026-12-31 (end date in notice)\nBuye
+ r: Gemeente Rotterdam\, Rotterdam\nIncumbent: Lumeco B.V.\nAwarded value: 
+ EUR 600\nAward notice: https://ted.europa.eu/en/notice/-/detail/364832-202
+ 5
+URL:https://ted.europa.eu/en/notice/-/detail/364832-2025
+END:VEVENT
+BEGIN:VEVENT
+UID:576705-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20260701
+DTEND;VALUE=DATE:20260702
+SUMMARY:Watch for re-tender: Vrijwillige transparantie Leveren van 5 vispas
+ sages type vislift
+DESCRIPTION:Contract ends (estimate): 2026-12-31 (end date in notice)\nBuye
+ r: Waterschap Drents Overijsselse Delta\, ZWOLLE\nIncumbent: Vislift B.V.\
+ nAwarded value: EUR 745 k\nAward notice: https://ted.europa.eu/en/notice/-
+ /detail/576705-2026
+URL:https://ted.europa.eu/en/notice/-/detail/576705-2026
+END:VEVENT
+BEGIN:VEVENT
+UID:515398-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20260713
+DTEND;VALUE=DATE:20260714
+SUMMARY:Watch for re-tender: Laadinfrastructuur parkeeraccommodaties
+DESCRIPTION:Contract ends (estimate): 2027-01-13 (start + duration)\nBuyer:
+  Gemeente Zwolle\, Zwolle\nIncumbent: AXAL Power B.V.\nAwarded value: EUR 
+ 500 k\nFramework agreement\nAward notice: https://ted.europa.eu/en/notice/
+ -/detail/515398-2026
+URL:https://ted.europa.eu/en/notice/-/detail/515398-2026
+END:VEVENT
+BEGIN:VEVENT
+UID:383885-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20260726
+DTEND;VALUE=DATE:20260727
+SUMMARY:Watch for re-tender: Levering van Geautomatiseerde Multispectral LE
+ D PC spots
+DESCRIPTION:Contract ends (estimate): 2027-01-26 (end date in notice)\nBuye
+ r: Nationale Opera & Ballet\, AMSTERDAM\nIncumbent: Controllux Lichttechni
+ ek B.V.\nAwarded value: EUR 345 k\nAward notice: https://ted.europa.eu/en/
+ notice/-/detail/383885-2026
+URL:https://ted.europa.eu/en/notice/-/detail/383885-2026
+END:VEVENT
+BEGIN:VEVENT
+UID:188834-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20261001
+DTEND;VALUE=DATE:20261002
+SUMMARY:Watch for re-tender: Leveren Elektrotechnische\, mechanische en tra
+ ctie ge- en verbruiksartikelen
+DESCRIPTION:Contract ends (estimate): 2027-03-31 (end date in notice)\nBuye
+ r: Waterschap Drents Overijsselse Delta\, Zwolle\nIncumbent: Technische Un
+ ie B.V.\, Kramp Benelux\nAwarded value: EUR 5.3 M\nFramework agreement\nAw
+ ard notice: https://ted.europa.eu/en/notice/-/detail/188834-2026
+URL:https://ted.europa.eu/en/notice/-/detail/188834-2026
+END:VEVENT
+BEGIN:VEVENT
+UID:346920-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20261010
+DTEND;VALUE=DATE:20261011
+SUMMARY:Watch for re-tender: BESS (Batterijopslagsysteem)
+DESCRIPTION:Contract ends (estimate): 2027-04-10 (start + duration)\nBuyer:
+  Gemeente Groningen\, GRONINGEN\nIncumbent: HMB Solar Nederland B.V.\nAwar
+ ded value: EUR 980 k\nAward notice: https://ted.europa.eu/en/notice/-/deta
+ il/346920-2026
+URL:https://ted.europa.eu/en/notice/-/detail/346920-2026
+END:VEVENT
+BEGIN:VEVENT
+UID:328339-2025@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20261101
+DTEND;VALUE=DATE:20261102
+SUMMARY:Watch for re-tender: EA Ledverlichting Landstede Groep
+DESCRIPTION:Contract ends (estimate): 2027-05-01 (start + duration)\nBuyer:
+  Landstede Groep\, ZWOLLE\nIncumbent: Breman Utiliteit Zwolle BV\nAwarded 
+ value: EUR 2.3 M\nAward notice: https://ted.europa.eu/en/notice/-/detail/3
+ 28339-2025
+URL:https://ted.europa.eu/en/notice/-/detail/328339-2025
+END:VEVENT
+BEGIN:VEVENT
+UID:490146-2024@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20261230
+DTEND;VALUE=DATE:20261231
+SUMMARY:Watch for re-tender: 72\,5 kV AIS vermogensschakelaars SF6 vrij
+DESCRIPTION:Contract ends (estimate): 2027-06-30 (end date in notice)\nBuye
+ r: Alliander N.V.\, Arnhem\nIncumbent: Hitachi Energy The Netherlands B.V.
+ \nAwarded value: EUR 900 k\nFramework agreement\nAward notice: https://ted
+ .europa.eu/en/notice/-/detail/490146-2024
+URL:https://ted.europa.eu/en/notice/-/detail/490146-2024
+END:VEVENT
+BEGIN:VEVENT
+UID:854182-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20261230
+DTEND;VALUE=DATE:20261231
+SUMMARY:Watch for re-tender: Vervanging verlichting
+DESCRIPTION:Contract ends (estimate): 2027-06-30 (end date in notice)\nBuye
+ r: Gemeente Gouda\, GOUDA\nIncumbent: Firefly Edge B.V.\nAwarded value: EU
+ R 444 k\nAward notice: https://ted.europa.eu/en/notice/-/detail/854182-202
+ 6
+URL:https://ted.europa.eu/en/notice/-/detail/854182-2026
+END:VEVENT
+BEGIN:VEVENT
+UID:395118-2024@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:Watch for re-tender: Duurzame Verlichting en Sensoren
+DESCRIPTION:Contract ends (estimate): 2027-07-01 (end date in notice)\nBuye
+ r: ROC van Twente\, Hengelo\nIncumbent: Croonwolter&dros B.V.\nAwarded val
+ ue: EUR 1.6 M\nFramework agreement\nAward notice: https://ted.europa.eu/en
+ /notice/-/detail/395118-2024
+URL:https://ted.europa.eu/en/notice/-/detail/395118-2024
+END:VEVENT
+BEGIN:VEVENT
+UID:437144-2025@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:Watch for re-tender: EA Zaklampen en toebehoren
+DESCRIPTION:Contract ends (estimate): 2027-07-01 (start + duration)\nBuyer:
+  Ministerie van Defensie\, 's-Gravenhage\nIncumbent: Elfa Elementenfabriek
+  B.V.\nAwarded value: EUR 1.4 M\nFramework agreement\nAward notice: https:
+ //ted.europa.eu/en/notice/-/detail/437144-2025
+URL:https://ted.europa.eu/en/notice/-/detail/437144-2025
+END:VEVENT
+BEGIN:VEVENT
+UID:802133-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:Watch for re-tender: Ontwerp en realisatie van twee 10kV inkoopstat
+ ions in Westerhoven en Helmond
+DESCRIPTION:Contract ends (estimate): 2027-07-01 (end date in notice)\nBuye
+ r: Provincie Noord-Brabant\, 's-Hertogenbosch\nIncumbent: Voltens\nAwarded
+  value: EUR 393 k\nAward notice: https://ted.europa.eu/en/notice/-/detail/
+ 802133-2026
+URL:https://ted.europa.eu/en/notice/-/detail/802133-2026
+END:VEVENT
+BEGIN:VEVENT
+UID:173071-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270204
+DTEND;VALUE=DATE:20270205
+SUMMARY:Watch for re-tender: Supply of Advanced Power Flow Control
+DESCRIPTION:Contract ends (estimate): 2027-08-04 (end date in notice)\nBuye
+ r: TenneT TSO B.V.\, Arnhem\nIncumbent: Acciona Industrial NL B.V.\nAwarde
+ d value: EUR 30 M\nAward notice: https://ted.europa.eu/en/notice/-/detail/
+ 173071-2026
+URL:https://ted.europa.eu/en/notice/-/detail/173071-2026
+END:VEVENT
+BEGIN:VEVENT
+UID:622766-2025@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270302
+DTEND;VALUE=DATE:20270303
+SUMMARY:Watch for re-tender: Laadvoorziening
+DESCRIPTION:Contract ends (estimate): 2027-09-02 (start + duration)\nBuyer:
+  N.V. Nederlandse Gasunie\, Groningen\nIncumbent: Unica Installatietechnie
+ k B.V.\nAwarded value: EUR 4.0 M\nFramework agreement\nAward notice: https
+ ://ted.europa.eu/en/notice/-/detail/622766-2025
+URL:https://ted.europa.eu/en/notice/-/detail/622766-2025
+END:VEVENT
+BEGIN:VEVENT
+UID:792405-2025@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270330
+DTEND;VALUE=DATE:20270331
+SUMMARY:Watch for re-tender: De levering van kofferarmaturen lichtpunthoogt
+ e 6 en 8 meter\, Rotterdamse Stijl
+DESCRIPTION:Contract ends (estimate): 2027-09-30 (end date in notice)\nBuye
+ r: Gemeente Rotterdam\, Rotterdam\nIncumbent: Orange Lighting B.V.\nAwarde
+ d value: EUR 1.2 M\nFramework agreement\nAward notice: https://ted.europa.
+ eu/en/notice/-/detail/792405-2025
+URL:https://ted.europa.eu/en/notice/-/detail/792405-2025
+END:VEVENT
+BEGIN:VEVENT
+UID:682103-2024@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270501
+DTEND;VALUE=DATE:20270502
+SUMMARY:Watch for re-tender: Led verlichting sportvelden gemeente Nuenen
+DESCRIPTION:Contract ends (estimate): 2027-10-31 (end date in notice)\nBuye
+ r: Gemeente Nuenen / Bizob\, Nuenen / Oirschot\nIncumbent: Oostendorp Nede
+ rland Bouw B.V.\nAwarded value: EUR 187 k\nAward notice: https://ted.europ
+ a.eu/en/notice/-/detail/682103-2024
+URL:https://ted.europa.eu/en/notice/-/detail/682103-2024
+END:VEVENT
+BEGIN:VEVENT
+UID:310267-2024@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270601
+DTEND;VALUE=DATE:20270602
+SUMMARY:Watch for re-tender: Vervanging armaturen en lichtmasten gemeente R
+ ucphen
+DESCRIPTION:Contract ends (estimate): 2027-12-01 (end date in notice)\nBuye
+ r: Gemeente Rucphen\, Rucphen\nIncumbent: SWARCO Nederland B.V.\nAwarded v
+ alue: EUR 321 k\nAward notice: https://ted.europa.eu/en/notice/-/detail/31
+ 0267-2024
+URL:https://ted.europa.eu/en/notice/-/detail/310267-2024
+END:VEVENT
+BEGIN:VEVENT
+UID:26303-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270615
+DTEND;VALUE=DATE:20270616
+SUMMARY:Watch for re-tender: Project Versnellingsprogramma Lachgas
+DESCRIPTION:Contract ends (estimate): 2027-12-15 (start + duration)\nBuyer:
+  Hoogheemraadschap van Rijnland\, Leiden\nIncumbent: IMd Raadgevende Ingen
+ ieurs B.V.\nAwarded value: EUR 230 k\nAward notice: https://ted.europa.eu/
+ en/notice/-/detail/26303-2026
+URL:https://ted.europa.eu/en/notice/-/detail/26303-2026
+END:VEVENT
+BEGIN:VEVENT
+UID:26337-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270615
+DTEND;VALUE=DATE:20270616
+SUMMARY:Watch for re-tender: De levering en het onderhouden van een gas ana
+ lyzer voor lachgas
+DESCRIPTION:Contract ends (estimate): 2027-12-15 (start + duration)\nBuyer:
+  Hoogheemraadschap van Rijnland\, Leiden\nIncumbent: Emerson Automation So
+ lutions Final Control Netherlands B.V.\nAwarded value: EUR 90 k\nAward not
+ ice: https://ted.europa.eu/en/notice/-/detail/26337-2026
+URL:https://ted.europa.eu/en/notice/-/detail/26337-2026
+END:VEVENT
+BEGIN:VEVENT
+UID:26382-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270615
+DTEND;VALUE=DATE:20270616
+SUMMARY:Watch for re-tender: De levering en het onderhouden van Unisense se
+ nsoren
+DESCRIPTION:Contract ends (estimate): 2027-12-15 (start + duration)\nBuyer:
+  Hoogheemraadschap van Rijnland\, Leiden\nIncumbent: IMd Raadgevende Ingen
+ ieurs B.V.\nAwarded value: EUR 30 k\nAward notice: https://ted.europa.eu/e
+ n/notice/-/detail/26382-2026
+URL:https://ted.europa.eu/en/notice/-/detail/26382-2026
+END:VEVENT
+BEGIN:VEVENT
+UID:108048-2024@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270701
+DTEND;VALUE=DATE:20270702
+SUMMARY:Watch for re-tender: Onderhoud liftinstallaties
+DESCRIPTION:Contract ends (estimate): 2027-12-31 (end date in notice)\nBuye
+ r: VU medisch centrum\, AMSTERDAM\nIncumbent: Otis B.V.\, Schindler Liften
+  B.V.\nAwarded value: EUR 1\nAward notice: https://ted.europa.eu/en/notice
+ /-/detail/108048-2024
+URL:https://ted.europa.eu/en/notice/-/detail/108048-2024
+END:VEVENT
+BEGIN:VEVENT
+UID:370881-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270701
+DTEND;VALUE=DATE:20270702
+SUMMARY:Watch for re-tender: DCS Renewal Vattenfall Diemen
+DESCRIPTION:Contract ends (estimate): 2027-12-31 (end date in notice)\nBuye
+ r: Vattenfall N.V.\, AMSTERDAM\nIncumbent: Siemens Energy B.V.\nAwarded va
+ lue: EUR 1\nAward notice: https://ted.europa.eu/en/notice/-/detail/370881-
+ 2026
+URL:https://ted.europa.eu/en/notice/-/detail/370881-2026
+END:VEVENT
+BEGIN:VEVENT
+UID:473575-2025@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270701
+DTEND;VALUE=DATE:20270702
+SUMMARY:Watch for re-tender: Levering Elektrotechnische materialen
+DESCRIPTION:Contract ends (estimate): 2027-12-31 (end date in notice)\nBuye
+ r: Waterschap Hunze en Aa's\, Veendam\nIncumbent: Technische Unie B.V.\, B
+ akker Elektrotechniek B.V.\nAwarded value: EUR 2.0 M\nFramework agreement\
+ nAward notice: https://ted.europa.eu/en/notice/-/detail/473575-2025
+URL:https://ted.europa.eu/en/notice/-/detail/473575-2025
+END:VEVENT
+BEGIN:VEVENT
+UID:577380-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270701
+DTEND;VALUE=DATE:20270702
+SUMMARY:Watch for re-tender: Vrijwillige transparantie Leveren van vispassa
+ ges type vislift
+DESCRIPTION:Contract ends (estimate): 2027-12-31 (end date in notice)\nBuye
+ r: Waterschap Drents Overijsselse Delta\, ZWOLLE\nIncumbent: not published
+ \nAward notice: https://ted.europa.eu/en/notice/-/detail/577380-2026
+URL:https://ted.europa.eu/en/notice/-/detail/577380-2026
+END:VEVENT
+BEGIN:VEVENT
+UID:1818-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270701
+DTEND;VALUE=DATE:20270702
+SUMMARY:Watch for re-tender: Levering Elektrotechnische materialen
+DESCRIPTION:Contract ends (estimate): 2028-01-01 (end date in notice)\nBuye
+ r: Waterschap Brabantse Delta / Waterschap De Dommel\, Breda / Boxtel\nInc
+ umbent: Technische Unie B.V.\nAwarded value: EUR 2.1 M\nAward notice: http
+ s://ted.europa.eu/en/notice/-/detail/1818-2026
+URL:https://ted.europa.eu/en/notice/-/detail/1818-2026
+END:VEVENT
+BEGIN:VEVENT
+UID:31849-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270701
+DTEND;VALUE=DATE:20270702
+SUMMARY:Watch for re-tender: Lichtreclame en bewegwijzering
+DESCRIPTION:Contract ends (estimate): 2028-01-01 (start + duration)\nBuyer:
+  Stichting ROC Summa College\, Eindhoven\nIncumbent: Brouwers Reklame B.V.
+ \nAwarded value: EUR 500 k\nFramework agreement\nAward notice: https://ted
+ .europa.eu/en/notice/-/detail/31849-2026
+URL:https://ted.europa.eu/en/notice/-/detail/31849-2026
+END:VEVENT
+BEGIN:VEVENT
+UID:660649-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270701
+DTEND;VALUE=DATE:20270702
+SUMMARY:Watch for re-tender: Sfeerverlichting gemeente Maastricht
+DESCRIPTION:Contract ends (estimate): 2028-01-01 (start + duration)\nBuyer:
+  Gemeente Maastricht\, Maastricht\nIncumbent: Avontuur-BlachereNL B.V.\nAw
+ arded value: EUR 250 k\nAward notice: https://ted.europa.eu/en/notice/-/de
+ tail/660649-2026
+URL:https://ted.europa.eu/en/notice/-/detail/660649-2026
+END:VEVENT
+BEGIN:VEVENT
+UID:122696-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270815
+DTEND;VALUE=DATE:20270816
+SUMMARY:Watch for re-tender: levering armaturen
+DESCRIPTION:Contract ends (estimate): 2028-02-15 (start + duration)\nBuyer:
+  Gemeente Waddinxveen\, Waddinxveen\nIncumbent: Signify Netherlands B.V.\n
+ Awarded value: EUR 1\nFramework agreement\nAward notice: https://ted.europ
+ a.eu/en/notice/-/detail/122696-2026
+URL:https://ted.europa.eu/en/notice/-/detail/122696-2026
+END:VEVENT
+BEGIN:VEVENT
+UID:182885-2024@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270909
+DTEND;VALUE=DATE:20270910
+SUMMARY:Watch for re-tender: Raamovereenkomst LED sportveldverlichting
+DESCRIPTION:Contract ends (estimate): 2028-03-09 (start + duration (unit gu
+ essed))\nBuyer: Gemeente Dordrecht | servicegemeente Dordrecht\, DORDRECHT
+ \nIncumbent: Oostendorp Nederland Bouw B.V.\nAwarded value: EUR 652 k\nFra
+ mework agreement\nAward notice: https://ted.europa.eu/en/notice/-/detail/1
+ 82885-2024
+URL:https://ted.europa.eu/en/notice/-/detail/182885-2024
+END:VEVENT
+BEGIN:VEVENT
+UID:553610-2024@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20271127
+DTEND;VALUE=DATE:20271128
+SUMMARY:Watch for re-tender: Laagspanningsverdeelinrichtingen en Motor Cont
+ rol Centers 2023
+DESCRIPTION:Contract ends (estimate): 2028-05-27 (start + duration)\nBuyer:
+  N.V. Nederlandse Gasunie\, Groningen\nIncumbent: EKB Groep Noord B.V.\nAw
+ arded value: EUR 15 M\nFramework agreement\nAward notice: https://ted.euro
+ pa.eu/en/notice/-/detail/553610-2024
+URL:https://ted.europa.eu/en/notice/-/detail/553610-2024
+END:VEVENT
+BEGIN:VEVENT
+UID:432634-2024@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20271201
+DTEND;VALUE=DATE:20271202
+SUMMARY:Watch for re-tender: Brandbeveiligingsmiddelen en Noodverlichting
+DESCRIPTION:Contract ends (estimate): 2028-05-31 (end date in notice)\nBuye
+ r: Gemeente Almelo\, Almelo\nIncumbent: AVDD B.V.\nAwarded value: EUR 1.6 
+ M\nAward notice: https://ted.europa.eu/en/notice/-/detail/432634-2024
+URL:https://ted.europa.eu/en/notice/-/detail/432634-2024
+END:VEVENT
+BEGIN:VEVENT
+UID:367851-2024@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20271209
+DTEND;VALUE=DATE:20271210
+SUMMARY:Watch for re-tender: Raamovereenkomst ledverlichting ROC Nijmegen
+DESCRIPTION:Contract ends (estimate): 2028-06-09 (start + duration (unit gu
+ essed))\nBuyer: Stichting ROC Nijmegen e.o.\, NIJMEGEN\nIncumbent: Lumeco 
+ BV\nAwarded value: EUR 2.7 M\nFramework agreement\nAward notice: https://t
+ ed.europa.eu/en/notice/-/detail/367851-2024
+URL:https://ted.europa.eu/en/notice/-/detail/367851-2024
+END:VEVENT
+END:VCALENDAR

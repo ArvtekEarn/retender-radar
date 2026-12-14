@@ -1,0 +1,98 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ArvtekEarn//Re-tender Radar//EN
+CALSCALE:GREGORIAN
+X-WR-CALNAME:Re-tender Radar: Oil and gas industry services (France)
+BEGIN:VEVENT
+UID:263093-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20260701
+DTEND;VALUE=DATE:20260702
+SUMMARY:Watch for re-tender: VSIC Inactifs/Improductifs - PACA / IDF
+DESCRIPTION:Contract ends (estimate): 2026-12-31 (end date in notice)\nBuye
+ r: GRDF\, Saint Denis\nIncumbent: THOM COM\, Youssef AMIRI\, RACCOPRO\nAwa
+ rded value: EUR 4.2 M\nFramework agreement\nAward notice: https://ted.euro
+ pa.eu/en/notice/-/detail/263093-2026
+URL:https://ted.europa.eu/en/notice/-/detail/263093-2026
+END:VEVENT
+BEGIN:VEVENT
+UID:81110-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20260701
+DTEND;VALUE=DATE:20260702
+SUMMARY:Watch for re-tender: Mise à disposition de groupes de pompage assa
+ inissement
+DESCRIPTION:Contract ends (estimate): 2026-12-31 (end date in notice)\nBuye
+ r: Régie de l'Eau Bordeaux Métropole\, Bordeaux\nIncumbent: TELSTAR\nAwa
+ rded value: EUR 2.0 M\nFramework agreement\nAward notice: https://ted.euro
+ pa.eu/en/notice/-/detail/81110-2026
+URL:https://ted.europa.eu/en/notice/-/detail/81110-2026
+END:VEVENT
+BEGIN:VEVENT
+UID:7667-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20260701
+DTEND;VALUE=DATE:20260702
+SUMMARY:Watch for re-tender: Entretien des ouvrages d'assainissement d'Orl
+ éans Métropole
+DESCRIPTION:Contract ends (estimate): 2027-01-01 (start + duration)\nBuyer:
+  Orléans Métropole\, Orléans\nIncumbent: SOCIETE ORLEANAISE D'ASSAINISS
+ EMENT\nAwarded value: EUR 9.6 M\nFramework agreement\nAward notice: https:
+ //ted.europa.eu/en/notice/-/detail/7667-2026
+URL:https://ted.europa.eu/en/notice/-/detail/7667-2026
+END:VEVENT
+BEGIN:VEVENT
+UID:807558-2025@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20260702
+DTEND;VALUE=DATE:20260703
+SUMMARY:Watch for re-tender: Maintenance des forages d'eau minérale F3 Laf
+ ayette et F4 Angiboust à Rochefort
+DESCRIPTION:Contract ends (estimate): 2027-01-02 (start + duration)\nBuyer:
+  Ville de Rochefort\, Rochefort\nIncumbent: FORAGES MASSE MICHEL\nAwarded 
+ value: EUR 400 k\nFramework agreement\nAward notice: https://ted.europa.eu
+ /en/notice/-/detail/807558-2025
+URL:https://ted.europa.eu/en/notice/-/detail/807558-2025
+END:VEVENT
+BEGIN:VEVENT
+UID:60507-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20260715
+DTEND;VALUE=DATE:20260716
+SUMMARY:Watch for re-tender: Prestation de relève des index des compteurs 
+ gaz.
+DESCRIPTION:Contract ends (estimate): 2027-01-15 (start + duration)\nBuyer:
+  Société d'Economie Mixte Locale Sorégies (86)\, Poitiers Cedex 9\nIncu
+ mbent: S.T.S. SOCIETE TRAVAIL SERVICES\nAwarded value: EUR 52 k\nFramework
+  agreement\nAward notice: https://ted.europa.eu/en/notice/-/detail/60507-2
+ 026
+URL:https://ted.europa.eu/en/notice/-/detail/60507-2026
+END:VEVENT
+BEGIN:VEVENT
+UID:191484-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20260812
+DTEND;VALUE=DATE:20260813
+SUMMARY:Watch for re-tender: SILOE / Maintenance pour l'Unité de Valorisat
+ ion de Biogaz
+DESCRIPTION:Contract ends (estimate): 2027-02-12 (start + duration)\nBuyer:
+  Syndicat Mixte du Lac d'Annecy\, Cran-Gevrier\nIncumbent: Prodeval\nAward
+ ed value: EUR 222 k\nFramework agreement\nAward notice: https://ted.europa
+ .eu/en/notice/-/detail/191484-2026
+URL:https://ted.europa.eu/en/notice/-/detail/191484-2026
+END:VEVENT
+BEGIN:VEVENT
+UID:220081-2025@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20271001
+DTEND;VALUE=DATE:20271002
+SUMMARY:Watch for re-tender: Prestations de fouilles archéologiques (avec 
+ plateforme) du puits du sanctuaire de Gisacum et location d'engin - Lot 2 
+ - Location d'une grue mobile
+DESCRIPTION:Contract ends (estimate): 2028-04-01 (start + duration)\nBuyer:
+  Département de l'Eure\, ÉVREUX\nIncumbent: FERRON LEVAGE\nAwarded value
+ : EUR 108 k\nFramework agreement\nAward notice: https://ted.europa.eu/en/n
+ otice/-/detail/220081-2025
+URL:https://ted.europa.eu/en/notice/-/detail/220081-2025
+END:VEVENT
+END:VCALENDAR

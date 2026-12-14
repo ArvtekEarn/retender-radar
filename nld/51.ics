@@ -1,0 +1,143 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ArvtekEarn//Re-tender Radar//EN
+CALSCALE:GREGORIAN
+X-WR-CALNAME:Re-tender Radar: Installation services (Netherlands)
+BEGIN:VEVENT
+UID:592066-2024@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20260701
+DTEND;VALUE=DATE:20260702
+SUMMARY:Watch for re-tender: WP19 Connection Tilburg 380kV
+DESCRIPTION:Contract ends (estimate): 2026-12-31 (end date in notice)\nBuye
+ r: TenneT TSO B.V.\, Arnhem\nIncumbent: SELT S.P.A. - SISTEMI ELETTRICI TE
+ LEFONICI S.P.A.\nAwarded value: EUR 10 M\nAward notice: https://ted.europa
+ .eu/en/notice/-/detail/592066-2024
+URL:https://ted.europa.eu/en/notice/-/detail/592066-2024
+END:VEVENT
+BEGIN:VEVENT
+UID:789956-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20260822
+DTEND;VALUE=DATE:20260823
+SUMMARY:Watch for re-tender: Engineering en installatiewerkzaamheden Analyz
+ er Building
+DESCRIPTION:Contract ends (estimate): 2027-02-22 (start + duration)\nBuyer:
+  Porthos Offshore Transport and Storage C.V.\, Rotterdam\nIncumbent: Kimma
+ n Process Solutions B.V.\nAwarded value: EUR 430 k\nAward notice: https://
+ ted.europa.eu/en/notice/-/detail/789956-2026
+URL:https://ted.europa.eu/en/notice/-/detail/789956-2026
+END:VEVENT
+BEGIN:VEVENT
+UID:304890-2025@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20261230
+DTEND;VALUE=DATE:20261231
+SUMMARY:Watch for re-tender: Audiotechniek Stadsschouwburg Nijmegen
+DESCRIPTION:Contract ends (estimate): 2027-06-30 (end date in notice)\nBuye
+ r: Gemeente Nijmegen\, Nijmegen\nIncumbent: Audio Acoustics B.V.\nAwarded 
+ value: EUR 1\nAward notice: https://ted.europa.eu/en/notice/-/detail/30489
+ 0-2025
+URL:https://ted.europa.eu/en/notice/-/detail/304890-2025
+END:VEVENT
+BEGIN:VEVENT
+UID:863941-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270304
+DTEND;VALUE=DATE:20270305
+SUMMARY:Watch for re-tender: Regelinstallatie trekkenwand De Nieuwe Kolk
+DESCRIPTION:Contract ends (estimate): 2027-09-04 (end date in notice)\nBuye
+ r: Gemeente Assen\, Assen\nIncumbent: Beo Trekwerk B.V.\nAwarded value: EU
+ R 650 k\nAward notice: https://ted.europa.eu/en/notice/-/detail/863941-202
+ 6
+URL:https://ted.europa.eu/en/notice/-/detail/863941-2026
+END:VEVENT
+BEGIN:VEVENT
+UID:336237-2024@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270601
+DTEND;VALUE=DATE:20270602
+SUMMARY:Watch for re-tender: Gebied Oost - Monitoring baanstabiliteit d.m.v
+ . glasvezelkabels t.b.v. Versnellen IC Berlijn
+DESCRIPTION:Contract ends (estimate): 2027-12-01 (end date in notice)\nBuye
+ r: ProRail B.V.\, Utrecht\nIncumbent: not published\nAward notice: https:/
+ /ted.europa.eu/en/notice/-/detail/336237-2024
+URL:https://ted.europa.eu/en/notice/-/detail/336237-2024
+END:VEVENT
+BEGIN:VEVENT
+UID:38001-2025@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270624
+DTEND;VALUE=DATE:20270625
+SUMMARY:Watch for re-tender: Audiovisuele middelen
+DESCRIPTION:Contract ends (estimate): 2027-12-24 (start + duration)\nBuyer:
+  Gemeente Hilversum\, Hilversum\nIncumbent: NFGD Zoetermeer B.V.\nAwarded 
+ value: EUR 853 k\nAward notice: https://ted.europa.eu/en/notice/-/detail/3
+ 8001-2025
+URL:https://ted.europa.eu/en/notice/-/detail/38001-2025
+END:VEVENT
+BEGIN:VEVENT
+UID:449053-2025@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270701
+DTEND;VALUE=DATE:20270702
+SUMMARY:Watch for re-tender: Installatie distributie automatisering (DA3 bo
+ x)
+DESCRIPTION:Contract ends (estimate): 2027-12-31 (end date in notice)\nBuye
+ r: Stedin Netbeheer B.V.\, Rotterdam\nIncumbent: Fues Aannemingsbedrijf B.
+ V.\nAwarded value: EUR 4.0 M\nAward notice: https://ted.europa.eu/en/notic
+ e/-/detail/449053-2025
+URL:https://ted.europa.eu/en/notice/-/detail/449053-2025
+END:VEVENT
+BEGIN:VEVENT
+UID:644774-2025@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270701
+DTEND;VALUE=DATE:20270702
+SUMMARY:Watch for re-tender: 31193007 Nautische middelen schepen Rijksreder
+ ij
+DESCRIPTION:Contract ends (estimate): 2027-12-31 (end date in notice)\nBuye
+ r: Rijkswaterstaat Programma's\, Projecten en Onderhoud\, Utrecht\nIncumbe
+ nt: Datema-Delfzijl B.V.\nAwarded value: EUR 314 k\nAward notice: https://
+ ted.europa.eu/en/notice/-/detail/644774-2025
+URL:https://ted.europa.eu/en/notice/-/detail/644774-2025
+END:VEVENT
+BEGIN:VEVENT
+UID:691814-2023@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270701
+DTEND;VALUE=DATE:20270702
+SUMMARY:Watch for re-tender: E & W diensten
+DESCRIPTION:Contract ends (estimate): 2027-12-31 (end date in notice)\nBuye
+ r: Gelders Archief\, Arnhem\nIncumbent: Kropman Installatietechniek B.V.\n
+ Awarded value: EUR 170 k\nAward notice: https://ted.europa.eu/en/notice/-/
+ detail/691814-2023
+URL:https://ted.europa.eu/en/notice/-/detail/691814-2023
+END:VEVENT
+BEGIN:VEVENT
+UID:737705-2025@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270701
+DTEND;VALUE=DATE:20270702
+SUMMARY:Watch for re-tender: Snelheidsdisplays en spaarpaal provincie Gelde
+ rland
+DESCRIPTION:Contract ends (estimate): 2027-12-31 (end date in notice)\nBuye
+ r: Provincie Gelderland\, Arnhem\nIncumbent: Sysconnect\nAwarded value: EU
+ R 100 k\nAward notice: https://ted.europa.eu/en/notice/-/detail/737705-202
+ 5
+URL:https://ted.europa.eu/en/notice/-/detail/737705-2025
+END:VEVENT
+BEGIN:VEVENT
+UID:179442-2025@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270910
+DTEND;VALUE=DATE:20270911
+SUMMARY:Watch for re-tender: Levering\, onderhoud en hosting parkeerautomat
+ en
+DESCRIPTION:Contract ends (estimate): 2028-03-10 (start + duration)\nBuyer:
+  Gemeente Eindhoven\, Eindhoven\nIncumbent: Taxameter Centrale B.V.\nAward
+ ed value: EUR 9.0 M\nFramework agreement\nAward notice: https://ted.europa
+ .eu/en/notice/-/detail/179442-2025
+URL:https://ted.europa.eu/en/notice/-/detail/179442-2025
+END:VEVENT
+END:VCALENDAR

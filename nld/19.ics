@@ -1,0 +1,128 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ArvtekEarn//Re-tender Radar//EN
+CALSCALE:GREGORIAN
+X-WR-CALNAME:Re-tender Radar: Leather\, textiles\, plastic and rubber (Neth
+ erlands)
+BEGIN:VEVENT
+UID:741954-2023@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20260701
+DTEND;VALUE=DATE:20260702
+SUMMARY:Watch for re-tender: Levering PMD afvalzakken
+DESCRIPTION:Contract ends (estimate): 2026-12-31 (end date in notice)\nBuye
+ r: Blink GRR\, Helmond\nIncumbent: Sphere Nederland B.V.\nAwarded value: E
+ UR 1\nAward notice: https://ted.europa.eu/en/notice/-/detail/741954-2023
+URL:https://ted.europa.eu/en/notice/-/detail/741954-2023
+END:VEVENT
+BEGIN:VEVENT
+UID:51811-2025@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20260710
+DTEND;VALUE=DATE:20260711
+SUMMARY:Watch for re-tender: Openbare Europese aanbesteding leveringen PMD 
+ zakken\, 2025-2026/2028
+DESCRIPTION:Contract ends (estimate): 2027-01-10 (start + duration)\nBuyer:
+  Gemeente Noordenveld\, Roden\nIncumbent: Dimensio Verpakkingen B.V.\nAwar
+ ded value: EUR 124 k\nFramework agreement\nAward notice: https://ted.europ
+ a.eu/en/notice/-/detail/51811-2025
+URL:https://ted.europa.eu/en/notice/-/detail/51811-2025
+END:VEVENT
+BEGIN:VEVENT
+UID:138054-2024@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20260731
+DTEND;VALUE=DATE:20260801
+SUMMARY:Watch for re-tender: Composteerbare en bioafbreekbare zakjes
+DESCRIPTION:Contract ends (estimate): 2027-01-31 (end date in notice)\nBuye
+ r: Gemeente Houten\, Houten\nIncumbent: De Bries B.V.\nAwarded value: EUR 
+ 0\nAward notice: https://ted.europa.eu/en/notice/-/detail/138054-2024
+URL:https://ted.europa.eu/en/notice/-/detail/138054-2024
+END:VEVENT
+BEGIN:VEVENT
+UID:135067-2025@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20261001
+DTEND;VALUE=DATE:20261002
+SUMMARY:Watch for re-tender: Levering PMD- en luierzakken
+DESCRIPTION:Contract ends (estimate): 2027-03-31 (end date in notice)\nBuye
+ r: Gemeente Nederweert\, NEDERWEERT\nIncumbent: Sphere Nederland B.V.\nAwa
+ rded value: EUR 1\nAward notice: https://ted.europa.eu/en/notice/-/detail/
+ 135067-2025
+URL:https://ted.europa.eu/en/notice/-/detail/135067-2025
+END:VEVENT
+BEGIN:VEVENT
+UID:409894-2025@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20261230
+DTEND;VALUE=DATE:20261231
+SUMMARY:Watch for re-tender: Inkoop PBD zakken 2025 Gemeente Arnhem
+DESCRIPTION:Contract ends (estimate): 2027-06-30 (end date in notice)\nBuye
+ r: Gemeente Arnhem\, ARNHEM\nIncumbent: Dimensio Verpakkingen B.V.\nAwarde
+ d value: EUR 1\nAward notice: https://ted.europa.eu/en/notice/-/detail/409
+ 894-2025
+URL:https://ted.europa.eu/en/notice/-/detail/409894-2025
+END:VEVENT
+BEGIN:VEVENT
+UID:586762-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270224
+DTEND;VALUE=DATE:20270225
+SUMMARY:Watch for re-tender: PBD en diverse afvalzakken gemeente Oosterhout
+DESCRIPTION:Contract ends (estimate): 2027-08-24 (start + duration)\nBuyer:
+  Gemeente Oosterhout\, Oosterhout\nIncumbent: Dimensio Verpakkingen B.V.\n
+ Awarded value: EUR 828 k\nFramework agreement\nAward notice: https://ted.e
+ uropa.eu/en/notice/-/detail/586762-2026
+URL:https://ted.europa.eu/en/notice/-/detail/586762-2026
+END:VEVENT
+BEGIN:VEVENT
+UID:676647-2025@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270409
+DTEND;VALUE=DATE:20270410
+SUMMARY:Watch for re-tender: Levering PMD-afvalzakken en afvalzakken voor k
+ inderluiers en incontinentieluiers
+DESCRIPTION:Contract ends (estimate): 2027-10-09 (start + duration)\nBuyer:
+  Gemeente Waalwijk\, Waalwijk\nIncumbent: Dimensio Verpakkingen B.V.\nAwar
+ ded value: EUR 1\nFramework agreement\nAward notice: https://ted.europa.eu
+ /en/notice/-/detail/676647-2025
+URL:https://ted.europa.eu/en/notice/-/detail/676647-2025
+END:VEVENT
+BEGIN:VEVENT
+UID:838111-2025@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270608
+DTEND;VALUE=DATE:20270609
+SUMMARY:Watch for re-tender: Leverantie PMD zakken
+DESCRIPTION:Contract ends (estimate): 2027-12-08 (start + duration)\nBuyer:
+  Gemeente Venray\, Venray\nIncumbent: Dimensio Verpakkingen B.V.\nAwarded 
+ value: EUR 400 k\nFramework agreement\nAward notice: https://ted.europa.eu
+ /en/notice/-/detail/838111-2025
+URL:https://ted.europa.eu/en/notice/-/detail/838111-2025
+END:VEVENT
+BEGIN:VEVENT
+UID:851877-2025@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270618
+DTEND;VALUE=DATE:20270619
+SUMMARY:Watch for re-tender: De levering van handelsgebruikelijke kunststof
+ verpakkingen
+DESCRIPTION:Contract ends (estimate): 2027-12-18 (end date in notice)\nBuye
+ r: Ministerie van Defensie\, 's-Gravenhage\nIncumbent: Engels Logistiek B.
+ V.\nAwarded value: EUR 3.6 M\nFramework agreement\nAward notice: https://t
+ ed.europa.eu/en/notice/-/detail/851877-2025
+URL:https://ted.europa.eu/en/notice/-/detail/851877-2025
+END:VEVENT
+BEGIN:VEVENT
+UID:146021-2024@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270815
+DTEND;VALUE=DATE:20270816
+SUMMARY:Watch for re-tender: Leveren PMD-zakken
+DESCRIPTION:Contract ends (estimate): 2028-02-15 (start + duration (unit gu
+ essed))\nBuyer: Gemeente Midden-Groningen / Rechtbank Noord-Nederland\, Ho
+ ogezand / Groningen\nIncumbent: Sphere Nederland B.V.\nFramework agreement
+ \nAward notice: https://ted.europa.eu/en/notice/-/detail/146021-2024
+URL:https://ted.europa.eu/en/notice/-/detail/146021-2024
+END:VEVENT
+END:VCALENDAR

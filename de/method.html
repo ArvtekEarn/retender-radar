@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="de"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Wie Re-tender Radar das Ende eines öffentlichen Auftrags schätzt</title>
+<meta name="description" content="Quelle, Methode und Grenzen der geschätzten Enddaten: TED-Vergabebekanntmachungen, Enddatum oder Beginn + Laufzeit, Verlängerungsoptionen und vorzeitige Kündigung.">
+<link rel="canonical" href="https://arvtekearn.github.io/retender-radar/de/method.html">
+<link rel="alternate" hreflang="en" href="https://arvtekearn.github.io/retender-radar/method.html">
+<link rel="alternate" hreflang="fr" href="https://arvtekearn.github.io/retender-radar/fr/method.html">
+<link rel="alternate" hreflang="nl" href="https://arvtekearn.github.io/retender-radar/nl/method.html">
+<link rel="alternate" hreflang="de" href="https://arvtekearn.github.io/retender-radar/de/method.html">
+<link rel="alternate" hreflang="x-default" href="https://arvtekearn.github.io/retender-radar/method.html">
+<meta property="og:title" content="Wie Re-tender Radar das Ende eines öffentlichen Auftrags schätzt"><meta property="og:description" content="Quelle, Methode und Grenzen der geschätzten Enddaten: TED-Vergabebekanntmachungen, Enddatum oder Beginn + Laufzeit, Verlängerungsoptionen und vorzeitige Kündigung."><meta property="og:type" content="website">
+<link rel="stylesheet" href="../style.css"></head><body>
+<header><a href="../de/index.html">Re-tender Radar</a> · auslaufende öffentliche Aufträge, damit Sie vor der Ausschreibung bereit sind<span class="lang"><a href="../method.html" hreflang="en" lang="en" title="English">EN</a> <a href="../fr/method.html" hreflang="fr" lang="fr" title="Français">FR</a> <a href="../nl/method.html" hreflang="nl" lang="nl" title="Nederlands">NL</a> <b>DE</b></span></header>
+<main>
+<h1>Wie das Enddatum geschätzt wird</h1>
+<div class="intro">
+<h2>Quelle</h2>
+<p>Vergabebekanntmachungen auf <a href="https://ted.europa.eu">TED</a> (Tenders Electronic Daily) im eForms-Format, also seit dem 25. Oktober 2023, nach Land des Auftraggebers. Nur Verfahren oberhalb der EU-Schwellenwerte stehen auf TED: Aufträge, die nur auf nationalen Portalen erscheinen, fehlen. Die Daten werden jeden Montag aktualisiert.</p>
+<h2>Die Schätzung</h2>
+<ol>
+<li>Nennt die Bekanntmachung ein <b>Enddatum</b> des Auftrags, nehmen wir es. Bei mehreren Losen zählt das späteste Enddatum.</li>
+<li>Sonst nehmen wir den <b>Beginn</b> (oder, falls er fehlt, das Datum des Vertragsabschlusses) plus die <b>Laufzeit</b>. Steht eine Laufzeit ohne Einheit da, lesen wir 10 oder weniger als Jahre und 11 bis 120 als Monate.</li>
+<li>Laufzeiten über 12 Jahre verwerfen wir als wahrscheinliche Tippfehler. Bekanntmachungen ohne Enddatum und ohne Laufzeit fehlen: etwa ein Drittel aller Vergabebekanntmachungen, in manchen Ländern mehr.</li>
+</ol>
+<p>Das Datum „beobachten ab“ in den Kalender-Feeds liegt 6 Monate vor dem geschätzten Ende: Auftraggeber veröffentlichen die neue Ausschreibung meist 3 bis 9 Monate vor Vertragsende.</p>
+<p>Wir haben Stichproben mit dem XML der Bekanntmachungen in Belgien, Frankreich und Deutschland verglichen: 9 von 9 stimmten.</p>
+<h2>Grenzen: prüfen Sie immer die Bekanntmachung</h2>
+<ul>
+<li><b>Verlängerungsoptionen.</b> Die Vergabebekanntmachung nennt die ursprüngliche Laufzeit. Viele Aufträge können verlängert werden (die CSV-Spalte <code>max_renewals</code> zeigt es, wenn die Bekanntmachung es angibt) oder per Änderung verlängert: das echte Ende kann später liegen.</li>
+<li><b>Vorzeitige Kündigung.</b> Ein Auftraggeber kann früher kündigen oder vor dem Ende neu ausschreiben: die neue Ausschreibung kann früher kommen.</li>
+<li><b>Rahmenvereinbarungen</b> veröffentlichen oft die Höchstsumme als Wert, nicht das tatsächlich Ausgegebene. Wir zeigen den Wert wie veröffentlicht und bilden nie Summen.</li>
+<li><b>Lose</b> eines Verfahrens werden zu einer Zeile zusammengefasst, mit allen Auftragnehmern.</li>
+<li>TED-Daten sind so, wie der Auftraggeber sie veröffentlicht hat: Namen, Daten und Beträge können Fehler enthalten.</li>
+</ul>
+<p>Re-tender Radar ist ein unabhängiges Werkzeug, nicht mit der Europäischen Union verbunden. Jede Zeile verweist auf ihre Bekanntmachung auf TED.</p></div></main>
+<footer>Daten: Vergabebekanntmachungen auf <a href="https://ted.europa.eu">TED</a> (eForms, veröffentlicht seit 25. Okt. 2023), © Europäische Union, weiterverwendet gemäß <a href="https://eur-lex.europa.eu/eli/dec/2011/833/oj">Beschluss 2011/833/EU der Kommission</a>. Enddaten sind Schätzungen aus der Bekanntmachung (Enddatum oder Beginn + Laufzeit); prüfen Sie die Bekanntmachung. Nicht mit der EU verbunden. <a href="../de/method.html">Wie das Enddatum geschätzt wird</a>.</footer>
+</body></html>

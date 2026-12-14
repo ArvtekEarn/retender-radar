@@ -1,0 +1,706 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ArvtekEarn//Re-tender Radar//EN
+CALSCALE:GREGORIAN
+X-WR-CALNAME:Re-tender Radar: Real estate services (France)
+BEGIN:VEVENT
+UID:24770-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20260630
+DTEND;VALUE=DATE:20260701
+SUMMARY:Watch for re-tender: GESTION DU PATRIMOINE IMMOBILIER PRIVE DE LA V
+ ILLE POUR L’ANNEE 2026 (RECONDUCTIBLE 4 FOIS)
+DESCRIPTION:Contract ends (estimate): 2026-12-30 (start + duration)\nBuyer:
+  Ville de Vitry-sur-Seine\, Vitry sur Seine\nIncumbent: SEMISE IMMOBILIERE
+  PARIS SUD EST\nAwarded value: EUR 216 k\nAward notice: https://ted.europa
+ .eu/en/notice/-/detail/24770-2026
+URL:https://ted.europa.eu/en/notice/-/detail/24770-2026
+END:VEVENT
+BEGIN:VEVENT
+UID:112739-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20260701
+DTEND;VALUE=DATE:20260702
+SUMMARY:Watch for re-tender: Accord-cadre à bons de commande - Gestion des
+  aires d'accueil des gens du voyage présentes sur le territoire de la Com
+ munauté Urbaine d'Arras
+DESCRIPTION:Contract ends (estimate): 2026-12-31 (end date in notice)\nBuye
+ r: Communauté Urbaine d'Arras\, Arras\nIncumbent: SAINT-NABOR SERVICES\nA
+ warded value: EUR 1.0 M\nFramework agreement\nAward notice: https://ted.eu
+ ropa.eu/en/notice/-/detail/112739-2026
+URL:https://ted.europa.eu/en/notice/-/detail/112739-2026
+END:VEVENT
+BEGIN:VEVENT
+UID:13224-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20260701
+DTEND;VALUE=DATE:20260702
+SUMMARY:Watch for re-tender: Marché de location d'équipements de protecti
+ on\, anti-effraction des logements et parties communes
+DESCRIPTION:Contract ends (estimate): 2026-12-31 (end date in notice)\nBuye
+ r: ALCEANE\, Le Havre Cedex\nIncumbent: VPSITEX\nAwarded value: EUR 800 k\
+ nFramework agreement\nAward notice: https://ted.europa.eu/en/notice/-/deta
+ il/13224-2026
+URL:https://ted.europa.eu/en/notice/-/detail/13224-2026
+END:VEVENT
+BEGIN:VEVENT
+UID:721162-2025@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20260701
+DTEND;VALUE=DATE:20260702
+SUMMARY:Watch for re-tender: Accord-cadre à bons de commande pour la réal
+ isation de diagnostics immobiliers
+DESCRIPTION:Contract ends (estimate): 2026-12-31 (end date in notice)\nBuye
+ r: Loge.GBM (25)\, Besançon\nIncumbent: AC ENVIRONNEMENT\, INGEDIAG\nAwar
+ ded value: EUR 1.2 M\nFramework agreement\nAward notice: https://ted.europ
+ a.eu/en/notice/-/detail/721162-2025
+URL:https://ted.europa.eu/en/notice/-/detail/721162-2025
+END:VEVENT
+BEGIN:VEVENT
+UID:767200-2025@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20260701
+DTEND;VALUE=DATE:20260702
+SUMMARY:Watch for re-tender: Gestion de l'aire d'accueil des gens du voyage
+  de Coutances 2026-2029
+DESCRIPTION:Contract ends (estimate): 2027-01-01 (start + duration)\nBuyer:
+  Communauté communes Coutances mer et bocage\, Coutances\nIncumbent: SG2A
+  - Société de Gestion des Aires d'Accueil L'Hacienda\nAwarded value: EUR
+  340 k\nAward notice: https://ted.europa.eu/en/notice/-/detail/767200-2025
+URL:https://ted.europa.eu/en/notice/-/detail/767200-2025
+END:VEVENT
+BEGIN:VEVENT
+UID:845649-2025@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20260702
+DTEND;VALUE=DATE:20260703
+SUMMARY:Watch for re-tender: Mission d'entretien\, de gestion et d'animatio
+ n sociale des aires d'accueil pour les gens du voyage
+DESCRIPTION:Contract ends (estimate): 2027-01-02 (start + duration)\nBuyer:
+  REDON AGGLOMERATION\, Redon\nIncumbent: ACGV SERVICES\nAwarded value: EUR
+  402 k\nFramework agreement\nAward notice: https://ted.europa.eu/en/notice
+ /-/detail/845649-2025
+URL:https://ted.europa.eu/en/notice/-/detail/845649-2025
+END:VEVENT
+BEGIN:VEVENT
+UID:61594-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20260801
+DTEND;VALUE=DATE:20260802
+SUMMARY:Watch for re-tender: Prestations de gestion de l'aire d'accueil des
+  gens du voyage
+DESCRIPTION:Contract ends (estimate): 2027-02-01 (start + duration)\nBuyer:
+  COM COM VITRY CHAMPAGNE ET DER\, Vitry-le-François\nIncumbent: ACGV Serv
+ ices\nAwarded value: EUR 358 k\nAward notice: https://ted.europa.eu/en/not
+ ice/-/detail/61594-2026
+URL:https://ted.europa.eu/en/notice/-/detail/61594-2026
+END:VEVENT
+BEGIN:VEVENT
+UID:96668-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20260801
+DTEND;VALUE=DATE:20260802
+SUMMARY:Watch for re-tender: Externalisation des prestations d'état des li
+ eux entrants et sortants dans les logements situés dans le parc locatif d
+ e Domanys et Orvitis (Relance).
+DESCRIPTION:Contract ends (estimate): 2027-02-01 (start + duration)\nBuyer:
+  IDELIANS\, Dijon\nIncumbent: CONSTATIMMO\, France EDL\nAwarded value: EUR
+  100 k\nFramework agreement\nAward notice: https://ted.europa.eu/en/notice
+ /-/detail/96668-2026
+URL:https://ted.europa.eu/en/notice/-/detail/96668-2026
+END:VEVENT
+BEGIN:VEVENT
+UID:157132-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20260802
+DTEND;VALUE=DATE:20260803
+SUMMARY:Watch for re-tender: Prestations d'une Agence immobilière ou d'int
+ ermédiation immobilière pour la vente de biens immobiliers de la Région
+  Hauts-de-France (5 lots)
+DESCRIPTION:Contract ends (estimate): 2027-02-02 (start + duration)\nBuyer:
+  Région Hauts-de-France\, Lille\nIncumbent: BNP PARIBAS REAL ESTATE ADVIS
+ ORY FRANCE\, SERGIC ENTREPRISES\, BOULISSIERE\nAwarded value: EUR 2.0 M\nF
+ ramework agreement\nAward notice: https://ted.europa.eu/en/notice/-/detail
+ /157132-2026
+URL:https://ted.europa.eu/en/notice/-/detail/157132-2026
+END:VEVENT
+BEGIN:VEVENT
+UID:149053-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20260810
+DTEND;VALUE=DATE:20260811
+SUMMARY:Watch for re-tender: COMMERCIALISATION DE VENTE EN BLOC DE LOGEMENT
+ S LOCATIFS SOCIAUX
+DESCRIPTION:Contract ends (estimate): 2027-02-10 (start + duration)\nBuyer:
+  ALLIADE HABITAT\, Lyon\nIncumbent: COMOP GROUPE\nAwarded value: EUR 702 k
+ \nAward notice: https://ted.europa.eu/en/notice/-/detail/149053-2026
+URL:https://ted.europa.eu/en/notice/-/detail/149053-2026
+END:VEVENT
+BEGIN:VEVENT
+UID:188334-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20260813
+DTEND;VALUE=DATE:20260814
+SUMMARY:Watch for re-tender: Prestations de réalisation d'états des lieux
+  (EDL) au profit des organismes soutenus par la DICOM de Guyane.
+DESCRIPTION:Contract ends (estimate): 2027-02-13 (start + duration)\nBuyer:
+  DICOM FAG\, Cayenne\nIncumbent: SODEXO GUYANE SERVICES\nAwarded value: EU
+ R 640 k\nFramework agreement\nAward notice: https://ted.europa.eu/en/notic
+ e/-/detail/188334-2026
+URL:https://ted.europa.eu/en/notice/-/detail/188334-2026
+END:VEVENT
+BEGIN:VEVENT
+UID:188982-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20260813
+DTEND;VALUE=DATE:20260814
+SUMMARY:Watch for re-tender: Commercialisation de biens fonciers et/ou immo
+ biliers pour le Grand Dax Agglomération
+DESCRIPTION:Contract ends (estimate): 2027-02-13 (start + duration)\nBuyer:
+  Communauté d'Agglomération du Grand Dax\, Dax\nIncumbent: TOURNY MEYER\
+ , JOCELYN BOULISSIERE\nAwarded value: EUR 600 k\nFramework agreement\nAwar
+ d notice: https://ted.europa.eu/en/notice/-/detail/188982-2026
+URL:https://ted.europa.eu/en/notice/-/detail/188982-2026
+END:VEVENT
+BEGIN:VEVENT
+UID:195095-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20260918
+DTEND;VALUE=DATE:20260919
+SUMMARY:Watch for re-tender: Mandat cadre en co-exclusivité pour la commer
+ cialisation des actifs
+DESCRIPTION:Contract ends (estimate): 2027-03-18 (start + duration)\nBuyer:
+  IMMOBILIER DEVELOPPEMENT AIX-MARSEILLE-PROVENCE\, Aubagne\nIncumbent: COL
+ LIERS INTERNATIONAL\, SERVICE IMMOBILIER - BNP\, CBRE CONSEIL & TRANSACTIO
+ N\nAwarded value: EUR 2.3 M\nFramework agreement\nAward notice: https://te
+ d.europa.eu/en/notice/-/detail/195095-2026
+URL:https://ted.europa.eu/en/notice/-/detail/195095-2026
+END:VEVENT
+BEGIN:VEVENT
+UID:148196-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20261001
+DTEND;VALUE=DATE:20261002
+SUMMARY:Watch for re-tender: Gestion des aires d'accueil des gens du voyage
+DESCRIPTION:Contract ends (estimate): 2027-04-01 (end date in notice)\nBuye
+ r: CAP ATLANTIQUE\, La Baule\nIncumbent: SOCIETE DE GESTION DES AIRES D'AC
+ CUEIL\nAwarded value: EUR 800 k\nFramework agreement\nAward notice: https:
+ //ted.europa.eu/en/notice/-/detail/148196-2026
+URL:https://ted.europa.eu/en/notice/-/detail/148196-2026
+END:VEVENT
+BEGIN:VEVENT
+UID:366394-2024@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20261002
+DTEND;VALUE=DATE:20261003
+SUMMARY:Watch for re-tender: Suivi-animation du Programme Opérationnel de 
+ Prévention et d'Accompagnement en Coproprietes (POPAC)
+DESCRIPTION:Contract ends (estimate): 2027-04-02 (start + duration (unit gu
+ essed))\nBuyer: ESTEREL Cote d'azur agglomération\, Saint Raphael\nIncumb
+ ent: CITEMETRIE SAS\nAward notice: https://ted.europa.eu/en/notice/-/detai
+ l/366394-2024
+URL:https://ted.europa.eu/en/notice/-/detail/366394-2024
+END:VEVENT
+BEGIN:VEVENT
+UID:266648-2024@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20261015
+DTEND;VALUE=DATE:20261016
+SUMMARY:Watch for re-tender: PRESTATIONS D'INTERMEDIATION IMMOBILIERE PAR M
+ ANDAT POUR LA VENTE DES BIENS DE LA CMAR PACA
+DESCRIPTION:Contract ends (estimate): 2027-04-15 (start + duration (unit gu
+ essed))\nBuyer: CMAR PACA\, MARSEILLE\nIncumbent: AGORASTORE\nAwarded valu
+ e: EUR 76 k\nAward notice: https://ted.europa.eu/en/notice/-/detail/266648
+ -2024
+URL:https://ted.europa.eu/en/notice/-/detail/266648-2024
+END:VEVENT
+BEGIN:VEVENT
+UID:112306-2025@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20261101
+DTEND;VALUE=DATE:20261102
+SUMMARY:Watch for re-tender: Fourniture\, installation\, location et dépos
+ e de bâtiments modulaires à usage de salles de classe et de restauration
+  pour l'école des Acacias
+DESCRIPTION:Contract ends (estimate): 2027-05-01 (start + duration)\nBuyer:
+  Mairie de Louviers\, Louviers\nIncumbent: PORTAKABIN\nAwarded value: EUR 
+ 283 k\nAward notice: https://ted.europa.eu/en/notice/-/detail/112306-2025
+URL:https://ted.europa.eu/en/notice/-/detail/112306-2025
+END:VEVENT
+BEGIN:VEVENT
+UID:374513-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20261107
+DTEND;VALUE=DATE:20261108
+SUMMARY:Watch for re-tender: Mandat de gestion des bâtiments propriété d
+ e la CCI Toulouse Haute-Garonne
+DESCRIPTION:Contract ends (estimate): 2027-05-07 (start + duration)\nBuyer:
+  CCI OCCITANIE PYRENEES-MEDITERRANEE\, Blagnac\nIncumbent: CBRE PROPERTY M
+ ANAGEMENT\nAwarded value: EUR 150 k\nAward notice: https://ted.europa.eu/e
+ n/notice/-/detail/374513-2026
+URL:https://ted.europa.eu/en/notice/-/detail/374513-2026
+END:VEVENT
+BEGIN:VEVENT
+UID:167511-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20261111
+DTEND;VALUE=DATE:20261112
+SUMMARY:Watch for re-tender: Gestion des aires d'accueil des gens du voyage
+  de la communauté d'agglomération Territoires vendômois\, de la Communa
+ uté de communes des Collines du Perche et de la Communauté de c
+DESCRIPTION:Contract ends (estimate): 2027-05-11 (end date in notice)\nBuye
+ r: Communauté d'agglomération Territoires vendômois / Communauté d'agg
+ lomération Territoires vendômois / Communauté du Perche et Haut Vendôm
+ ois / Communauté des Collines du Perche\, Vendôme cedex / Vendome Cedex 
+ / Fréteval / Mondoubleau\nIncumbent: SOLIHA CENTRE VAL DE LOIRE\nAwarded 
+ value: EUR 796 k\nAward notice: https://ted.europa.eu/en/notice/-/detail/1
+ 67511-2026
+URL:https://ted.europa.eu/en/notice/-/detail/167511-2026
+END:VEVENT
+BEGIN:VEVENT
+UID:234277-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20261201
+DTEND;VALUE=DATE:20261202
+SUMMARY:Watch for re-tender: Gestion locative du parc métropolitain d'immo
+ bilier d'entreprises
+DESCRIPTION:Contract ends (estimate): 2027-06-01 (start + duration)\nBuyer:
+  GRENOBLE ALPES METROPOLE\, Grenoble\nIncumbent: INOVACTION\nAwarded value
+ : EUR 520 k\nAward notice: https://ted.europa.eu/en/notice/-/detail/234277
+ -2026
+URL:https://ted.europa.eu/en/notice/-/detail/234277-2026
+END:VEVENT
+BEGIN:VEVENT
+UID:327227-2024@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20261201
+DTEND;VALUE=DATE:20261202
+SUMMARY:Watch for re-tender: GESTION DES LOGEMENTS SAISONNIERS DE L'IMMEUBL
+ E LES PENATES
+DESCRIPTION:Contract ends (estimate): 2027-06-01 (start + duration (unit gu
+ essed))\nBuyer: Mairie de LA CLUSAZ\, La Clusaz\nIncumbent: LAETITIA WURTZ
+ \nAwarded value: EUR 208 k\nAward notice: https://ted.europa.eu/en/notice/
+ -/detail/327227-2024
+URL:https://ted.europa.eu/en/notice/-/detail/327227-2024
+END:VEVENT
+BEGIN:VEVENT
+UID:394686-2025@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:Watch for re-tender: Commercialisation de locaux tertiaires 5/7/9 c
+ ours Suchet à LYON 69002
+DESCRIPTION:Contract ends (estimate): 2027-07-01 (start + duration)\nBuyer:
+  ICF HABITAT Sud-Est Méditerranée\, Lyon\nIncumbent: not published\nFram
+ ework agreement\nAward notice: https://ted.europa.eu/en/notice/-/detail/39
+ 4686-2025
+URL:https://ted.europa.eu/en/notice/-/detail/394686-2025
+END:VEVENT
+BEGIN:VEVENT
+UID:305328-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270202
+SUMMARY:Watch for re-tender: MANDAT DE COMMERCIALISATION DE LOGEMENTS NEUF 
+ EN ACCESSION SOCIALE
+DESCRIPTION:Contract ends (estimate): 2027-08-01 (start + duration)\nBuyer:
+  LogiOuest\, Angers\nIncumbent: QUADRAL TRANSACTIONS\nAwarded value: EUR 1
+ \nAward notice: https://ted.europa.eu/en/notice/-/detail/305328-2026
+URL:https://ted.europa.eu/en/notice/-/detail/305328-2026
+END:VEVENT
+BEGIN:VEVENT
+UID:566045-2024@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270223
+DTEND;VALUE=DATE:20270224
+SUMMARY:Watch for re-tender: Location de Modulaires pour la Mise en Place d
+ 'une École Tampon à la cotonnière ouest à Matoury
+DESCRIPTION:Contract ends (estimate): 2027-08-23 (start + duration)\nBuyer:
+  Ville de Matoury (973)\, Matoury\nIncumbent: GSMI\nAwarded value: EUR 1.1
+  M\nAward notice: https://ted.europa.eu/en/notice/-/detail/566045-2024
+URL:https://ted.europa.eu/en/notice/-/detail/566045-2024
+END:VEVENT
+BEGIN:VEVENT
+UID:675371-2025@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270301
+DTEND;VALUE=DATE:20270302
+SUMMARY:Watch for re-tender: Commercialisation de locaux tertiaires à LYON
+DESCRIPTION:Contract ends (estimate): 2027-09-01 (start + duration)\nBuyer:
+  ICF HABITAT Sud-Est Méditerranée\, Lyon\nIncumbent: JONES LANG LASALLE 
+ SAS\, QUADRAL IMMOBILIER D'ENTREPRISE\nAwarded value: EUR 16 k\nFramework 
+ agreement\nAward notice: https://ted.europa.eu/en/notice/-/detail/675371-2
+ 025
+URL:https://ted.europa.eu/en/notice/-/detail/675371-2025
+END:VEVENT
+BEGIN:VEVENT
+UID:568061-2024@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270303
+DTEND;VALUE=DATE:20270304
+SUMMARY:Watch for re-tender: Property Management - Gestion Externalisée de
+ s Biens Immobiliers du Groupe La Poste
+DESCRIPTION:Contract ends (estimate): 2027-09-03 (start + duration)\nBuyer:
+  POSTE IMMO (LA POSTE IMMOBILIER)\, PARIS\nIncumbent: JONES LANG LASALLE S
+ ERVICES\nAwarded value: EUR 1\nFramework agreement\nAward notice: https://
+ ted.europa.eu/en/notice/-/detail/568061-2024
+URL:https://ted.europa.eu/en/notice/-/detail/568061-2024
+END:VEVENT
+BEGIN:VEVENT
+UID:154744-2025@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270305
+DTEND;VALUE=DATE:20270306
+SUMMARY:Watch for re-tender: Enlèvement et élimination des déchets des 3
+  déchèteries et traitement des bio déchets collectés en porte à porte
+ -.
+DESCRIPTION:Contract ends (estimate): 2027-09-05 (start + duration (unit gu
+ essed))\nBuyer: Communauté de Communes Terre d'Eau\, BULGNEVILLE\nIncumbe
+ nt: A.B.C.D.E.\, SUEZ RV NORD EST\, ESKA\nAwarded value: EUR 500 k\nFramew
+ ork agreement\nAward notice: https://ted.europa.eu/en/notice/-/detail/1547
+ 44-2025
+URL:https://ted.europa.eu/en/notice/-/detail/154744-2025
+END:VEVENT
+BEGIN:VEVENT
+UID:638133-2025@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270309
+DTEND;VALUE=DATE:20270310
+SUMMARY:Watch for re-tender: Accords-cadres à bons de commande pour la ré
+ alisation d'états des lieux\, d'estimations de travaux et de plans de log
+ ements de fonction
+DESCRIPTION:Contract ends (estimate): 2027-09-09 (start + duration)\nBuyer:
+  VILLE DE PARIS\, Paris\nIncumbent: CHECK & VISIT\, AGIR ASSISTANCE GESTIO
+ N ET RÉALISATION IMMOBILIÈRES\nAwarded value: EUR 1.2 M\nFramework agree
+ ment\nAward notice: https://ted.europa.eu/en/notice/-/detail/638133-2025
+URL:https://ted.europa.eu/en/notice/-/detail/638133-2025
+END:VEVENT
+BEGIN:VEVENT
+UID:636650-2025@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270315
+DTEND;VALUE=DATE:20270316
+SUMMARY:Watch for re-tender: Mandat non exclusif pour la commercialisation 
+ de biens immobiliers
+DESCRIPTION:Contract ends (estimate): 2027-09-15 (start + duration)\nBuyer:
+  SEMADER\, L'Etang-Salé\nIncumbent: KOYTCHA IMMO\, INOVISTA\nAwarded valu
+ e: EUR 900 k\nAward notice: https://ted.europa.eu/en/notice/-/detail/63665
+ 0-2025
+URL:https://ted.europa.eu/en/notice/-/detail/636650-2025
+END:VEVENT
+BEGIN:VEVENT
+UID:684258-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270401
+DTEND;VALUE=DATE:20270402
+SUMMARY:Watch for re-tender: Prestations de portage de courses et de person
+ nes à mobilité réduite sur l'ensemble du patrimoine de la société LOG
+ IREP
+DESCRIPTION:Contract ends (estimate): 2027-10-01 (start + duration)\nBuyer:
+  Logirep\, Suresnes\nIncumbent: SOLUTION D'ASSISTANCE A MOBILITE VERTICALE
+ \nAwarded value: EUR 11 M\nFramework agreement\nAward notice: https://ted.
+ europa.eu/en/notice/-/detail/684258-2026
+URL:https://ted.europa.eu/en/notice/-/detail/684258-2026
+END:VEVENT
+BEGIN:VEVENT
+UID:778690-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270401
+DTEND;VALUE=DATE:20270402
+SUMMARY:Watch for re-tender: Location de chapiteaux\, pagodes et planchers
+DESCRIPTION:Contract ends (estimate): 2027-10-01 (start + duration)\nBuyer:
+  Grand Montauban Communauté d'Agglomeration / Grand Montauban Communauté
+  d'Agglomération / Ville de Montauban\, Montauban Cedex / Montauban Cedex
+  / Montauban Cedex\nIncumbent: LES ATELIERS ALGAYRES\nAwarded value: EUR 2
+ .4 M\nFramework agreement\nAward notice: https://ted.europa.eu/en/notice/-
+ /detail/778690-2026
+URL:https://ted.europa.eu/en/notice/-/detail/778690-2026
+END:VEVENT
+BEGIN:VEVENT
+UID:515350-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270429
+DTEND;VALUE=DATE:20270430
+SUMMARY:Watch for re-tender: Location d'un ensemble modulaire pour une dél
+ ocalisation temporaire d'une maison de santé
+DESCRIPTION:Contract ends (estimate): 2027-10-29 (start + duration)\nBuyer:
+  Communauté de Communes du Pays de Saint-Fulgent – Les Essarts (85)\, S
+ AINT FULGENT\nIncumbent: SAS COUGANUD\nAwarded value: EUR 113 k\nAward not
+ ice: https://ted.europa.eu/en/notice/-/detail/515350-2026
+URL:https://ted.europa.eu/en/notice/-/detail/515350-2026
+END:VEVENT
+BEGIN:VEVENT
+UID:778351-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270502
+DTEND;VALUE=DATE:20270503
+SUMMARY:Watch for re-tender: Prestations intellectuelles d'expertises immob
+ ilières pour des biens immobiliers dans toute la France\, principalement 
+ à Paris et en Région Ile de France
+DESCRIPTION:Contract ends (estimate): 2027-11-02 (start + duration)\nBuyer:
+  Ville de Paris - Direction de l'urbanisme\, Paris\nIncumbent: SOC D'ETUDE
+ S GEN AMENAGEMENT TERRITOIRE\, CUSHMAN & WAKEFIELD VALUATION FRANCE SA\, V
+ IF EXPERTISE\nAwarded value: EUR 1.6 M\nFramework agreement\nAward notice:
+  https://ted.europa.eu/en/notice/-/detail/778351-2026
+URL:https://ted.europa.eu/en/notice/-/detail/778351-2026
+END:VEVENT
+BEGIN:VEVENT
+UID:796557-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270515
+DTEND;VALUE=DATE:20270516
+SUMMARY:Watch for re-tender: Accord-cadre à bons de commande multi-attribu
+ taires portant sur des prestations de commercialisation de droits de comme
+ rcialité et de droits d'agrément bureaux
+DESCRIPTION:Contract ends (estimate): 2027-11-15 (start + duration)\nBuyer:
+  Régie Immobilière de la Ville de Paris / Régie Immobilière de la Vill
+ e de Paris / Habitat Social Francais / Hénéo\, Paris / Paris / Paris / P
+ aris\nIncumbent: SOVEICO\, SEDI\, ARAKLEA\, USECOM CONSEIL\, GEYMCO & CONS
+ EILS\, WISE DOME CONSEIL\nAwarded value: EUR 3.3 M\nFramework agreement\nA
+ ward notice: https://ted.europa.eu/en/notice/-/detail/796557-2026
+URL:https://ted.europa.eu/en/notice/-/detail/796557-2026
+END:VEVENT
+BEGIN:VEVENT
+UID:9790-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270528
+DTEND;VALUE=DATE:20270529
+SUMMARY:Watch for re-tender: Prestations de recherche d'acquéreurs dans le
+  cadre de la cession d'actifs immobiliers
+DESCRIPTION:Contract ends (estimate): 2027-11-28 (start + duration)\nBuyer:
+  CARMF\, Paris Cedex 17\nIncumbent: Jones Lang Lasalle\, Investimo\nAwarde
+ d value: EUR 2.5 M\nFramework agreement\nAward notice: https://ted.europa.
+ eu/en/notice/-/detail/9790-2026
+URL:https://ted.europa.eu/en/notice/-/detail/9790-2026
+END:VEVENT
+BEGIN:VEVENT
+UID:861827-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270607
+DTEND;VALUE=DATE:20270608
+SUMMARY:Watch for re-tender: PRESTATIONS D'AGENCE ET D'INTERMÉDIATION IMMO
+ BILIÈRE EN VUE DE LA VENTE DE DEUX BIENS IMMOBILIERS SITUES À TOULOUSE E
+ T D'UN BIEN IMMOBILIER SITUÉ À SAINT-JEAN
+DESCRIPTION:Contract ends (estimate): 2027-12-07 (start + duration)\nBuyer:
+  CMAR Occitanie\, Saint-Jean\nIncumbent: AGORASTORE\nAwarded value: EUR 55
+  k\nAward notice: https://ted.europa.eu/en/notice/-/detail/861827-2026
+URL:https://ted.europa.eu/en/notice/-/detail/861827-2026
+END:VEVENT
+BEGIN:VEVENT
+UID:269083-2024@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270630
+DTEND;VALUE=DATE:20270701
+SUMMARY:Watch for re-tender: Gestion technique\, administrative et de l’e
+ ntretien de l’aire d’accueil des gens du voyage « la Pierre Blanche 
+ » et des Terrains Familiaux Locatifs du Plessis Pommeraye à Creil
+DESCRIPTION:Contract ends (estimate): 2027-12-30 (start + duration)\nBuyer:
+  Communauté d'Agglomération Creil Sud Oise\, Creil\nIncumbent: DM SERVIC
+ ES\nAwarded value: EUR 1.1 M\nAward notice: https://ted.europa.eu/en/notic
+ e/-/detail/269083-2024
+URL:https://ted.europa.eu/en/notice/-/detail/269083-2024
+END:VEVENT
+BEGIN:VEVENT
+UID:330467-2024@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270701
+DTEND;VALUE=DATE:20270702
+SUMMARY:Watch for re-tender: Gestion de l’accueil des gens du voyage dans
+  les équipements aménagés par la Communauté d'Agglomération Royan Atl
+ antique
+DESCRIPTION:Contract ends (estimate): 2027-12-31 (end date in notice)\nBuye
+ r: Agglomération Royan Atlantique (17)\, Royan\nIncumbent: SAINT NABOR SE
+ RVICES GROUPE\nAwarded value: EUR 907 k\nAward notice: https://ted.europa.
+ eu/en/notice/-/detail/330467-2024
+URL:https://ted.europa.eu/en/notice/-/detail/330467-2024
+END:VEVENT
+BEGIN:VEVENT
+UID:800735-2024@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270701
+DTEND;VALUE=DATE:20270702
+SUMMARY:Watch for re-tender: Gestion d'aires d'accueil des gens du voyage p
+ our le compte du groupement de commandes constitué à cet effet par la Co
+ mmunauté de Communes du Centre Haut-Rhin et la Communauté de 
+DESCRIPTION:Contract ends (estimate): 2027-12-31 (end date in notice)\nBuye
+ r: Communauté de Communes de Thann-Cernay / Communauté de Communes du Ce
+ ntre Haut-Rhin\, Cernay Cédex / Ensisheim\nIncumbent: VAGO\nAwarded value
+ : EUR 499 k\nAward notice: https://ted.europa.eu/en/notice/-/detail/800735
+ -2024
+URL:https://ted.europa.eu/en/notice/-/detail/800735-2024
+END:VEVENT
+BEGIN:VEVENT
+UID:175623-2025@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270701
+DTEND;VALUE=DATE:20270702
+SUMMARY:Watch for re-tender: Suivi-animation des missions du service public
+  de la rénovation de l'habitat (SPRH)
+DESCRIPTION:Contract ends (estimate): 2028-01-01 (start + duration)\nBuyer:
+  Communauté de communes des Vallées de la Braye et de l'Anille\, Saint C
+ alais\nIncumbent: CITEMETRIE SAS\nFramework agreement\nAward notice: https
+ ://ted.europa.eu/en/notice/-/detail/175623-2025
+URL:https://ted.europa.eu/en/notice/-/detail/175623-2025
+END:VEVENT
+BEGIN:VEVENT
+UID:419208-2025@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270701
+DTEND;VALUE=DATE:20270702
+SUMMARY:Watch for re-tender: Plan de sauvegarde des copropriétés du Plate
+ au et suivi animation
+DESCRIPTION:Contract ends (estimate): 2028-01-01 (start + duration)\nBuyer:
+  Agglomération Montargoise et Rives du Loing\, Montargis\nIncumbent: OZON
+ E\nAwarded value: EUR 206 k\nAward notice: https://ted.europa.eu/en/notice
+ /-/detail/419208-2025
+URL:https://ted.europa.eu/en/notice/-/detail/419208-2025
+END:VEVENT
+BEGIN:VEVENT
+UID:842100-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270701
+DTEND;VALUE=DATE:20270702
+SUMMARY:Watch for re-tender: MARCHÉ DE SERVICES AYANT POUR OBJET : Prestat
+ ions de commercialisation immobilière - Mise en vente de logements conven
+ tionnés\, non conventionnés et intermédiaires
+DESCRIPTION:Contract ends (estimate): 2028-01-01 (start + duration)\nBuyer:
+  Logirep\, Suresnes\nIncumbent: INOVEFA SAS\nAwarded value: EUR 1.8 M\nFra
+ mework agreement\nAward notice: https://ted.europa.eu/en/notice/-/detail/8
+ 42100-2026
+URL:https://ted.europa.eu/en/notice/-/detail/842100-2026
+END:VEVENT
+BEGIN:VEVENT
+UID:13017-2025@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270702
+DTEND;VALUE=DATE:20270703
+SUMMARY:Watch for re-tender: Gestion et animation de la pépinière d'entre
+ prises du Grand Narbonne - INNOVEUM
+DESCRIPTION:Contract ends (estimate): 2028-01-02 (start + duration)\nBuyer:
+  Communauté d'agglomération du Grand Narbonne\, Narbonne\nIncumbent: CCI
+  AUDE\nFramework agreement\nAward notice: https://ted.europa.eu/en/notice/
+ -/detail/13017-2025
+URL:https://ted.europa.eu/en/notice/-/detail/13017-2025
+END:VEVENT
+BEGIN:VEVENT
+UID:137405-2024@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270725
+DTEND;VALUE=DATE:20270726
+SUMMARY:Watch for re-tender: REALISATION DE DIAGNOSTICS DE NON-DECENCE ET D
+ 'ENQUETES SOCIALES SURPEUPLEMENT LOT 1 : DIAGNOSTICS DE NON-DECENCE LOT 2 
+ : ENQUETES SOCIALES SURPEUPLEMENT
+DESCRIPTION:Contract ends (estimate): 2028-01-25 (end date in notice)\nBuye
+ r: CAF VAL D OISE\, Cergy\nIncumbent: SOLIHA GRAND PARIS\nAwarded value: E
+ UR 608 k\nFramework agreement\nAward notice: https://ted.europa.eu/en/noti
+ ce/-/detail/137405-2024
+URL:https://ted.europa.eu/en/notice/-/detail/137405-2024
+END:VEVENT
+BEGIN:VEVENT
+UID:174956-2025@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270810
+DTEND;VALUE=DATE:20270811
+SUMMARY:Watch for re-tender: Suivi animation Opération Programmée d'Amél
+ ioration de l'Habitat « Copropriétés Dégradées 2 » de Savigny-sur-Or
+ ge
+DESCRIPTION:Contract ends (estimate): 2028-02-10 (end date in notice)\nBuye
+ r: Etablissement Public Territorial Grand-Orly Seine Bièvre\, Orly\nIncum
+ bent: SARL-AUFJ\, SAS-COPRO+\nAwarded value: EUR 429 k\nAward notice: http
+ s://ted.europa.eu/en/notice/-/detail/174956-2025
+URL:https://ted.europa.eu/en/notice/-/detail/174956-2025
+END:VEVENT
+BEGIN:VEVENT
+UID:724352-2025@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270824
+DTEND;VALUE=DATE:20270825
+SUMMARY:Watch for re-tender: Installation et location d'un ensemble modulai
+ re à usage de classes dans le cadre de l'opération de travaux de restruc
+ turation du Collège Jean Moulin à Caen
+DESCRIPTION:Contract ends (estimate): 2028-02-24 (start + duration)\nBuyer:
+  CONSEIL DEPARTEMENTAL DU CALVADOS (CD 14)\, Caen cedex 1\nIncumbent: MODU
+ LOBASE SASU\nAwarded value: EUR 286 k\nAward notice: https://ted.europa.eu
+ /en/notice/-/detail/724352-2025
+URL:https://ted.europa.eu/en/notice/-/detail/724352-2025
+END:VEVENT
+BEGIN:VEVENT
+UID:300382-2024@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270912
+DTEND;VALUE=DATE:20270913
+SUMMARY:Watch for re-tender: Mandat simple de commercialisation de biens im
+ mobiliers en Bail Réel Solidaire
+DESCRIPTION:Contract ends (estimate): 2028-03-12 (start + duration (unit gu
+ essed))\nBuyer: Domofrance\, Bordeaux\nIncumbent: QUADRAL TRANSACTIONS\, Q
+ UATRAL CONSEIL EN FINANCEMENT\, QUATRAL EXPERTISE\nAwarded value: EUR 3.0 
+ M\nFramework agreement\nAward notice: https://ted.europa.eu/en/notice/-/de
+ tail/300382-2024
+URL:https://ted.europa.eu/en/notice/-/detail/300382-2024
+END:VEVENT
+BEGIN:VEVENT
+UID:122691-2024@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20271001
+DTEND;VALUE=DATE:20271002
+SUMMARY:Watch for re-tender: GESTION DU PATRIMOINE AFFECTE A L'EPD BLANCHE 
+ DE FONTARCE
+DESCRIPTION:Contract ends (estimate): 2028-03-31 (end date in notice)\nBuye
+ r: EPD BLANCHE DE FONTARCE\, Châteauroux\nIncumbent: B&C PROPERTY MANAGEM
+ ENT\nAwarded value: EUR 169 k\nAward notice: https://ted.europa.eu/en/noti
+ ce/-/detail/122691-2024
+URL:https://ted.europa.eu/en/notice/-/detail/122691-2024
+END:VEVENT
+BEGIN:VEVENT
+UID:238666-2025@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20271017
+DTEND;VALUE=DATE:20271018
+SUMMARY:Watch for re-tender: Gestion des aires d'accueil des gens du voyage
+DESCRIPTION:Contract ends (estimate): 2028-04-17 (start + duration)\nBuyer:
+  CC des Vallées du Haut Anjou\, LE LION D\\'ANGERS\nIncumbent: SG2A HACIE
+ NDA\nAwarded value: EUR 303 k\nAward notice: https://ted.europa.eu/en/noti
+ ce/-/detail/238666-2025
+URL:https://ted.europa.eu/en/notice/-/detail/238666-2025
+END:VEVENT
+BEGIN:VEVENT
+UID:380880-2024@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20271019
+DTEND;VALUE=DATE:20271020
+SUMMARY:Watch for re-tender: ASSISTANCE MISSIONS DE GESTION DES ACTIFS IMMO
+ BILIERS
+DESCRIPTION:Contract ends (estimate): 2028-04-19 (start + duration)\nBuyer:
+  GHU PARIS\, PARIS\nIncumbent: SEGAT\nAwarded value: EUR 2.5 M\nFramework 
+ agreement\nAward notice: https://ted.europa.eu/en/notice/-/detail/380880-2
+ 024
+URL:https://ted.europa.eu/en/notice/-/detail/380880-2024
+END:VEVENT
+BEGIN:VEVENT
+UID:416654-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20271201
+DTEND;VALUE=DATE:20271202
+SUMMARY:Watch for re-tender: Mandat exclusif de commercialisation pour la V
+ ente en accession sociale de 30 logements et 49 places de stationnement Av
+ enue Lieutenant-Colonel Bizeul/Avenue de Bretagne VIRY-CHAT
+DESCRIPTION:Contract ends (estimate): 2028-06-01 (start + duration)\nBuyer:
+  GROUPE CDC HABITAT- GIE GRAND PARIS HABITAT\, Paris cedex 13\nIncumbent: 
+ not published\nAward notice: https://ted.europa.eu/en/notice/-/detail/4166
+ 54-2026
+URL:https://ted.europa.eu/en/notice/-/detail/416654-2026
+END:VEVENT
+BEGIN:VEVENT
+UID:459483-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20271201
+DTEND;VALUE=DATE:20271202
+SUMMARY:Watch for re-tender: Intermédiation immobilière en vue de la vent
+ e de deux immeubles de la CPAM du Calvados
+DESCRIPTION:Contract ends (estimate): 2028-06-01 (start + duration)\nBuyer:
+  CPAM DU CALVADOS\, Caen\nIncumbent: SEGAT SAS\nAwarded value: EUR 300 k\n
+ Framework agreement\nAward notice: https://ted.europa.eu/en/notice/-/detai
+ l/459483-2026
+URL:https://ted.europa.eu/en/notice/-/detail/459483-2026
+END:VEVENT
+END:VCALENDAR

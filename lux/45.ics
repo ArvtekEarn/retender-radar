@@ -1,0 +1,58 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ArvtekEarn//Re-tender Radar//EN
+CALSCALE:GREGORIAN
+X-WR-CALNAME:Re-tender Radar: Construction work (Luxembourg)
+BEGIN:VEVENT
+UID:765538-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20260622
+DTEND;VALUE=DATE:20260623
+SUMMARY:Watch for re-tender: Entkernungsleistungen für die Sanierung und E
+ ntwicklung des Markgrafenparks Berlin
+DESCRIPTION:Contract ends (estimate): 2026-12-22 (start + duration)\nBuyer:
+  EVP III LuxCo 3 S.à.r.l.\, LUXEMBOURG\nIncumbent: ADM Abbruch GmbH\nAwar
+ ded value: EUR 1\nAward notice: https://ted.europa.eu/en/notice/-/detail/7
+ 65538-2026
+URL:https://ted.europa.eu/en/notice/-/detail/765538-2026
+END:VEVENT
+BEGIN:VEVENT
+UID:860621-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20260726
+DTEND;VALUE=DATE:20260727
+SUMMARY:Watch for re-tender: CRE_2026_078 Travaux de génie civil à Colmar
+ -Berg
+DESCRIPTION:Contract ends (estimate): 2027-01-26 (start + duration)\nBuyer:
+  CREOS Luxembourg S.A.\, Luxembourg\nIncumbent: Kohl Constructions S.A.\nA
+ warded value: EUR 328 k\nAward notice: https://ted.europa.eu/en/notice/-/d
+ etail/860621-2026
+URL:https://ted.europa.eu/en/notice/-/detail/860621-2026
+END:VEVENT
+BEGIN:VEVENT
+UID:847940-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20260730
+DTEND;VALUE=DATE:20260731
+SUMMARY:Watch for re-tender: CRE_2026_090 Travaux de génie civil à Luxemb
+ ourg-Bonnevoie
+DESCRIPTION:Contract ends (estimate): 2027-01-30 (start + duration)\nBuyer:
+  CREOS Luxembourg S.A.\, Luxembourg\nIncumbent: Kuhn Construction\nAwarded
+  value: EUR 764 k\nAward notice: https://ted.europa.eu/en/notice/-/detail/
+ 847940-2026
+URL:https://ted.europa.eu/en/notice/-/detail/847940-2026
+END:VEVENT
+BEGIN:VEVENT
+UID:867736-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20261227
+DTEND;VALUE=DATE:20261228
+SUMMARY:Watch for re-tender: Rénovation et transformation de la Maison des
+  Jeunes à Pétange - Travaux d’installation HVAC
+DESCRIPTION:Contract ends (estimate): 2027-06-27 (start + duration)\nBuyer:
+  Administration communale de Pétange\, Pétange\nIncumbent: SOCLAIR Equip
+ ements\nAwarded value: EUR 336 k\nAward notice: https://ted.europa.eu/en/n
+ otice/-/detail/867736-2026
+URL:https://ted.europa.eu/en/notice/-/detail/867736-2026
+END:VEVENT
+END:VCALENDAR

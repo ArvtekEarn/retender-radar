@@ -1,0 +1,91 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ArvtekEarn//Re-tender Radar//EN
+CALSCALE:GREGORIAN
+X-WR-CALNAME:Re-tender Radar: Oil and gas industry services (Germany)
+BEGIN:VEVENT
+UID:576189-2024@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20260701
+DTEND;VALUE=DATE:20260702
+SUMMARY:Watch for re-tender: Ausschreibung Betriebsführung Gas Betriebsser
+ vice Hohenlohe.
+DESCRIPTION:Contract ends (estimate): 2026-12-31 (end date in notice)\nBuye
+ r: Netze BW GmbH\, Stuttgart\nIncumbent: Heilbronner Versorgungs GmbH\nFra
+ mework agreement\nAward notice: https://ted.europa.eu/en/notice/-/detail/5
+ 76189-2024
+URL:https://ted.europa.eu/en/notice/-/detail/576189-2024
+END:VEVENT
+BEGIN:VEVENT
+UID:580205-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20260701
+DTEND;VALUE=DATE:20260702
+SUMMARY:Watch for re-tender: Spülungsservice und Entsorgung von Bergbauabf
+ ällen für die Erkundungsbohrung DeepStor-1
+DESCRIPTION:Contract ends (estimate): 2026-12-31 (end date in notice)\nBuye
+ r: Karlsruher Institut für Technologie (KIT)\, Karlsruhe\nIncumbent: Newp
+ ark Drilling Fluids Germany GmbH\nAwarded value: EUR 510 k\nAward notice: 
+ https://ted.europa.eu/en/notice/-/detail/580205-2026
+URL:https://ted.europa.eu/en/notice/-/detail/580205-2026
+END:VEVENT
+BEGIN:VEVENT
+UID:400300-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20261230
+DTEND;VALUE=DATE:20261231
+SUMMARY:Watch for re-tender: Los 5 Bohrlochkopf TGT Süd
+DESCRIPTION:Contract ends (estimate): 2027-06-30 (end date in notice)\nBuye
+ r: Energie und Wasser Potsdam GmbH\, Potsdam\nIncumbent: Hartmann Valves G
+ mbH\nAwarded value: EUR 1.8 M\nAward notice: https://ted.europa.eu/en/noti
+ ce/-/detail/400300-2026
+URL:https://ted.europa.eu/en/notice/-/detail/400300-2026
+END:VEVENT
+BEGIN:VEVENT
+UID:800658-2025@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20261230
+DTEND;VALUE=DATE:20261231
+SUMMARY:Watch for re-tender: TGT Los 16 HKW Süd Gravel-Service
+DESCRIPTION:Contract ends (estimate): 2027-06-30 (end date in notice)\nBuye
+ r: Energie und Wasser Potsdam GmbH\, Potsdam\nIncumbent: not published\nAw
+ ard notice: https://ted.europa.eu/en/notice/-/detail/800658-2025
+URL:https://ted.europa.eu/en/notice/-/detail/800658-2025
+END:VEVENT
+BEGIN:VEVENT
+UID:818526-2025@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20261230
+DTEND;VALUE=DATE:20261231
+SUMMARY:Watch for re-tender: AP04-0018 Bohrplanung
+DESCRIPTION:Contract ends (estimate): 2027-06-30 (end date in notice)\nBuye
+ r: WärmeWerk Wörth GmbH\, Wörth am Rhein\nIncumbent: BESTEC GmbH\nAward
+  notice: https://ted.europa.eu/en/notice/-/detail/818526-2025
+URL:https://ted.europa.eu/en/notice/-/detail/818526-2025
+END:VEVENT
+BEGIN:VEVENT
+UID:796803-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
+SUMMARY:Watch for re-tender: VE 2.2 Bohrkontraktor Gartenstr. - Tiefengeoth
+ ermie Potsdam
+DESCRIPTION:Contract ends (estimate): 2027-07-31 (end date in notice)\nBuye
+ r: Energie und Wasser Potsdam GmbH\, Potsdam\nIncumbent: not published\nAw
+ ard notice: https://ted.europa.eu/en/notice/-/detail/796803-2026
+URL:https://ted.europa.eu/en/notice/-/detail/796803-2026
+END:VEVENT
+BEGIN:VEVENT
+UID:615728-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270701
+DTEND;VALUE=DATE:20270702
+SUMMARY:Watch for re-tender: Hohe See_Albatros: Hauptlagerdichtungstausch u
+ nd Installation von Fettwannen
+DESCRIPTION:Contract ends (estimate): 2027-12-31 (end date in notice)\nBuye
+ r: EnBW Hohe See GmbH & Co. KG EnBW Albatros GmbH & Co. KG\, Biberach\nInc
+ umbent: H2E GmbH\nAward notice: https://ted.europa.eu/en/notice/-/detail/6
+ 15728-2026
+URL:https://ted.europa.eu/en/notice/-/detail/615728-2026
+END:VEVENT
+END:VCALENDAR

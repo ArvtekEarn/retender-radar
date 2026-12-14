@@ -1,0 +1,32 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ArvtekEarn//Re-tender Radar//EN
+CALSCALE:GREGORIAN
+X-WR-CALNAME:Re-tender Radar: Collected and purified water (France)
+BEGIN:VEVENT
+UID:624187-2024@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270324
+DTEND;VALUE=DATE:20270325
+SUMMARY:Watch for re-tender: Acquisition et mise en place de matériel de r
+ echerche de fuites
+DESCRIPTION:Contract ends (estimate): 2027-09-24 (start + duration)\nBuyer:
+  EEA de Saint-Martin\, Saint Martin\nIncumbent: SAUR\nAwarded value: EUR 6
+ 00 k\nFramework agreement\nAward notice: https://ted.europa.eu/en/notice/-
+ /detail/624187-2024
+URL:https://ted.europa.eu/en/notice/-/detail/624187-2024
+END:VEVENT
+BEGIN:VEVENT
+UID:78728-2024@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270701
+DTEND;VALUE=DATE:20270702
+SUMMARY:Watch for re-tender: Fourniture d'eau potable aux Hôpitaux Civils 
+ de Colmar
+DESCRIPTION:Contract ends (estimate): 2027-12-31 (end date in notice)\nBuye
+ r: Hôpitaux Civils de Colmar (68)\, Colmar\nIncumbent: COLMARIENNE DES EA
+ UX SPL\nAwarded value: EUR 3.2 M\nAward notice: https://ted.europa.eu/en/n
+ otice/-/detail/78728-2024
+URL:https://ted.europa.eu/en/notice/-/detail/78728-2024
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,2296 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ArvtekEarn//Re-tender Radar//EN
+CALSCALE:GREGORIAN
+X-WR-CALNAME:Re-tender Radar: IT services (Belgium)
+BEGIN:VEVENT
+UID:783414-2024@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20260616
+DTEND;VALUE=DATE:20260617
+SUMMARY:Watch for re-tender: Marché public de services de maintenance appl
+ icative\, de licences associées et de support pour le logiciel ArcGIS
+DESCRIPTION:Contract ends (estimate): 2026-12-16 (start + duration)\nBuyer:
+  Compagnie Intercommunale Liégeoise des Eaux\, Angleur\nIncumbent: ESRI B
+ ELUX SA\, NSI SA\nAwarded value: EUR 3.0 M\nAward notice: https://ted.euro
+ pa.eu/en/notice/-/detail/783414-2024
+URL:https://ted.europa.eu/en/notice/-/detail/783414-2024
+END:VEVENT
+BEGIN:VEVENT
+UID:43424-2024@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20260618
+DTEND;VALUE=DATE:20260619
+SUMMARY:Watch for re-tender: CMS-platform voor woonmaatschappijen
+DESCRIPTION:Contract ends (estimate): 2026-12-18 (end date in notice)\nBuye
+ r: Vlaamse Maatschappij voor Sociaal Wonen\, Brussel\nIncumbent: EUROPEAN 
+ SERVICE NETWORK sa\nFramework agreement\nAward notice: https://ted.europa.
+ eu/en/notice/-/detail/43424-2024
+URL:https://ted.europa.eu/en/notice/-/detail/43424-2024
+END:VEVENT
+BEGIN:VEVENT
+UID:660676-2023@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20260618
+DTEND;VALUE=DATE:20260619
+SUMMARY:Watch for re-tender: Marché relatif à l’acquisition des droits 
+ d’utilisation des licences COTS CAD (Computer Aided Design)
+DESCRIPTION:Contract ends (estimate): 2026-12-18 (start + duration (unit gu
+ essed))\nBuyer: Ministère de la Défense\, Evere\nIncumbent: not publishe
+ d\nAwarded value: EUR 687 k\nAward notice: https://ted.europa.eu/en/notice
+ /-/detail/660676-2023
+URL:https://ted.europa.eu/en/notice/-/detail/660676-2023
+END:VEVENT
+BEGIN:VEVENT
+UID:385820-2025@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20260621
+DTEND;VALUE=DATE:20260622
+SUMMARY:Watch for re-tender: Marché pluriannuel (60 mois) pour des service
+ s concernant la gestion des Safety Data Sheets et services afférents
+DESCRIPTION:Contract ends (estimate): 2026-12-21 (start + duration)\nBuyer:
+  Ministère de la Défense\, Evere\nIncumbent: Lisam Systems SA\nAwarded v
+ alue: EUR 1.1 M\nAward notice: https://ted.europa.eu/en/notice/-/detail/38
+ 5820-2025
+URL:https://ted.europa.eu/en/notice/-/detail/385820-2025
+END:VEVENT
+BEGIN:VEVENT
+UID:477555-2025@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20260621
+DTEND;VALUE=DATE:20260622
+SUMMARY:Watch for re-tender: SUPPORT ET MAINTENANCE SAN
+DESCRIPTION:Contract ends (estimate): 2026-12-21 (end date in notice)\nBuye
+ r: HUmani SC\, Charleroi\nIncumbent: GROUPEMENT PROXIMUS S.A-PROXIMUS NXT 
+ IT N.V\nAwarded value: EUR 724 k\nAward notice: https://ted.europa.eu/en/n
+ otice/-/detail/477555-2025
+URL:https://ted.europa.eu/en/notice/-/detail/477555-2025
+END:VEVENT
+BEGIN:VEVENT
+UID:255199-2025@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20260622
+DTEND;VALUE=DATE:20260623
+SUMMARY:Watch for re-tender: Services e-Invoicing Continuity
+DESCRIPTION:Contract ends (estimate): 2026-12-22 (start + duration)\nBuyer:
+  SERVICE PUBLIC FÉDÉRAL STRATÉGIE ET APPUI\, Bruxelles\nIncumbent: Trad
+ eshift Belgium\nAward notice: https://ted.europa.eu/en/notice/-/detail/255
+ 199-2025
+URL:https://ted.europa.eu/en/notice/-/detail/255199-2025
+END:VEVENT
+BEGIN:VEVENT
+UID:255813-2025@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20260622
+DTEND;VALUE=DATE:20260623
+SUMMARY:Watch for re-tender: Hermes continuity
+DESCRIPTION:Contract ends (estimate): 2026-12-22 (start + duration)\nBuyer:
+  SERVICE PUBLIC FÉDÉRAL STRATÉGIE ET APPUI\, Brussel\nIncumbent: Ixor\n
+ Awarded value: EUR 688 k\nAward notice: https://ted.europa.eu/en/notice/-/
+ detail/255813-2025
+URL:https://ted.europa.eu/en/notice/-/detail/255813-2025
+END:VEVENT
+BEGIN:VEVENT
+UID:14049-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20260701
+DTEND;VALUE=DATE:20260702
+SUMMARY:Watch for re-tender: Raamovereenkomst voor de opzet van een monitor
+ ing systeem en een SOC (security operations center)
+DESCRIPTION:Contract ends (estimate): 2026-12-31 (end date in notice)\nBuye
+ r: Vlaamse Landmaatschappij\, Brussel\nIncumbent: NVISO Belgium\nAwarded v
+ alue: EUR 430 k\nFramework agreement\nAward notice: https://ted.europa.eu/
+ en/notice/-/detail/14049-2026
+URL:https://ted.europa.eu/en/notice/-/detail/14049-2026
+END:VEVENT
+BEGIN:VEVENT
+UID:141051-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20260701
+DTEND;VALUE=DATE:20260702
+SUMMARY:Watch for re-tender: Procédure concurrentielle avec négociation p
+ our l’achat d’un nouveau système de gestion de collection pour les Mu
+ sées royaux des Beaux-Arts de Belgique (Bruxelles)
+DESCRIPTION:Contract ends (estimate): 2026-12-31 (end date in notice)\nBuye
+ r: Musées Royaux des Beaux-Arts de Belgique\, Bruxelles\nIncumbent: zetco
+ m Informatikdienstleistungs AG\nAwarded value: EUR 229 k\nAward notice: ht
+ tps://ted.europa.eu/en/notice/-/detail/141051-2026
+URL:https://ted.europa.eu/en/notice/-/detail/141051-2026
+END:VEVENT
+BEGIN:VEVENT
+UID:20157-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20260701
+DTEND;VALUE=DATE:20260702
+SUMMARY:Watch for re-tender: Renewal Services Belnet Fedman & DDOS Security
+DESCRIPTION:Contract ends (estimate): 2026-12-31 (end date in notice)\nBuye
+ r: Smals\, Sint-Gillis\nIncumbent: Belnet\nAwarded value: EUR 65 k\nAward 
+ notice: https://ted.europa.eu/en/notice/-/detail/20157-2026
+URL:https://ted.europa.eu/en/notice/-/detail/20157-2026
+END:VEVENT
+BEGIN:VEVENT
+UID:21304-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20260701
+DTEND;VALUE=DATE:20260702
+SUMMARY:Watch for re-tender: Renewal Microfocus 2026
+DESCRIPTION:Contract ends (estimate): 2026-12-31 (end date in notice)\nBuye
+ r: Smals\, Saint-Gilles\nIncumbent: Fujitsu Technology Solutions\nAwarded 
+ value: EUR 92 k\nAward notice: https://ted.europa.eu/en/notice/-/detail/21
+ 304-2026
+URL:https://ted.europa.eu/en/notice/-/detail/21304-2026
+END:VEVENT
+BEGIN:VEVENT
+UID:21832-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20260701
+DTEND;VALUE=DATE:20260702
+SUMMARY:Watch for re-tender: Renouvellement Applinx migration BS2000
+DESCRIPTION:Contract ends (estimate): 2026-12-31 (end date in notice)\nBuye
+ r: Smals\, Saint-Gilles\nIncumbent: IBM Belgium bv/srl\nAwarded value: EUR
+  35 k\nAward notice: https://ted.europa.eu/en/notice/-/detail/21832-2026
+URL:https://ted.europa.eu/en/notice/-/detail/21832-2026
+END:VEVENT
+BEGIN:VEVENT
+UID:201904-2025@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20260701
+DTEND;VALUE=DATE:20260702
+SUMMARY:Watch for re-tender: eMarket 787_SAP BC expert technique
+DESCRIPTION:Contract ends (estimate): 2027-01-01 (start + duration)\nBuyer:
+  Infrabel sa\, Sint-Gillis\nIncumbent: not published\nFramework agreement\
+ nAward notice: https://ted.europa.eu/en/notice/-/detail/201904-2025
+URL:https://ted.europa.eu/en/notice/-/detail/201904-2025
+END:VEVENT
+BEGIN:VEVENT
+UID:34954-2024@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20260701
+DTEND;VALUE=DATE:20260702
+SUMMARY:Watch for re-tender: Aanlevering en indexering van wetgeving m.b.t.
+  omgeving\, natuur en energie - Navigator
+DESCRIPTION:Contract ends (estimate): 2027-01-01 (start + duration (unit gu
+ essed))\nBuyer: VITO\, MOL\nIncumbent: WOLTERS KLUWER BELGIUM\, LDR Advoca
+ ten CVBA\, GREET CEULEMANS MILIEU-ADVIES BVBA\nAwarded value: EUR 340 k\nA
+ ward notice: https://ted.europa.eu/en/notice/-/detail/34954-2024
+URL:https://ted.europa.eu/en/notice/-/detail/34954-2024
+END:VEVENT
+BEGIN:VEVENT
+UID:38681-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20260701
+DTEND;VALUE=DATE:20260702
+SUMMARY:Watch for re-tender: LA MAINTENANCE ET LE SUPPORT ANNUEL DE LICENCE
+ S [SOUSCRIPTIONS] BROADCOM AUTOMIC AUTOMATION FOR HYBRID CLOUD.
+DESCRIPTION:Contract ends (estimate): 2027-01-01 (start + duration)\nBuyer:
+  Centrale d'achat Groupe MC-CM asbl\, Schaerbeek\nIncumbent: Fsas Technolo
+ gies B.V.\, Branch Belgium\nAwarded value: EUR 341 k\nAward notice: https:
+ //ted.europa.eu/en/notice/-/detail/38681-2026
+URL:https://ted.europa.eu/en/notice/-/detail/38681-2026
+END:VEVENT
+BEGIN:VEVENT
+UID:746820-2023@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20260701
+DTEND;VALUE=DATE:20260702
+SUMMARY:Watch for re-tender: Cloud privé
+DESCRIPTION:Contract ends (estimate): 2027-01-01 (start + duration (unit gu
+ essed))\nBuyer: Société Digitale des Eaux de Wallonie\, Verviers\nIncumb
+ ent: NEWIN\nAwarded value: EUR 1.8 M\nAward notice: https://ted.europa.eu/
+ en/notice/-/detail/746820-2023
+URL:https://ted.europa.eu/en/notice/-/detail/746820-2023
+END:VEVENT
+BEGIN:VEVENT
+UID:236080-2024@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20260710
+DTEND;VALUE=DATE:20260711
+SUMMARY:Watch for re-tender: Procédure ouverte pour « l'achat et le suppo
+ rt des titres des logiciels VMWare sous la forme d'un Enterprise License A
+ greement ».
+DESCRIPTION:Contract ends (estimate): 2027-01-10 (end date in notice)\nBuye
+ r: SPF Finances\, Schaarbeek\nIncumbent: NTT Belgium SA\nFramework agreeme
+ nt\nAward notice: https://ted.europa.eu/en/notice/-/detail/236080-2024
+URL:https://ted.europa.eu/en/notice/-/detail/236080-2024
+END:VEVENT
+BEGIN:VEVENT
+UID:24768-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20260714
+DTEND;VALUE=DATE:20260715
+SUMMARY:Watch for re-tender: Marché de services relatif à l’accompagnem
+ ent\, le développement et la gestion de l'univers digital de l’Apaq-W
+DESCRIPTION:Contract ends (estimate): 2027-01-14 (start + duration)\nBuyer:
+  Agence Wallonne pour la Promotion d'une Agriculture de Qualité\, Namur\n
+ Incumbent: AGIFLY\nAwarded value: EUR 37 k\nAward notice: https://ted.euro
+ pa.eu/en/notice/-/detail/24768-2026
+URL:https://ted.europa.eu/en/notice/-/detail/24768-2026
+END:VEVENT
+BEGIN:VEVENT
+UID:535338-2024@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20260715
+DTEND;VALUE=DATE:20260716
+SUMMARY:Watch for re-tender: Raamovereenkomst software analyse\, ontwikkeli
+ ng en onderhoud
+DESCRIPTION:Contract ends (estimate): 2027-01-15 (start + duration (unit gu
+ essed))\nBuyer: EMMAUS VZW\, Mechelen\nIncumbent: CRONOS PUBLIC SERVICES N
+ V\nAwarded value: EUR 2.0 M\nFramework agreement\nAward notice: https://te
+ d.europa.eu/en/notice/-/detail/535338-2024
+URL:https://ted.europa.eu/en/notice/-/detail/535338-2024
+END:VEVENT
+BEGIN:VEVENT
+UID:294468-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20260727
+DTEND;VALUE=DATE:20260728
+SUMMARY:Watch for re-tender: ROADMAP SAP
+DESCRIPTION:Contract ends (estimate): 2027-01-27 (end date in notice)\nBuye
+ r: Infrabel sa\, Saint-Gilles\nIncumbent: DELOITTE CONSULTING & ADVISORY\n
+ Awarded value: EUR 399 k\nFramework agreement\nAward notice: https://ted.e
+ uropa.eu/en/notice/-/detail/294468-2026
+URL:https://ted.europa.eu/en/notice/-/detail/294468-2026
+END:VEVENT
+BEGIN:VEVENT
+UID:65079-2025@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20260728
+DTEND;VALUE=DATE:20260729
+SUMMARY:Watch for re-tender: Development\, Consultancy and Support for an A
+ ge Verification Solution
+DESCRIPTION:Contract ends (estimate): 2027-01-28 (start + duration)\nBuyer:
+  European Commission\, DG CNECT - Communications Networks\, Content and Te
+ chnology\, Brussels\nIncumbent: SCYTALES AB\, T-SYSTEMS INTERNATIONAL GMBH
+ \nAwarded value: EUR 2.0 M\nAward notice: https://ted.europa.eu/en/notice/
+ -/detail/65079-2025
+URL:https://ted.europa.eu/en/notice/-/detail/65079-2025
+END:VEVENT
+BEGIN:VEVENT
+UID:723843-2025@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20260728
+DTEND;VALUE=DATE:20260729
+SUMMARY:Watch for re-tender: Age Verification solution - additional support
+  to Member States
+DESCRIPTION:Contract ends (estimate): 2027-01-28 (end date in notice)\nBuye
+ r: European Commission\, DG CNECT - Communications Networks\, Content and 
+ Technology\, Brussels\nIncumbent: SCYTALES AB\, T-SYSTEMS INTERNATIONAL GM
+ BH\nAwarded value: EUR 998 k\nAward notice: https://ted.europa.eu/en/notic
+ e/-/detail/723843-2025
+URL:https://ted.europa.eu/en/notice/-/detail/723843-2025
+END:VEVENT
+BEGIN:VEVENT
+UID:232331-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20260730
+DTEND;VALUE=DATE:20260731
+SUMMARY:Watch for re-tender: Renouvellement souscriptions CheckMK
+DESCRIPTION:Contract ends (estimate): 2027-01-30 (start + duration)\nBuyer:
+  Smals\, Sint-Gillis\nIncumbent: REDCORP\nAwarded value: EUR 77 k\nAward n
+ otice: https://ted.europa.eu/en/notice/-/detail/232331-2026
+URL:https://ted.europa.eu/en/notice/-/detail/232331-2026
+END:VEVENT
+BEGIN:VEVENT
+UID:257674-2025@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20260803
+DTEND;VALUE=DATE:20260804
+SUMMARY:Watch for re-tender: NEWSLETTER SERVICE - LA MISE À DISPOSITION DE
+ S INSTITUTIONS FÉDÉRALES D’UN OUTIL D’EMAILING EN SaaS
+DESCRIPTION:Contract ends (estimate): 2027-02-03 (start + duration)\nBuyer:
+  SERVICE PUBLIC FÉDÉRAL STRATÉGIE ET APPUI\, Brussel\nIncumbent: Tripol
+ is\nAwarded value: EUR 202 k\nAward notice: https://ted.europa.eu/en/notic
+ e/-/detail/257674-2025
+URL:https://ted.europa.eu/en/notice/-/detail/257674-2025
+END:VEVENT
+BEGIN:VEVENT
+UID:80417-2025@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20260804
+DTEND;VALUE=DATE:20260805
+SUMMARY:Watch for re-tender: Aanstelling van een “Chief Information Secur
+ ity Officer" (CISO) aan AHOVOKS
+DESCRIPTION:Contract ends (estimate): 2027-02-04 (start + duration)\nBuyer:
+  Agentschap voor Hoger Onderwijs\, Volwassenenonderwijs\, Kwalificaties en
+  Studietoelagen / Raad van State\, Brussel / Brussel\nIncumbent: GRANT THO
+ RNTON RÉVISEURS D'ENTREPRISES\nAwarded value: EUR 220 k\nAward notice: ht
+ tps://ted.europa.eu/en/notice/-/detail/80417-2025
+URL:https://ted.europa.eu/en/notice/-/detail/80417-2025
+END:VEVENT
+BEGIN:VEVENT
+UID:98833-2025@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20260809
+DTEND;VALUE=DATE:20260810
+SUMMARY:Watch for re-tender: CONSULTANCE D'INTEGRATION DE L'IA DANS LES SOI
+ NS DE SANTÉ
+DESCRIPTION:Contract ends (estimate): 2027-02-09 (end date in notice)\nBuye
+ r: HUmani SC\, Charleroi\nIncumbent: BAX INNOVATION CONSULT SL\nAwarded va
+ lue: EUR 232 k\nAward notice: https://ted.europa.eu/en/notice/-/detail/988
+ 33-2025
+URL:https://ted.europa.eu/en/notice/-/detail/98833-2025
+END:VEVENT
+BEGIN:VEVENT
+UID:764876-2024@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20260816
+DTEND;VALUE=DATE:20260817
+SUMMARY:Watch for re-tender: Raamovereenkomst: Trajectbegeleiding BKRK-awar
+ d (VAKlab) 2025-2029
+DESCRIPTION:Contract ends (estimate): 2027-02-16 (end date in notice)\nBuye
+ r: vzw Het Domein Bokrijk\, Genk\nIncumbent: not published\nFramework agre
+ ement\nAward notice: https://ted.europa.eu/en/notice/-/detail/764876-2024
+URL:https://ted.europa.eu/en/notice/-/detail/764876-2024
+END:VEVENT
+BEGIN:VEVENT
+UID:274734-2025@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20260821
+DTEND;VALUE=DATE:20260822
+SUMMARY:Watch for re-tender: COTS ADOBE
+DESCRIPTION:Contract ends (estimate): 2027-02-21 (start + duration)\nBuyer:
+  Ministère de la Défense\, Evere\nIncumbent: Bechtle\nAwarded value: EUR
+  958 k\nAward notice: https://ted.europa.eu/en/notice/-/detail/274734-2025
+URL:https://ted.europa.eu/en/notice/-/detail/274734-2025
+END:VEVENT
+BEGIN:VEVENT
+UID:233188-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20260828
+DTEND;VALUE=DATE:20260829
+SUMMARY:Watch for re-tender: Renouvellement licences Figma Enterprise
+DESCRIPTION:Contract ends (estimate): 2027-02-28 (start + duration)\nBuyer:
+  Smals\, Sint-Gillis\nIncumbent: SoftwareONE BE\nAwarded value: EUR 36 k\n
+ Award notice: https://ted.europa.eu/en/notice/-/detail/233188-2026
+URL:https://ted.europa.eu/en/notice/-/detail/233188-2026
+END:VEVENT
+BEGIN:VEVENT
+UID:773771-2023@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20260901
+DTEND;VALUE=DATE:20260902
+SUMMARY:Watch for re-tender: Procédure ouverte pour la prolongation du sup
+ port à la bibliothèque de bandes SL3000 des services ICT du SPF Finances
+  et pour l’extension du Pro Support Plus existant pour l'envir
+DESCRIPTION:Contract ends (estimate): 2027-03-01 (start + duration (unit gu
+ essed))\nBuyer: SPF Finances\, Schaarbeek\nIncumbent: not published\nAward
+  notice: https://ted.europa.eu/en/notice/-/detail/773771-2023
+URL:https://ted.europa.eu/en/notice/-/detail/773771-2023
+END:VEVENT
+BEGIN:VEVENT
+UID:177479-2025@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20260902
+DTEND;VALUE=DATE:20260903
+SUMMARY:Watch for re-tender: Consultancy OT Security Lead
+DESCRIPTION:Contract ends (estimate): 2027-03-02 (end date in notice)\nBuye
+ r: SCK CEN Stichting van Openbaar Nut\, Mol\nIncumbent: OXYLUS CONSULTING\
+ nAwarded value: EUR 1.0 M\nFramework agreement\nAward notice: https://ted.
+ europa.eu/en/notice/-/detail/177479-2025
+URL:https://ted.europa.eu/en/notice/-/detail/177479-2025
+END:VEVENT
+BEGIN:VEVENT
+UID:223315-2025@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20260902
+DTEND;VALUE=DATE:20260903
+SUMMARY:Watch for re-tender: Accord Cadre - Contrat cadre pour les activit
+ és de conseils IT\, de services de développement logiciel et de tierce m
+ aintenance applicative
+DESCRIPTION:Contract ends (estimate): 2027-03-02 (end date in notice)\nBuye
+ r: Société Digitale des Eaux de Wallonie\, Verviers\nIncumbent: Aprico C
+ onsultants\, centran\, CONTRASTE EUROPE\, WAVENET\nAwarded value: EUR 3.3 
+ M\nFramework agreement\nAward notice: https://ted.europa.eu/en/notice/-/de
+ tail/223315-2025
+URL:https://ted.europa.eu/en/notice/-/detail/223315-2025
+END:VEVENT
+BEGIN:VEVENT
+UID:202493-2025@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20260921
+DTEND;VALUE=DATE:20260922
+SUMMARY:Watch for re-tender: E-Market 780 - Process & Business Analyst
+DESCRIPTION:Contract ends (estimate): 2027-03-21 (start + duration)\nBuyer:
+  Infrabel sa\, Saint-Gilles\nIncumbent: Avertim\nFramework agreement\nAwar
+ d notice: https://ted.europa.eu/en/notice/-/detail/202493-2025
+URL:https://ted.europa.eu/en/notice/-/detail/202493-2025
+END:VEVENT
+BEGIN:VEVENT
+UID:305121-2025@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20260928
+DTEND;VALUE=DATE:20260929
+SUMMARY:Watch for re-tender: Ontwikkeling en onderhoud van instroomtooling
+DESCRIPTION:Contract ends (estimate): 2027-03-28 (start + duration)\nBuyer:
+  Meemoo VZW\, Gent\nIncumbent: INFO SUPPORT\nAwarded value: EUR 203 k\nAwa
+ rd notice: https://ted.europa.eu/en/notice/-/detail/305121-2025
+URL:https://ted.europa.eu/en/notice/-/detail/305121-2025
+END:VEVENT
+BEGIN:VEVENT
+UID:399814-2024@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20261001
+DTEND;VALUE=DATE:20261002
+SUMMARY:Watch for re-tender: Migratie Servers naar de Cloud
+DESCRIPTION:Contract ends (estimate): 2027-03-31 (end date in notice)\nBuye
+ r: Stad Maaseik\, Maaseik\nIncumbent: SILTA NV\nAwarded value: EUR 225 k\n
+ Award notice: https://ted.europa.eu/en/notice/-/detail/399814-2024
+URL:https://ted.europa.eu/en/notice/-/detail/399814-2024
+END:VEVENT
+BEGIN:VEVENT
+UID:100629-2025@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20261001
+DTEND;VALUE=DATE:20261002
+SUMMARY:Watch for re-tender: Ontwikkeling en onderhoud nieuwe VREG-website
+DESCRIPTION:Contract ends (estimate): 2027-04-01 (start + duration)\nBuyer:
+  Vlaamse Regulator van de Elektriciteits- en Gasmarkt\, Sint-Joost-ten-Nod
+ e\nIncumbent: CRAFTZING Group\nAwarded value: EUR 516 k\nAward notice: htt
+ ps://ted.europa.eu/en/notice/-/detail/100629-2025
+URL:https://ted.europa.eu/en/notice/-/detail/100629-2025
+END:VEVENT
+BEGIN:VEVENT
+UID:235022-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20261001
+DTEND;VALUE=DATE:20261002
+SUMMARY:Watch for re-tender: Renouvellement Abonnement Gartner 2026
+DESCRIPTION:Contract ends (estimate): 2027-04-01 (start + duration)\nBuyer:
+  Smals\, Saint-Gilles\nIncumbent: Gartner Belgium BV\nAwarded value: EUR 8
+ 5 k\nAward notice: https://ted.europa.eu/en/notice/-/detail/235022-2026
+URL:https://ted.europa.eu/en/notice/-/detail/235022-2026
+END:VEVENT
+BEGIN:VEVENT
+UID:309095-2024@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20261001
+DTEND;VALUE=DATE:20261002
+SUMMARY:Watch for re-tender: Emarket 572 - Senior Test Engineer
+DESCRIPTION:Contract ends (estimate): 2027-04-01 (start + duration (unit gu
+ essed))\nBuyer: Infrabel sa\, Sint-Gillis\nIncumbent: not published\nFrame
+ work agreement\nAward notice: https://ted.europa.eu/en/notice/-/detail/309
+ 095-2024
+URL:https://ted.europa.eu/en/notice/-/detail/309095-2024
+END:VEVENT
+BEGIN:VEVENT
+UID:311906-2024@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20261001
+DTEND;VALUE=DATE:20261002
+SUMMARY:Watch for re-tender: Emarket 585 - Assistant Premium Solutions
+DESCRIPTION:Contract ends (estimate): 2027-04-01 (start + duration (unit gu
+ essed))\nBuyer: Infrabel sa\, Saint-Gilles\nIncumbent: not published\nFram
+ ework agreement\nAward notice: https://ted.europa.eu/en/notice/-/detail/31
+ 1906-2024
+URL:https://ted.europa.eu/en/notice/-/detail/311906-2024
+END:VEVENT
+BEGIN:VEVENT
+UID:313696-2024@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20261001
+DTEND;VALUE=DATE:20261002
+SUMMARY:Watch for re-tender: Emarket 568 - Senior Angular Developer
+DESCRIPTION:Contract ends (estimate): 2027-04-01 (start + duration (unit gu
+ essed))\nBuyer: Infrabel sa\, Sint-Gillis\nIncumbent: not published\nFrame
+ work agreement\nAward notice: https://ted.europa.eu/en/notice/-/detail/313
+ 696-2024
+URL:https://ted.europa.eu/en/notice/-/detail/313696-2024
+END:VEVENT
+BEGIN:VEVENT
+UID:317187-2025@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20261001
+DTEND;VALUE=DATE:20261002
+SUMMARY:Watch for re-tender: Accord-cadre relatif à la maintenance applica
+ tive de la solution SAP S/4 IS-U
+DESCRIPTION:Contract ends (estimate): 2027-04-01 (start + duration)\nBuyer:
+  Vivaqua\, Brussel\nIncumbent: SOPRA STERIA BENELUX\nAwarded value: EUR 18
+  M\nFramework agreement\nAward notice: https://ted.europa.eu/en/notice/-/d
+ etail/317187-2025
+URL:https://ted.europa.eu/en/notice/-/detail/317187-2025
+END:VEVENT
+BEGIN:VEVENT
+UID:488183-2025@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20261010
+DTEND;VALUE=DATE:20261011
+SUMMARY:Watch for re-tender: IT TECHNICAL SUPPORT SERVICE CONTRACT- “IT S
+ ervice – OHQ-25-003”
+DESCRIPTION:Contract ends (estimate): 2027-04-10 (start + duration)\nBuyer:
+  The General Secretariat of the Council of the European Union\, Brussels\n
+ Incumbent: CENTRO REGIONAL DE SERVICIOS AVANZADOS SA\nAwarded value: EUR 1
+ .1 M\nAward notice: https://ted.europa.eu/en/notice/-/detail/488183-2025
+URL:https://ted.europa.eu/en/notice/-/detail/488183-2025
+END:VEVENT
+BEGIN:VEVENT
+UID:252260-2025@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20261015
+DTEND;VALUE=DATE:20261016
+SUMMARY:Watch for re-tender: Better Internet for Kids (BIK) Platform – EU
+  Coordination
+DESCRIPTION:Contract ends (estimate): 2027-04-15 (start + duration)\nBuyer:
+  European Commission\, DG CNECT - Communications Networks\, Content and Te
+ chnology\, Brussels\nIncumbent: EUN PARTNERSHIP AISBL\nAwarded value: EUR 
+ 4.0 M\nAward notice: https://ted.europa.eu/en/notice/-/detail/252260-2025
+URL:https://ted.europa.eu/en/notice/-/detail/252260-2025
+END:VEVENT
+BEGIN:VEVENT
+UID:259280-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20261101
+DTEND;VALUE=DATE:20261102
+SUMMARY:Watch for re-tender: Netwerk services
+DESCRIPTION:Contract ends (estimate): 2027-05-01 (end date in notice)\nBuye
+ r: VZW Samenaankoop AZO\, Ruddervoorde\nIncumbent: AXI DIGITAL\, PRODATA S
+ YSTEMS\, UPTIME GROUP\nAwarded value: EUR 30 M\nFramework agreement\nAward
+  notice: https://ted.europa.eu/en/notice/-/detail/259280-2026
+URL:https://ted.europa.eu/en/notice/-/detail/259280-2026
+END:VEVENT
+BEGIN:VEVENT
+UID:312149-2024@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20261101
+DTEND;VALUE=DATE:20261102
+SUMMARY:Watch for re-tender: Emarket 561 - Senior SharePoint2013 / O365 Ana
+ lyst
+DESCRIPTION:Contract ends (estimate): 2027-05-01 (start + duration (unit gu
+ essed))\nBuyer: Infrabel sa\, Saint-Gilles\nIncumbent: not published\nFram
+ ework agreement\nAward notice: https://ted.europa.eu/en/notice/-/detail/31
+ 2149-2024
+URL:https://ted.europa.eu/en/notice/-/detail/312149-2024
+END:VEVENT
+BEGIN:VEVENT
+UID:709696-2023@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20261101
+DTEND;VALUE=DATE:20261102
+SUMMARY:Watch for re-tender: Het beheer en de ondersteuning van de VDAB app
+ licatie-infrastructuur\, storage en back-up\, datacenter netwerk\, en ‘e
+ nd-to-end’ ICT-dienstverlening.
+DESCRIPTION:Contract ends (estimate): 2027-05-01 (start + duration (unit gu
+ essed))\nBuyer: Vlaamse Dienst voor Arbeidsbemiddeling en Beroepsopleiding
+  - Extern Verzelfstandigd Agentschap\, Brussel\nIncumbent: Cegeka NV\nAwar
+ d notice: https://ted.europa.eu/en/notice/-/detail/709696-2023
+URL:https://ted.europa.eu/en/notice/-/detail/709696-2023
+END:VEVENT
+BEGIN:VEVENT
+UID:384364-2024@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20261114
+DTEND;VALUE=DATE:20261115
+SUMMARY:Watch for re-tender: Maintenance applicative
+DESCRIPTION:Contract ends (estimate): 2027-05-14 (end date in notice)\nBuye
+ r: RESA Innovation et Technologie SA en son nom et pour compte de RESA SA 
+ Intercommunale\, Liège\nIncumbent: Network Research Belgium\, Persolis sa
+ \, Micropole Consulting Belgium sa\, Flexso Brussels sa\, Contraste Europe
+  sa\, NSI IT Software et Services sa\, asUgo Consulting srl\nAwarded value
+ : EUR 38 M\nAward notice: https://ted.europa.eu/en/notice/-/detail/384364-
+ 2024
+URL:https://ted.europa.eu/en/notice/-/detail/384364-2024
+END:VEVENT
+BEGIN:VEVENT
+UID:182560-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20261202
+DTEND;VALUE=DATE:20261203
+SUMMARY:Watch for re-tender: Procédure ouverte pour la fourniture (avec un
+  « service level agreement ») d’un système de dispatching\, de gestio
+ n et de géolocalisation pour le compte du SPF Intérieur.
+DESCRIPTION:Contract ends (estimate): 2027-06-02 (start + duration)\nBuyer:
+  SPF Intérieur\, Brussel\nIncumbent: Gemsotec BV\nAwarded value: EUR 367 
+ k\nAward notice: https://ted.europa.eu/en/notice/-/detail/182560-2026
+URL:https://ted.europa.eu/en/notice/-/detail/182560-2026
+END:VEVENT
+BEGIN:VEVENT
+UID:436887-2025@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20261213
+SUMMARY:Watch for re-tender: Aanstellen tijdelijke projectmanager ICT
+DESCRIPTION:Contract ends (estimate): 2027-06-12 (start + duration)\nBuyer:
+  Stad Bilzen-Hoeselt\, Bilzen-Hoeselt\nIncumbent: Business Masters\nAwarde
+ d value: EUR 220 k\nAward notice: https://ted.europa.eu/en/notice/-/detail
+ /436887-2025
+URL:https://ted.europa.eu/en/notice/-/detail/436887-2025
+END:VEVENT
+BEGIN:VEVENT
+UID:852611-2025@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:Watch for re-tender: AIW/2024/1 - OTL-relatie tool: ontwikkeling\, 
+ uitrol\, exploitatie en change management
+DESCRIPTION:Contract ends (estimate): 2027-06-18 (start + duration)\nBuyer:
+  Vlaamse Overheid\, Brussel\nIncumbent: Cronos\nAwarded value: EUR 3.1 M\n
+ Framework agreement\nAward notice: https://ted.europa.eu/en/notice/-/detai
+ l/852611-2025
+URL:https://ted.europa.eu/en/notice/-/detail/852611-2025
+END:VEVENT
+BEGIN:VEVENT
+UID:103080-2024@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20261221
+DTEND;VALUE=DATE:20261222
+SUMMARY:Watch for re-tender: Emarket_562_F5 expert
+DESCRIPTION:Contract ends (estimate): 2027-06-21 (start + duration (unit gu
+ essed))\nBuyer: Infrabel sa\, Sint-Gillis\nIncumbent: ALLEGIS Group\nFrame
+ work agreement\nAward notice: https://ted.europa.eu/en/notice/-/detail/103
+ 080-2024
+URL:https://ted.europa.eu/en/notice/-/detail/103080-2024
+END:VEVENT
+BEGIN:VEVENT
+UID:259667-2025@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20261221
+DTEND;VALUE=DATE:20261222
+SUMMARY:Watch for re-tender: ÉCOSYSTÈME – MAINTENANCE CORRECTIVE ET ÉV
+ OLUTIVE DES APPLICATIONS IWF\, E-GUICHET ET AUTRES
+DESCRIPTION:Contract ends (estimate): 2027-06-21 (start + duration)\nBuyer:
+  SERVICE PUBLIC FÉDÉRAL STRATÉGIE ET APPUI\, Bruxelles\nIncumbent: Toba
+ nia\, Centran\, Inetum Real Dolmen\nAwarded value: EUR 199 M\nAward notice
+ : https://ted.europa.eu/en/notice/-/detail/259667-2025
+URL:https://ted.europa.eu/en/notice/-/detail/259667-2025
+END:VEVENT
+BEGIN:VEVENT
+UID:680962-2025@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20261223
+DTEND;VALUE=DATE:20261224
+SUMMARY:Watch for re-tender: ILIAS UKR 25
+DESCRIPTION:Contract ends (estimate): 2027-06-23 (start + duration)\nBuyer:
+  Ministère de la Défense\, Evere\nIncumbent: ILIAS Solutions SA\nAwarded
+  value: EUR 32 M\nAward notice: https://ted.europa.eu/en/notice/-/detail/6
+ 80962-2025
+URL:https://ted.europa.eu/en/notice/-/detail/680962-2025
+END:VEVENT
+BEGIN:VEVENT
+UID:726798-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20261226
+DTEND;VALUE=DATE:20261227
+SUMMARY:Watch for re-tender: Renouvellement licence Dynatrace Saas
+DESCRIPTION:Contract ends (estimate): 2027-06-26 (end date in notice)\nBuye
+ r: Smals\, Sint-Gillis\nIncumbent: CRONOS PUBLIC SERVICES\nAwarded value: 
+ EUR 30 k\nAward notice: https://ted.europa.eu/en/notice/-/detail/726798-20
+ 26
+URL:https://ted.europa.eu/en/notice/-/detail/726798-2026
+END:VEVENT
+BEGIN:VEVENT
+UID:350111-2024@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20261230
+DTEND;VALUE=DATE:20261231
+SUMMARY:Watch for re-tender: Prestations de développement sur nos logiciel
+ s open source et services annexes
+DESCRIPTION:Contract ends (estimate): 2027-06-30 (end date in notice)\nBuye
+ r: IMIO\, Isnes\nIncumbent: Affinitic\nAwarded value: EUR 685 k\nAward not
+ ice: https://ted.europa.eu/en/notice/-/detail/350111-2024
+URL:https://ted.europa.eu/en/notice/-/detail/350111-2024
+END:VEVENT
+BEGIN:VEVENT
+UID:392099-2024@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20261230
+DTEND;VALUE=DATE:20261231
+SUMMARY:Watch for re-tender: Services associés à la migration du système
+  SAP ERP ECC 6 EHP7 vers SAP S/4HANA à travers le scénario de migration 
+ « Selective Data Transition » (SDT)
+DESCRIPTION:Contract ends (estimate): 2027-06-30 (end date in notice)\nBuye
+ r: ORES SC\, Gosselies\nIncumbent: GROUPEMENT ARHS DEVELOPMENTS BELGIUM SA
+ /SEIDOR CONSULTING SL\nAwarded value: EUR 7.6 M\nAward notice: https://ted
+ .europa.eu/en/notice/-/detail/392099-2024
+URL:https://ted.europa.eu/en/notice/-/detail/392099-2024
+END:VEVENT
+BEGIN:VEVENT
+UID:484688-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
+SUMMARY:Watch for re-tender: Overheidsopdracht om de Kaleidos applicatie co
+ nform de NIS2 regelgeving te maken
+DESCRIPTION:Contract ends (estimate): 2027-07-10 (end date in notice)\nBuye
+ r: Vlaamse Overheid\, Brussel\nIncumbent: RedPencil\nAwarded value: EUR 24
+ 0 k\nAward notice: https://ted.europa.eu/en/notice/-/detail/484688-2026
+URL:https://ted.europa.eu/en/notice/-/detail/484688-2026
+END:VEVENT
+BEGIN:VEVENT
+UID:102641-2024@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:Watch for re-tender: Emarket_565_Senior Functional Analist
+DESCRIPTION:Contract ends (estimate): 2027-07-15 (start + duration (unit gu
+ essed))\nBuyer: Infrabel sa\, Sint-Gillis\nIncumbent: Imalink\nFramework a
+ greement\nAward notice: https://ted.europa.eu/en/notice/-/detail/102641-20
+ 24
+URL:https://ted.europa.eu/en/notice/-/detail/102641-2024
+END:VEVENT
+BEGIN:VEVENT
+UID:74133-2024@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:Watch for re-tender: Emarket 559 - SAP PM Functional Analist (Sprin
+ t project)
+DESCRIPTION:Contract ends (estimate): 2027-07-15 (start + duration (unit gu
+ essed))\nBuyer: Infrabel sa\, Saint-Gilles\nIncumbent: Bright & Bridge\nFr
+ amework agreement\nAward notice: https://ted.europa.eu/en/notice/-/detail/
+ 74133-2024
+URL:https://ted.europa.eu/en/notice/-/detail/74133-2024
+END:VEVENT
+BEGIN:VEVENT
+UID:100979-2024@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270117
+DTEND;VALUE=DATE:20270118
+SUMMARY:Watch for re-tender: Emarket_566_Senior Functional Analist
+DESCRIPTION:Contract ends (estimate): 2027-07-17 (start + duration (unit gu
+ essed))\nBuyer: Infrabel sa\, Sint-Gillis\nIncumbent: CONNECT CONSULTING\n
+ Framework agreement\nAward notice: https://ted.europa.eu/en/notice/-/detai
+ l/100979-2024
+URL:https://ted.europa.eu/en/notice/-/detail/100979-2024
+END:VEVENT
+BEGIN:VEVENT
+UID:102016-2024@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270117
+DTEND;VALUE=DATE:20270118
+SUMMARY:Watch for re-tender: Emarket_570_Senior Java Developer
+DESCRIPTION:Contract ends (estimate): 2027-07-17 (start + duration (unit gu
+ essed))\nBuyer: Infrabel sa\, Saint-Gilles\nIncumbent: DEVOTEAM\nFramework
+  agreement\nAward notice: https://ted.europa.eu/en/notice/-/detail/102016-
+ 2024
+URL:https://ted.europa.eu/en/notice/-/detail/102016-2024
+END:VEVENT
+BEGIN:VEVENT
+UID:102595-2024@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270117
+DTEND;VALUE=DATE:20270118
+SUMMARY:Watch for re-tender: Emarket_567_Senior Functional Analist
+DESCRIPTION:Contract ends (estimate): 2027-07-17 (start + duration (unit gu
+ essed))\nBuyer: Infrabel sa\, Saint-Gilles\nIncumbent: CAPGEMINI\nFramewor
+ k agreement\nAward notice: https://ted.europa.eu/en/notice/-/detail/102595
+ -2024
+URL:https://ted.europa.eu/en/notice/-/detail/102595-2024
+END:VEVENT
+BEGIN:VEVENT
+UID:108132-2024@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270117
+DTEND;VALUE=DATE:20270118
+SUMMARY:Watch for re-tender: Emarket_571_Senior Java Developer
+DESCRIPTION:Contract ends (estimate): 2027-07-17 (start + duration (unit gu
+ essed))\nBuyer: Infrabel sa\, Saint-Gilles\nIncumbent: DEMAREG\nFramework 
+ agreement\nAward notice: https://ted.europa.eu/en/notice/-/detail/108132-2
+ 024
+URL:https://ted.europa.eu/en/notice/-/detail/108132-2024
+END:VEVENT
+BEGIN:VEVENT
+UID:103554-2024@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270118
+DTEND;VALUE=DATE:20270119
+SUMMARY:Watch for re-tender: Emarket_563_Developer .NET & Angular
+DESCRIPTION:Contract ends (estimate): 2027-07-18 (start + duration (unit gu
+ essed))\nBuyer: Infrabel sa\, Saint-Gilles\nIncumbent: Demareg\nFramework 
+ agreement\nAward notice: https://ted.europa.eu/en/notice/-/detail/103554-2
+ 024
+URL:https://ted.europa.eu/en/notice/-/detail/103554-2024
+END:VEVENT
+BEGIN:VEVENT
+UID:311410-2024@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270202
+SUMMARY:Watch for re-tender: Emarket 576 - Process Manager
+DESCRIPTION:Contract ends (estimate): 2027-08-01 (start + duration (unit gu
+ essed))\nBuyer: Infrabel sa\, Saint-Gilles\nIncumbent: not published\nFram
+ ework agreement\nAward notice: https://ted.europa.eu/en/notice/-/detail/31
+ 1410-2024
+URL:https://ted.europa.eu/en/notice/-/detail/311410-2024
+END:VEVENT
+BEGIN:VEVENT
+UID:728309-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270202
+DTEND;VALUE=DATE:20270203
+SUMMARY:Watch for re-tender: Het ontwikkelen van een software platform voor
+  het beheer van de registratie en de resultaten van de neonatale screening
+DESCRIPTION:Contract ends (estimate): 2027-08-02 (end date in notice)\nBuye
+ r: Universitair Ziekenhuis Gent\, Gent\nIncumbent: Yapla\nAwarded value: E
+ UR 497 k\nAward notice: https://ted.europa.eu/en/notice/-/detail/728309-20
+ 26
+URL:https://ted.europa.eu/en/notice/-/detail/728309-2026
+END:VEVENT
+BEGIN:VEVENT
+UID:75818-2024@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270204
+DTEND;VALUE=DATE:20270205
+SUMMARY:Watch for re-tender: E-Market 579 - Senior Oracle Developer
+DESCRIPTION:Contract ends (estimate): 2027-08-04 (start + duration (unit gu
+ essed))\nBuyer: Infrabel sa\, Saint-Gilles\nIncumbent: Comexis-Partners\nF
+ ramework agreement\nAward notice: https://ted.europa.eu/en/notice/-/detail
+ /75818-2024
+URL:https://ted.europa.eu/en/notice/-/detail/75818-2024
+END:VEVENT
+BEGIN:VEVENT
+UID:468220-2024@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270208
+DTEND;VALUE=DATE:20270209
+SUMMARY:Watch for re-tender: Désignation d'un bureau de programmation afin
+  d'étudier la relocalisation des services du bâtiment G008 (Chimie) vers
+  d'autres bâtiments facultaires
+DESCRIPTION:Contract ends (estimate): 2027-08-08 (end date in notice)\nBuye
+ r: Université de Liège\, Liège\nIncumbent: PHICAP PROJECT sa\nAwarded v
+ alue: EUR 122 k\nAward notice: https://ted.europa.eu/en/notice/-/detail/46
+ 8220-2024
+URL:https://ted.europa.eu/en/notice/-/detail/468220-2024
+END:VEVENT
+BEGIN:VEVENT
+UID:387548-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270221
+DTEND;VALUE=DATE:20270222
+SUMMARY:Watch for re-tender: e-Market 818- SAP BC technical expert
+DESCRIPTION:Contract ends (estimate): 2027-08-21 (start + duration)\nBuyer:
+  Infrabel sa\, Saint-Gilles\nIncumbent: 3D-ICT\nAwarded value: EUR 396 k\n
+ Framework agreement\nAward notice: https://ted.europa.eu/en/notice/-/detai
+ l/387548-2026
+URL:https://ted.europa.eu/en/notice/-/detail/387548-2026
+END:VEVENT
+BEGIN:VEVENT
+UID:107048-2024@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270303
+DTEND;VALUE=DATE:20270304
+SUMMARY:Watch for re-tender: Emarket_595_Senior Test Engineer
+DESCRIPTION:Contract ends (estimate): 2027-08-31 (start + duration (unit gu
+ essed))\nBuyer: Infrabel sa\, Saint-Gilles\nIncumbent: NSI IT Software & S
+ ervices (ex NSI Open)\nFramework agreement\nAward notice: https://ted.euro
+ pa.eu/en/notice/-/detail/107048-2024
+URL:https://ted.europa.eu/en/notice/-/detail/107048-2024
+END:VEVENT
+BEGIN:VEVENT
+UID:590997-2025@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270303
+DTEND;VALUE=DATE:20270304
+SUMMARY:Watch for re-tender: Moderniseren en onderhoud van IT-infrastructuu
+ r
+DESCRIPTION:Contract ends (estimate): 2027-08-31 (end date in notice)\nBuye
+ r: Woonstroom BV\, Duffel\nIncumbent: On IT Belgium\nAwarded value: EUR 41
+ 7 k\nAward notice: https://ted.europa.eu/en/notice/-/detail/590997-2025
+URL:https://ted.europa.eu/en/notice/-/detail/590997-2025
+END:VEVENT
+BEGIN:VEVENT
+UID:309627-2024@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270301
+DTEND;VALUE=DATE:20270302
+SUMMARY:Watch for re-tender: Emarket 580 - Expert developer C#
+DESCRIPTION:Contract ends (estimate): 2027-09-01 (start + duration (unit gu
+ essed))\nBuyer: Infrabel sa\, Sint-Gillis\nIncumbent: not published\nFrame
+ work agreement\nAward notice: https://ted.europa.eu/en/notice/-/detail/309
+ 627-2024
+URL:https://ted.europa.eu/en/notice/-/detail/309627-2024
+END:VEVENT
+BEGIN:VEVENT
+UID:773325-2023@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270301
+DTEND;VALUE=DATE:20270302
+SUMMARY:Watch for re-tender: Accord cadre - Procédure ouverte relative à 
+ l’installation d’un système de géolocalisation dans les véhicules d
+ u SPF Finances et d’autres pouvoirs adjudicateurs
+DESCRIPTION:Contract ends (estimate): 2027-09-01 (start + duration (unit gu
+ essed))\nBuyer: SPF Finances\, Schaerbeek\nIncumbent: not published\nAward
+  notice: https://ted.europa.eu/en/notice/-/detail/773325-2023
+URL:https://ted.europa.eu/en/notice/-/detail/773325-2023
+END:VEVENT
+BEGIN:VEVENT
+UID:84574-2024@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270301
+DTEND;VALUE=DATE:20270302
+SUMMARY:Watch for re-tender: E-Market 582 - Expert developer C
+DESCRIPTION:Contract ends (estimate): 2027-09-01 (start + duration (unit gu
+ essed))\nBuyer: Infrabel sa\, Sint-Gillis\nIncumbent: CONNECT CONSULTING\n
+ Framework agreement\nAward notice: https://ted.europa.eu/en/notice/-/detai
+ l/84574-2024
+URL:https://ted.europa.eu/en/notice/-/detail/84574-2024
+END:VEVENT
+BEGIN:VEVENT
+UID:449011-2024@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270302
+DTEND;VALUE=DATE:20270303
+SUMMARY:Watch for re-tender: Développement et maintenance application info
+ rmatique métier
+DESCRIPTION:Contract ends (estimate): 2027-09-02 (start + duration (unit gu
+ essed))\nBuyer: Ministère de la Communauté française\, Molenbeek-Saint-
+ Jean\nIncumbent: centran\nFramework agreement\nAward notice: https://ted.e
+ uropa.eu/en/notice/-/detail/449011-2024
+URL:https://ted.europa.eu/en/notice/-/detail/449011-2024
+END:VEVENT
+BEGIN:VEVENT
+UID:106899-2024@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270325
+DTEND;VALUE=DATE:20270326
+SUMMARY:Watch for re-tender: Emarket_574_Data analyst
+DESCRIPTION:Contract ends (estimate): 2027-09-25 (start + duration (unit gu
+ essed))\nBuyer: Infrabel sa\, Sint-Gillis\nIncumbent: Lytix BV\nFramework 
+ agreement\nAward notice: https://ted.europa.eu/en/notice/-/detail/106899-2
+ 024
+URL:https://ted.europa.eu/en/notice/-/detail/106899-2024
+END:VEVENT
+BEGIN:VEVENT
+UID:107498-2024@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270326
+DTEND;VALUE=DATE:20270327
+SUMMARY:Watch for re-tender: Emarket_596_Développeur Dynamics 365
+DESCRIPTION:Contract ends (estimate): 2027-09-26 (start + duration (unit gu
+ essed))\nBuyer: Infrabel sa\, Sint-Gillis\nIncumbent: Fujitsu Technology S
+ olutions N.V/S.A.\nFramework agreement\nAward notice: https://ted.europa.e
+ u/en/notice/-/detail/107498-2024
+URL:https://ted.europa.eu/en/notice/-/detail/107498-2024
+END:VEVENT
+BEGIN:VEVENT
+UID:94974-2024@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270327
+DTEND;VALUE=DATE:20270328
+SUMMARY:Watch for re-tender: Emarket 607 - SAP HR Expert
+DESCRIPTION:Contract ends (estimate): 2027-09-27 (start + duration (unit gu
+ essed))\nBuyer: Infrabel sa\, Sint-Gillis\nIncumbent: GENTIS\nFramework ag
+ reement\nAward notice: https://ted.europa.eu/en/notice/-/detail/94974-2024
+URL:https://ted.europa.eu/en/notice/-/detail/94974-2024
+END:VEVENT
+BEGIN:VEVENT
+UID:109102-2024@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270328
+DTEND;VALUE=DATE:20270329
+SUMMARY:Watch for re-tender: Emarket_573_Data engineer
+DESCRIPTION:Contract ends (estimate): 2027-09-28 (start + duration (unit gu
+ essed))\nBuyer: Infrabel sa\, Saint-Gilles\nIncumbent: Sopra Steria\nFrame
+ work agreement\nAward notice: https://ted.europa.eu/en/notice/-/detail/109
+ 102-2024
+URL:https://ted.europa.eu/en/notice/-/detail/109102-2024
+END:VEVENT
+BEGIN:VEVENT
+UID:669396-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270328
+DTEND;VALUE=DATE:20270329
+SUMMARY:Watch for re-tender: Marché de services d’externalisation des se
+ rvices informatiques relatifs aux infrastructures
+DESCRIPTION:Contract ends (estimate): 2027-09-28 (start + duration)\nBuyer:
+  Agence Wallonne pour la Promotion d'une Agriculture de Qualité\, Namur\n
+ Incumbent: DESTINY\nAwarded value: EUR 100 k\nAward notice: https://ted.eu
+ ropa.eu/en/notice/-/detail/669396-2026
+URL:https://ted.europa.eu/en/notice/-/detail/669396-2026
+END:VEVENT
+BEGIN:VEVENT
+UID:75921-2024@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270328
+DTEND;VALUE=DATE:20270329
+SUMMARY:Watch for re-tender: E-Market 577 - Change Manager
+DESCRIPTION:Contract ends (estimate): 2027-09-28 (start + duration (unit gu
+ essed))\nBuyer: Infrabel sa\, Saint-Gilles\nIncumbent: Xedis SA\nFramework
+  agreement\nAward notice: https://ted.europa.eu/en/notice/-/detail/75921-2
+ 024
+URL:https://ted.europa.eu/en/notice/-/detail/75921-2024
+END:VEVENT
+BEGIN:VEVENT
+UID:87900-2024@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270328
+DTEND;VALUE=DATE:20270329
+SUMMARY:Watch for re-tender: E-Market 586 - Senior Oracle Developer
+DESCRIPTION:Contract ends (estimate): 2027-09-28 (start + duration (unit gu
+ essed))\nBuyer: Infrabel sa\, Saint-Gilles\nIncumbent: COMEXIS - PARTNERS\
+ nFramework agreement\nAward notice: https://ted.europa.eu/en/notice/-/deta
+ il/87900-2024
+URL:https://ted.europa.eu/en/notice/-/detail/87900-2024
+END:VEVENT
+BEGIN:VEVENT
+UID:101675-2024@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270401
+DTEND;VALUE=DATE:20270402
+SUMMARY:Watch for re-tender: Emarket_564_Analyste fonctionnel
+DESCRIPTION:Contract ends (estimate): 2027-10-01 (start + duration (unit gu
+ essed))\nBuyer: Infrabel sa\, Saint-Gilles\nIncumbent: USG Professionals\n
+ Framework agreement\nAward notice: https://ted.europa.eu/en/notice/-/detai
+ l/101675-2024
+URL:https://ted.europa.eu/en/notice/-/detail/101675-2024
+END:VEVENT
+BEGIN:VEVENT
+UID:315182-2024@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270401
+DTEND;VALUE=DATE:20270402
+SUMMARY:Watch for re-tender: e-market 608 - Software developer SCADA system
+ s
+DESCRIPTION:Contract ends (estimate): 2027-10-01 (start + duration (unit gu
+ essed))\nBuyer: Infrabel sa\, Sint-Gillis\nIncumbent: not published\nFrame
+ work agreement\nAward notice: https://ted.europa.eu/en/notice/-/detail/315
+ 182-2024
+URL:https://ted.europa.eu/en/notice/-/detail/315182-2024
+END:VEVENT
+BEGIN:VEVENT
+UID:108009-2024@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270406
+DTEND;VALUE=DATE:20270407
+SUMMARY:Watch for re-tender: Emarket_575_Data analyst
+DESCRIPTION:Contract ends (estimate): 2027-10-06 (start + duration (unit gu
+ essed))\nBuyer: Infrabel sa\, Sint-Gillis\nIncumbent: CUBIS Solutions B.V.
+ \nFramework agreement\nAward notice: https://ted.europa.eu/en/notice/-/det
+ ail/108009-2024
+URL:https://ted.europa.eu/en/notice/-/detail/108009-2024
+END:VEVENT
+BEGIN:VEVENT
+UID:864925-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270414
+DTEND;VALUE=DATE:20270415
+SUMMARY:Watch for re-tender: Onderhoud datacenter van het Meetnet Vlaamse B
+ anken
+DESCRIPTION:Contract ends (estimate): 2027-10-14 (start + duration)\nBuyer:
+  Vlaamse Overheid\, Oostende\nIncumbent: ALSIC NV\nAwarded value: EUR 580 
+ k\nAward notice: https://ted.europa.eu/en/notice/-/detail/864925-2026
+URL:https://ted.europa.eu/en/notice/-/detail/864925-2026
+END:VEVENT
+BEGIN:VEVENT
+UID:865807-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270414
+DTEND;VALUE=DATE:20270415
+SUMMARY:Watch for re-tender: Datacontrole van het Meetnet Vlaamse Banken
+DESCRIPTION:Contract ends (estimate): 2027-10-14 (start + duration)\nBuyer:
+  Vlaamse Overheid\, Oostende\nIncumbent: Antea Belgium NV\nAwarded value: 
+ EUR 218 k\nAward notice: https://ted.europa.eu/en/notice/-/detail/865807-2
+ 026
+URL:https://ted.europa.eu/en/notice/-/detail/865807-2026
+END:VEVENT
+BEGIN:VEVENT
+UID:122082-2024@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270423
+DTEND;VALUE=DATE:20270424
+SUMMARY:Watch for re-tender: Prototyper
+DESCRIPTION:Contract ends (estimate): 2027-10-23 (start + duration (unit gu
+ essed))\nBuyer: VRT\, Brussel\nIncumbent: CRONOS PUBLIC SERVICES\, PrachTe
+ ch BV\, Specter\nAwarded value: EUR 825 k\nFramework agreement\nAward noti
+ ce: https://ted.europa.eu/en/notice/-/detail/122082-2024
+URL:https://ted.europa.eu/en/notice/-/detail/122082-2024
+END:VEVENT
+BEGIN:VEVENT
+UID:666629-2023@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270426
+DTEND;VALUE=DATE:20270427
+SUMMARY:Watch for re-tender: Ondersteuning diensten informatica
+DESCRIPTION:Contract ends (estimate): 2027-10-26 (start + duration (unit gu
+ essed))\nBuyer: Vzw AZ Sint-Lucas & Volkskliniek\, Gent\nIncumbent: SAVACO
+  NV\nAwarded value: EUR 303 k\nFramework agreement\nAward notice: https://
+ ted.europa.eu/en/notice/-/detail/666629-2023
+URL:https://ted.europa.eu/en/notice/-/detail/666629-2023
+END:VEVENT
+BEGIN:VEVENT
+UID:108867-2024@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270427
+DTEND;VALUE=DATE:20270428
+SUMMARY:Watch for re-tender: Emarket_594_Quality Coordinator
+DESCRIPTION:Contract ends (estimate): 2027-10-27 (start + duration (unit gu
+ essed))\nBuyer: Infrabel sa\, Saint-Gilles\nIncumbent: COLLABORATION BETTE
+ RS THE WORLD N.V./S.A.\nFramework agreement\nAward notice: https://ted.eur
+ opa.eu/en/notice/-/detail/108867-2024
+URL:https://ted.europa.eu/en/notice/-/detail/108867-2024
+END:VEVENT
+BEGIN:VEVENT
+UID:81375-2024@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270430
+DTEND;VALUE=DATE:20270501
+SUMMARY:Watch for re-tender: E-Market 584 -MS Dynamics CRM Consultant
+DESCRIPTION:Contract ends (estimate): 2027-10-30 (start + duration (unit gu
+ essed))\nBuyer: Infrabel sa\, Saint-Gilles\nIncumbent: Fujitsu Technology 
+ Solutions\nFramework agreement\nAward notice: https://ted.europa.eu/en/not
+ ice/-/detail/81375-2024
+URL:https://ted.europa.eu/en/notice/-/detail/81375-2024
+END:VEVENT
+BEGIN:VEVENT
+UID:728427-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270501
+DTEND;VALUE=DATE:20270502
+SUMMARY:Watch for re-tender: Renouvellement de la maintenance des licences 
+ OpenText
+DESCRIPTION:Contract ends (estimate): 2027-10-31 (end date in notice)\nBuye
+ r: Smals\, Saint-Gilles\nIncumbent: Open Text Coöperatief U.A.\nAwarded v
+ alue: EUR 30 k\nAward notice: https://ted.europa.eu/en/notice/-/detail/728
+ 427-2026
+URL:https://ted.europa.eu/en/notice/-/detail/728427-2026
+END:VEVENT
+BEGIN:VEVENT
+UID:755894-2023@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270501
+DTEND;VALUE=DATE:20270502
+SUMMARY:Watch for re-tender: Raamovereenkomst voor inhuren ICT profielen en
+  projecten.
+DESCRIPTION:Contract ends (estimate): 2027-10-31 (start + duration (unit gu
+ essed))\nBuyer: Vlaamse Dienst voor Arbeidsbemiddeling en Beroepsopleiding
+  - Extern Verzelfstandigd Agentschap\, Brussel\nIncumbent: 3D-ICT BV\, AE 
+ NV\, ARHS Technology NV\, Cronos Public Services NV\, Devoteam NV\, Dropso
+ lid NV\, Gumption NV\, Inetum Realdolmen Belgium NV\, Ordina Belgium NV\, 
+ ACA IT-Solutions NV\, Deloitte Consulting & Advisory BV\, Capgemini Belgiu
+ m NV\nFramework agreement\nAward notice: https://ted.europa.eu/en/notice/-
+ /detail/755894-2023
+URL:https://ted.europa.eu/en/notice/-/detail/755894-2023
+END:VEVENT
+BEGIN:VEVENT
+UID:591710-2024@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270513
+DTEND;VALUE=DATE:20270514
+SUMMARY:Watch for re-tender: Procédure ouverte pour l'intégration d'un ou
+ til pour le calcul des droits de succesion dans les application successora
+ les internes de l'Administration générale de la Documentation
+DESCRIPTION:Contract ends (estimate): 2027-11-13 (start + duration (unit gu
+ essed))\nBuyer: SPF Finances\, Schaerbeek\nIncumbent: centran\nAward notic
+ e: https://ted.europa.eu/en/notice/-/detail/591710-2024
+URL:https://ted.europa.eu/en/notice/-/detail/591710-2024
+END:VEVENT
+BEGIN:VEVENT
+UID:75151-2024@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270513
+DTEND;VALUE=DATE:20270514
+SUMMARY:Watch for re-tender: e-Market 600 - Senior Data Engineer
+DESCRIPTION:Contract ends (estimate): 2027-11-13 (start + duration (unit gu
+ essed))\nBuyer: Infrabel sa\, Saint-Gilles\nIncumbent: CUBIS Solutions B.V
+ .\nFramework agreement\nAward notice: https://ted.europa.eu/en/notice/-/de
+ tail/75151-2024
+URL:https://ted.europa.eu/en/notice/-/detail/75151-2024
+END:VEVENT
+BEGIN:VEVENT
+UID:752714-2023@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270515
+DTEND;VALUE=DATE:20270516
+SUMMARY:Watch for re-tender: Mediamonitoring en -analyse
+DESCRIPTION:Contract ends (estimate): 2027-11-15 (start + duration (unit gu
+ essed))\nBuyer: Lantis (de naam waaronder BAM nv van publiek recht handelt
+ ) / Beheersmaatschappij Antwerpen Mobiel\, Antwerpen / Antwerpen\nIncumben
+ t: Auxipress\nAward notice: https://ted.europa.eu/en/notice/-/detail/75271
+ 4-2023
+URL:https://ted.europa.eu/en/notice/-/detail/752714-2023
+END:VEVENT
+BEGIN:VEVENT
+UID:788202-2023@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270516
+DTEND;VALUE=DATE:20270517
+SUMMARY:Watch for re-tender: Acquisition d'une application pour obtenir des
+  données sur les fonds et des informations environnementaux\, sociaux et 
+ de gouvernance (ESG) sur les instruments financiers et les en
+DESCRIPTION:Contract ends (estimate): 2027-11-16 (start + duration (unit gu
+ essed))\nBuyer: FSMA\, BRUXELLES\nIncumbent: Morningstar Luxembourg Sarl\n
+ Awarded value: EUR 370 k\nAward notice: https://ted.europa.eu/en/notice/-/
+ detail/788202-2023
+URL:https://ted.europa.eu/en/notice/-/detail/788202-2023
+END:VEVENT
+BEGIN:VEVENT
+UID:755120-2023@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270517
+DTEND;VALUE=DATE:20270518
+SUMMARY:Watch for re-tender: maintenance et support des licences WSO2
+DESCRIPTION:Contract ends (estimate): 2027-11-17 (start + duration (unit gu
+ essed))\nBuyer: SPF Mobilité et Transports\, Saint-Josse-ten-Noode\nIncum
+ bent: not published\nAward notice: https://ted.europa.eu/en/notice/-/detai
+ l/755120-2023
+URL:https://ted.europa.eu/en/notice/-/detail/755120-2023
+END:VEVENT
+BEGIN:VEVENT
+UID:562726-2025@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270520
+DTEND;VALUE=DATE:20270521
+SUMMARY:Watch for re-tender: COMPETITION PROSERV - 0007 EIB CloudForge
+DESCRIPTION:Contract ends (estimate): 2027-11-20 (start + duration)\nBuyer:
+  European Commission\, DG DIGIT - Digital Services / European Investment B
+ ank\, Brussels / Luxembourg\nIncumbent: ACCENTURE SA\nAwarded value: EUR 3
+ .6 M\nAward notice: https://ted.europa.eu/en/notice/-/detail/562726-2025
+URL:https://ted.europa.eu/en/notice/-/detail/562726-2025
+END:VEVENT
+BEGIN:VEVENT
+UID:87534-2024@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270528
+DTEND;VALUE=DATE:20270529
+SUMMARY:Watch for re-tender: 622 - ETCS Test Engineer - PA Tools
+DESCRIPTION:Contract ends (estimate): 2027-11-28 (start + duration (unit gu
+ essed))\nBuyer: Infrabel sa\, Sint-Gillis\nIncumbent: COMEXIS\nFramework a
+ greement\nAward notice: https://ted.europa.eu/en/notice/-/detail/87534-202
+ 4
+URL:https://ted.europa.eu/en/notice/-/detail/87534-2024
+END:VEVENT
+BEGIN:VEVENT
+UID:47996-2025@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270601
+DTEND;VALUE=DATE:20270602
+SUMMARY:Watch for re-tender: Maintenance et support des licences et abonnem
+ ents Microsoft pour serveurs et postes de travail (Microsoft Enterprise Ag
+ reement et Server and Cloud Enrollment)
+DESCRIPTION:Contract ends (estimate): 2027-12-01 (start + duration)\nBuyer:
+  Banque nationale de Belgique\, Brussel\nIncumbent: Insight Technology Sol
+ utions Belgium\nAwarded value: EUR 20 M\nAward notice: https://ted.europa.
+ eu/en/notice/-/detail/47996-2025
+URL:https://ted.europa.eu/en/notice/-/detail/47996-2025
+END:VEVENT
+BEGIN:VEVENT
+UID:8552-2025@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270601
+DTEND;VALUE=DATE:20270602
+SUMMARY:Watch for re-tender: Maintenance et support des licences et abonnem
+ ents Microsoft pour serveurs et postes de travail (Microsoft Enterprise Ag
+ reement)
+DESCRIPTION:Contract ends (estimate): 2027-12-01 (start + duration)\nBuyer:
+  Banque nationale de Belgique\, Brussel\nIncumbent: not published\nAward n
+ otice: https://ted.europa.eu/en/notice/-/detail/8552-2025
+URL:https://ted.europa.eu/en/notice/-/detail/8552-2025
+END:VEVENT
+BEGIN:VEVENT
+UID:805426-2025@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270602
+DTEND;VALUE=DATE:20270603
+SUMMARY:Watch for re-tender: Unifying Dashboard
+DESCRIPTION:Contract ends (estimate): 2027-12-02 (end date in notice)\nBuye
+ r: Universiteit Hasselt\, Hasselt\nIncumbent: BEWELL INNOVATIONS NV\nAward
+ ed value: EUR 227 k\nAward notice: https://ted.europa.eu/en/notice/-/detai
+ l/805426-2025
+URL:https://ted.europa.eu/en/notice/-/detail/805426-2025
+END:VEVENT
+BEGIN:VEVENT
+UID:88789-2024@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270607
+DTEND;VALUE=DATE:20270608
+SUMMARY:Watch for re-tender: 621 - ETCS Tools Functional Analyst KMC
+DESCRIPTION:Contract ends (estimate): 2027-12-07 (start + duration (unit gu
+ essed))\nBuyer: Infrabel sa\, Saint-Gilles\nIncumbent: RFTS BELGIUM\nFrame
+ work agreement\nAward notice: https://ted.europa.eu/en/notice/-/detail/887
+ 89-2024
+URL:https://ted.europa.eu/en/notice/-/detail/88789-2024
+END:VEVENT
+BEGIN:VEVENT
+UID:852103-2025@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270611
+DTEND;VALUE=DATE:20270612
+SUMMARY:Watch for re-tender: Cornerstone On Demand-licenties
+DESCRIPTION:Contract ends (estimate): 2027-12-11 (start + duration)\nBuyer:
+  Vlaamse Overheid\, Brussel\nIncumbent: Cornerstone on Demand Europe Nethe
+ rlands BV\nAwarded value: EUR 1.0 M\nAward notice: https://ted.europa.eu/e
+ n/notice/-/detail/852103-2025
+URL:https://ted.europa.eu/en/notice/-/detail/852103-2025
+END:VEVENT
+BEGIN:VEVENT
+UID:518418-2024@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270615
+DTEND;VALUE=DATE:20270616
+SUMMARY:Watch for re-tender: SAP BI Prestations
+DESCRIPTION:Contract ends (estimate): 2027-12-15 (start + duration (unit gu
+ essed))\nBuyer: Entreprise des Technologies nouvelles de l'information et 
+ de la communication de la communauté française\, Schaerbeek\nIncumbent: 
+ Cubis Solutions\, SOPRA STERIA BENELUX\nFramework agreement\nAward notice:
+  https://ted.europa.eu/en/notice/-/detail/518418-2024
+URL:https://ted.europa.eu/en/notice/-/detail/518418-2024
+END:VEVENT
+BEGIN:VEVENT
+UID:444139-2024@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270616
+DTEND;VALUE=DATE:20270617
+SUMMARY:Watch for re-tender: Route Planner
+DESCRIPTION:Contract ends (estimate): 2027-12-16 (start + duration (unit gu
+ essed))\nBuyer: Ministère de la Défense\, Evere\nIncumbent: PTV Group B.
+ V.\nAward notice: https://ted.europa.eu/en/notice/-/detail/444139-2024
+URL:https://ted.europa.eu/en/notice/-/detail/444139-2024
+END:VEVENT
+BEGIN:VEVENT
+UID:666393-2023@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270618
+DTEND;VALUE=DATE:20270619
+SUMMARY:Watch for re-tender: Vervangen van Windows server infrastructuur do
+ or Cloud servers
+DESCRIPTION:Contract ends (estimate): 2027-12-18 (start + duration (unit gu
+ essed))\nBuyer: Gemeente Nazareth\, Nazareth\nIncumbent: LEVEL 27 BVBA\nAw
+ arded value: EUR 425 k\nAward notice: https://ted.europa.eu/en/notice/-/de
+ tail/666393-2023
+URL:https://ted.europa.eu/en/notice/-/detail/666393-2023
+END:VEVENT
+BEGIN:VEVENT
+UID:774070-2023@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270618
+DTEND;VALUE=DATE:20270619
+SUMMARY:Watch for re-tender: Logiciel de gestion pour les établissements d
+ 'enseignement supérieur de la Ville de Bruxelles.
+DESCRIPTION:Contract ends (estimate): 2027-12-18 (start + duration (unit gu
+ essed))\nBuyer: i-CITY\, Bruxelles\nIncumbent: UMONS\nAward notice: https:
+ //ted.europa.eu/en/notice/-/detail/774070-2023
+URL:https://ted.europa.eu/en/notice/-/detail/774070-2023
+END:VEVENT
+BEGIN:VEVENT
+UID:6952-2025@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270622
+DTEND;VALUE=DATE:20270623
+SUMMARY:Watch for re-tender: RecFishing: an electronic system for catch rep
+ orting of recreational fisheries
+DESCRIPTION:Contract ends (estimate): 2027-12-22 (start + duration)\nBuyer:
+  European Commission\, DG MARE - Maritime Affairs and Fisheries\, Brussels
+ \nIncumbent: Halieuticom\, BIZZDEV SA\nAwarded value: EUR 1.1 M\nAward not
+ ice: https://ted.europa.eu/en/notice/-/detail/6952-2025
+URL:https://ted.europa.eu/en/notice/-/detail/6952-2025
+END:VEVENT
+BEGIN:VEVENT
+UID:88030-2024@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270622
+DTEND;VALUE=DATE:20270623
+SUMMARY:Watch for re-tender: 623 - ETCS Tools Functional Analyst PA-Tools
+DESCRIPTION:Contract ends (estimate): 2027-12-22 (start + duration (unit gu
+ essed))\nBuyer: Infrabel sa\, Sint-Gillis\nIncumbent: Apside\nFramework ag
+ reement\nAward notice: https://ted.europa.eu/en/notice/-/detail/88030-2024
+URL:https://ted.europa.eu/en/notice/-/detail/88030-2024
+END:VEVENT
+BEGIN:VEVENT
+UID:114638-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270701
+DTEND;VALUE=DATE:20270702
+SUMMARY:Watch for re-tender: Acquisition d'un logiciel de tests de recrutem
+ ent
+DESCRIPTION:Contract ends (estimate): 2027-12-31 (end date in notice)\nBuye
+ r: Saint-Gilles/ Sint-Gillis\, Sint-Gillis\nIncumbent: CEBIR\nAwarded valu
+ e: EUR 53 k\nAward notice: https://ted.europa.eu/en/notice/-/detail/114638
+ -2026
+URL:https://ted.europa.eu/en/notice/-/detail/114638-2026
+END:VEVENT
+BEGIN:VEVENT
+UID:125623-2025@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270701
+DTEND;VALUE=DATE:20270702
+SUMMARY:Watch for re-tender: Marché de services (Accord cadre) pour une mi
+ ssion d'analyse et de développement d'outils de digital learning
+DESCRIPTION:Contract ends (estimate): 2027-12-31 (end date in notice)\nBuye
+ r: aptaskil asbl\, Seneffe\nIncumbent: Université libre de Bruxelles\nAwa
+ rded value: EUR 748 k\nFramework agreement\nAward notice: https://ted.euro
+ pa.eu/en/notice/-/detail/125623-2025
+URL:https://ted.europa.eu/en/notice/-/detail/125623-2025
+END:VEVENT
+BEGIN:VEVENT
+UID:191371-2024@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270701
+DTEND;VALUE=DATE:20270702
+SUMMARY:Watch for re-tender: Flexhub
+DESCRIPTION:Contract ends (estimate): 2027-12-31 (end date in notice)\nBuye
+ r: Sibelga\, Brussel\nIncumbent: not published\nFramework agreement\nAward
+  notice: https://ted.europa.eu/en/notice/-/detail/191371-2024
+URL:https://ted.europa.eu/en/notice/-/detail/191371-2024
+END:VEVENT
+BEGIN:VEVENT
+UID:275397-2025@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270701
+DTEND;VALUE=DATE:20270702
+SUMMARY:Watch for re-tender: Aankoop van een geïntegreerde ERP software
+DESCRIPTION:Contract ends (estimate): 2027-12-31 (end date in notice)\nBuye
+ r: AZ Jan Portaels vzw\, Vilvoorde\nIncumbent: Afas Belgium NV\nAwarded va
+ lue: EUR 269 k\nAward notice: https://ted.europa.eu/en/notice/-/detail/275
+ 397-2025
+URL:https://ted.europa.eu/en/notice/-/detail/275397-2025
+END:VEVENT
+BEGIN:VEVENT
+UID:423163-2024@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270701
+DTEND;VALUE=DATE:20270702
+SUMMARY:Watch for re-tender: Accord-cadre pour l’hébergement\, la diffus
+ ion et la promotion massive des MOOCs de l'Université de Liège.
+DESCRIPTION:Contract ends (estimate): 2027-12-31 (end date in notice)\nBuye
+ r: Université de Liège\, Liège\nIncumbent: FUN (France Université Num
+ érique) gip\nAwarded value: EUR 364 k\nFramework agreement\nAward notice:
+  https://ted.europa.eu/en/notice/-/detail/423163-2024
+URL:https://ted.europa.eu/en/notice/-/detail/423163-2024
+END:VEVENT
+BEGIN:VEVENT
+UID:50639-2024@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270701
+DTEND;VALUE=DATE:20270702
+SUMMARY:Watch for re-tender: Deels outsourcen van IT en aanstellen IT-manag
+ er voor IVBO
+DESCRIPTION:Contract ends (estimate): 2027-12-31 (end date in notice)\nBuye
+ r: IVBO\, Brugge\nIncumbent: SOFATECH BV\nAwarded value: EUR 739 k\nAward 
+ notice: https://ted.europa.eu/en/notice/-/detail/50639-2024
+URL:https://ted.europa.eu/en/notice/-/detail/50639-2024
+END:VEVENT
+BEGIN:VEVENT
+UID:620317-2024@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270701
+DTEND;VALUE=DATE:20270702
+SUMMARY:Watch for re-tender: Dossier N° Procurement 2023 R3 113 relatif à
+  un accord-cadre pluriannuel de services concernant la maintenance des lic
+ ences Analyst’s Notebook au profit de la Police judiciaire Fé
+DESCRIPTION:Contract ends (estimate): 2027-12-31 (end date in notice)\nBuye
+ r: Police Fédérale\, Ixelles\nIncumbent: not published\nFramework agreem
+ ent\nAward notice: https://ted.europa.eu/en/notice/-/detail/620317-2024
+URL:https://ted.europa.eu/en/notice/-/detail/620317-2024
+END:VEVENT
+BEGIN:VEVENT
+UID:65870-2024@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270701
+DTEND;VALUE=DATE:20270702
+SUMMARY:Watch for re-tender: Oplossing voor de leveranciersrollen binnen En
+ ergieleveringen
+DESCRIPTION:Contract ends (estimate): 2027-12-31 (start + duration (unit gu
+ essed))\nBuyer: Fluvius System Operator cv (Speciale Sectoren)\, Melle\nIn
+ cumbent: not published\nFramework agreement\nAward notice: https://ted.eur
+ opa.eu/en/notice/-/detail/65870-2024
+URL:https://ted.europa.eu/en/notice/-/detail/65870-2024
+END:VEVENT
+BEGIN:VEVENT
+UID:713979-2025@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270701
+DTEND;VALUE=DATE:20270702
+SUMMARY:Watch for re-tender: Renouvellement de la maintenance et du support
+  relatifs au logiciel d’application ROMAN et de la mise à disposition d
+ e consultants spécialistes.
+DESCRIPTION:Contract ends (estimate): 2027-12-31 (end date in notice)\nBuye
+ r: Infrabel sa\, Sint-Gillis\nIncumbent: Eviden Belgium\nAwarded value: EU
+ R 839 k\nFramework agreement\nAward notice: https://ted.europa.eu/en/notic
+ e/-/detail/713979-2025
+URL:https://ted.europa.eu/en/notice/-/detail/713979-2025
+END:VEVENT
+BEGIN:VEVENT
+UID:774110-2024@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270701
+DTEND;VALUE=DATE:20270702
+SUMMARY:Watch for re-tender: Infrastructure sauvegarde Dispatching
+DESCRIPTION:Contract ends (estimate): 2027-12-31 (end date in notice)\nBuye
+ r: LIEGE ZONE 2 INTERCOMMUNALE D'INCENDIE DE LIEGE ET ENVIRONS - SERVICE R
+ EGIONAL D'INCENDIE\, Liège\nIncumbent: SYSTEL\nAwarded value: EUR 305 k\n
+ Award notice: https://ted.europa.eu/en/notice/-/detail/774110-2024
+URL:https://ted.europa.eu/en/notice/-/detail/774110-2024
+END:VEVENT
+BEGIN:VEVENT
+UID:108471-2024@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270701
+DTEND;VALUE=DATE:20270702
+SUMMARY:Watch for re-tender: Emarket_592_Senior Developer Angular
+DESCRIPTION:Contract ends (estimate): 2028-01-01 (start + duration (unit gu
+ essed))\nBuyer: Infrabel sa\, Saint-Gilles\nIncumbent: ALLEGIS Group\nFram
+ ework agreement\nAward notice: https://ted.europa.eu/en/notice/-/detail/10
+ 8471-2024
+URL:https://ted.europa.eu/en/notice/-/detail/108471-2024
+END:VEVENT
+BEGIN:VEVENT
+UID:108784-2024@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270701
+DTEND;VALUE=DATE:20270702
+SUMMARY:Watch for re-tender: Emarket_593_Senior Developer .net/Angular
+DESCRIPTION:Contract ends (estimate): 2028-01-01 (start + duration (unit gu
+ essed))\nBuyer: Infrabel sa\, Saint-Gilles\nIncumbent: BRIDGERS B.V.\nFram
+ ework agreement\nAward notice: https://ted.europa.eu/en/notice/-/detail/10
+ 8784-2024
+URL:https://ted.europa.eu/en/notice/-/detail/108784-2024
+END:VEVENT
+BEGIN:VEVENT
+UID:109587-2024@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270701
+DTEND;VALUE=DATE:20270702
+SUMMARY:Watch for re-tender: Emarket_597_Senior SAP Technical Coordinator
+DESCRIPTION:Contract ends (estimate): 2028-01-01 (start + duration (unit gu
+ essed))\nBuyer: Infrabel sa\, Sint-Gillis\nIncumbent: COMEXIS - PARTNERS\n
+ Framework agreement\nAward notice: https://ted.europa.eu/en/notice/-/detai
+ l/109587-2024
+URL:https://ted.europa.eu/en/notice/-/detail/109587-2024
+END:VEVENT
+BEGIN:VEVENT
+UID:16602-2024@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270701
+DTEND;VALUE=DATE:20270702
+SUMMARY:Watch for re-tender: Raamcontract voor de implementatie en de uitba
+ ting van een website voor Toerisme Vlaams-Brabant vzw
+DESCRIPTION:Contract ends (estimate): 2028-01-01 (start + duration (unit gu
+ essed))\nBuyer: Provincie Vlaams-Brabant\, Kessel Lo\nIncumbent: Antenna\n
+ Framework agreement\nAward notice: https://ted.europa.eu/en/notice/-/detai
+ l/16602-2024
+URL:https://ted.europa.eu/en/notice/-/detail/16602-2024
+END:VEVENT
+BEGIN:VEVENT
+UID:310660-2024@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270701
+DTEND;VALUE=DATE:20270702
+SUMMARY:Watch for re-tender: Emarket 587 - Assistant Premium Solutions
+DESCRIPTION:Contract ends (estimate): 2028-01-01 (start + duration (unit gu
+ essed))\nBuyer: Infrabel sa\, Saint-Gilles\nIncumbent: not published\nFram
+ ework agreement\nAward notice: https://ted.europa.eu/en/notice/-/detail/31
+ 0660-2024
+URL:https://ted.europa.eu/en/notice/-/detail/310660-2024
+END:VEVENT
+BEGIN:VEVENT
+UID:315644-2024@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270701
+DTEND;VALUE=DATE:20270702
+SUMMARY:Watch for re-tender: Emarket 604 Software Engineer Python & Data Sc
+ ientist
+DESCRIPTION:Contract ends (estimate): 2028-01-01 (start + duration (unit gu
+ essed))\nBuyer: Infrabel sa\, Saint-Gilles\nIncumbent: not published\nFram
+ ework agreement\nAward notice: https://ted.europa.eu/en/notice/-/detail/31
+ 5644-2024
+URL:https://ted.europa.eu/en/notice/-/detail/315644-2024
+END:VEVENT
+BEGIN:VEVENT
+UID:3973-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270701
+DTEND;VALUE=DATE:20270702
+SUMMARY:Watch for re-tender: De aanstelling van een externe adviseur cyberv
+ eiligheid
+DESCRIPTION:Contract ends (estimate): 2028-01-01 (start + duration)\nBuyer:
+  Limburg.net\, Hasselt\nIncumbent: Cingulum BV\nAwarded value: EUR 427 k\n
+ Award notice: https://ted.europa.eu/en/notice/-/detail/3973-2026
+URL:https://ted.europa.eu/en/notice/-/detail/3973-2026
+END:VEVENT
+BEGIN:VEVENT
+UID:64837-2024@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270701
+DTEND;VALUE=DATE:20270702
+SUMMARY:Watch for re-tender: RAAMOVEREENKOMST TER HERINRICHTING EN ONDERSTE
+ UNING CRM- EN MARKETING AUTOMATION- OMGEVING
+DESCRIPTION:Contract ends (estimate): 2028-01-01 (start + duration (unit gu
+ essed))\nBuyer: Vrije Universiteit Brussel\, Brussel\nIncumbent: Deloitte 
+ Consulting Advisory\nAwarded value: EUR 134 k\nFramework agreement\nAward 
+ notice: https://ted.europa.eu/en/notice/-/detail/64837-2024
+URL:https://ted.europa.eu/en/notice/-/detail/64837-2024
+END:VEVENT
+BEGIN:VEVENT
+UID:66328-2024@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270701
+DTEND;VALUE=DATE:20270702
+SUMMARY:Watch for re-tender: Gebruikslicenties en application maintenance e
+ n support voor de SAP Successfactors implementatie bij de Vrije Universite
+ it Brussel
+DESCRIPTION:Contract ends (estimate): 2028-01-01 (start + duration (unit gu
+ essed))\nBuyer: Vrije Universiteit Brussel\, Brussel\nIncumbent: Deloitte 
+ Consulting & Advisory\nAwarded value: EUR 392 k\nAward notice: https://ted
+ .europa.eu/en/notice/-/detail/66328-2024
+URL:https://ted.europa.eu/en/notice/-/detail/66328-2024
+END:VEVENT
+BEGIN:VEVENT
+UID:74490-2024@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270701
+DTEND;VALUE=DATE:20270702
+SUMMARY:Watch for re-tender: E-Market 598 - SAP Expert  ERP Developer
+DESCRIPTION:Contract ends (estimate): 2028-01-01 (start + duration (unit gu
+ essed))\nBuyer: Infrabel sa\, Sint-Gillis\nIncumbent: COMEXIS - PARTNERS\n
+ Framework agreement\nAward notice: https://ted.europa.eu/en/notice/-/detai
+ l/74490-2024
+URL:https://ted.europa.eu/en/notice/-/detail/74490-2024
+END:VEVENT
+BEGIN:VEVENT
+UID:83909-2024@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270701
+DTEND;VALUE=DATE:20270702
+SUMMARY:Watch for re-tender: e-Market 602 - Senior Project Manager
+DESCRIPTION:Contract ends (estimate): 2028-01-01 (start + duration (unit gu
+ essed))\nBuyer: Infrabel sa\, Saint-Gilles\nIncumbent: not published\nFram
+ ework agreement\nAward notice: https://ted.europa.eu/en/notice/-/detail/83
+ 909-2024
+URL:https://ted.europa.eu/en/notice/-/detail/83909-2024
+END:VEVENT
+BEGIN:VEVENT
+UID:87914-2024@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270701
+DTEND;VALUE=DATE:20270702
+SUMMARY:Watch for re-tender: eMarket 605 - Junior Service Desk Agent User S
+ upport
+DESCRIPTION:Contract ends (estimate): 2028-01-01 (start + duration (unit gu
+ essed))\nBuyer: Infrabel sa\, Sint-Gillis\nIncumbent: Econocom Managed Ser
+ vices\nFramework agreement\nAward notice: https://ted.europa.eu/en/notice/
+ -/detail/87914-2024
+URL:https://ted.europa.eu/en/notice/-/detail/87914-2024
+END:VEVENT
+BEGIN:VEVENT
+UID:88369-2024@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270701
+DTEND;VALUE=DATE:20270702
+SUMMARY:Watch for re-tender: eMarket 603 - Senior Functional Analyst
+DESCRIPTION:Contract ends (estimate): 2028-01-01 (start + duration (unit gu
+ essed))\nBuyer: Infrabel sa\, Sint-Gillis\nIncumbent: COMEXIS - PARTNERS\n
+ Framework agreement\nAward notice: https://ted.europa.eu/en/notice/-/detai
+ l/88369-2024
+URL:https://ted.europa.eu/en/notice/-/detail/88369-2024
+END:VEVENT
+BEGIN:VEVENT
+UID:92525-2024@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270701
+DTEND;VALUE=DATE:20270702
+SUMMARY:Watch for re-tender: Emarket 609 - Assistant Premium Solutions
+DESCRIPTION:Contract ends (estimate): 2028-01-01 (start + duration (unit gu
+ essed))\nBuyer: Infrabel sa\, Saint-Gilles\nIncumbent: ASSISTEC S.R.L.\nFr
+ amework agreement\nAward notice: https://ted.europa.eu/en/notice/-/detail/
+ 92525-2024
+URL:https://ted.europa.eu/en/notice/-/detail/92525-2024
+END:VEVENT
+BEGIN:VEVENT
+UID:92543-2024@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270701
+DTEND;VALUE=DATE:20270702
+SUMMARY:Watch for re-tender: Emarket 610 - Assistant Premium Solutions
+DESCRIPTION:Contract ends (estimate): 2028-01-01 (start + duration (unit gu
+ essed))\nBuyer: Infrabel sa\, Sint-Gillis\nIncumbent: Econocom Managed Ser
+ vices\nFramework agreement\nAward notice: https://ted.europa.eu/en/notice/
+ -/detail/92543-2024
+URL:https://ted.europa.eu/en/notice/-/detail/92543-2024
+END:VEVENT
+BEGIN:VEVENT
+UID:93315-2024@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270701
+DTEND;VALUE=DATE:20270702
+SUMMARY:Watch for re-tender: eMarket 606 - Junior Technicien User Support
+DESCRIPTION:Contract ends (estimate): 2028-01-01 (start + duration (unit gu
+ essed))\nBuyer: Infrabel sa\, Sint-Gillis\nIncumbent: IMALINK N.V.\nFramew
+ ork agreement\nAward notice: https://ted.europa.eu/en/notice/-/detail/9331
+ 5-2024
+URL:https://ted.europa.eu/en/notice/-/detail/93315-2024
+END:VEVENT
+BEGIN:VEVENT
+UID:17284-2024@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270702
+DTEND;VALUE=DATE:20270703
+SUMMARY:Watch for re-tender: Senior developer - ABAP HR/Fiori
+DESCRIPTION:Contract ends (estimate): 2028-01-02 (start + duration (unit gu
+ essed))\nBuyer: HR RAIL\, Bruxelles\nIncumbent: E.D.IT.\nFramework agreeme
+ nt\nAward notice: https://ted.europa.eu/en/notice/-/detail/17284-2024
+URL:https://ted.europa.eu/en/notice/-/detail/17284-2024
+END:VEVENT
+BEGIN:VEVENT
+UID:216831-2024@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270702
+DTEND;VALUE=DATE:20270703
+SUMMARY:Watch for re-tender: Dataminer Support
+DESCRIPTION:Contract ends (estimate): 2028-01-02 (start + duration (unit gu
+ essed))\nBuyer: VRT\, Brussel\nIncumbent: SKYLINE COMMUNICATIONS\nAward no
+ tice: https://ted.europa.eu/en/notice/-/detail/216831-2024
+URL:https://ted.europa.eu/en/notice/-/detail/216831-2024
+END:VEVENT
+BEGIN:VEVENT
+UID:857362-2025@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270705
+DTEND;VALUE=DATE:20270706
+SUMMARY:Watch for re-tender: Raamovereenkomst voor liftmonitoring met bijho
+ rend softwareplatform
+DESCRIPTION:Contract ends (estimate): 2028-01-05 (end date in notice)\nBuye
+ r: Woonhaven Antwerpen\, Antwerpen\nIncumbent: SAFELINE EUROPE\nAwarded va
+ lue: EUR 319 k\nFramework agreement\nAward notice: https://ted.europa.eu/e
+ n/notice/-/detail/857362-2025
+URL:https://ted.europa.eu/en/notice/-/detail/857362-2025
+END:VEVENT
+BEGIN:VEVENT
+UID:251081-2025@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270706
+DTEND;VALUE=DATE:20270707
+SUMMARY:Watch for re-tender: Le présent marché porte sur des services des
+  maintenances logicielle\, licences software\, support et extensions de la
+  plateforme FAS.
+DESCRIPTION:Contract ends (estimate): 2028-01-06 (start + duration)\nBuyer:
+  SERVICE PUBLIC FÉDÉRAL STRATÉGIE ET APPUI\, Bruxelles\nIncumbent: Cron
+ os Public Services NV\, Devoteam\nAwarded value: EUR 18 M\nFramework agree
+ ment\nAward notice: https://ted.europa.eu/en/notice/-/detail/251081-2025
+URL:https://ted.europa.eu/en/notice/-/detail/251081-2025
+END:VEVENT
+BEGIN:VEVENT
+UID:255148-2025@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270709
+DTEND;VALUE=DATE:20270710
+SUMMARY:Watch for re-tender: Spécialiste interface d’application
+DESCRIPTION:Contract ends (estimate): 2028-01-09 (start + duration)\nBuyer:
+  SERVICE PUBLIC FÉDÉRAL STRATÉGIE ET APPUI\, Brussel\nIncumbent: CAPGEM
+ INI BELGIUM\nAwarded value: EUR 719 k\nAward notice: https://ted.europa.eu
+ /en/notice/-/detail/255148-2025
+URL:https://ted.europa.eu/en/notice/-/detail/255148-2025
+END:VEVENT
+BEGIN:VEVENT
+UID:76508-2024@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270710
+DTEND;VALUE=DATE:20270711
+SUMMARY:Watch for re-tender: Accord-cadre pour l'achat de licences Mendix
+DESCRIPTION:Contract ends (estimate): 2028-01-10 (end date in notice)\nBuye
+ r: TUC RAIL sa\, Sint-Gillis\nIncumbent: DELAWARE\nFramework agreement\nAw
+ ard notice: https://ted.europa.eu/en/notice/-/detail/76508-2024
+URL:https://ted.europa.eu/en/notice/-/detail/76508-2024
+END:VEVENT
+BEGIN:VEVENT
+UID:47911-2024@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270712
+DTEND;VALUE=DATE:20270713
+SUMMARY:Watch for re-tender: 2022M097 - Marché relatif à la maintenance\,
+  au support et à l’assistance de l’application GestIA du Service publ
+ ic de Wallonie
+DESCRIPTION:Contract ends (estimate): 2028-01-12 (start + duration (unit gu
+ essed))\nBuyer: Service public de wallonie\, Namur\nIncumbent: Network Res
+ earch Belgium SA (NRB SA)\nAwarded value: EUR 582 k\nFramework agreement\n
+ Award notice: https://ted.europa.eu/en/notice/-/detail/47911-2024
+URL:https://ted.europa.eu/en/notice/-/detail/47911-2024
+END:VEVENT
+BEGIN:VEVENT
+UID:311788-2024@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270715
+DTEND;VALUE=DATE:20270716
+SUMMARY:Watch for re-tender: SERVICE DE SECURITY OPERATION CENTER (SOC)
+DESCRIPTION:Contract ends (estimate): 2028-01-15 (start + duration (unit gu
+ essed))\nBuyer: HUmani SC\, Charleroi\nIncumbent: EXCELLIUM SERVICES BELGI
+ UM SA\nAwarded value: EUR 1.6 M\nAward notice: https://ted.europa.eu/en/no
+ tice/-/detail/311788-2024
+URL:https://ted.europa.eu/en/notice/-/detail/311788-2024
+END:VEVENT
+BEGIN:VEVENT
+UID:618600-2024@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270719
+DTEND;VALUE=DATE:20270720
+SUMMARY:Watch for re-tender: 7.5.2.171. Appui technique pour l'exécution d
+ e la transition vers une nouvelle infrastructure TIC
+DESCRIPTION:Contract ends (estimate): 2028-01-19 (start + duration (unit gu
+ essed))\nBuyer: SPF Mobilité et Transports\, Sint-Joost-ten-Node\nIncumbe
+ nt: CRONOS PUBLIC SERVICES\nAward notice: https://ted.europa.eu/en/notice/
+ -/detail/618600-2024
+URL:https://ted.europa.eu/en/notice/-/detail/618600-2024
+END:VEVENT
+BEGIN:VEVENT
+UID:560875-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270727
+DTEND;VALUE=DATE:20270728
+SUMMARY:Watch for re-tender: Design\, Development and Deployment of Public-
+ Facing Multilingual Chatbots to Support the Implementation of the Digital 
+ Services Act (DSA) and the Artificial Intelligence Act (AI A
+DESCRIPTION:Contract ends (estimate): 2028-01-27 (start + duration)\nBuyer:
+  European Commission\, DG CNECT - Communications Networks\, Content and Te
+ chnology\, Brussels\nIncumbent: NTT DATA BELGIQUE\, deepset GmbH\nAwarded 
+ value: EUR 149 k\nAward notice: https://ted.europa.eu/en/notice/-/detail/5
+ 60875-2026
+URL:https://ted.europa.eu/en/notice/-/detail/560875-2026
+END:VEVENT
+BEGIN:VEVENT
+UID:174694-2024@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270801
+DTEND;VALUE=DATE:20270802
+SUMMARY:Watch for re-tender: Serverbeheer
+DESCRIPTION:Contract ends (estimate): 2028-02-01 (start + duration (unit gu
+ essed))\nBuyer: Fluvius System Operator cv (Speciale Sectoren)\, Melle\nIn
+ cumbent: CEGEKA\nFramework agreement\nAward notice: https://ted.europa.eu/
+ en/notice/-/detail/174694-2024
+URL:https://ted.europa.eu/en/notice/-/detail/174694-2024
+END:VEVENT
+BEGIN:VEVENT
+UID:757953-2024@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270813
+DTEND;VALUE=DATE:20270814
+SUMMARY:Watch for re-tender: DIENSTVERLENING Onderhoud en bijkomende dienst
+ verlening voor websites van Emmaüs
+DESCRIPTION:Contract ends (estimate): 2028-02-13 (end date in notice)\nBuye
+ r: EMMAUS VZW\, Mechelen\nIncumbent: MEDIAMIXER BVBA\nAwarded value: EUR 2
+ .0 M\nFramework agreement\nAward notice: https://ted.europa.eu/en/notice/-
+ /detail/757953-2024
+URL:https://ted.europa.eu/en/notice/-/detail/757953-2024
+END:VEVENT
+BEGIN:VEVENT
+UID:179074-2025@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270814
+DTEND;VALUE=DATE:20270815
+SUMMARY:Watch for re-tender: 2024-CSO-PDC-002 - Provision of consultancy an
+ d co-sourcing services for Project Management and Innovation Support for t
+ he delivery of the EIF Digital Transformation Programme
+DESCRIPTION:Contract ends (estimate): 2028-02-14 (start + duration)\nBuyer:
+  European Investment Fund / European Commission\, Luxembourg / Brussels\nI
+ ncumbent: Accenture SARL\, Joint tender led by DELOITTE TAX & CONSULTING\n
+ Awarded value: EUR 12 M\nFramework agreement\nAward notice: https://ted.eu
+ ropa.eu/en/notice/-/detail/179074-2025
+URL:https://ted.europa.eu/en/notice/-/detail/179074-2025
+END:VEVENT
+BEGIN:VEVENT
+UID:144045-2024@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270822
+DTEND;VALUE=DATE:20270823
+SUMMARY:Watch for re-tender: Provision of External Consultancy Services (EX
+ TRA-NG)
+DESCRIPTION:Contract ends (estimate): 2028-02-22 (start + duration)\nBuyer:
+  European Union Agency for the Operational Management of Large-Scale IT Sy
+ stems in the Area of Freedom\, Security and Justice (eu-LISA) / European C
+ ommission\, Directorate-General for Migration and Home Affairs (HOME)\, Ta
+ llinn / Brussels\nIncumbent: SEIDOR CONSULTING SL\, FINCONS S.p.A\, ALMAVI
+ VA DE BELGIQUE SA\, THALERIA SA\, UNISYSTEMS LUXEMBOURG S.A.R.L\, UNI SYST
+ EMS INFORMATION TECHNOLOGY SYSTEMS COMMERCIAL SINGLE MEMBER SOCIETE ANONYM
+ E\, UNISYS BELGIUM SA\, ENGINEERING - INGEGNERIA INFORMATICA S.p.A\, NTT D
+ ATA BELGIQUE SRL\, NETCOMPANY-INTRASOFT SA\, COSMOTE GLOBAL SOLUTIONS NV\,
+  NETWORK RESEARCH BELGIUM SA\nAwarded value: EUR 76 M\nFramework agreement
+ \nAward notice: https://ted.europa.eu/en/notice/-/detail/144045-2024
+URL:https://ted.europa.eu/en/notice/-/detail/144045-2024
+END:VEVENT
+BEGIN:VEVENT
+UID:214261-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270827
+DTEND;VALUE=DATE:20270828
+SUMMARY:Watch for re-tender: Content Delivery Network (CDN)
+DESCRIPTION:Contract ends (estimate): 2028-02-27 (start + duration)\nBuyer:
+  De Vlaamse Radio en Televisieomroep\, Schaarbeek\nIncumbent: Orange\, Fas
+ tly\, Vualto B.V.\nAwarded value: EUR 1.6 M\nFramework agreement\nAward no
+ tice: https://ted.europa.eu/en/notice/-/detail/214261-2026
+URL:https://ted.europa.eu/en/notice/-/detail/214261-2026
+END:VEVENT
+BEGIN:VEVENT
+UID:385003-2025@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270829
+DTEND;VALUE=DATE:20270830
+SUMMARY:Watch for re-tender: Licences campus Mathworks
+DESCRIPTION:Contract ends (estimate): 2028-02-29 (end date in notice)\nBuye
+ r: Université Libre de Bruxelles\, Bruxelles\nIncumbent: THE MATHWORKS\nA
+ warded value: EUR 377 k\nAward notice: https://ted.europa.eu/en/notice/-/d
+ etail/385003-2025
+URL:https://ted.europa.eu/en/notice/-/detail/385003-2025
+END:VEVENT
+BEGIN:VEVENT
+UID:770708-2025@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270829
+DTEND;VALUE=DATE:20270830
+SUMMARY:Watch for re-tender: Maintenance corrective SAP
+DESCRIPTION:Contract ends (estimate): 2028-02-29 (end date in notice)\nBuye
+ r: Société Digitale des Eaux de Wallonie\, Verviers\nIncumbent: FLEXSO B
+ RUSSELS\, DELAWARE CONSULTING\, PERSOLIS\, MICROPOLE CONSULTING BELGIUM\nA
+ warded value: EUR 7.5 M\nAward notice: https://ted.europa.eu/en/notice/-/d
+ etail/770708-2025
+URL:https://ted.europa.eu/en/notice/-/detail/770708-2025
+END:VEVENT
+BEGIN:VEVENT
+UID:124688-2024@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270901
+DTEND;VALUE=DATE:20270902
+SUMMARY:Watch for re-tender: Raamovereenkomst voor inhuren van ICT- profiel
+ en
+DESCRIPTION:Contract ends (estimate): 2028-03-01 (start + duration (unit gu
+ essed))\nBuyer: Vrije Universiteit Brussel\, Brussel\nIncumbent: PwC\, 3D-
+ ICT\, BDO Advisory BV\, Cegeka nv\, Contraste Europe\, Fujitsu\, IT-Planet
+  NV\, KPMG ADVISORY\, Ordina Belgium\, Tobania NV\, Cronos Public Services
+  NV\, BUSINESS and DECISION BENELUX\nAwarded value: EUR 38 M\nFramework ag
+ reement\nAward notice: https://ted.europa.eu/en/notice/-/detail/124688-202
+ 4
+URL:https://ted.europa.eu/en/notice/-/detail/124688-2024
+END:VEVENT
+BEGIN:VEVENT
+UID:183094-2024@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270901
+DTEND;VALUE=DATE:20270902
+SUMMARY:Watch for re-tender: 0000747533 - 662
+DESCRIPTION:Contract ends (estimate): 2028-03-01 (start + duration (unit gu
+ essed))\nBuyer: Infrabel sa\, Sint-Gillis\nIncumbent: ELMOS\nFramework agr
+ eement\nAward notice: https://ted.europa.eu/en/notice/-/detail/183094-2024
+URL:https://ted.europa.eu/en/notice/-/detail/183094-2024
+END:VEVENT
+BEGIN:VEVENT
+UID:184728-2025@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270901
+DTEND;VALUE=DATE:20270902
+SUMMARY:Watch for re-tender: Solutions logicielles ESRI
+DESCRIPTION:Contract ends (estimate): 2028-03-01 (start + duration)\nBuyer:
+  Infrabel sa / Tuc Rail\, Sint-Gillis / Saint-Gilles\nIncumbent: Spatial I
+ ntelligence Genuine & Generic IT Solutions\nAwarded value: EUR 729 k\nFram
+ ework agreement\nAward notice: https://ted.europa.eu/en/notice/-/detail/18
+ 4728-2025
+URL:https://ted.europa.eu/en/notice/-/detail/184728-2025
+END:VEVENT
+BEGIN:VEVENT
+UID:213339-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270904
+DTEND;VALUE=DATE:20270905
+SUMMARY:Watch for re-tender: European Digital Media Observatory
+DESCRIPTION:Contract ends (estimate): 2028-03-04 (start + duration)\nBuyer:
+  European Commission\, DG CNECT - Communications Networks\, Content and Te
+ chnology\, Brussels\nIncumbent: ISTITUTO UNIVERSITARIO EUROPEO\, ATC A.E.\
+ , GLOBSEC\, MEDEA: MEDIA & LEARNING IVZW\, THE FACT-CHECKING FACTORY SOCIE
+ TA A RESPONSABILITA LIMITATA\nAwarded value: EUR 2.6 M\nAward notice: http
+ s://ted.europa.eu/en/notice/-/detail/213339-2026
+URL:https://ted.europa.eu/en/notice/-/detail/213339-2026
+END:VEVENT
+BEGIN:VEVENT
+UID:534508-2024@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270904
+DTEND;VALUE=DATE:20270905
+SUMMARY:Watch for re-tender: TRANSFORMATION DU PAYSAGE APPLICATIF DE BIO
+DESCRIPTION:Contract ends (estimate): 2028-03-04 (start + duration (unit gu
+ essed))\nBuyer: Société Belge d'Investissement pour les Pays en Dévelop
+ pement SA\, Brussel\nIncumbent: NETWORK RESEARCH BELGIUM S.A.\nFramework a
+ greement\nAward notice: https://ted.europa.eu/en/notice/-/detail/534508-20
+ 24
+URL:https://ted.europa.eu/en/notice/-/detail/534508-2024
+END:VEVENT
+BEGIN:VEVENT
+UID:688802-2024@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20271001
+DTEND;VALUE=DATE:20271002
+SUMMARY:Watch for re-tender: Aanleveren van een boekhoudkundig en financiee
+ l systeem aan Wonen in Limburg (WiL)
+DESCRIPTION:Contract ends (estimate): 2028-03-31 (end date in notice)\nBuye
+ r: Archief / Wonen in Limburg\, Helchteren / Helchteren\nIncumbent: AXI\nA
+ warded value: EUR 777 k\nAward notice: https://ted.europa.eu/en/notice/-/d
+ etail/688802-2024
+URL:https://ted.europa.eu/en/notice/-/detail/688802-2024
+END:VEVENT
+BEGIN:VEVENT
+UID:310486-2024@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20271001
+DTEND;VALUE=DATE:20271002
+SUMMARY:Watch for re-tender: Emarket 569 - Senior Angular Developer
+DESCRIPTION:Contract ends (estimate): 2028-04-01 (start + duration (unit gu
+ essed))\nBuyer: Infrabel sa\, Sint-Gillis\nIncumbent: not published\nFrame
+ work agreement\nAward notice: https://ted.europa.eu/en/notice/-/detail/310
+ 486-2024
+URL:https://ted.europa.eu/en/notice/-/detail/310486-2024
+END:VEVENT
+BEGIN:VEVENT
+UID:52057-2025@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20271001
+DTEND;VALUE=DATE:20271002
+SUMMARY:Watch for re-tender: Services pour des connections VPN avec SWIFTNE
+ T
+DESCRIPTION:Contract ends (estimate): 2028-04-01 (start + duration)\nBuyer:
+  Banque nationale de Belgique\, Brussel\nIncumbent: Orange Business Belgiu
+ m\, Colt Technology Services\nAwarded value: EUR 267 k\nAward notice: http
+ s://ted.europa.eu/en/notice/-/detail/52057-2025
+URL:https://ted.europa.eu/en/notice/-/detail/52057-2025
+END:VEVENT
+BEGIN:VEVENT
+UID:578189-2025@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20271001
+DTEND;VALUE=DATE:20271002
+SUMMARY:Watch for re-tender: Pentesting et ethical hacking
+DESCRIPTION:Contract ends (estimate): 2028-04-01 (start + duration)\nBuyer:
+  SNCB\, Sint-Gillis\nIncumbent: PricewaterhouseCoopers Enterprise Advisory
+ \, CRONOS PUBLIC SERVICES\, NVISO Belgium\nAwarded value: EUR 600 k\nFrame
+ work agreement\nAward notice: https://ted.europa.eu/en/notice/-/detail/578
+ 189-2025
+URL:https://ted.europa.eu/en/notice/-/detail/578189-2025
+END:VEVENT
+BEGIN:VEVENT
+UID:200990-2024@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20271003
+DTEND;VALUE=DATE:20271004
+SUMMARY:Watch for re-tender: QR-CODE & BOUTON DE PAIEMENT
+DESCRIPTION:Contract ends (estimate): 2028-04-03 (start + duration (unit gu
+ essed))\nBuyer: Solidaris Brabant / Solidaris Zorgkas\, zorgkas van de soc
+ ialistische mutualiteiten\, Brussel / Bruxelles\nIncumbent: Doccle BV\nAwa
+ rd notice: https://ted.europa.eu/en/notice/-/detail/200990-2024
+URL:https://ted.europa.eu/en/notice/-/detail/200990-2024
+END:VEVENT
+BEGIN:VEVENT
+UID:215548-2024@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20271003
+DTEND;VALUE=DATE:20271004
+SUMMARY:Watch for re-tender: Transformation du paysage applicatif du CBIP
+DESCRIPTION:Contract ends (estimate): 2028-04-03 (start + duration (unit gu
+ essed))\nBuyer: Centre Belge d'Information Pharmacothérapeutique asbl / C
+ onseil d'Etat\, Avenue Galilée 5/03 1210 Bruxelles / Bruxelles\nIncumbent
+ : Network Research Belgium S.A.\nAwarded value: EUR 400 k\nFramework agree
+ ment\nAward notice: https://ted.europa.eu/en/notice/-/detail/215548-2024
+URL:https://ted.europa.eu/en/notice/-/detail/215548-2024
+END:VEVENT
+BEGIN:VEVENT
+UID:453765-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20271004
+DTEND;VALUE=DATE:20271005
+SUMMARY:Watch for re-tender: Implementatie en ondersteuning van een nieuw z
+ iekenhuisinformatiesysteem
+DESCRIPTION:Contract ends (estimate): 2028-04-04 (end date in notice)\nBuye
+ r: Klief\, Oostende\nIncumbent: ZORGI\nAwarded value: EUR 2.8 M\nAward not
+ ice: https://ted.europa.eu/en/notice/-/detail/453765-2026
+URL:https://ted.europa.eu/en/notice/-/detail/453765-2026
+END:VEVENT
+BEGIN:VEVENT
+UID:275800-2024@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20271005
+DTEND;VALUE=DATE:20271006
+SUMMARY:Watch for re-tender: RENOUVELLEMENT\, ACQUISITION ET MAINTENANCE DE
+ S LICENCES AUTODESK-AUTOCAD ET COVADIS
+DESCRIPTION:Contract ends (estimate): 2028-04-05 (start + duration (unit gu
+ essed))\nBuyer: Intercommunale de Développement Economique et d'Aménagem
+ ent du Coeur du Hainaut\, Mons\nIncumbent: ARKANCE SYSTEMS BENELUX\nAward 
+ notice: https://ted.europa.eu/en/notice/-/detail/275800-2024
+URL:https://ted.europa.eu/en/notice/-/detail/275800-2024
+END:VEVENT
+BEGIN:VEVENT
+UID:228673-2025@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20271007
+DTEND;VALUE=DATE:20271008
+SUMMARY:Watch for re-tender: Accord-cadre : prestation de services d’expe
+ rts auprès du Service Droit de l’économie numérique
+DESCRIPTION:Contract ends (estimate): 2028-04-07 (start + duration)\nBuyer:
+  SPF Economie\, PME\, Classes moyennes et Energie / Conseil d'Etat\, Sint-
+ Joost-ten-Node / Rue de la Science 33\, 1000 Bruxelles\nIncumbent: Cyber P
+ raxis\nAwarded value: EUR 149 k\nFramework agreement\nAward notice: https:
+ //ted.europa.eu/en/notice/-/detail/228673-2025
+URL:https://ted.europa.eu/en/notice/-/detail/228673-2025
+END:VEVENT
+BEGIN:VEVENT
+UID:267121-2025@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20271014
+DTEND;VALUE=DATE:20271015
+SUMMARY:Watch for re-tender: Medewerkersplanning
+DESCRIPTION:Contract ends (estimate): 2028-04-14 (end date in notice)\nBuye
+ r: AG Digipolis Antwerpen\, Antwerpen\nIncumbent: ORTEC BELGIUM\nAwarded v
+ alue: EUR 5.4 M\nAward notice: https://ted.europa.eu/en/notice/-/detail/26
+ 7121-2025
+URL:https://ted.europa.eu/en/notice/-/detail/267121-2025
+END:VEVENT
+BEGIN:VEVENT
+UID:308744-2024@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20271027
+DTEND;VALUE=DATE:20271028
+SUMMARY:Watch for re-tender: Accord-cadre de service pour la mise en place 
+ d'une solution de tableau de bord dans le cadre du monitoring des assets I
+ T et Telecom d'Infrabel
+DESCRIPTION:Contract ends (estimate): 2028-04-27 (start + duration (unit gu
+ essed))\nBuyer: Infrabel sa\, Saint-Gilles\nIncumbent: VanTosh\, ORANGE BE
+ LGIUM\nAwarded value: EUR 830 k\nAward notice: https://ted.europa.eu/en/no
+ tice/-/detail/308744-2024
+URL:https://ted.europa.eu/en/notice/-/detail/308744-2024
+END:VEVENT
+BEGIN:VEVENT
+UID:346234-2025@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20271028
+DTEND;VALUE=DATE:20271029
+SUMMARY:Watch for re-tender: Naar een stadsbreed modern analytics platform
+DESCRIPTION:Contract ends (estimate): 2028-04-28 (end date in notice)\nBuye
+ r: AG Digipolis Antwerpen\, Antwerpen\nIncumbent: Deloitte Consulting & Ad
+ visory\nAwarded value: EUR 6.0 M\nFramework agreement\nAward notice: https
+ ://ted.europa.eu/en/notice/-/detail/346234-2025
+URL:https://ted.europa.eu/en/notice/-/detail/346234-2025
+END:VEVENT
+BEGIN:VEVENT
+UID:310234-2024@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20271030
+DTEND;VALUE=DATE:20271031
+SUMMARY:Watch for re-tender: Raamovereenkomst voor een digitaal toetsplatfo
+ rm
+DESCRIPTION:Contract ends (estimate): 2028-04-30 (end date in notice)\nBuye
+ r: Katholieke Hogeschool Vives Zuid vzw\, Kortrijk\nIncumbent: Televic Edu
+ cation nv\nFramework agreement\nAward notice: https://ted.europa.eu/en/not
+ ice/-/detail/310234-2024
+URL:https://ted.europa.eu/en/notice/-/detail/310234-2024
+END:VEVENT
+BEGIN:VEVENT
+UID:51503-2025@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20271117
+DTEND;VALUE=DATE:20271118
+SUMMARY:Watch for re-tender: Onderhoud en subscription van Oracle licenties
+  (DB en ERP)
+DESCRIPTION:Contract ends (estimate): 2028-05-17 (start + duration)\nBuyer:
+  Banque nationale de Belgique\, Bruxelles\nIncumbent: ORACLE BELGIUM\nAwar
+ ded value: EUR 2.6 M\nAward notice: https://ted.europa.eu/en/notice/-/deta
+ il/51503-2025
+URL:https://ted.europa.eu/en/notice/-/detail/51503-2025
+END:VEVENT
+BEGIN:VEVENT
+UID:454825-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20271121
+DTEND;VALUE=DATE:20271122
+SUMMARY:Watch for re-tender: ILIAS Solutions for Ukraine - 2026
+DESCRIPTION:Contract ends (estimate): 2028-05-21 (start + duration)\nBuyer:
+  Ministère de la Défense\, Evere\nIncumbent: ILIAS Solutions\nAwarded va
+ lue: EUR 30 M\nAward notice: https://ted.europa.eu/en/notice/-/detail/4548
+ 25-2026
+URL:https://ted.europa.eu/en/notice/-/detail/454825-2026
+END:VEVENT
+BEGIN:VEVENT
+UID:544590-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20271128
+DTEND;VALUE=DATE:20271129
+SUMMARY:Watch for re-tender: Informatiebeveiligingsbeheer en CISO-ondersteu
+ ning voor het Ziekenhuis Oost-Limburg
+DESCRIPTION:Contract ends (estimate): 2028-05-28 (start + duration)\nBuyer:
+  Ziekenhuis Oost-Limburg\, Genk\nIncumbent: PHI-39\nAwarded value: EUR 340
+  k\nAward notice: https://ted.europa.eu/en/notice/-/detail/544590-2026
+URL:https://ted.europa.eu/en/notice/-/detail/544590-2026
+END:VEVENT
+BEGIN:VEVENT
+UID:473185-2025@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20271201
+DTEND;VALUE=DATE:20271202
+SUMMARY:Watch for re-tender: Marché public concernant la fourniture d’ou
+ tils et de services ICT spécialisés pour le compte du SPF Chancellerie d
+ u Premier Ministre et d’autres services et organismes publics fé
+DESCRIPTION:Contract ends (estimate): 2028-06-01 (start + duration)\nBuyer:
+  SPF Chancellerie du Premier Ministre / Centre pour la cybersécurité Bel
+ ge / Centre Fédéral d'Expertise des Soins de Santé (KCE) / SPF Mobilit
+ é et Transports / Musée royal de l'art et histoire / Banque nationale de
+  la Belgique / SPP Intégration Sociale / VSSE\, Brussel / Brussel / Bruss
+ el / Brussel / Brussel / Brussel / Brussel / Brussel\nIncumbent: NTT Belgi
+ um\, Telenet BV\, ATOS Beglium BV\, Damovo Technology Services NV\, Networ
+ k Research Belgium\, Underside sprl\, Proximus ICT\, Cronos Public Service
+ s NV\, Bechtle NV\, Inetum Realdolmen Belgium NVA\, Orange Cyberdefense\nA
+ warded value: EUR 41 M\nFramework agreement\nAward notice: https://ted.eur
+ opa.eu/en/notice/-/detail/473185-2025
+URL:https://ted.europa.eu/en/notice/-/detail/473185-2025
+END:VEVENT
+BEGIN:VEVENT
+UID:6707-2025@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20271203
+DTEND;VALUE=DATE:20271204
+SUMMARY:Watch for re-tender: Mission temporaire de consultance pour un seni
+ or testeur
+DESCRIPTION:Contract ends (estimate): 2028-06-03 (start + duration)\nBuyer:
+  Banque nationale de Belgique\, Brussel\nIncumbent: Computer Task Group Be
+ lgium\nAwarded value: EUR 546 k\nAward notice: https://ted.europa.eu/en/no
+ tice/-/detail/6707-2025
+URL:https://ted.europa.eu/en/notice/-/detail/6707-2025
+END:VEVENT
+BEGIN:VEVENT
+UID:335342-2024@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20271204
+DTEND;VALUE=DATE:20271205
+SUMMARY:Watch for re-tender: Accompagnement & Ressources Microsoft Dynamics
+  365 Sales & Customer Service
+DESCRIPTION:Contract ends (estimate): 2028-06-04 (start + duration (unit gu
+ essed))\nBuyer: MLOZ IT asbl\, Anderlecht\nIncumbent: NET IT\nFramework ag
+ reement\nAward notice: https://ted.europa.eu/en/notice/-/detail/335342-202
+ 4
+URL:https://ted.europa.eu/en/notice/-/detail/335342-2024
+END:VEVENT
+BEGIN:VEVENT
+UID:381557-2024@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20271204
+DTEND;VALUE=DATE:20271205
+SUMMARY:Watch for re-tender: XBRL and DPM Developments\, Management of Supe
+ rvisory Reporting Frameworks in the EU Financial Services and associated B
+ usiness Intelligence and Data Analytics Solutions
+DESCRIPTION:Contract ends (estimate): 2028-06-04 (start + duration)\nBuyer:
+  European Insurance and Occupational Pensions Authority / European Banking
+  Authority / European Securities and Markets Authority / European Union Ag
+ ency for the Cooperation of Energy Regulators / European Union Agency for 
+ the Operational Management of Large-Scale IT Systems in the Area of Freedo
+ m\, Security and Justice (eu-LISA) / Single Resolution Board (SRB)\, Frank
+ furt / Paris / Paris / Ljubljana / Tallinn / Brussels\nIncumbent: BR-AG PR
+ OSTA SPOLKA AKCYJNA\nAwarded value: EUR 11 M\nFramework agreement\nAward n
+ otice: https://ted.europa.eu/en/notice/-/detail/381557-2024
+URL:https://ted.europa.eu/en/notice/-/detail/381557-2024
+END:VEVENT
+BEGIN:VEVENT
+UID:393360-2024@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20271205
+DTEND;VALUE=DATE:20271206
+SUMMARY:Watch for re-tender: Ondersteuning en projecten SAP-omgeving
+DESCRIPTION:Contract ends (estimate): 2028-06-05 (start + duration (unit gu
+ essed))\nBuyer: De Vlaamse Radio en Televisieomroep\, Schaarbeek\nIncumben
+ t: DELAWARE CONSULTING\, NorthgateArinso Belgium\, TheValueChain\nFramewor
+ k agreement\nAward notice: https://ted.europa.eu/en/notice/-/detail/393360
+ -2024
+URL:https://ted.europa.eu/en/notice/-/detail/393360-2024
+END:VEVENT
+BEGIN:VEVENT
+UID:498010-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20271211
+DTEND;VALUE=DATE:20271212
+SUMMARY:Watch for re-tender: Accord-cadre de services avec adjudicataire un
+ ique ayant pour objet le soutien dans les projets d'optimisation et de tra
+ nsformation du SPW Finances
+DESCRIPTION:Contract ends (estimate): 2028-06-11 (start + duration)\nBuyer:
+  Service public de wallonie\, Namur\nIncumbent: Aprico Consultants\nAwarde
+ d value: EUR 4.0 M\nFramework agreement\nAward notice: https://ted.europa.
+ eu/en/notice/-/detail/498010-2026
+URL:https://ted.europa.eu/en/notice/-/detail/498010-2026
+END:VEVENT
+END:VCALENDAR

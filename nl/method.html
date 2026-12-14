@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="nl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Hoe Re-tender Radar schat wanneer een overheidsopdracht afloopt</title>
+<meta name="description" content="Bron, methode en beperkingen van de geschatte einddata: gunningsaankondigingen op TED, einddatum of start + looptijd, verlengingsopties en vroegtijdige beëindiging.">
+<link rel="canonical" href="https://arvtekearn.github.io/retender-radar/nl/method.html">
+<link rel="alternate" hreflang="en" href="https://arvtekearn.github.io/retender-radar/method.html">
+<link rel="alternate" hreflang="fr" href="https://arvtekearn.github.io/retender-radar/fr/method.html">
+<link rel="alternate" hreflang="nl" href="https://arvtekearn.github.io/retender-radar/nl/method.html">
+<link rel="alternate" hreflang="de" href="https://arvtekearn.github.io/retender-radar/de/method.html">
+<link rel="alternate" hreflang="x-default" href="https://arvtekearn.github.io/retender-radar/method.html">
+<meta property="og:title" content="Hoe Re-tender Radar schat wanneer een overheidsopdracht afloopt"><meta property="og:description" content="Bron, methode en beperkingen van de geschatte einddata: gunningsaankondigingen op TED, einddatum of start + looptijd, verlengingsopties en vroegtijdige beëindiging."><meta property="og:type" content="website">
+<link rel="stylesheet" href="../style.css"></head><body>
+<header><a href="../nl/index.html">Re-tender Radar</a> · aflopende overheidsopdrachten, zodat u zich voorbereidt vóór de nieuwe aanbesteding<span class="lang"><a href="../method.html" hreflang="en" lang="en" title="English">EN</a> <a href="../fr/method.html" hreflang="fr" lang="fr" title="Français">FR</a> <b>NL</b> <a href="../de/method.html" hreflang="de" lang="de" title="Deutsch">DE</a></span></header>
+<main>
+<h1>Hoe de einddatum wordt geschat</h1>
+<div class="intro">
+<h2>Bron</h2>
+<p>Gunningsaankondigingen gepubliceerd op <a href="https://ted.europa.eu">TED</a> (Tenders Electronic Daily) in eForms-formaat, dus sinds 25 oktober 2023, volgens het land van de aanbestedende dienst. Alleen procedures boven de Europese drempels staan op TED: opdrachten die alleen op nationale platforms verschijnen, ontbreken. De gegevens worden elke maandag bijgewerkt.</p>
+<h2>De schatting</h2>
+<ol>
+<li>Als de aankondiging een <b>einddatum</b> van de opdracht geeft, gebruiken we die. Bij meerdere percelen telt de laatste einddatum.</li>
+<li>Anders nemen we de <b>startdatum</b> (of, als die ontbreekt, de datum van sluiting van de overeenkomst) plus de <b>looptijd</b>. Staat er een looptijd zonder eenheid, dan lezen we 10 of minder als jaren en 11 tot 120 als maanden.</li>
+<li>Looptijden langer dan 12 jaar vallen weg als waarschijnlijke tikfouten. Aankondigingen zonder einddatum en zonder looptijd ontbreken: ongeveer een derde van alle gunningsaankondigingen, meer in sommige landen.</li>
+</ol>
+<p>De datum “opvolgen vanaf”, gebruikt in de agenda-feeds, ligt 6 maanden voor het geschatte einde: aanbestedende diensten publiceren de nieuwe oproep meestal 3 tot 9 maanden voor het einde van een opdracht.</p>
+<p>We vergeleken steekproeven met de XML van de aankondigingen in België, Frankrijk en Duitsland: 9 op 9 klopten.</p>
+<h2>Beperkingen: controleer altijd de aankondiging</h2>
+<ul>
+<li><b>Verlengingsopties.</b> De gunningsaankondiging geeft de initiële looptijd. Veel opdrachten kunnen verlengd worden (de CSV-kolom <code>max_renewals</code> vermeldt het als de aankondiging het zegt) of via een wijziging verlengd: het echte einde kan later liggen.</li>
+<li><b>Vroegtijdige beëindiging.</b> Een aanbestedende dienst kan een opdracht vroeger beëindigen of eerder opnieuw aanbesteden: de nieuwe oproep kan sneller komen.</li>
+<li><b>Raamovereenkomsten</b> publiceren vaak het plafond als waarde, niet wat besteed werd. We tonen de waarde zoals gepubliceerd en tellen nooit op.</li>
+<li><b>Percelen</b> van één procedure worden samengevoegd tot één regel, met alle opdrachtnemers.</li>
+<li>TED-gegevens zijn zoals de aanbestedende dienst ze publiceerde: namen, data en bedragen kunnen fouten bevatten.</li>
+</ul>
+<p>Re-tender Radar is een onafhankelijk hulpmiddel, niet verbonden aan de Europese Unie. Elke regel linkt naar de aankondiging op TED.</p></div></main>
+<footer>Gegevens: gunningsaankondigingen op <a href="https://ted.europa.eu">TED</a> (eForms, gepubliceerd sinds 25 okt. 2023), © Europese Unie, hergebruikt volgens <a href="https://eur-lex.europa.eu/eli/dec/2011/833/oj">Besluit 2011/833/EU van de Commissie</a>. Einddata zijn schattingen uit de aankondiging (einddatum, of start + looptijd); controleer de aankondiging. Niet verbonden aan de EU. <a href="../nl/method.html">Hoe de einddatum wordt geschat</a>.</footer>
+</body></html>

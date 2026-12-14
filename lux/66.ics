@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ArvtekEarn//Re-tender Radar//EN
+CALSCALE:GREGORIAN
+X-WR-CALNAME:Re-tender Radar: Financial and insurance services (Luxembourg)
+BEGIN:VEVENT
+UID:167179-2024@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270909
+DTEND;VALUE=DATE:20270910
+SUMMARY:Watch for re-tender: Prestation de services en matière d’assuran
+ ce de véhicules motorisés du Parlement européen
+DESCRIPTION:Contract ends (estimate): 2028-03-09 (start + duration)\nBuyer:
+  European Parliament\, INLO - Directorate-General for Infrastructure and L
+ ogistics\, Luxembourg\nIncumbent: LE FOYER ASSURANCES COMPAGNIE LUXEMBOURG
+ EOISE SA\nAwarded value: EUR 400 k\nFramework agreement\nAward notice: htt
+ ps://ted.europa.eu/en/notice/-/detail/167179-2024
+URL:https://ted.europa.eu/en/notice/-/detail/167179-2024
+END:VEVENT
+END:VCALENDAR

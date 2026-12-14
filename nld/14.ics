@@ -1,0 +1,57 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ArvtekEarn//Re-tender Radar//EN
+CALSCALE:GREGORIAN
+X-WR-CALNAME:Re-tender Radar: Mining and basic metals (Netherlands)
+BEGIN:VEVENT
+UID:427932-2025@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:Watch for re-tender: Levering substraten en afvoer van grond\, groe
+ n-en restafval [raamovereenkomst ’25 – ’27 en mogelijk ’28 en ‘2
+ 9]\, gemeente Apeldoorn
+DESCRIPTION:Contract ends (estimate): 2027-07-01 (start + duration)\nBuyer:
+  Gemeente Apeldoorn\, team Inkoop\, Apeldoorn\nIncumbent: Van Werven Afval
+ inzameling B.V.\nAwarded value: EUR 2.4 M\nFramework agreement\nAward noti
+ ce: https://ted.europa.eu/en/notice/-/detail/427932-2025
+URL:https://ted.europa.eu/en/notice/-/detail/427932-2025
+END:VEVENT
+BEGIN:VEVENT
+UID:581451-2025@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270330
+DTEND;VALUE=DATE:20270331
+SUMMARY:Watch for re-tender: Strooizout type Vacuum wegenzout
+DESCRIPTION:Contract ends (estimate): 2027-09-30 (end date in notice)\nBuye
+ r: Gemeente Súdwest-Fryslân\, SNEEK\nIncumbent: Nobian Industrial Chemic
+ als B.V.\nAwarded value: EUR 1\nAward notice: https://ted.europa.eu/en/not
+ ice/-/detail/581451-2025
+URL:https://ted.europa.eu/en/notice/-/detail/581451-2025
+END:VEVENT
+BEGIN:VEVENT
+UID:815885-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270530
+DTEND;VALUE=DATE:20270531
+SUMMARY:Watch for re-tender: 1-L-0040524-26 Leveren van diverse soorten zan
+ d
+DESCRIPTION:Contract ends (estimate): 2027-11-30 (end date in notice)\nBuye
+ r: Gemeente Rotterdam\, Rotterdam\nIncumbent: Boskalis Nederland\, Handels
+ bedrijf Mineralis B.V.\nAwarded value: EUR 2\nFramework agreement\nAward n
+ otice: https://ted.europa.eu/en/notice/-/detail/815885-2026
+URL:https://ted.europa.eu/en/notice/-/detail/815885-2026
+END:VEVENT
+BEGIN:VEVENT
+UID:155707-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20271001
+DTEND;VALUE=DATE:20271002
+SUMMARY:Watch for re-tender: Levering\, keuring en inname van grond
+DESCRIPTION:Contract ends (estimate): 2028-03-31 (end date in notice)\nBuye
+ r: Irado\, Schiedam\nIncumbent: Grondbank IJsselmonde B.V.\nAwarded value:
+  EUR 430 k\nFramework agreement\nAward notice: https://ted.europa.eu/en/no
+ tice/-/detail/155707-2026
+URL:https://ted.europa.eu/en/notice/-/detail/155707-2026
+END:VEVENT
+END:VCALENDAR

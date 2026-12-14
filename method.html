@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>How Re-tender Radar estimates when a public contract ends</title>
+<meta name="description" content="Source, method and limits of the estimated end dates: TED award notices, end date or start + duration, renewal options and early termination.">
+<link rel="canonical" href="https://arvtekearn.github.io/retender-radar/method.html">
+<link rel="alternate" hreflang="en" href="https://arvtekearn.github.io/retender-radar/method.html">
+<link rel="alternate" hreflang="fr" href="https://arvtekearn.github.io/retender-radar/fr/method.html">
+<link rel="alternate" hreflang="nl" href="https://arvtekearn.github.io/retender-radar/nl/method.html">
+<link rel="alternate" hreflang="de" href="https://arvtekearn.github.io/retender-radar/de/method.html">
+<link rel="alternate" hreflang="x-default" href="https://arvtekearn.github.io/retender-radar/method.html">
+<meta property="og:title" content="How Re-tender Radar estimates when a public contract ends"><meta property="og:description" content="Source, method and limits of the estimated end dates: TED award notices, end date or start + duration, renewal options and early termination."><meta property="og:type" content="website">
+<link rel="stylesheet" href="style.css"></head><body>
+<header><a href="index.html">Re-tender Radar</a> · public contracts ending soon, so you can prepare before the call<span class="lang"><b>EN</b> <a href="fr/method.html" hreflang="fr" lang="fr" title="Français">FR</a> <a href="nl/method.html" hreflang="nl" lang="nl" title="Nederlands">NL</a> <a href="de/method.html" hreflang="de" lang="de" title="Deutsch">DE</a></span></header>
+<main>
+<h1>How the end date is estimated</h1>
+<div class="intro">
+<h2>Source</h2>
+<p>Contract award notices published on <a href="https://ted.europa.eu">TED</a> (Tenders Electronic Daily) in the eForms format, i.e. since 25 October 2023, for the buyer’s country. Only procedures above the EU thresholds are on TED: contracts published only on national portals are not in this list. The data is refreshed every Monday.</p>
+<h2>The estimate</h2>
+<ol>
+<li>If the notice gives an <b>end date</b> for the contract, we use it. When a procedure has several lots, the latest end date wins.</li>
+<li>Otherwise we take the <b>start date</b> (or, if missing, the date the contract was concluded) and add the <b>duration</b>. When the notice gives a duration without a unit, 10 or less is read as years and 11 to 120 as months.</li>
+<li>Terms longer than 12 years are dropped as probable typos. Notices with neither an end date nor a duration are left out: about a third of all award notices, more in some countries.</li>
+</ol>
+<p>The “watch from” date, used in the calendar feeds, is 6 months before the estimated end: buyers usually publish the new call 3 to 9 months before a contract ends.</p>
+<p>We checked samples against the notice XML in Belgium, France and Germany: 9 out of 9 matched.</p>
+<h2>Limits: always check the notice</h2>
+<ul>
+<li><b>Renewal options and extensions.</b> Award notices give the initial term. Many contracts can be renewed (the CSV has a <code>max_renewals</code> column when the notice says so) or extended by amendment: the real end can be later.</li>
+<li><b>Early termination.</b> A buyer can end a contract early or re-tender before the end: the new call can come sooner.</li>
+<li><b>Framework agreements</b> often publish their ceiling as the value, not what was spent. We show the value as published and never add values up.</li>
+<li><b>Lots</b> of one procedure are merged into one line, with all the winners.</li>
+<li>TED data is as the buyer published it: names, dates and values can contain mistakes.</li>
+</ul>
+<p>Re-tender Radar is an independent tool, not affiliated with the European Union. Each line links to its notice on TED.</p></div></main>
+<footer>Data: <a href="https://ted.europa.eu">TED</a> award notices (eForms, published since 25 Oct 2023), © European Union, reused under <a href="https://eur-lex.europa.eu/eli/dec/2011/833/oj">Commission Decision 2011/833/EU</a>. End dates are estimates from the notice (end date, or start + duration); check the notice. Not affiliated with the EU. <a href="method.html">How the end date is estimated</a>.</footer>
+</body></html>

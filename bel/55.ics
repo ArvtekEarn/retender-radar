@@ -1,0 +1,238 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ArvtekEarn//Re-tender Radar//EN
+CALSCALE:GREGORIAN
+X-WR-CALNAME:Re-tender Radar: Hotel\, restaurant and catering services (Bel
+ gium)
+BEGIN:VEVENT
+UID:388834-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20261202
+DTEND;VALUE=DATE:20261203
+SUMMARY:Watch for re-tender: Logements d'étudiants étrangers en résidenc
+ e
+DESCRIPTION:Contract ends (estimate): 2027-06-02 (start + duration)\nBuyer:
+  Université de Liège\, Liège\nIncumbent: INTERNAT LIBRE DU COEUR DE LIE
+ GE asbl\nAwarded value: EUR 290 k\nFramework agreement\nAward notice: http
+ s://ted.europa.eu/en/notice/-/detail/388834-2026
+URL:https://ted.europa.eu/en/notice/-/detail/388834-2026
+END:VEVENT
+BEGIN:VEVENT
+UID:447276-2025@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20261210
+DTEND;VALUE=DATE:20261211
+SUMMARY:Watch for re-tender: MARCHÉ PUBLIC DE SERVICES AYANT POUR OBJET LA
+  LIVRAISON DE POTAGE FRAIS
+DESCRIPTION:Contract ends (estimate): 2027-06-10 (start + duration)\nBuyer:
+  Agence régionale pour la propreté - Bruxelles-Propreté\, Woluwe-Saint-
+ Pierre\nIncumbent: NEW GENERALE TRAITEUR SA\nAwarded value: EUR 322 k\nAwa
+ rd notice: https://ted.europa.eu/en/notice/-/detail/447276-2025
+URL:https://ted.europa.eu/en/notice/-/detail/447276-2025
+END:VEVENT
+BEGIN:VEVENT
+UID:322907-2024@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20261230
+DTEND;VALUE=DATE:20261231
+SUMMARY:Watch for re-tender: Aanstelling van een cateraar voor de aansturin
+ g van de centrale keuken\, de uitbating van het bezoekersrestaurant\, vend
+ ing toestellen en levering van koffietoestellen en koffie
+DESCRIPTION:Contract ends (estimate): 2027-06-30 (end date in notice)\nBuye
+ r: AZ Jan Portaels vzw\, Vilvoorde\nIncumbent: not published\nFramework ag
+ reement\nAward notice: https://ted.europa.eu/en/notice/-/detail/322907-202
+ 4
+URL:https://ted.europa.eu/en/notice/-/detail/322907-2024
+END:VEVENT
+BEGIN:VEVENT
+UID:527023-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270114
+DTEND;VALUE=DATE:20270115
+SUMMARY:Watch for re-tender: Accord-cadre mono-attributaire 2026 - 2030 : C
+ onfection en liaison chaude et livraison des repas pour les écoles commun
+ ales de la Ville de GEMBLOUX
+DESCRIPTION:Contract ends (estimate): 2027-07-14 (end date in notice)\nBuye
+ r: Ville de Gembloux\, GEMBLOUX\nIncumbent: TCO SERVICES SPRL\nAwarded val
+ ue: EUR 1.1 M\nFramework agreement\nAward notice: https://ted.europa.eu/en
+ /notice/-/detail/527023-2026
+URL:https://ted.europa.eu/en/notice/-/detail/527023-2026
+END:VEVENT
+BEGIN:VEVENT
+UID:367612-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
+SUMMARY:Watch for re-tender: Service de cantine scolaire durable
+DESCRIPTION:Contract ends (estimate): 2027-07-31 (end date in notice)\nBuye
+ r: Ecole européenne de Bruxelles 1\, Bruxelles\nIncumbent: not published\
+ nFramework agreement\nAward notice: https://ted.europa.eu/en/notice/-/deta
+ il/367612-2026
+URL:https://ted.europa.eu/en/notice/-/detail/367612-2026
+END:VEVENT
+BEGIN:VEVENT
+UID:792721-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270303
+DTEND;VALUE=DATE:20270304
+SUMMARY:Watch for re-tender: Confection de repas sains et durables pour les
+  collectivités de la ville et du C.P.A.S. de Bastogne ainsi que de l'ELCA
+ B.
+DESCRIPTION:Contract ends (estimate): 2027-08-31 (end date in notice)\nBuye
+ r: CPAS de Bastogne\, Bastogne\nIncumbent: Sodexo Belgium SA\nAwarded valu
+ e: EUR 3.3 M\nAward notice: https://ted.europa.eu/en/notice/-/detail/79272
+ 1-2026
+URL:https://ted.europa.eu/en/notice/-/detail/792721-2026
+END:VEVENT
+BEGIN:VEVENT
+UID:200654-2024@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270401
+DTEND;VALUE=DATE:20270402
+SUMMARY:Watch for re-tender: Raamovereenkomst voor cateringdiensten
+DESCRIPTION:Contract ends (estimate): 2027-10-01 (end date in notice)\nBuye
+ r: Instituut voor Tropische Geneeskunde\, Antwerpen\nIncumbent: GUSTO\, Br
+ oodjesbrigade\, DE ZOETE LINDE\nFramework agreement\nAward notice: https:/
+ /ted.europa.eu/en/notice/-/detail/200654-2024
+URL:https://ted.europa.eu/en/notice/-/detail/200654-2024
+END:VEVENT
+BEGIN:VEVENT
+UID:716080-2023@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270530
+DTEND;VALUE=DATE:20270531
+SUMMARY:Watch for re-tender: Leveren van cateringdiensten
+DESCRIPTION:Contract ends (estimate): 2027-11-30 (end date in notice)\nBuye
+ r: Nationaal Multiple Sclerose Centrum VZW\, Melsbroek\nIncumbent: Compass
+  Group Belgium\nAwarded value: EUR 443 k\nFramework agreement\nAward notic
+ e: https://ted.europa.eu/en/notice/-/detail/716080-2023
+URL:https://ted.europa.eu/en/notice/-/detail/716080-2023
+END:VEVENT
+BEGIN:VEVENT
+UID:700430-2023@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270701
+DTEND;VALUE=DATE:20270702
+SUMMARY:Watch for re-tender: Marché en vue de la désignation d'un prestat
+ aire de services pour la fabrication des repas destinés aux enfants de 0 
+ à 36 mois accueillis dans les crèches gérées par l'intercommun
+DESCRIPTION:Contract ends (estimate): 2027-12-31 (end date in notice)\nBuye
+ r: Intercommunale des Modes d'Accueil pour Jeunes Enfants\, Fernelmont\nIn
+ cumbent: LA CUISINE DES CHAMPS\nAwarded value: EUR 2.6 M\nAward notice: ht
+ tps://ted.europa.eu/en/notice/-/detail/700430-2023
+URL:https://ted.europa.eu/en/notice/-/detail/700430-2023
+END:VEVENT
+BEGIN:VEVENT
+UID:773715-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270701
+DTEND;VALUE=DATE:20270702
+SUMMARY:Watch for re-tender: MAALTIJDEN en andere KEUKENACTIVITEITEN VOOR W
+ ZC VILLA HUGARDIS HOEGAARDEN 2027- 2030
+DESCRIPTION:Contract ends (estimate): 2027-12-31 (end date in notice)\nBuye
+ r: OCMW Hoegaarden\, Hoegaarden\nIncumbent: Sodexo Belgium SA\nAwarded val
+ ue: EUR 907 k\nAward notice: https://ted.europa.eu/en/notice/-/detail/7737
+ 15-2026
+URL:https://ted.europa.eu/en/notice/-/detail/773715-2026
+END:VEVENT
+BEGIN:VEVENT
+UID:844453-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270701
+DTEND;VALUE=DATE:20270702
+SUMMARY:Watch for re-tender: Fourniture de denrées alimentaires\, de servi
+ ces d'aide à la gestion de cuisine et d'un logiciel de gestion de la prod
+ uction des repas et des commandes dans une perspective d’alime
+DESCRIPTION:Contract ends (estimate): 2027-12-31 (end date in notice)\nBuye
+ r: CPAS de Hannut\, Hannut\nIncumbent: AB RESTAURATION\nAwarded value: EUR
+  1.1 M\nFramework agreement\nAward notice: https://ted.europa.eu/en/notice
+ /-/detail/844453-2026
+URL:https://ted.europa.eu/en/notice/-/detail/844453-2026
+END:VEVENT
+BEGIN:VEVENT
+UID:15785-2024@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270709
+DTEND;VALUE=DATE:20270710
+SUMMARY:Watch for re-tender: Dark kitchen
+DESCRIPTION:Contract ends (estimate): 2028-01-09 (start + duration (unit gu
+ essed))\nBuyer: Institut national d'assurances sociales pour travailleurs 
+ indépendants\, Brussel\nIncumbent: Foodiz Corp.\nAward notice: https://te
+ d.europa.eu/en/notice/-/detail/15785-2024
+URL:https://ted.europa.eu/en/notice/-/detail/15785-2024
+END:VEVENT
+BEGIN:VEVENT
+UID:626550-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270710
+DTEND;VALUE=DATE:20270711
+SUMMARY:Watch for re-tender: Organisation de séjours pour les enfants du p
+ ersonnel pendant les vacances scolaires
+DESCRIPTION:Contract ends (estimate): 2028-01-10 (end date in notice)\nBuye
+ r: HR RAIL NV\, Sint-Gillis\nIncumbent: AEP vzw Coördinatie- en Dienstenc
+ entrum\nAwarded value: EUR 40 M\nFramework agreement\nAward notice: https:
+ //ted.europa.eu/en/notice/-/detail/626550-2026
+URL:https://ted.europa.eu/en/notice/-/detail/626550-2026
+END:VEVENT
+BEGIN:VEVENT
+UID:70498-2024@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270715
+DTEND;VALUE=DATE:20270716
+SUMMARY:Watch for re-tender: Beheer centrale keuken
+DESCRIPTION:Contract ends (estimate): 2028-01-15 (start + duration (unit gu
+ essed))\nBuyer: Gemeente Sint-Pieters-Leeuw\, Sint-Pieters-Leeuw\nIncumben
+ t: Compass Group Belgilux\nAwarded value: EUR 2.4 M\nAward notice: https:/
+ /ted.europa.eu/en/notice/-/detail/70498-2024
+URL:https://ted.europa.eu/en/notice/-/detail/70498-2024
+END:VEVENT
+BEGIN:VEVENT
+UID:520602-2025@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270731
+DTEND;VALUE=DATE:20270801
+SUMMARY:Watch for re-tender: Silt on Ice 2025-2027
+DESCRIPTION:Contract ends (estimate): 2028-01-31 (end date in notice)\nBuye
+ r: Gemeentebestuur Middelkerke\, Middelkerke\nIncumbent: Event Company\nAw
+ arded value: EUR 235 k\nAward notice: https://ted.europa.eu/en/notice/-/de
+ tail/520602-2025
+URL:https://ted.europa.eu/en/notice/-/detail/520602-2025
+END:VEVENT
+BEGIN:VEVENT
+UID:135781-2024@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270828
+DTEND;VALUE=DATE:20270829
+SUMMARY:Watch for re-tender: Cafeteria & catering services JRC Geel
+DESCRIPTION:Contract ends (estimate): 2028-02-28 (start + duration)\nBuyer:
+  European Commission\, DG JRC - Joint Research Centre\, Geel\nIncumbent: A
+ RAMARK NV\nAwarded value: EUR 1.4 M\nAward notice: https://ted.europa.eu/e
+ n/notice/-/detail/135781-2024
+URL:https://ted.europa.eu/en/notice/-/detail/135781-2024
+END:VEVENT
+BEGIN:VEVENT
+UID:230149-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270901
+DTEND;VALUE=DATE:20270902
+SUMMARY:Watch for re-tender: Verstrekken van warme maaltijden in koude lijn
+  en vieruurtjes voor kinderdagverblijven
+DESCRIPTION:Contract ends (estimate): 2028-03-01 (end date in notice)\nBuye
+ r: Ferm Kinderopvang vzw\, Wijgmaal\nIncumbent: BELGOMEALS\nAwarded value:
+  EUR 2.3 M\nFramework agreement\nAward notice: https://ted.europa.eu/en/no
+ tice/-/detail/230149-2026
+URL:https://ted.europa.eu/en/notice/-/detail/230149-2026
+END:VEVENT
+BEGIN:VEVENT
+UID:147735-2024@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20271001
+DTEND;VALUE=DATE:20271002
+SUMMARY:Watch for re-tender: De productie en de levering van maaltijden voo
+ r de VZW Zusterhof
+DESCRIPTION:Contract ends (estimate): 2028-04-01 (start + duration (unit gu
+ essed))\nBuyer: Woonzorgcentrum Zusterhof\, Geel\nIncumbent: UMAMI CATERIN
+ G\nAward notice: https://ted.europa.eu/en/notice/-/detail/147735-2024
+URL:https://ted.europa.eu/en/notice/-/detail/147735-2024
+END:VEVENT
+END:VCALENDAR

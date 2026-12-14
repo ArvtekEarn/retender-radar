@@ -1,0 +1,98 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ArvtekEarn//Re-tender Radar//EN
+CALSCALE:GREGORIAN
+X-WR-CALNAME:Re-tender Radar: Musical instruments\, sport goods\, games (Be
+ lgium)
+BEGIN:VEVENT
+UID:745244-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20260624
+DTEND;VALUE=DATE:20260625
+SUMMARY:Watch for re-tender: Aankoop\,levering en plaatsen van nieuwe turnt
+ oestellen en weghalen van de te vervangen toestellen ten behoeve van boven
+ lokale gymnastiekhal te Nazareth
+DESCRIPTION:Contract ends (estimate): 2026-12-24 (end date in notice)\nBuye
+ r: Autonoom Gemeentebedrijf Nazareth-De Pinte\, Nazareth-De Pinte\nIncumbe
+ nt: Janssen - Fritsen\nAwarded value: EUR 272 k\nAward notice: https://ted
+ .europa.eu/en/notice/-/detail/745244-2026
+URL:https://ted.europa.eu/en/notice/-/detail/745244-2026
+END:VEVENT
+BEGIN:VEVENT
+UID:827729-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20260728
+DTEND;VALUE=DATE:20260729
+SUMMARY:Watch for re-tender: Fourniture de matériel sportif pour le hall d
+ e l'Ecole des Sports
+DESCRIPTION:Contract ends (estimate): 2027-01-28 (end date in notice)\nBuye
+ r: Ville de Mouscron\, MOUSCRON\nIncumbent: IDEMASPORT SA\nAwarded value: 
+ EUR 178 k\nAward notice: https://ted.europa.eu/en/notice/-/detail/827729-2
+ 026
+URL:https://ted.europa.eu/en/notice/-/detail/827729-2026
+END:VEVENT
+BEGIN:VEVENT
+UID:775114-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20260923
+DTEND;VALUE=DATE:20260924
+SUMMARY:Watch for re-tender: Aankoop van een mobiel zwembad
+DESCRIPTION:Contract ends (estimate): 2027-03-23 (start + duration)\nBuyer:
+  Antwerpen\, Antwerpen\nIncumbent: SW Project M\nAwarded value: EUR 3.5 M\
+ nAward notice: https://ted.europa.eu/en/notice/-/detail/775114-2026
+URL:https://ted.europa.eu/en/notice/-/detail/775114-2026
+END:VEVENT
+BEGIN:VEVENT
+UID:141045-2025@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270511
+DTEND;VALUE=DATE:20270512
+SUMMARY:Watch for re-tender: Leveren van materiaal en meubilair (investerin
+ gsgoederen\, speelgoed en buitenspeelgoed\, gebruiksgoederen en knutselmat
+ eriaal) aan kinderdagverblijven\, CKG’s \,buitenschoolse opvang
+DESCRIPTION:Contract ends (estimate): 2027-11-11 (start + duration)\nBuyer:
+  Helan Kinderopvang vzw\, Wilrijk\nIncumbent: MARSIVAL-DUBOCCAGE\, HAGELAN
+ D EDUCATIEF\nFramework agreement\nAward notice: https://ted.europa.eu/en/n
+ otice/-/detail/141045-2025
+URL:https://ted.europa.eu/en/notice/-/detail/141045-2025
+END:VEVENT
+BEGIN:VEVENT
+UID:763097-2023@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270612
+DTEND;VALUE=DATE:20270613
+SUMMARY:Watch for re-tender: Raamovereenkomst voor het leveren van baby- en
+  peutermateriaal
+DESCRIPTION:Contract ends (estimate): 2027-12-12 (start + duration (unit gu
+ essed))\nBuyer: Stad Gent\, Gent\nIncumbent: Marsival-Dubbocage\, Hageland
+  Educatief bvba\nAwarded value: EUR 28 k\nFramework agreement\nAward notic
+ e: https://ted.europa.eu/en/notice/-/detail/763097-2023
+URL:https://ted.europa.eu/en/notice/-/detail/763097-2023
+END:VEVENT
+BEGIN:VEVENT
+UID:276220-2024@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270731
+DTEND;VALUE=DATE:20270801
+SUMMARY:Watch for re-tender: Raamovereenkomst voor de aankoop van sportmate
+ rialen en uitrusting voor sporthallen en sportterreinen voor een periode v
+ an 4 jaar
+DESCRIPTION:Contract ends (estimate): 2028-01-31 (end date in notice)\nBuye
+ r: Gemeente Grimbergen\, Grimbergen\nIncumbent: Idemasport nv\nAwarded val
+ ue: EUR 496 k\nFramework agreement\nAward notice: https://ted.europa.eu/en
+ /notice/-/detail/276220-2024
+URL:https://ted.europa.eu/en/notice/-/detail/276220-2024
+END:VEVENT
+BEGIN:VEVENT
+UID:251300-2024@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20271101
+DTEND;VALUE=DATE:20271102
+SUMMARY:Watch for re-tender: **GEGUNDE OPDRACHT** Raamovereenkomst voor het
+  leveren van sportmateriaal
+DESCRIPTION:Contract ends (estimate): 2028-05-01 (start + duration (unit gu
+ essed))\nBuyer: Farys\, Gent\nIncumbent: Janssen-Fritsen nv\nFramework agr
+ eement\nAward notice: https://ted.europa.eu/en/notice/-/detail/251300-2024
+URL:https://ted.europa.eu/en/notice/-/detail/251300-2024
+END:VEVENT
+END:VCALENDAR

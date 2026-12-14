@@ -1,0 +1,651 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ArvtekEarn//Re-tender Radar//EN
+CALSCALE:GREGORIAN
+X-WR-CALNAME:Re-tender Radar: Radio\, TV\, communication equipment (Netherl
+ ands)
+BEGIN:VEVENT
+UID:138385-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20260614
+DTEND;VALUE=DATE:20260615
+SUMMARY:Watch for re-tender: Surplus- Raamovereenkomst voor levering van to
+ uchscreens
+DESCRIPTION:Contract ends (estimate): 2026-12-14 (end date in notice)\nBuye
+ r: Anculus B.V. / Stichting Surplus\, Eindhoven / Schagen\nIncumbent: Prow
+ ise B.V.\nAwarded value: EUR 173 k\nFramework agreement\nAward notice: htt
+ ps://ted.europa.eu/en/notice/-/detail/138385-2026
+URL:https://ted.europa.eu/en/notice/-/detail/138385-2026
+END:VEVENT
+BEGIN:VEVENT
+UID:601216-2024@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20260701
+DTEND;VALUE=DATE:20260702
+SUMMARY:Watch for re-tender: Netwerkcomponenten
+DESCRIPTION:Contract ends (estimate): 2026-12-31 (end date in notice)\nBuye
+ r: Stichting ROC Midden Nederland\, Utrecht\nIncumbent: Infradata B.V\nAwa
+ rded value: EUR 1\nAward notice: https://ted.europa.eu/en/notice/-/detail/
+ 601216-2024
+URL:https://ted.europa.eu/en/notice/-/detail/601216-2024
+END:VEVENT
+BEGIN:VEVENT
+UID:33089-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20260714
+DTEND;VALUE=DATE:20260715
+SUMMARY:Watch for re-tender: Europese aanbesteding voor 75 en 85 inch digib
+ orden
+DESCRIPTION:Contract ends (estimate): 2027-01-14 (start + duration)\nBuyer:
+  Stichting V.O. Amsterdam-Zuid\, AMSTERDAM\nIncumbent: Active Group ICT & 
+ AV B.V.\nAwarded value: EUR 223 k\nAward notice: https://ted.europa.eu/en/
+ notice/-/detail/33089-2026
+URL:https://ted.europa.eu/en/notice/-/detail/33089-2026
+END:VEVENT
+BEGIN:VEVENT
+UID:101303-2025@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20260731
+DTEND;VALUE=DATE:20260801
+SUMMARY:Watch for re-tender: De aanschaf en levering van IT-infrastructuur 
+ hardware
+DESCRIPTION:Contract ends (estimate): 2027-01-31 (end date in notice)\nBuye
+ r: Waterschap Vechtstromen\, Almelo\nIncumbent: Dustin Netherlands B.V.\nA
+ warded value: EUR 7.0 M\nAward notice: https://ted.europa.eu/en/notice/-/d
+ etail/101303-2025
+URL:https://ted.europa.eu/en/notice/-/detail/101303-2025
+END:VEVENT
+BEGIN:VEVENT
+UID:61698-2025@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20260731
+DTEND;VALUE=DATE:20260801
+SUMMARY:Watch for re-tender: Leveren\, installeren en storingsoplossing aud
+ iovisuele middelen
+DESCRIPTION:Contract ends (estimate): 2027-01-31 (end date in notice)\nBuye
+ r: Gemeente Rotterdam\, Rotterdam\nIncumbent: Presentation Partner B.V.\nA
+ warded value: EUR 4.0 M\nFramework agreement\nAward notice: https://ted.eu
+ ropa.eu/en/notice/-/detail/61698-2025
+URL:https://ted.europa.eu/en/notice/-/detail/61698-2025
+END:VEVENT
+BEGIN:VEVENT
+UID:209623-2024@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20260827
+DTEND;VALUE=DATE:20260828
+SUMMARY:Watch for re-tender: Audiovisuele installatie raadzaal en commissie
+ kamers
+DESCRIPTION:Contract ends (estimate): 2027-02-27 (start + duration (unit gu
+ essed))\nBuyer: Bedrijfsvoeringsorganisatie Rijn en Braassem\, Alphen aan 
+ den Rijn\nIncumbent: B.V. Technisch Bureau Jacot\nAwarded value: EUR 447 k
+ \nAward notice: https://ted.europa.eu/en/notice/-/detail/209623-2024
+URL:https://ted.europa.eu/en/notice/-/detail/209623-2024
+END:VEVENT
+BEGIN:VEVENT
+UID:188768-2025@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20260828
+DTEND;VALUE=DATE:20260829
+SUMMARY:Watch for re-tender: Audiovisuele middelen
+DESCRIPTION:Contract ends (estimate): 2027-02-28 (start + duration)\nBuyer:
+  Sociale Verzekeringsbank\, Amstelveen\nIncumbent: Limid B.V.\nAwarded val
+ ue: EUR 800 k\nFramework agreement\nAward notice: https://ted.europa.eu/en
+ /notice/-/detail/188768-2025
+URL:https://ted.europa.eu/en/notice/-/detail/188768-2025
+END:VEVENT
+BEGIN:VEVENT
+UID:202197-2024@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20260914
+DTEND;VALUE=DATE:20260915
+SUMMARY:Watch for re-tender: Quantum Key Distribution System - Conventional
+  technology
+DESCRIPTION:Contract ends (estimate): 2027-03-14 (start + duration (unit gu
+ essed))\nBuyer: SURF B.V.\, Utrecht\nIncumbent: not published\nAwarded val
+ ue: EUR 280 k\nFramework agreement\nAward notice: https://ted.europa.eu/en
+ /notice/-/detail/202197-2024
+URL:https://ted.europa.eu/en/notice/-/detail/202197-2024
+END:VEVENT
+BEGIN:VEVENT
+UID:259989-2025@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20260920
+DTEND;VALUE=DATE:20260921
+SUMMARY:Watch for re-tender: Europese aanbesteding voor de levering van mob
+ iele telefoons
+DESCRIPTION:Contract ends (estimate): 2027-03-20 (start + duration)\nBuyer:
+  Stichting WIJeindhoven\, EINDHOVEN\nIncumbent: Blue Orange BV\nAwarded va
+ lue: EUR 455 k\nFramework agreement\nAward notice: https://ted.europa.eu/e
+ n/notice/-/detail/259989-2025
+URL:https://ted.europa.eu/en/notice/-/detail/259989-2025
+END:VEVENT
+BEGIN:VEVENT
+UID:259519-2024@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20261023
+DTEND;VALUE=DATE:20261024
+SUMMARY:Watch for re-tender: Europese aanbesteding Mobiele telefoons
+DESCRIPTION:Contract ends (estimate): 2027-04-23 (end date in notice)\nBuye
+ r: Gemeente Wageningen\, Wageningen\nIncumbent: Overhoff Telecom & ICT B.V
+ .\nAwarded value: EUR 320 k\nAward notice: https://ted.europa.eu/en/notice
+ /-/detail/259519-2024
+URL:https://ted.europa.eu/en/notice/-/detail/259519-2024
+END:VEVENT
+BEGIN:VEVENT
+UID:560090-2024@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20261107
+DTEND;VALUE=DATE:20261108
+SUMMARY:Watch for re-tender: CCTV-oplossing (incl. camera’s) voor toezich
+ t Haarlem centrum en Zandvoort
+DESCRIPTION:Contract ends (estimate): 2027-05-07 (start + duration)\nBuyer:
+  Gemeente Haarlem\, Haarlem\nIncumbent: VCS International B.V.\nAwarded va
+ lue: EUR 457 k\nAward notice: https://ted.europa.eu/en/notice/-/detail/560
+ 090-2024
+URL:https://ted.europa.eu/en/notice/-/detail/560090-2024
+END:VEVENT
+BEGIN:VEVENT
+UID:382148-2024@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20261201
+DTEND;VALUE=DATE:20261202
+SUMMARY:Watch for re-tender: Mobiele telefoons
+DESCRIPTION:Contract ends (estimate): 2027-05-31 (end date in notice)\nBuye
+ r: Stichting Regionaal Opleidingen Centrum Aventus\, Apeldoorn\nIncumbent:
+  ARP Nederland B.V.\nAwarded value: EUR 194 k\nAward notice: https://ted.e
+ uropa.eu/en/notice/-/detail/382148-2024
+URL:https://ted.europa.eu/en/notice/-/detail/382148-2024
+END:VEVENT
+BEGIN:VEVENT
+UID:407354-2025@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20261201
+DTEND;VALUE=DATE:20261202
+SUMMARY:Watch for re-tender: Europese openbare aanbesteding “Aanschaf mob
+ iele telecommunicatie”
+DESCRIPTION:Contract ends (estimate): 2027-05-31 (end date in notice)\nBuye
+ r: Gemeente Aa en Hunze\, GIETEN\nIncumbent: Vodafone Libertel B.V.\nAward
+ ed value: EUR 420 k\nAward notice: https://ted.europa.eu/en/notice/-/detai
+ l/407354-2025
+URL:https://ted.europa.eu/en/notice/-/detail/407354-2025
+END:VEVENT
+BEGIN:VEVENT
+UID:330674-2024@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20261201
+DTEND;VALUE=DATE:20261202
+SUMMARY:Watch for re-tender: Audiovisuele middelen “AV Specials” – Ge
+ meentehuis Rheden
+DESCRIPTION:Contract ends (estimate): 2027-06-01 (start + duration (unit gu
+ essed))\nBuyer: De Connectie\, ARNHEM\nIncumbent: Fidato B.V.\nAwarded val
+ ue: EUR 605 k\nFramework agreement\nAward notice: https://ted.europa.eu/en
+ /notice/-/detail/330674-2024
+URL:https://ted.europa.eu/en/notice/-/detail/330674-2024
+END:VEVENT
+BEGIN:VEVENT
+UID:363004-2024@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20261213
+SUMMARY:Watch for re-tender: Levering en installatie AV-oplossing en dienst
+ verlening raadzalen\, commissiekamers en evenementen ruimtes Arnhem en Ren
+ kum
+DESCRIPTION:Contract ends (estimate): 2027-06-12 (start + duration (unit gu
+ essed))\nBuyer: De Connectie\, ARNHEM\nIncumbent: Fidato B.V.\nAwarded val
+ ue: EUR 1.0 M\nFramework agreement\nAward notice: https://ted.europa.eu/en
+ /notice/-/detail/363004-2024
+URL:https://ted.europa.eu/en/notice/-/detail/363004-2024
+END:VEVENT
+BEGIN:VEVENT
+UID:162212-2025@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:Watch for re-tender: Mobiele devices
+DESCRIPTION:Contract ends (estimate): 2027-07-01 (end date in notice)\nBuye
+ r: Universiteit Utrecht\, Utrecht\nIncumbent: Bechtle B.V.\nAwarded value:
+  EUR 2.6 M\nFramework agreement\nAward notice: https://ted.europa.eu/en/no
+ tice/-/detail/162212-2025
+URL:https://ted.europa.eu/en/notice/-/detail/162212-2025
+END:VEVENT
+BEGIN:VEVENT
+UID:487514-2025@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270303
+DTEND;VALUE=DATE:20270304
+SUMMARY:Watch for re-tender: Audiovisuele middelen raadzaal gemeente Borne
+DESCRIPTION:Contract ends (estimate): 2027-08-31 (end date in notice)\nBuye
+ r: Gemeente Borne\, BORNE\nIncumbent: Heuvelman Sound & Vision B.V.\nAward
+ ed value: EUR 1\nAward notice: https://ted.europa.eu/en/notice/-/detail/48
+ 7514-2025
+URL:https://ted.europa.eu/en/notice/-/detail/487514-2025
+END:VEVENT
+BEGIN:VEVENT
+UID:846926-2025@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270303
+DTEND;VALUE=DATE:20270304
+SUMMARY:Watch for re-tender: Audio Visuele middelen vergaderruimtes
+DESCRIPTION:Contract ends (estimate): 2027-08-31 (end date in notice)\nBuye
+ r: N.V. HVC\, Alkmaar\nIncumbent: A & C Presentations B.V.\nAwarded value:
+  EUR 1.1 M\nFramework agreement\nAward notice: https://ted.europa.eu/en/no
+ tice/-/detail/846926-2025
+URL:https://ted.europa.eu/en/notice/-/detail/846926-2025
+END:VEVENT
+BEGIN:VEVENT
+UID:543888-2024@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270302
+DTEND;VALUE=DATE:20270303
+SUMMARY:Watch for re-tender: Levering\, migratie en beheer Netwerkcomponent
+ en
+DESCRIPTION:Contract ends (estimate): 2027-09-02 (start + duration)\nBuyer:
+  Samenwerkingsorganisatie De Wolden Hoogeveen\, Hoogeveen\nIncumbent: Avit
+  Group B.V.\nAwarded value: EUR 1.0 M\nFramework agreement\nAward notice: 
+ https://ted.europa.eu/en/notice/-/detail/543888-2024
+URL:https://ted.europa.eu/en/notice/-/detail/543888-2024
+END:VEVENT
+BEGIN:VEVENT
+UID:650290-2024@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270309
+DTEND;VALUE=DATE:20270310
+SUMMARY:Watch for re-tender: Levering smartphones en bijbehorende accessoir
+ es
+DESCRIPTION:Contract ends (estimate): 2027-09-09 (start + duration)\nBuyer:
+  Waterschap De Dommel\, Boxtel\nIncumbent: MobielWerkt B.V.\nAwarded value
+ : EUR 319 k\nFramework agreement\nAward notice: https://ted.europa.eu/en/n
+ otice/-/detail/650290-2024
+URL:https://ted.europa.eu/en/notice/-/detail/650290-2024
+END:VEVENT
+BEGIN:VEVENT
+UID:625597-2025@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270330
+DTEND;VALUE=DATE:20270331
+SUMMARY:Watch for re-tender: High-end Professionele Camera's
+DESCRIPTION:Contract ends (estimate): 2027-09-30 (end date in notice)\nBuye
+ r: ROC van Amsterdam - Flevoland en Voortgezet Onderwijs van Amsterdam\, A
+ msterdam\nIncumbent: Vocas Sales & Services B.V.\nAwarded value: EUR 320 k
+ \nAward notice: https://ted.europa.eu/en/notice/-/detail/625597-2025
+URL:https://ted.europa.eu/en/notice/-/detail/625597-2025
+END:VEVENT
+BEGIN:VEVENT
+UID:616128-2024@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270401
+DTEND;VALUE=DATE:20270402
+SUMMARY:Watch for re-tender: Broker ICT Hardware Backoffice + Broker Softwa
+ re IAM en Privacy & Security
+DESCRIPTION:Contract ends (estimate): 2027-10-01 (start + duration)\nBuyer:
+  Avans Hogeschool te Tilburg\, TILBURG\nIncumbent: Bechtle B.V.\, Dustin N
+ etherlands B.V.\nAwarded value: EUR 2\nFramework agreement\nAward notice: 
+ https://ted.europa.eu/en/notice/-/detail/616128-2024
+URL:https://ted.europa.eu/en/notice/-/detail/616128-2024
+END:VEVENT
+BEGIN:VEVENT
+UID:720847-2025@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270401
+DTEND;VALUE=DATE:20270402
+SUMMARY:Watch for re-tender: Audiovisuele middelen – niet-specials
+DESCRIPTION:Contract ends (estimate): 2027-10-01 (start + duration)\nBuyer:
+  De Connectie\, ARNHEM\nIncumbent: BPRvisie BV\nAwarded value: EUR 650 k\n
+ Framework agreement\nAward notice: https://ted.europa.eu/en/notice/-/detai
+ l/720847-2025
+URL:https://ted.europa.eu/en/notice/-/detail/720847-2025
+END:VEVENT
+BEGIN:VEVENT
+UID:736294-2025@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270501
+DTEND;VALUE=DATE:20270502
+SUMMARY:Watch for re-tender: Levering van Audiovisuele middelen en aanverwa
+ nte dienstverlening
+DESCRIPTION:Contract ends (estimate): 2027-11-01 (start + duration)\nBuyer:
+  Waterschap Scheldestromen\, Middelburg\nIncumbent: A & C Presentations\nA
+ warded value: EUR 1.8 M\nFramework agreement\nAward notice: https://ted.eu
+ ropa.eu/en/notice/-/detail/736294-2025
+URL:https://ted.europa.eu/en/notice/-/detail/736294-2025
+END:VEVENT
+BEGIN:VEVENT
+UID:828276-2025@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270520
+DTEND;VALUE=DATE:20270521
+SUMMARY:Watch for re-tender: Mobiele telefoons
+DESCRIPTION:Contract ends (estimate): 2027-11-20 (start + duration)\nBuyer:
+  Stichting ROC Mondriaan\, 'S-GRAVENHAGE\nIncumbent: Bechtle B.V.\nAwarded
+  value: EUR 350 k\nFramework agreement\nAward notice: https://ted.europa.e
+ u/en/notice/-/detail/828276-2025
+URL:https://ted.europa.eu/en/notice/-/detail/828276-2025
+END:VEVENT
+BEGIN:VEVENT
+UID:250142-2024@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270528
+DTEND;VALUE=DATE:20270529
+SUMMARY:Watch for re-tender: Audiovisuele middelen en daarbij horende Diens
+ ten
+DESCRIPTION:Contract ends (estimate): 2027-11-28 (start + duration (unit gu
+ essed))\nBuyer: Ministerie van Economische Zaken en Klimaat\, Rijksdienst 
+ voor Ondernemend Nederland (RVO)\, Den Haag\nIncumbent: NFGD Zoetermeer B.
+ V.\, BIS Bedrijfs Informatie Systemen B.V.\nAwarded value: EUR 40 M\nFrame
+ work agreement\nAward notice: https://ted.europa.eu/en/notice/-/detail/250
+ 142-2024
+URL:https://ted.europa.eu/en/notice/-/detail/250142-2024
+END:VEVENT
+BEGIN:VEVENT
+UID:164722-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270530
+DTEND;VALUE=DATE:20270531
+SUMMARY:Watch for re-tender: Raamovereenkomst voor de levering van AV-midde
+ len
+DESCRIPTION:Contract ends (estimate): 2027-11-30 (end date in notice)\nBuye
+ r: Waterschap Vechtstromen\, Almelo\nIncumbent: A & C Presentations\nAward
+ ed value: EUR 450 k\nFramework agreement\nAward notice: https://ted.europa
+ .eu/en/notice/-/detail/164722-2026
+URL:https://ted.europa.eu/en/notice/-/detail/164722-2026
+END:VEVENT
+BEGIN:VEVENT
+UID:47694-2024@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270701
+DTEND;VALUE=DATE:20270702
+SUMMARY:Watch for re-tender: Offerteaanvraag ten behoeve van de Europese op
+ enbare aanbesteding Audiovisuele apparatuur vergaderruimten\, 2024-2027/20
+ 29
+DESCRIPTION:Contract ends (estimate): 2027-12-31 (end date in notice)\nBuye
+ r: Gemeente Stadskanaal\, Stadskanaal\nIncumbent: BIS Bedrijfs Informatie 
+ Systemen B.V.\nAwarded value: EUR 628 k\nFramework agreement\nAward notice
+ : https://ted.europa.eu/en/notice/-/detail/47694-2024
+URL:https://ted.europa.eu/en/notice/-/detail/47694-2024
+END:VEVENT
+BEGIN:VEVENT
+UID:77644-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270701
+DTEND;VALUE=DATE:20270702
+SUMMARY:Watch for re-tender: Levering van Mobile Devices (mobiele telefoons
+ )
+DESCRIPTION:Contract ends (estimate): 2028-01-01 (start + duration)\nBuyer:
+  Nederlandse Organisatie voor toegepast-natuurwetenschappelijk onderzoek T
+ NO\, Den Haag\nIncumbent: Bechtle B.V.\nAwarded value: EUR 2.0 M\nFramewor
+ k agreement\nAward notice: https://ted.europa.eu/en/notice/-/detail/77644-
+ 2026
+URL:https://ted.europa.eu/en/notice/-/detail/77644-2026
+END:VEVENT
+BEGIN:VEVENT
+UID:83607-2025@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270701
+DTEND;VALUE=DATE:20270702
+SUMMARY:Watch for re-tender: EA AV-middelen SCOT
+DESCRIPTION:Contract ends (estimate): 2028-01-01 (start + duration)\nBuyer:
+  Stichting Christelijk Onderwijs Twenterand en Omstreken\, VRIEZENVEEN\nIn
+ cumbent: HCS B.V.\nAwarded value: EUR 300 k\nFramework agreement\nAward no
+ tice: https://ted.europa.eu/en/notice/-/detail/83607-2025
+URL:https://ted.europa.eu/en/notice/-/detail/83607-2025
+END:VEVENT
+BEGIN:VEVENT
+UID:39041-2025@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270707
+DTEND;VALUE=DATE:20270708
+SUMMARY:Watch for re-tender: Datalijnen & internetdiensten
+DESCRIPTION:Contract ends (estimate): 2028-01-07 (start + duration)\nBuyer:
+  Veiligheidsregio IJsselland\, Zwolle\nIncumbent: Vodafone Libertel B.V.\n
+ Awarded value: EUR 260 k\nAward notice: https://ted.europa.eu/en/notice/-/
+ detail/39041-2025
+URL:https://ted.europa.eu/en/notice/-/detail/39041-2025
+END:VEVENT
+BEGIN:VEVENT
+UID:368755-2024@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270723
+DTEND;VALUE=DATE:20270724
+SUMMARY:Watch for re-tender: Mobiele telefoons (aanschaf) ROC Nijmegen
+DESCRIPTION:Contract ends (estimate): 2028-01-23 (start + duration (unit gu
+ essed))\nBuyer: Stichting ROC Nijmegen e.o.\, NIJMEGEN\nIncumbent: KPN B.V
+ .\nAwarded value: EUR 343 k\nFramework agreement\nAward notice: https://te
+ d.europa.eu/en/notice/-/detail/368755-2024
+URL:https://ted.europa.eu/en/notice/-/detail/368755-2024
+END:VEVENT
+BEGIN:VEVENT
+UID:94786-2024@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270807
+DTEND;VALUE=DATE:20270808
+SUMMARY:Watch for re-tender: Communicatiemodules TeTec voor gemalen
+DESCRIPTION:Contract ends (estimate): 2028-02-07 (end date in notice)\nBuye
+ r: Gemeente Waddinxveen\, Waddinxveen\nIncumbent: Desman Pumps B.V.\nAward
+ ed value: EUR 305 k\nAward notice: https://ted.europa.eu/en/notice/-/detai
+ l/94786-2024
+URL:https://ted.europa.eu/en/notice/-/detail/94786-2024
+END:VEVENT
+BEGIN:VEVENT
+UID:137363-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270815
+DTEND;VALUE=DATE:20270816
+SUMMARY:Watch for re-tender: EA - Raamovereenkomst iPhones en accessoires t
+ .b.v. gemeente Hellendoorn
+DESCRIPTION:Contract ends (estimate): 2028-02-15 (end date in notice)\nBuye
+ r: Gemeente Hellendoorn\, Nijverdal\nIncumbent: ITerio B.V.\nAwarded value
+ : EUR 500 k\nFramework agreement\nAward notice: https://ted.europa.eu/en/n
+ otice/-/detail/137363-2026
+URL:https://ted.europa.eu/en/notice/-/detail/137363-2026
+END:VEVENT
+BEGIN:VEVENT
+UID:194122-2025@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270828
+DTEND;VALUE=DATE:20270829
+SUMMARY:Watch for re-tender: AV middelen
+DESCRIPTION:Contract ends (estimate): 2028-02-28 (start + duration)\nBuyer:
+  Provincie Overijssel\, ZWOLLE\nIncumbent: dB Audio Video Systemen B.V. - 
+ dB audiovisueel\nAwarded value: EUR 1\nAward notice: https://ted.europa.eu
+ /en/notice/-/detail/194122-2025
+URL:https://ted.europa.eu/en/notice/-/detail/194122-2025
+END:VEVENT
+BEGIN:VEVENT
+UID:802869-2025@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270829
+DTEND;VALUE=DATE:20270830
+SUMMARY:Watch for re-tender: AV-middelen gemeente Ommen
+DESCRIPTION:Contract ends (estimate): 2028-02-29 (end date in notice)\nBuye
+ r: Gemeente Ommen\, Ommen\nIncumbent: Avex B.V.\nAwarded value: EUR 693 k\
+ nAward notice: https://ted.europa.eu/en/notice/-/detail/802869-2025
+URL:https://ted.europa.eu/en/notice/-/detail/802869-2025
+END:VEVENT
+BEGIN:VEVENT
+UID:295625-2025@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270901
+DTEND;VALUE=DATE:20270902
+SUMMARY:Watch for re-tender: AV middelen (levering en onderhoud)
+DESCRIPTION:Contract ends (estimate): 2028-03-01 (start + duration)\nBuyer:
+  Nederlandse Zorgautoriteit\, Utrecht\nIncumbent: AENC\nAwarded value: EUR
+  200 k\nAward notice: https://ted.europa.eu/en/notice/-/detail/295625-2025
+URL:https://ted.europa.eu/en/notice/-/detail/295625-2025
+END:VEVENT
+BEGIN:VEVENT
+UID:264549-2024@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270908
+DTEND;VALUE=DATE:20270909
+SUMMARY:Watch for re-tender: Europese openbare aanbesteding AV middelen t.b
+ .v. de raadzaal
+DESCRIPTION:Contract ends (estimate): 2028-03-08 (start + duration (unit gu
+ essed))\nBuyer: Gemeente Montferland / Rechtbank Gelderland\, Didam / Arnh
+ em / Didam\nIncumbent: not published\nAwarded value: EUR 235 k\nAward noti
+ ce: https://ted.europa.eu/en/notice/-/detail/264549-2024
+URL:https://ted.europa.eu/en/notice/-/detail/264549-2024
+END:VEVENT
+BEGIN:VEVENT
+UID:441688-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270912
+DTEND;VALUE=DATE:20270913
+SUMMARY:Watch for re-tender: Vervanging Audiovisuele Middelen Vergaderruimt
+ es
+DESCRIPTION:Contract ends (estimate): 2028-03-12 (start + duration)\nBuyer:
+  Gemeente Ede\, Ede\nIncumbent: AENC\nAwarded value: EUR 1.3 M\nFramework 
+ agreement\nAward notice: https://ted.europa.eu/en/notice/-/detail/441688-2
+ 026
+URL:https://ted.europa.eu/en/notice/-/detail/441688-2026
+END:VEVENT
+BEGIN:VEVENT
+UID:221362-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270926
+DTEND;VALUE=DATE:20270927
+SUMMARY:Watch for re-tender: Mobiele telefoons en aanverwante dienstverleni
+ ng
+DESCRIPTION:Contract ends (estimate): 2028-03-26 (start + duration)\nBuyer:
+  Shared Service Centrum Ons\, Zwolle\nIncumbent: Pro Warehouse B.V.\nAward
+ ed value: EUR 3.3 M\nFramework agreement\nAward notice: https://ted.europa
+ .eu/en/notice/-/detail/221362-2026
+URL:https://ted.europa.eu/en/notice/-/detail/221362-2026
+END:VEVENT
+BEGIN:VEVENT
+UID:142026-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20271001
+DTEND;VALUE=DATE:20271002
+SUMMARY:Watch for re-tender: AV-middelen en aanvullende dienstverlening (in
+ clusief verhuur evenementen)
+DESCRIPTION:Contract ends (estimate): 2028-03-31 (end date in notice)\nBuye
+ r: Avans Hogeschool te Tilburg\, TILBURG\nIncumbent: Avex B.V.\, Psound\, 
+ PRO Sound & Light B.V.\nAwarded value: EUR 2\nAward notice: https://ted.eu
+ ropa.eu/en/notice/-/detail/142026-2026
+URL:https://ted.europa.eu/en/notice/-/detail/142026-2026
+END:VEVENT
+BEGIN:VEVENT
+UID:97311-2025@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20271001
+DTEND;VALUE=DATE:20271002
+SUMMARY:Watch for re-tender: EA Audio Visuele Middelen voor De Haagse Hoges
+ chool
+DESCRIPTION:Contract ends (estimate): 2028-03-31 (end date in notice)\nBuye
+ r: Stichting Hogerberoepsonderwijs Haaglanden\, 's-Gravenhage\nIncumbent: 
+ Kinly Benelux\nAwarded value: EUR 10 M\nFramework agreement\nAward notice:
+  https://ted.europa.eu/en/notice/-/detail/97311-2025
+URL:https://ted.europa.eu/en/notice/-/detail/97311-2025
+END:VEVENT
+BEGIN:VEVENT
+UID:7949-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20271001
+DTEND;VALUE=DATE:20271002
+SUMMARY:Watch for re-tender: Levering smartphones en accessoires
+DESCRIPTION:Contract ends (estimate): 2028-04-01 (start + duration)\nBuyer:
+  Gemeente Lelystad\, Lelystad\nIncumbent: Adaptable\nAwarded value: EUR 37
+ 5 k\nFramework agreement\nAward notice: https://ted.europa.eu/en/notice/-/
+ detail/7949-2026
+URL:https://ted.europa.eu/en/notice/-/detail/7949-2026
+END:VEVENT
+BEGIN:VEVENT
+UID:276756-2025@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20271014
+DTEND;VALUE=DATE:20271015
+SUMMARY:Watch for re-tender: Audiovisuele middelen met bijbehorende dienstv
+ erlening
+DESCRIPTION:Contract ends (estimate): 2028-04-14 (end date in notice)\nBuye
+ r: Gemeente Krimpenerwaard\, STOLWIJK\nIncumbent: BIS Bedrijfs Informatie 
+ Systemen B.V.\nAwarded value: EUR 688 k\nAward notice: https://ted.europa.
+ eu/en/notice/-/detail/276756-2025
+URL:https://ted.europa.eu/en/notice/-/detail/276756-2025
+END:VEVENT
+BEGIN:VEVENT
+UID:247053-2024@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20271030
+DTEND;VALUE=DATE:20271031
+SUMMARY:Watch for re-tender: Europese aanbesteding volgens de openbare proc
+ edure voor de aanschaf\, het onderhoud\, het keuren van en adviseren over 
+ audiovisuele middelen\, rigging en podiumtechniek t.b.v. VISTA
+DESCRIPTION:Contract ends (estimate): 2028-04-30 (end date in notice)\nBuye
+ r: VISTA college\, MAASTRICHT\nIncumbent: SLF Group Rental + Sales B.V.\nA
+ warded value: EUR 516 k\nFramework agreement\nAward notice: https://ted.eu
+ ropa.eu/en/notice/-/detail/247053-2024
+URL:https://ted.europa.eu/en/notice/-/detail/247053-2024
+END:VEVENT
+BEGIN:VEVENT
+UID:298462-2024@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20271101
+DTEND;VALUE=DATE:20271102
+SUMMARY:Watch for re-tender: VOS- en milieucamera’s ten behoeve van de bi
+ nnenstad van de gemeente Arnhem
+DESCRIPTION:Contract ends (estimate): 2028-05-01 (start + duration (unit gu
+ essed))\nBuyer: De Connectie\, ARNHEM\nIncumbent: VCS International B.V.\n
+ Awarded value: EUR 1.0 M\nFramework agreement\nAward notice: https://ted.e
+ uropa.eu/en/notice/-/detail/298462-2024
+URL:https://ted.europa.eu/en/notice/-/detail/298462-2024
+END:VEVENT
+BEGIN:VEVENT
+UID:270354-2024@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20271103
+DTEND;VALUE=DATE:20271104
+SUMMARY:Watch for re-tender: Revitalisatie AV-middelen Raadzaal Deventer\, 
+ inclusief dienstverlening en optioneel IJsselzaal
+DESCRIPTION:Contract ends (estimate): 2028-05-03 (start + duration (unit gu
+ essed))\nBuyer: Gemeente Deventer\, DEVENTER\nIncumbent: Wuestman B.V.\nAw
+ arded value: EUR 1\nAward notice: https://ted.europa.eu/en/notice/-/detail
+ /270354-2024
+URL:https://ted.europa.eu/en/notice/-/detail/270354-2024
+END:VEVENT
+BEGIN:VEVENT
+UID:394586-2024@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20271106
+DTEND;VALUE=DATE:20271107
+SUMMARY:Watch for re-tender: AV-middelen raadzaal
+DESCRIPTION:Contract ends (estimate): 2028-05-06 (start + duration (unit gu
+ essed))\nBuyer: Gemeente Steenwijkerland\, Steenwijk\nIncumbent: Avex B.V.
+ \nAwarded value: EUR 280 k\nAward notice: https://ted.europa.eu/en/notice/
+ -/detail/394586-2024
+URL:https://ted.europa.eu/en/notice/-/detail/394586-2024
+END:VEVENT
+BEGIN:VEVENT
+UID:275994-2024@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20271107
+DTEND;VALUE=DATE:20271108
+SUMMARY:Watch for re-tender: Telefooncentrale Gemeente Gulpen-Wittem
+DESCRIPTION:Contract ends (estimate): 2028-05-07 (start + duration (unit gu
+ essed))\nBuyer: Gemeente Gulpen-Wittem\, GULPEN\nIncumbent: HPS Connectivi
+ ty Solutions\nAwarded value: EUR 177 k\nAward notice: https://ted.europa.e
+ u/en/notice/-/detail/275994-2024
+URL:https://ted.europa.eu/en/notice/-/detail/275994-2024
+END:VEVENT
+BEGIN:VEVENT
+UID:296540-2024@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20271201
+DTEND;VALUE=DATE:20271202
+SUMMARY:Watch for re-tender: Audiovisuele Middelen
+DESCRIPTION:Contract ends (estimate): 2028-05-31 (end date in notice)\nBuye
+ r: Almere College\, Kampen\nIncumbent: AENC\nAwarded value: EUR 223 k\nAwa
+ rd notice: https://ted.europa.eu/en/notice/-/detail/296540-2024
+URL:https://ted.europa.eu/en/notice/-/detail/296540-2024
+END:VEVENT
+BEGIN:VEVENT
+UID:372998-2025@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20271210
+DTEND;VALUE=DATE:20271211
+SUMMARY:Watch for re-tender: Vervanging iPhones gemeente Montferland
+DESCRIPTION:Contract ends (estimate): 2028-06-10 (start + duration)\nBuyer:
+  Gemeente Montferland\, Didam\nIncumbent: Pro Warehouse B.V.\nAwarded valu
+ e: EUR 220 k\nFramework agreement\nAward notice: https://ted.europa.eu/en/
+ notice/-/detail/372998-2025
+URL:https://ted.europa.eu/en/notice/-/detail/372998-2025
+END:VEVENT
+END:VCALENDAR

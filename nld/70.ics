@@ -1,0 +1,225 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ArvtekEarn//Re-tender Radar//EN
+CALSCALE:GREGORIAN
+X-WR-CALNAME:Re-tender Radar: Real estate services (Netherlands)
+BEGIN:VEVENT
+UID:65829-2025@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20260719
+DTEND;VALUE=DATE:20260720
+SUMMARY:Watch for re-tender: Rentmeester/Grondverwerver
+DESCRIPTION:Contract ends (estimate): 2027-01-19 (end date in notice)\nBuye
+ r: Provincie Gelderland\, Arnhem\nIncumbent: Trentvast B.V.\, Nieuwelande 
+ Rentmeesters\, Hack Rentmeesters B.V.\, Meander Grondverwerving en Advies 
+ B.V.\nAwarded value: EUR 2.6 M\nFramework agreement\nAward notice: https:/
+ /ted.europa.eu/en/notice/-/detail/65829-2025
+URL:https://ted.europa.eu/en/notice/-/detail/65829-2025
+END:VEVENT
+BEGIN:VEVENT
+UID:861108-2025@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20260731
+DTEND;VALUE=DATE:20260801
+SUMMARY:Watch for re-tender: Grondverzet en depotbeheer grondbank Utrecht
+DESCRIPTION:Contract ends (estimate): 2027-01-31 (end date in notice)\nBuye
+ r: Gemeente Utrecht\, UTRECHT\nIncumbent: A. Agterberg B.V.\nAwarded value
+ : EUR 680 k\nAward notice: https://ted.europa.eu/en/notice/-/detail/861108
+ -2025
+URL:https://ted.europa.eu/en/notice/-/detail/861108-2025
+END:VEVENT
+BEGIN:VEVENT
+UID:682316-2025@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20260828
+DTEND;VALUE=DATE:20260829
+SUMMARY:Watch for re-tender: Leegstandbeheer
+DESCRIPTION:Contract ends (estimate): 2027-02-28 (end date in notice)\nBuye
+ r: Gemeente Den Haag\, 's-Gravenhage\nIncumbent: Ad Hoc Beheer B.V.\, F.M.
+ T. Beheer B.V.\, Livable\nAwarded value: EUR 1.2 M\nFramework agreement\nA
+ ward notice: https://ted.europa.eu/en/notice/-/detail/682316-2025
+URL:https://ted.europa.eu/en/notice/-/detail/682316-2025
+END:VEVENT
+BEGIN:VEVENT
+UID:223550-2025@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20261004
+DTEND;VALUE=DATE:20261005
+SUMMARY:Watch for re-tender: Ketensamenwerking Woningbedrijf Koggenland
+DESCRIPTION:Contract ends (estimate): 2027-04-04 (start + duration)\nBuyer:
+  Gemeente Koggenland\, DE GOORN\nIncumbent: ToekomstService B.V.\nAwarded 
+ value: EUR 5.0 M\nFramework agreement\nAward notice: https://ted.europa.eu
+ /en/notice/-/detail/223550-2025
+URL:https://ted.europa.eu/en/notice/-/detail/223550-2025
+END:VEVENT
+BEGIN:VEVENT
+UID:314471-2025@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20261101
+DTEND;VALUE=DATE:20261102
+SUMMARY:Watch for re-tender: Makelaarsdiensten gemeente Arnhem
+DESCRIPTION:Contract ends (estimate): 2027-05-01 (start + duration)\nBuyer:
+  Gemeente Arnhem\, ARNHEM\nIncumbent: Rebo Makelaars B.V.\nAwarded value: 
+ EUR 160 k\nAward notice: https://ted.europa.eu/en/notice/-/detail/314471-2
+ 025
+URL:https://ted.europa.eu/en/notice/-/detail/314471-2025
+END:VEVENT
+BEGIN:VEVENT
+UID:468162-2025@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
+SUMMARY:Watch for re-tender: Vastgoed- en Huisvestingsadviseur
+DESCRIPTION:Contract ends (estimate): 2027-07-31 (end date in notice)\nBuye
+ r: Stichting ArtEZ\, ARNHEM\nIncumbent: Twynstra Gudde Holding B.V.\nAward
+ ed value: EUR 3.6 M\nAward notice: https://ted.europa.eu/en/notice/-/detai
+ l/468162-2025
+URL:https://ted.europa.eu/en/notice/-/detail/468162-2025
+END:VEVENT
+BEGIN:VEVENT
+UID:606427-2025@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270218
+DTEND;VALUE=DATE:20270219
+SUMMARY:Watch for re-tender: Beheer ingerichte natuurgronden 2025-2029
+DESCRIPTION:Contract ends (estimate): 2027-08-18 (start + duration)\nBuyer:
+  Provincie Overijssel\, ZWOLLE\nIncumbent: Donker Groep B.V.\nAwarded valu
+ e: EUR 400 k\nAward notice: https://ted.europa.eu/en/notice/-/detail/60642
+ 7-2025
+URL:https://ted.europa.eu/en/notice/-/detail/606427-2025
+END:VEVENT
+BEGIN:VEVENT
+UID:531825-2024@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270226
+DTEND;VALUE=DATE:20270227
+SUMMARY:Watch for re-tender: Beheer woonwagenlocaties Gemeente Breda
+DESCRIPTION:Contract ends (estimate): 2027-08-26 (start + duration (unit gu
+ essed))\nBuyer: Gemeente Breda\, Breda\nIncumbent: Nijbod Beheer en Onderh
+ oud B.V.\nAwarded value: EUR 566 k\nAward notice: https://ted.europa.eu/en
+ /notice/-/detail/531825-2024
+URL:https://ted.europa.eu/en/notice/-/detail/531825-2024
+END:VEVENT
+BEGIN:VEVENT
+UID:52075-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270501
+DTEND;VALUE=DATE:20270502
+SUMMARY:Watch for re-tender: Adviesdiensten Onderwijshuisvesting
+DESCRIPTION:Contract ends (estimate): 2027-10-31 (end date in notice)\nBuye
+ r: Stichting Carmelcollege\, HENGELO\nIncumbent: ICS Adviseurs B.V.\, RYSE
+ . B.V.\nAwarded value: EUR 4.0 M\nFramework agreement\nAward notice: https
+ ://ted.europa.eu/en/notice/-/detail/52075-2026
+URL:https://ted.europa.eu/en/notice/-/detail/52075-2026
+END:VEVENT
+BEGIN:VEVENT
+UID:22593-2025@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270701
+DTEND;VALUE=DATE:20270702
+SUMMARY:Watch for re-tender: Taxatiediensten 2025-2028
+DESCRIPTION:Contract ends (estimate): 2027-12-31 (end date in notice)\nBuye
+ r: Gemeente Den Haag\, 's-Gravenhage\nIncumbent: Plus Taxaties B.V.\, Thor
+ becke B.V.\, Van Ameyde Waarderingen B.V.\, BRiQ valuation & research B.V.
+ \, Cushman & Wakefield\, Antea Nederland B.V.\, Arcadis Nederland B.V.\, C
+ olliers Valuations\, Frisia Makelaars o.g.\nAwarded value: EUR 6.5 M\nFram
+ ework agreement\nAward notice: https://ted.europa.eu/en/notice/-/detail/22
+ 593-2025
+URL:https://ted.europa.eu/en/notice/-/detail/22593-2025
+END:VEVENT
+BEGIN:VEVENT
+UID:870682-2025@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270701
+DTEND;VALUE=DATE:20270702
+SUMMARY:Watch for re-tender: Taxatiediensten provincie Gelderland
+DESCRIPTION:Contract ends (estimate): 2027-12-31 (end date in notice)\nBuye
+ r: Provincie Gelderland\, Arnhem\nIncumbent: Breeschoten & Vernooij B.V.\,
+  Gloudemans\, Grondzaken Dienstencentrum B.V.\, Kendes Rentmeesters Veenen
+ daal B.V.\nAwarded value: EUR 3.5 M\nFramework agreement\nAward notice: ht
+ tps://ted.europa.eu/en/notice/-/detail/870682-2025
+URL:https://ted.europa.eu/en/notice/-/detail/870682-2025
+END:VEVENT
+BEGIN:VEVENT
+UID:51545-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270701
+DTEND;VALUE=DATE:20270702
+SUMMARY:Watch for re-tender: Uitvoering van diensten van Taxateurs waardeda
+ ling t.b.v. Instituut Mijnbouwschade Groningen (IMG)
+DESCRIPTION:Contract ends (estimate): 2028-01-01 (start + duration)\nBuyer:
+  Ministerie van Economische Zaken\, Rijksdienst voor Ondernemend Nederland
+  (RVO)\, Den Haag\nIncumbent: Van Ameyde Waarderingen\nAwarded value: EUR 
+ 619 k\nFramework agreement\nAward notice: https://ted.europa.eu/en/notice/
+ -/detail/51545-2026
+URL:https://ted.europa.eu/en/notice/-/detail/51545-2026
+END:VEVENT
+BEGIN:VEVENT
+UID:72142-2025@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270731
+DTEND;VALUE=DATE:20270801
+SUMMARY:Watch for re-tender: Gemeente Scherpenzeel - Taxatiewerkzaamheden W
+ OZ
+DESCRIPTION:Contract ends (estimate): 2028-01-31 (end date in notice)\nBuye
+ r: Gemeente Scherpenzeel\, SCHERPENZEEL\nIncumbent: Gemeente Ede\nAwarded 
+ value: EUR 662 k\nAward notice: https://ted.europa.eu/en/notice/-/detail/7
+ 2142-2025
+URL:https://ted.europa.eu/en/notice/-/detail/72142-2025
+END:VEVENT
+BEGIN:VEVENT
+UID:569695-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270812
+DTEND;VALUE=DATE:20270813
+SUMMARY:Watch for re-tender: Uitvoering van taxaties van landbouwgronden
+DESCRIPTION:Contract ends (estimate): 2028-02-12 (end date in notice)\nBuye
+ r: Provincie Limburg\, Maastricht\nIncumbent: Aelmans Taxaties B.V.\nAward
+ ed value: EUR 416 k\nFramework agreement\nAward notice: https://ted.europa
+ .eu/en/notice/-/detail/569695-2026
+URL:https://ted.europa.eu/en/notice/-/detail/569695-2026
+END:VEVENT
+BEGIN:VEVENT
+UID:378449-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20271111
+DTEND;VALUE=DATE:20271112
+SUMMARY:Watch for re-tender: Raamovereenkomst voor taxatiediensten
+DESCRIPTION:Contract ends (estimate): 2028-05-11 (start + duration)\nBuyer:
+  Gemeente Helmond\, Helmond\nIncumbent: Meander Grondverwerving en Advies\
+ , Gloudemans\, Heideweg Taxatie en Advies\, DansenVanderVegt Vastgoedconsu
+ ltants B.V.\nAwarded value: EUR 1.6 M\nFramework agreement\nAward notice: 
+ https://ted.europa.eu/en/notice/-/detail/378449-2026
+URL:https://ted.europa.eu/en/notice/-/detail/378449-2026
+END:VEVENT
+BEGIN:VEVENT
+UID:327592-2024@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20271123
+DTEND;VALUE=DATE:20271124
+SUMMARY:Watch for re-tender: Leegstandbeheer
+DESCRIPTION:Contract ends (estimate): 2028-05-23 (start + duration (unit gu
+ essed))\nBuyer: gemeente Westland\, Naaldwijk\nIncumbent: Totalus Beheer B
+ .V.\nAwarded value: EUR 563 k\nFramework agreement\nAward notice: https://
+ ted.europa.eu/en/notice/-/detail/327592-2024
+URL:https://ted.europa.eu/en/notice/-/detail/327592-2024
+END:VEVENT
+BEGIN:VEVENT
+UID:432770-2024@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20271201
+DTEND;VALUE=DATE:20271202
+SUMMARY:Watch for re-tender: Taxateurs grondverwerving en Taxateurs nadeelc
+ ompensatie
+DESCRIPTION:Contract ends (estimate): 2028-05-31 (start + duration)\nBuyer:
+  Rijkswaterstaat Corporate Dienst\, Utrecht\nIncumbent: De Lorijn Raadgeve
+ rs O.G.\, Van der Vleuten Raadgevers B.V.\, Rentmeesterkantoor C.Y. Hiemst
+ ra\, Hack Rentmeesters B.V.\, Meander Grondverwerving en Advies\, Grondzak
+ en Dienstencentrum\, Trentvast BV\, Tiede Randstedelijk Rentmeester| Taxat
+ eur\, Arcadis Nederland B.V.\, Steenhuijs Grondzaken B.V.\, Van Lanschot N
+ annenga Naus Rentmeesters\, Eigen Erve Rentmeesters B.V.\nAwarded value: E
+ UR 14 M\nFramework agreement\nAward notice: https://ted.europa.eu/en/notic
+ e/-/detail/432770-2024
+URL:https://ted.europa.eu/en/notice/-/detail/432770-2024
+END:VEVENT
+END:VCALENDAR

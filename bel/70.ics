@@ -1,0 +1,33 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ArvtekEarn//Re-tender Radar//EN
+CALSCALE:GREGORIAN
+X-WR-CALNAME:Re-tender Radar: Real estate services (Belgium)
+BEGIN:VEVENT
+UID:403220-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20261015
+DTEND;VALUE=DATE:20261016
+SUMMARY:Watch for re-tender: Openbare procedure voor de verhuur van een zaa
+ l met faciliteiten in het kader van de organisatie van de toelatingsexamen
+ s arts\, tandarts en dierenarts
+DESCRIPTION:Contract ends (estimate): 2027-04-15 (start + duration)\nBuyer:
+  Vlaamse Overheid\, Sint-Joost-ten-Node\nIncumbent: BRUSSELS EXPO\nAwarded
+  value: EUR 273 k\nAward notice: https://ted.europa.eu/en/notice/-/detail/
+ 403220-2026
+URL:https://ted.europa.eu/en/notice/-/detail/403220-2026
+END:VEVENT
+BEGIN:VEVENT
+UID:18014-2024@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270330
+DTEND;VALUE=DATE:20270331
+SUMMARY:Watch for re-tender: un accord-cadre de services concernant la loca
+ tion d’un circuit automobile\, la mise à disposition d’un local de th
+ éorie et d’un box de garage en vue de l’entraînement et la format
+DESCRIPTION:Contract ends (estimate): 2027-09-30 (end date in notice)\nBuye
+ r: Police Fédérale\, Ixelles\nIncumbent: VZW Terlamen\nAward notice: htt
+ ps://ted.europa.eu/en/notice/-/detail/18014-2024
+URL:https://ted.europa.eu/en/notice/-/detail/18014-2024
+END:VEVENT
+END:VCALENDAR

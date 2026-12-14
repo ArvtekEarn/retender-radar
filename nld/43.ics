@@ -1,0 +1,98 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ArvtekEarn//Re-tender Radar//EN
+CALSCALE:GREGORIAN
+X-WR-CALNAME:Re-tender Radar: Mining and construction machinery (Netherland
+ s)
+BEGIN:VEVENT
+UID:283831-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20261001
+DTEND;VALUE=DATE:20261002
+SUMMARY:Watch for re-tender: Vrijwillige transparantie Elektrische rupskraa
+ n
+DESCRIPTION:Contract ends (estimate): 2027-03-31 (start + duration)\nBuyer:
+  Waterschap De Dommel\, Boxtel\nIncumbent: Hobelman-Halle B.V.\nAwarded va
+ lue: EUR 486 k\nAward notice: https://ted.europa.eu/en/notice/-/detail/283
+ 831-2026
+URL:https://ted.europa.eu/en/notice/-/detail/283831-2026
+END:VEVENT
+BEGIN:VEVENT
+UID:509677-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20261001
+DTEND;VALUE=DATE:20261002
+SUMMARY:Watch for re-tender: Levering 2 elektrische graafmachines met hefca
+ bine en R&O contract
+DESCRIPTION:Contract ends (estimate): 2027-03-31 (end date in notice)\nBuye
+ r: Gemeenschappelijke Regeling Cure\, Eindhoven\nIncumbent: DNL Machines B
+ .V.\nAwarded value: EUR 1\nAward notice: https://ted.europa.eu/en/notice/-
+ /detail/509677-2026
+URL:https://ted.europa.eu/en/notice/-/detail/509677-2026
+END:VEVENT
+BEGIN:VEVENT
+UID:402861-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20261107
+DTEND;VALUE=DATE:20261108
+SUMMARY:Watch for re-tender: Smalspoorgraafmachine
+DESCRIPTION:Contract ends (estimate): 2027-05-07 (start + duration)\nBuyer:
+  Waterschap De Dommel\, Boxtel\nIncumbent: Hobelman-Halle B.V.\nAwarded va
+ lue: EUR 490 k\nAward notice: https://ted.europa.eu/en/notice/-/detail/402
+ 861-2026
+URL:https://ted.europa.eu/en/notice/-/detail/402861-2026
+END:VEVENT
+BEGIN:VEVENT
+UID:411484-2024@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20261230
+DTEND;VALUE=DATE:20261231
+SUMMARY:Watch for re-tender: Aanbesteding Speelpleinen Keender II (Zie ook 
+ Aanbesteding TN 451659)
+DESCRIPTION:Contract ends (estimate): 2027-06-30 (end date in notice)\nBuye
+ r: Stichting Keender\, HAAKSBERGEN\nIncumbent: idverde Realisatie B.V.\nAw
+ arded value: EUR 220 k\nAward notice: https://ted.europa.eu/en/notice/-/de
+ tail/411484-2024
+URL:https://ted.europa.eu/en/notice/-/detail/411484-2024
+END:VEVENT
+BEGIN:VEVENT
+UID:863119-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270330
+DTEND;VALUE=DATE:20270331
+SUMMARY:Watch for re-tender: Het leveren van een 12-15 tons mobiele graafma
+ chine
+DESCRIPTION:Contract ends (estimate): 2027-09-30 (end date in notice)\nBuye
+ r: Gemeente Raalte\, Raalte\nIncumbent: Wynmalen & Hausmann N.V.\nAwarded 
+ value: EUR 255 k\nAward notice: https://ted.europa.eu/en/notice/-/detail/8
+ 63119-2026
+URL:https://ted.europa.eu/en/notice/-/detail/863119-2026
+END:VEVENT
+BEGIN:VEVENT
+UID:29100-2024@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270701
+DTEND;VALUE=DATE:20270702
+SUMMARY:Watch for re-tender: Speel- en sportvoorzieningen 2024-2027
+DESCRIPTION:Contract ends (estimate): 2027-12-31 (end date in notice)\nBuye
+ r: Gemeente Hoorn\, Hoorn\nIncumbent: IJslander B.V.\, Hercules Speeltoest
+ ellen\, Replay Profs in Playgrounds B.V.\, KSP Kunstgras B.V.\nAwarded val
+ ue: EUR 1.1 M\nFramework agreement\nAward notice: https://ted.europa.eu/en
+ /notice/-/detail/29100-2024
+URL:https://ted.europa.eu/en/notice/-/detail/29100-2024
+END:VEVENT
+BEGIN:VEVENT
+UID:319075-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20271101
+DTEND;VALUE=DATE:20271102
+SUMMARY:Watch for re-tender: Raamovereenkomst speeltoestellen en valondergr
+ onden (heraanbesteding)
+DESCRIPTION:Contract ends (estimate): 2028-05-01 (end date in notice)\nBuye
+ r: Gemeente Bergen\, ALKMAAR\nIncumbent: Kompan B.V.\, Lappset Yalp B.V.\,
+  Speelplan B.V.\, Boer Speeltoestellen B.V. h.o.d.n. BOERplay\nAwarded val
+ ue: EUR 500 k\nAward notice: https://ted.europa.eu/en/notice/-/detail/3190
+ 75-2026
+URL:https://ted.europa.eu/en/notice/-/detail/319075-2026
+END:VEVENT
+END:VCALENDAR
