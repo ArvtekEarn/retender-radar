@@ -261,18 +261,6 @@ DESCRIPTION:Contract ends (estimate): 2027-10-30 (end date in notice)\nBuye
 URL:https://ted.europa.eu/en/notice/-/detail/632809-2024
 END:VEVENT
 BEGIN:VEVENT
-UID:695889-2023@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20270501
-DTEND;VALUE=DATE:20270502
-SUMMARY:Watch for re-tender: Onderhoud van servers (HPE en Oracle Sparc)
-DESCRIPTION:Contract ends (estimate): 2027-11-01 (start + duration (unit gu
- essed))\nBuyer: UZ Leuven\, Leuven\nIncumbent: AXI\, UPTIME GROUP\nAwarded
-  value: EUR 203 k\nFramework agreement\nAward notice: https://ted.europa.e
- u/en/notice/-/detail/695889-2023
-URL:https://ted.europa.eu/en/notice/-/detail/695889-2023
-END:VEVENT
-BEGIN:VEVENT
 UID:759561-2025@retender-radar
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270513
@@ -284,6 +272,18 @@ DESCRIPTION:Contract ends (estimate): 2027-11-13 (start + duration)\nBuyer:
  nAwarded value: EUR 2.6 M\nAward notice: https://ted.europa.eu/en/notice/-
  /detail/759561-2025
 URL:https://ted.europa.eu/en/notice/-/detail/759561-2025
+END:VEVENT
+BEGIN:VEVENT
+UID:695889-2023@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270515
+DTEND;VALUE=DATE:20270516
+SUMMARY:Watch for re-tender: Onderhoud van servers (HPE en Oracle Sparc)
+DESCRIPTION:Contract ends (estimate): 2027-11-15 (start + duration (unit gu
+ essed))\nBuyer: UZ Leuven\, Leuven\nIncumbent: AXI\, UPTIME GROUP\nAwarded
+  value: EUR 203 k\nFramework agreement\nAward notice: https://ted.europa.e
+ u/en/notice/-/detail/695889-2023
+URL:https://ted.europa.eu/en/notice/-/detail/695889-2023
 END:VEVENT
 BEGIN:VEVENT
 UID:802543-2026@retender-radar

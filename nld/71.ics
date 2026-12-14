@@ -1000,6 +1000,20 @@ DESCRIPTION:Contract ends (estimate): 2027-03-09 (start + duration)\nBuyer:
 URL:https://ted.europa.eu/en/notice/-/detail/548414-2024
 END:VEVENT
 BEGIN:VEVENT
+UID:645193-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20260909
+DTEND;VALUE=DATE:20260910
+SUMMARY:Watch for re-tender: 37966 | Integrale ontwerpopdracht Bernhardkaze
+ rne te Amersfoort
+DESCRIPTION:Contract ends (estimate): 2027-03-09 (start + duration)\nBuyer:
+  Rijksvastgoedbedrijf\, Den Haag\nIncumbent: Kraaijvanger\, Studio Nuy Van
+  Noort\, Sweco Architects B.V.\, Ton Venhoeven c.s. Architekten B.V.\, The
+  ArchiTech Company B.V.\, BSLA West BV\nAwarded value: EUR 7.4 M\nAward no
+ tice: https://ted.europa.eu/en/notice/-/detail/645193-2026
+URL:https://ted.europa.eu/en/notice/-/detail/645193-2026
+END:VEVENT
+BEGIN:VEVENT
 UID:259450-2024@retender-radar
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20260917

@@ -546,19 +546,6 @@ DESCRIPTION:Contract ends (estimate): 2027-09-11 (start + duration)\nBuyer:
 URL:https://ted.europa.eu/en/notice/-/detail/665898-2026
 END:VEVENT
 BEGIN:VEVENT
-UID:143750-2024@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20270314
-DTEND;VALUE=DATE:20270315
-SUMMARY:Watch for re-tender: Location d'engins pour la gestion des milieux 
- aquatiques
-DESCRIPTION:Contract ends (estimate): 2027-09-14 (start + duration (unit gu
- essed))\nBuyer: CIVIS\, SAINT-PIERRE\nIncumbent: SARL MPL\nAwarded value: 
- EUR 800 k\nFramework agreement\nAward notice: https://ted.europa.eu/en/not
- ice/-/detail/143750-2024
-URL:https://ted.europa.eu/en/notice/-/detail/143750-2024
-END:VEVENT
-BEGIN:VEVENT
 UID:29546-2026@retender-radar
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270318

@@ -5793,23 +5793,6 @@ DESCRIPTION:Contract ends (estimate): 2027-11-01 (start + duration (unit gu
 URL:https://ted.europa.eu/en/notice/-/detail/725264-2024
 END:VEVENT
 BEGIN:VEVENT
-UID:749772-2025@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20270501
-DTEND;VALUE=DATE:20270502
-SUMMARY:Watch for re-tender: Semi open house procedure Huishoudelijke onder
- steuning
-DESCRIPTION:Contract ends (estimate): 2027-11-01 (start + duration)\nBuyer:
-  Gemeente Zoetermeer\, Zoetermeer\nIncumbent: LiefsThuis Ondersteuning\, M
- ETT Zorg & Advies B.V.\, Thuiszorg VidaCare\, Groenoord Zorgt B.V.\, Zorg 
- Ondersteuning Nederland BV\, Centrum Zorg en Welzijn B.V.\, Buurtdiensten 
- Nederland B.V.\, Aandacht Thuiszorg B.V.\, Alfa & Zorg B.V.\, De Zorgprofs
-  ZVW B.V.\, Hoekhelpt B.V.\, Miep B.V.\nAwarded value: EUR 3\nFramework ag
- reement\nAward notice: https://ted.europa.eu/en/notice/-/detail/749772-202
- 5
-URL:https://ted.europa.eu/en/notice/-/detail/749772-2025
-END:VEVENT
-BEGIN:VEVENT
 UID:816880-2025@retender-radar
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270501

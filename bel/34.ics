@@ -393,19 +393,6 @@ DESCRIPTION:Contract ends (estimate): 2027-03-15 (start + duration)\nBuyer:
 URL:https://ted.europa.eu/en/notice/-/detail/347461-2026
 END:VEVENT
 BEGIN:VEVENT
-UID:699473-2026@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260921
-DTEND;VALUE=DATE:20260922
-SUMMARY:Watch for re-tender: Aankoop anonieme dienstvoertuigen
-DESCRIPTION:Contract ends (estimate): 2027-03-21 (start + duration)\nBuyer:
-  Politie Limburg Regio Hoofdstad\, Hasselt\nIncumbent: Hermans Etn nv\, Va
- n Mossel VMF België\, D'Ieteren Automotive NV\, BMW BELGIUM LUXEMBOURG NV
- \nAwarded value: EUR 309 k\nAward notice: https://ted.europa.eu/en/notice/
- -/detail/699473-2026
-URL:https://ted.europa.eu/en/notice/-/detail/699473-2026
-END:VEVENT
-BEGIN:VEVENT
 UID:798452-2026@retender-radar
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20260929
@@ -492,6 +479,18 @@ DESCRIPTION:Contract ends (estimate): 2027-04-09 (end date in notice)\nBuye
   bv\nAwarded value: EUR 227 k\nAward notice: https://ted.europa.eu/en/noti
  ce/-/detail/862677-2026
 URL:https://ted.europa.eu/en/notice/-/detail/862677-2026
+END:VEVENT
+BEGIN:VEVENT
+UID:572824-2025@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20261018
+DTEND;VALUE=DATE:20261019
+SUMMARY:Watch for re-tender: Aankoop ophaalwagens
+DESCRIPTION:Contract ends (estimate): 2027-04-18 (start + duration)\nBuyer:
+  EcoWerf\, Leuven\nIncumbent: Volvo Truck Center Kampenhout\, Terberg Mate
+ c Belgium bvba\, MOL Cy n.v.\nAwarded value: EUR 6.3 M\nAward notice: http
+ s://ted.europa.eu/en/notice/-/detail/572824-2025
+URL:https://ted.europa.eu/en/notice/-/detail/572824-2025
 END:VEVENT
 BEGIN:VEVENT
 UID:289636-2026@retender-radar
@@ -888,6 +887,19 @@ DESCRIPTION:Contract ends (estimate): 2027-10-06 (start + duration (unit gu
  US AUTO LEASE NV\nAwarded value: EUR 502 k\nAward notice: https://ted.euro
  pa.eu/en/notice/-/detail/650541-2023
 URL:https://ted.europa.eu/en/notice/-/detail/650541-2023
+END:VEVENT
+BEGIN:VEVENT
+UID:699473-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270407
+DTEND;VALUE=DATE:20270408
+SUMMARY:Watch for re-tender: Aankoop anonieme dienstvoertuigen
+DESCRIPTION:Contract ends (estimate): 2027-10-07 (start + duration)\nBuyer:
+  Politie Limburg Regio Hoofdstad\, Hasselt\nIncumbent: Hermans Etn nv\, Va
+ n Mossel VMF België\, D'Ieteren Automotive NV\, BMW BELGIUM LUXEMBOURG NV
+ \nAwarded value: EUR 309 k\nAward notice: https://ted.europa.eu/en/notice/
+ -/detail/699473-2026
+URL:https://ted.europa.eu/en/notice/-/detail/699473-2026
 END:VEVENT
 BEGIN:VEVENT
 UID:65074-2024@retender-radar

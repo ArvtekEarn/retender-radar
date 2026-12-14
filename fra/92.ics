@@ -917,23 +917,6 @@ DESCRIPTION:Contract ends (estimate): 2027-07-31 (start + duration)\nBuyer:
 URL:https://ted.europa.eu/en/notice/-/detail/515371-2025
 END:VEVENT
 BEGIN:VEVENT
-UID:630010-2025@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20270131
-DTEND;VALUE=DATE:20270201
-SUMMARY:Watch for re-tender: ORGANISATION DES ACTIVITES PERISCOLAIRES ET EX
- TRA SCOLAIRES DANS LES ECOLES DE LA VILLE DE SAINT-DENIS 2025-2027 - « EC
- OLE DU BONHEUR »
-DESCRIPTION:Contract ends (estimate): 2027-07-31 (start + duration)\nBuyer:
-  Commune de Saint-Denis\, Saint-Denis\nIncumbent: MARION HUET\, GLORIA DEL
- GADO\, EMMANUEL MICHEL\, sebastien comtois\, Pass loisirs 2.0\, TAICHI YAN
- G\, TAI CHI GLOBAL O.I\, GINESTE*DEHLINGER/CATHERINE/\, KUMAR*SURENDER/\, 
- Les clés de la réussite\, ASSOCIATION REUNIONNAISE INCLUSIVE DES CRYPTO-
- ACTIFS\, WEBCUP\nAwarded value: EUR 67 M\nFramework agreement\nAward notic
- e: https://ted.europa.eu/en/notice/-/detail/630010-2025
-URL:https://ted.europa.eu/en/notice/-/detail/630010-2025
-END:VEVENT
-BEGIN:VEVENT
 UID:489859-2025@retender-radar
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270201
@@ -1015,6 +998,23 @@ DESCRIPTION:Contract ends (estimate): 2027-08-31 (end date in notice)\nBuye
  dy Hanot\nAwarded value: EUR 1.6 M\nAward notice: https://ted.europa.eu/en
  /notice/-/detail/487224-2025
 URL:https://ted.europa.eu/en/notice/-/detail/487224-2025
+END:VEVENT
+BEGIN:VEVENT
+UID:630010-2025@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270303
+DTEND;VALUE=DATE:20270304
+SUMMARY:Watch for re-tender: ORGANISATION DES ACTIVITES PERISCOLAIRES ET EX
+ TRA SCOLAIRES DANS LES ECOLES DE LA VILLE DE SAINT-DENIS 2025-2027 - « EC
+ OLE DU BONHEUR »
+DESCRIPTION:Contract ends (estimate): 2027-08-31 (start + duration)\nBuyer:
+  Commune de Saint-Denis\, Saint-Denis\nIncumbent: MARION HUET\, GLORIA DEL
+ GADO\, EMMANUEL MICHEL\, sebastien comtois\, Pass loisirs 2.0\, TAICHI YAN
+ G\, TAI CHI GLOBAL O.I\, GINESTE*DEHLINGER/CATHERINE/\, KUMAR*SURENDER/\, 
+ Les clés de la réussite\, ASSOCIATION REUNIONNAISE INCLUSIVE DES CRYPTO-
+ ACTIFS\, WEBCUP\nAwarded value: EUR 67 M\nFramework agreement\nAward notic
+ e: https://ted.europa.eu/en/notice/-/detail/630010-2025
+URL:https://ted.europa.eu/en/notice/-/detail/630010-2025
 END:VEVENT
 BEGIN:VEVENT
 UID:635341-2026@retender-radar
@@ -1260,20 +1260,6 @@ DESCRIPTION:Contract ends (estimate): 2027-12-01 (start + duration)\nBuyer:
 URL:https://ted.europa.eu/en/notice/-/detail/772914-2024
 END:VEVENT
 BEGIN:VEVENT
-UID:861750-2026@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20270601
-DTEND;VALUE=DATE:20270602
-SUMMARY:Watch for re-tender: Rédaction de compte-rendu des débats du Cons
- eil de Paris et de différentes instances pour les services de la Ville de
-  Paris en 2 lots séparés
-DESCRIPTION:Contract ends (estimate): 2027-12-01 (start + duration)\nBuyer:
-  Ville de Paris - DFA - SDA - SA1\, Paris\nIncumbent: UBIQUS\, H2 COM\nAwa
- rded value: EUR 144 k\nFramework agreement\nAward notice: https://ted.euro
- pa.eu/en/notice/-/detail/861750-2026
-URL:https://ted.europa.eu/en/notice/-/detail/861750-2026
-END:VEVENT
-BEGIN:VEVENT
 UID:783982-2024@retender-radar
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270604
@@ -1286,20 +1272,6 @@ DESCRIPTION:Contract ends (estimate): 2027-12-04 (start + duration)\nBuyer:
  OCKEY CLUB\nFramework agreement\nAward notice: https://ted.europa.eu/en/no
  tice/-/detail/783982-2024
 URL:https://ted.europa.eu/en/notice/-/detail/783982-2024
-END:VEVENT
-BEGIN:VEVENT
-UID:209724-2024@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20270613
-DTEND;VALUE=DATE:20270614
-SUMMARY:Watch for re-tender: Prestations de surveillance de la presse écri
- te et audiovisuelle et d'analyse du traitement par les médias de sujets d
- 'intérêt pour la HAS Lots 1 et 2
-DESCRIPTION:Contract ends (estimate): 2027-12-13 (start + duration)\nBuyer:
-  Haute Autorité de Santé\, St Denis la Plaine\nIncumbent: ADAY\, CISION 
- SA\nAwarded value: EUR 497 k\nAward notice: https://ted.europa.eu/en/notic
- e/-/detail/209724-2024
-URL:https://ted.europa.eu/en/notice/-/detail/209724-2024
 END:VEVENT
 BEGIN:VEVENT
 UID:166335-2026@retender-radar
@@ -1406,6 +1378,20 @@ DESCRIPTION:Contract ends (estimate): 2028-01-07 (start + duration)\nBuyer:
   COMMUNE DE BAYEUX\, Bayeux\nIncumbent: MASKARADE\nAwarded value: EUR 393 
  k\nAward notice: https://ted.europa.eu/en/notice/-/detail/494467-2025
 URL:https://ted.europa.eu/en/notice/-/detail/494467-2025
+END:VEVENT
+BEGIN:VEVENT
+UID:209724-2024@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270709
+DTEND;VALUE=DATE:20270710
+SUMMARY:Watch for re-tender: Prestations de surveillance de la presse écri
+ te et audiovisuelle et d'analyse du traitement par les médias de sujets d
+ 'intérêt pour la HAS Lots 1 et 2
+DESCRIPTION:Contract ends (estimate): 2028-01-09 (start + duration)\nBuyer:
+  Haute Autorité de Santé\, St Denis la Plaine\nIncumbent: ADAY\, CISION 
+ SA\nAwarded value: EUR 497 k\nAward notice: https://ted.europa.eu/en/notic
+ e/-/detail/209724-2024
+URL:https://ted.europa.eu/en/notice/-/detail/209724-2024
 END:VEVENT
 BEGIN:VEVENT
 UID:34527-2025@retender-radar
@@ -1517,20 +1503,6 @@ DESCRIPTION:Contract ends (estimate): 2028-03-03 (end date in notice)\nBuye
  2.8 M\nFramework agreement\nAward notice: https://ted.europa.eu/en/notice/
  -/detail/193181-2024
 URL:https://ted.europa.eu/en/notice/-/detail/193181-2024
-END:VEVENT
-BEGIN:VEVENT
-UID:381011-2026@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20270903
-DTEND;VALUE=DATE:20270904
-SUMMARY:Watch for re-tender: Accord-cadre alloti de prestations de post-ré
- colement\, de récolement et de marquage des collections du musée du quai
-  Branly – Jacques Chirac . Lot 1 -Post-récolement et le récolem
-DESCRIPTION:Contract ends (estimate): 2028-03-03 (start + duration)\nBuyer:
-  MUSEE DU QUAI BRANLY – JACQUES CHIRAC\, PARIS\nIncumbent: D MUSE\, Soci
- été GRAHAL Solutions\nAwarded value: EUR 85 k\nFramework agreement\nAwar
- d notice: https://ted.europa.eu/en/notice/-/detail/381011-2026
-URL:https://ted.europa.eu/en/notice/-/detail/381011-2026
 END:VEVENT
 BEGIN:VEVENT
 UID:178524-2024@retender-radar
@@ -1706,6 +1678,20 @@ DESCRIPTION:Contract ends (estimate): 2028-04-30 (end date in notice)\nBuye
  ES CIMES DU MERCANTOUR\nAwarded value: EUR 27 M\nAward notice: https://ted
  .europa.eu/en/notice/-/detail/557753-2025
 URL:https://ted.europa.eu/en/notice/-/detail/557753-2025
+END:VEVENT
+BEGIN:VEVENT
+UID:381011-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20271112
+DTEND;VALUE=DATE:20271113
+SUMMARY:Watch for re-tender: Accord-cadre alloti de prestations de post-ré
+ colement\, de récolement et de marquage des collections du musée du quai
+  Branly – Jacques Chirac . Lot 1 -Post-récolement et le récolem
+DESCRIPTION:Contract ends (estimate): 2028-05-12 (start + duration)\nBuyer:
+  MUSEE DU QUAI BRANLY – JACQUES CHIRAC\, PARIS\nIncumbent: D MUSE\, Soci
+ été GRAHAL Solutions\nAwarded value: EUR 85 k\nFramework agreement\nAwar
+ d notice: https://ted.europa.eu/en/notice/-/detail/381011-2026
+URL:https://ted.europa.eu/en/notice/-/detail/381011-2026
 END:VEVENT
 BEGIN:VEVENT
 UID:470090-2026@retender-radar

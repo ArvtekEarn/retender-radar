@@ -443,19 +443,6 @@ DESCRIPTION:Contract ends (estimate): 2027-03-18 (start + duration)\nBuyer:
 URL:https://ted.europa.eu/en/notice/-/detail/375692-2026
 END:VEVENT
 BEGIN:VEVENT
-UID:214554-2026@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260923
-DTEND;VALUE=DATE:20260924
-SUMMARY:Watch for re-tender: Fourniture de documents culturels\, audiovisue
- ls et de matériels pédagogiques et sportifs
-DESCRIPTION:Contract ends (estimate): 2027-03-23 (start + duration)\nBuyer:
-  Ville de Givors\, Givors\nIncumbent: ALIZÉ-SFL nom commercial Société 
- Française du Livre\, DECITRE\, RDM VIDEO\, DEVELAY\nAwarded value: EUR 52
- 0 k\nAward notice: https://ted.europa.eu/en/notice/-/detail/214554-2026
-URL:https://ted.europa.eu/en/notice/-/detail/214554-2026
-END:VEVENT
-BEGIN:VEVENT
 UID:221358-2026@retender-radar
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20260927
@@ -686,6 +673,19 @@ DESCRIPTION:Contract ends (estimate): 2027-10-05 (start + duration)\nBuyer:
  Awarded value: EUR 800 k\nFramework agreement\nAward notice: https://ted.e
  uropa.eu/en/notice/-/detail/689075-2026
 URL:https://ted.europa.eu/en/notice/-/detail/689075-2026
+END:VEVENT
+BEGIN:VEVENT
+UID:214554-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270413
+DTEND;VALUE=DATE:20270414
+SUMMARY:Watch for re-tender: Fourniture de documents culturels\, audiovisue
+ ls et de matériels pédagogiques et sportifs
+DESCRIPTION:Contract ends (estimate): 2027-10-13 (start + duration)\nBuyer:
+  Ville de Givors\, Givors\nIncumbent: ALIZÉ-SFL nom commercial Société 
+ Française du Livre\, DECITRE\, RDM VIDEO\, DEVELAY\nAwarded value: EUR 52
+ 0 k\nAward notice: https://ted.europa.eu/en/notice/-/detail/214554-2026
+URL:https://ted.europa.eu/en/notice/-/detail/214554-2026
 END:VEVENT
 BEGIN:VEVENT
 UID:719753-2026@retender-radar

@@ -78,6 +78,19 @@ DESCRIPTION:Contract ends (estimate): 2026-12-18 (end date in notice)\nBuye
 URL:https://ted.europa.eu/en/notice/-/detail/532714-2026
 END:VEVENT
 BEGIN:VEVENT
+UID:151090-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20260622
+DTEND;VALUE=DATE:20260623
+SUMMARY:Watch for re-tender: Lieferung von Traktoren
+DESCRIPTION:Contract ends (estimate): 2026-12-22 (start + duration)\nBuyer:
+  Staatsbetrieb Sachsenforst - Geschäftsleitung\, Pirna OT Graupa\nIncumbe
+ nt: ARNEUBA GmbH\, Landtechnik Vertrieb & Service\, Steffen Hahn e.Kfm. La
+ ndtechnik-Stahlbau\nAward notice: https://ted.europa.eu/en/notice/-/detail
+ /151090-2026
+URL:https://ted.europa.eu/en/notice/-/detail/151090-2026
+END:VEVENT
+BEGIN:VEVENT
 UID:136245-2026@retender-radar
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20260623

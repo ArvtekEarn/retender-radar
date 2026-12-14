@@ -1079,23 +1079,6 @@ DESCRIPTION:Contract ends (estimate): 2027-03-24 (start + duration)\nBuyer:
 URL:https://ted.europa.eu/en/notice/-/detail/314079-2026
 END:VEVENT
 BEGIN:VEVENT
-UID:315545-2026@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260924
-DTEND;VALUE=DATE:20260925
-SUMMARY:Watch for re-tender: Markterkundungen im Rahmen des BMWE-Marktersch
- ließungsprogramms für KMU 2026\, 2. Tranche
-DESCRIPTION:Contract ends (estimate): 2027-03-24 (start + duration)\nBuyer:
-  Bundesamt für Wirtschaft und Ausfuhrkontrolle (BAFA)\, Eschborn\nIncumbe
- nt: Deutsch-Polnische Industrie- und Handelskammer\, Alesandra Baldoni In2
- NewMarkets\, AHK Rumänien (Deutsch-Rumänische Industrie- und Handelskamm
- er)\, DIHK INTERNATIONAL SERVICE CO.\,LTD\, Commit Project Partners GmbH\,
-  Deutsch-Paraguayische Industrie- und Handelskammer (AHK Paraguay)\, envia
- con GmbH\, SBS systems for business solutions GmbH\nAwarded value: EUR 465
-  k\nAward notice: https://ted.europa.eu/en/notice/-/detail/315545-2026
-URL:https://ted.europa.eu/en/notice/-/detail/315545-2026
-END:VEVENT
-BEGIN:VEVENT
 UID:325001-2026@retender-radar
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20260924
@@ -1376,6 +1359,23 @@ DESCRIPTION:Contract ends (estimate): 2027-05-24 (start + duration)\nBuyer:
  value: EUR 33 k\nAward notice: https://ted.europa.eu/en/notice/-/detail/31
  4503-2026
 URL:https://ted.europa.eu/en/notice/-/detail/314503-2026
+END:VEVENT
+BEGIN:VEVENT
+UID:315545-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20261124
+DTEND;VALUE=DATE:20261125
+SUMMARY:Watch for re-tender: Markterkundungen im Rahmen des BMWE-Marktersch
+ ließungsprogramms für KMU 2026\, 2. Tranche
+DESCRIPTION:Contract ends (estimate): 2027-05-24 (start + duration)\nBuyer:
+  Bundesamt für Wirtschaft und Ausfuhrkontrolle (BAFA)\, Eschborn\nIncumbe
+ nt: Deutsch-Polnische Industrie- und Handelskammer\, Alesandra Baldoni In2
+ NewMarkets\, AHK Rumänien (Deutsch-Rumänische Industrie- und Handelskamm
+ er)\, DIHK INTERNATIONAL SERVICE CO.\,LTD\, Commit Project Partners GmbH\,
+  Deutsch-Paraguayische Industrie- und Handelskammer (AHK Paraguay)\, envia
+ con GmbH\, SBS systems for business solutions GmbH\nAwarded value: EUR 465
+  k\nAward notice: https://ted.europa.eu/en/notice/-/detail/315545-2026
+URL:https://ted.europa.eu/en/notice/-/detail/315545-2026
 END:VEVENT
 BEGIN:VEVENT
 UID:817951-2025@retender-radar

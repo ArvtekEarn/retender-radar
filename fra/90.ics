@@ -107,20 +107,6 @@ DESCRIPTION:Contract ends (estimate): 2026-12-19 (start + duration)\nBuyer:
 URL:https://ted.europa.eu/en/notice/-/detail/40044-2026
 END:VEVENT
 BEGIN:VEVENT
-UID:135329-2024@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260620
-DTEND;VALUE=DATE:20260621
-SUMMARY:Watch for re-tender: Mission d'animation des Plans Nationaux d'Acti
- ons (PNA) ou de leur déclinaison régionale - 2023/002
-DESCRIPTION:Contract ends (estimate): 2026-12-20 (start + duration)\nBuyer:
-  DREAL de Corse\, AJACCIO\nIncumbent: SAS BIOTOPE\, CHALBOS Marion\, OFFIC
- E NATIONAL DES FORETS - Direction territoriale de Corse\nAwarded value: EU
- R 149 k\nFramework agreement\nAward notice: https://ted.europa.eu/en/notic
- e/-/detail/135329-2024
-URL:https://ted.europa.eu/en/notice/-/detail/135329-2024
-END:VEVENT
-BEGIN:VEVENT
 UID:178185-2025@retender-radar
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20260620
@@ -171,19 +157,6 @@ DESCRIPTION:Contract ends (estimate): 2026-12-23 (start + duration)\nBuyer:
  E\nAwarded value: EUR 400 k\nFramework agreement\nAward notice: https://te
  d.europa.eu/en/notice/-/detail/864794-2025
 URL:https://ted.europa.eu/en/notice/-/detail/864794-2025
-END:VEVENT
-BEGIN:VEVENT
-UID:88988-2026@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260623
-DTEND;VALUE=DATE:20260624
-SUMMARY:Watch for re-tender: Accord-cadre de nettoyage et d'entretien des s
- ites de la CPAM du Var
-DESCRIPTION:Contract ends (estimate): 2026-12-23 (start + duration)\nBuyer:
-  CPAM DU VAR\, TOULON\nIncumbent: EGEE SERVICES XI\, SAMSIC II\nAwarded va
- lue: EUR 323 k\nFramework agreement\nAward notice: https://ted.europa.eu/e
- n/notice/-/detail/88988-2026
-URL:https://ted.europa.eu/en/notice/-/detail/88988-2026
 END:VEVENT
 BEGIN:VEVENT
 UID:11564-2025@retender-radar
@@ -3341,6 +3314,20 @@ DESCRIPTION:Contract ends (estimate): 2027-02-12 (start + duration)\nBuyer:
 URL:https://ted.europa.eu/en/notice/-/detail/259023-2026
 END:VEVENT
 BEGIN:VEVENT
+UID:135329-2024@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20260814
+DTEND;VALUE=DATE:20260815
+SUMMARY:Watch for re-tender: Mission d'animation des Plans Nationaux d'Acti
+ ons (PNA) ou de leur déclinaison régionale - 2023/002
+DESCRIPTION:Contract ends (estimate): 2027-02-14 (start + duration)\nBuyer:
+  DREAL de Corse\, AJACCIO\nIncumbent: SAS BIOTOPE\, CHALBOS Marion\, OFFIC
+ E NATIONAL DES FORETS - Direction territoriale de Corse\nAwarded value: EU
+ R 149 k\nFramework agreement\nAward notice: https://ted.europa.eu/en/notic
+ e/-/detail/135329-2024
+URL:https://ted.europa.eu/en/notice/-/detail/135329-2024
+END:VEVENT
+BEGIN:VEVENT
 UID:112524-2026@retender-radar
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20260816
@@ -3756,20 +3743,6 @@ DESCRIPTION:Contract ends (estimate): 2027-03-01 (start + duration)\nBuyer:
  ALIAN PROPRETE\, APAJH\, EUROPE SERVICES PROPRETE\, AGENOR\nFramework agre
  ement\nAward notice: https://ted.europa.eu/en/notice/-/detail/576555-2026
 URL:https://ted.europa.eu/en/notice/-/detail/576555-2026
-END:VEVENT
-BEGIN:VEVENT
-UID:597364-2024@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260901
-DTEND;VALUE=DATE:20260902
-SUMMARY:Watch for re-tender: Patrimoine de LogemLoiret - Marché d'entretie
- n ménager et de traitement des ordures ménagères
-DESCRIPTION:Contract ends (estimate): 2027-03-01 (start + duration)\nBuyer:
-  LogemLoiret\, Orleans\nIncumbent: quali-net\, TEAMEX\, TEDDY FOURNIER\, F
- RATERCITE POUR UNE REGIE DES QUARTIERS DE CHALETTE SUR LOING\nAwarded valu
- e: EUR 4.8 M\nAward notice: https://ted.europa.eu/en/notice/-/detail/59736
- 4-2024
-URL:https://ted.europa.eu/en/notice/-/detail/597364-2024
 END:VEVENT
 BEGIN:VEVENT
 UID:75010-2026@retender-radar
@@ -5350,6 +5323,22 @@ DESCRIPTION:Contract ends (estimate): 2027-05-04 (start + duration)\nBuyer:
 URL:https://ted.europa.eu/en/notice/-/detail/329827-2026
 END:VEVENT
 BEGIN:VEVENT
+UID:358794-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20261104
+DTEND;VALUE=DATE:20261105
+SUMMARY:Watch for re-tender: Marché accord-cadre de prestations de service
+ s de dératisation\, désinsectisation et désinfection " 3 D " pour les e
+ ntités du Groupe Poste Habitat
+DESCRIPTION:Contract ends (estimate): 2027-05-04 (start + duration)\nBuyer:
+  SA HLM Toit et Joie / POSTE HABITAT NORMANDIE / POSTE HABITAT PROVENCE / 
+ POSTE HABITAT RHONE ALPES\, Paris cedex 15 / Gisors / Nice / Lyon\nIncumbe
+ nt: S.A.S RINESA SERVICES\, TASLITE\, SARP HYGIENE BATIMENT\nAwarded value
+ : EUR 6.3 M\nFramework agreement\nAward notice: https://ted.europa.eu/en/n
+ otice/-/detail/358794-2026
+URL:https://ted.europa.eu/en/notice/-/detail/358794-2026
+END:VEVENT
+BEGIN:VEVENT
 UID:407881-2026@retender-radar
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20261104
@@ -5402,20 +5391,6 @@ DESCRIPTION:Contract ends (estimate): 2027-05-11 (start + duration)\nBuyer:
  GUY CHALLANCIN\nAwarded value: EUR 10 M\nAward notice: https://ted.europa.
  eu/en/notice/-/detail/334618-2026
 URL:https://ted.europa.eu/en/notice/-/detail/334618-2026
-END:VEVENT
-BEGIN:VEVENT
-UID:211894-2026@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20261112
-DTEND;VALUE=DATE:20261113
-SUMMARY:Watch for re-tender: 25-27 Entretien ménager des bâtiments de Por
- nic agglo Pays de Retz (44)
-DESCRIPTION:Contract ends (estimate): 2027-05-12 (start + duration)\nBuyer:
-  CA PORNIC AGGLO PAYS DE RETZ\, PORNIC\nIncumbent: CHALLANCIN\, SAS NET'OU
- EST\, NET SERVICE\, CNH SAS "Cap vers un Nouvel Horizon"\nAwarded value: E
- UR 1.1 M\nAward notice: https://ted.europa.eu/en/notice/-/detail/211894-20
- 26
-URL:https://ted.europa.eu/en/notice/-/detail/211894-2026
 END:VEVENT
 BEGIN:VEVENT
 UID:830982-2025@retender-radar
@@ -7856,20 +7831,6 @@ DESCRIPTION:Contract ends (estimate): 2027-08-18 (start + duration)\nBuyer:
 URL:https://ted.europa.eu/en/notice/-/detail/580945-2026
 END:VEVENT
 BEGIN:VEVENT
-UID:550787-2025@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20270219
-DTEND;VALUE=DATE:20270220
-SUMMARY:Watch for re-tender: Marché relatif au transport des ordures ména
- gères résiduelles et des déchets recyclables\, chargement des recyclabl
- es sur le quai de transfert de Digoin ainsi que la gestion du sit
-DESCRIPTION:Contract ends (estimate): 2027-08-19 (start + duration)\nBuyer:
-  SMEVOM du Charolais Brionnais Autunois\, Digoin\nIncumbent: OURRY SAS\, V
- ALBARA\nAwarded value: EUR 21 M\nAward notice: https://ted.europa.eu/en/no
- tice/-/detail/550787-2025
-URL:https://ted.europa.eu/en/notice/-/detail/550787-2025
-END:VEVENT
-BEGIN:VEVENT
 UID:742816-2026@retender-radar
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270219
@@ -9271,20 +9232,6 @@ DESCRIPTION:Contract ends (estimate): 2027-10-21 (start + duration)\nBuyer:
 URL:https://ted.europa.eu/en/notice/-/detail/738793-2026
 END:VEVENT
 BEGIN:VEVENT
-UID:762400-2026@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20270423
-DTEND;VALUE=DATE:20270424
-SUMMARY:Watch for re-tender: ÉTUDES HYDRAULIQUES - Lot 1 Etudes hydrauliqu
- es eaux usées et eaux pluviales et lot 2 Etudes hydrauliques fluviales as
- sociées à l'évaluation des dommages et aux études réglementai
-DESCRIPTION:Contract ends (estimate): 2027-10-23 (start + duration)\nBuyer:
-  SYAGE\, Montgeron\nIncumbent: PROLOG INGENIERIE\nAwarded value: EUR 11 M\
- nFramework agreement\nAward notice: https://ted.europa.eu/en/notice/-/deta
- il/762400-2026
-URL:https://ted.europa.eu/en/notice/-/detail/762400-2026
-END:VEVENT
-BEGIN:VEVENT
 UID:826749-2026@retender-radar
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270423
@@ -9805,21 +9752,6 @@ DESCRIPTION:Contract ends (estimate): 2027-11-10 (start + duration)\nBuyer:
  e: EUR 1.7 M\nFramework agreement\nAward notice: https://ted.europa.eu/en/
  notice/-/detail/866885-2026
 URL:https://ted.europa.eu/en/notice/-/detail/866885-2026
-END:VEVENT
-BEGIN:VEVENT
-UID:62631-2026@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20270512
-DTEND;VALUE=DATE:20270513
-SUMMARY:Watch for re-tender: Accords-cadres à bons de commande pour des pr
- estations de nettoyage des vitres dans les établissements d’accueil de 
- la Petite Enfance\, des établissements scolaires et des bâtiment
-DESCRIPTION:Contract ends (estimate): 2027-11-12 (start + duration)\nBuyer:
-  VILLE de PARIS - DFA - SDA\, PARIS\nIncumbent: RMS\, LSR Propreté - Les 
- savoyards réunis\, SERVICES PUISSANCE 7\nAwarded value: EUR 10 M\nFramewo
- rk agreement\nAward notice: https://ted.europa.eu/en/notice/-/detail/62631
- -2026
-URL:https://ted.europa.eu/en/notice/-/detail/62631-2026
 END:VEVENT
 BEGIN:VEVENT
 UID:347493-2026@retender-radar
@@ -11508,19 +11440,6 @@ DESCRIPTION:Contract ends (estimate): 2028-01-01 (start + duration)\nBuyer:
 URL:https://ted.europa.eu/en/notice/-/detail/479218-2026
 END:VEVENT
 BEGIN:VEVENT
-UID:492877-2024@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20270701
-DTEND;VALUE=DATE:20270702
-SUMMARY:Watch for re-tender: Exécution de prestations nécessaires au nett
- oyage\, à l'entretien et à l'hygiène des locaux.
-DESCRIPTION:Contract ends (estimate): 2028-01-01 (start + duration)\nBuyer:
-  INRAE - Centre GRAND EST NANCY\, Champenoux\nIncumbent: ESSI ONYX\, SUD S
- ERVICE SAS\nAwarded value: EUR 240 k\nFramework agreement\nAward notice: h
- ttps://ted.europa.eu/en/notice/-/detail/492877-2024
-URL:https://ted.europa.eu/en/notice/-/detail/492877-2024
-END:VEVENT
-BEGIN:VEVENT
 UID:495751-2026@retender-radar
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270701
@@ -11559,19 +11478,6 @@ DESCRIPTION:Contract ends (estimate): 2028-01-01 (start + duration)\nBuyer:
  ANEE\nAwarded value: EUR 1.6 M\nAward notice: https://ted.europa.eu/en/not
  ice/-/detail/59885-2026
 URL:https://ted.europa.eu/en/notice/-/detail/59885-2026
-END:VEVENT
-BEGIN:VEVENT
-UID:610577-2025@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20270701
-DTEND;VALUE=DATE:20270702
-SUMMARY:Watch for re-tender: Stockage/rechargement\, tri et conditionnement
-  des déchets issus des collectes sélectives sur le territoire du SDED 52
-DESCRIPTION:Contract ends (estimate): 2028-01-01 (start + duration)\nBuyer:
-  SDED 52\, CHAUMONT\nIncumbent: SALEUR RECYCLAGE SAS\, ONYX EST\nAwarded v
- alue: EUR 1.1 M\nAward notice: https://ted.europa.eu/en/notice/-/detail/61
- 0577-2025
-URL:https://ted.europa.eu/en/notice/-/detail/610577-2025
 END:VEVENT
 BEGIN:VEVENT
 UID:672922-2024@retender-radar
@@ -11758,20 +11664,6 @@ DESCRIPTION:Contract ends (estimate): 2028-01-01 (start + duration)\nBuyer:
 URL:https://ted.europa.eu/en/notice/-/detail/860835-2026
 END:VEVENT
 BEGIN:VEVENT
-UID:863140-2025@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20270701
-DTEND;VALUE=DATE:20270702
-SUMMARY:Watch for re-tender: Collecte et prestations associées des déchet
- s ménagers et assimilés\, sur le territoire de la CCB3F
-DESCRIPTION:Contract ends (estimate): 2028-01-01 (start + duration)\nBuyer:
-  CC Bouzonvillois - Trois Frontières\, BOUZONVILLE\nIncumbent: SUEZ RV No
- rd Est\, MINERIS SAS\, CHIMIREC EST\, ECO LORRAINE\, Lorraine Fers et Mét
- aux\nAwarded value: EUR 1.3 M\nAward notice: https://ted.europa.eu/en/noti
- ce/-/detail/863140-2025
-URL:https://ted.europa.eu/en/notice/-/detail/863140-2025
-END:VEVENT
-BEGIN:VEVENT
 UID:864063-2026@retender-radar
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270701
@@ -11850,6 +11742,19 @@ DESCRIPTION:Contract ends (estimate): 2028-01-02 (start + duration)\nBuyer:
  Awarded value: EUR 1.6 M\nFramework agreement\nAward notice: https://ted.e
  uropa.eu/en/notice/-/detail/30416-2025
 URL:https://ted.europa.eu/en/notice/-/detail/30416-2025
+END:VEVENT
+BEGIN:VEVENT
+UID:492877-2024@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270702
+DTEND;VALUE=DATE:20270703
+SUMMARY:Watch for re-tender: Exécution de prestations nécessaires au nett
+ oyage\, à l'entretien et à l'hygiène des locaux.
+DESCRIPTION:Contract ends (estimate): 2028-01-02 (start + duration)\nBuyer:
+  INRAE - Centre GRAND EST NANCY\, Champenoux\nIncumbent: ESSI ONYX\, SUD S
+ ERVICE SAS\nAwarded value: EUR 240 k\nFramework agreement\nAward notice: h
+ ttps://ted.europa.eu/en/notice/-/detail/492877-2024
+URL:https://ted.europa.eu/en/notice/-/detail/492877-2024
 END:VEVENT
 BEGIN:VEVENT
 UID:62932-2025@retender-radar
@@ -14239,19 +14144,6 @@ DESCRIPTION:Contract ends (estimate): 2028-05-18 (start + duration)\nBuyer:
  k agreement\nAward notice: https://ted.europa.eu/en/notice/-/detail/834953
  -2026
 URL:https://ted.europa.eu/en/notice/-/detail/834953-2026
-END:VEVENT
-BEGIN:VEVENT
-UID:411394-2024@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20271121
-DTEND;VALUE=DATE:20271122
-SUMMARY:Watch for re-tender: Traitement des pollutions accidentelles
-DESCRIPTION:Contract ends (estimate): 2028-05-21 (start + duration)\nBuyer:
-  Centre national de production d'infrastructure de la Défense\, Versaille
- s\nIncumbent: SECHE URGENCES INTERVENTIONS\nAwarded value: EUR 80 M\nFrame
- work agreement\nAward notice: https://ted.europa.eu/en/notice/-/detail/411
- 394-2024
-URL:https://ted.europa.eu/en/notice/-/detail/411394-2024
 END:VEVENT
 BEGIN:VEVENT
 UID:562539-2024@retender-radar

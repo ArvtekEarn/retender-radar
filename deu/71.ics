@@ -16418,6 +16418,19 @@ DESCRIPTION:Contract ends (estimate): 2027-02-02 (start + duration)\nBuyer:
 URL:https://ted.europa.eu/en/notice/-/detail/93449-2026
 END:VEVENT
 BEGIN:VEVENT
+UID:145333-2025@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20260803
+DTEND;VALUE=DATE:20260804
+SUMMARY:Watch for re-tender: A 6\, AK Weinsberg - Landesgrenze\, Biotoptype
+ nkartierungen A 6-2 und A 6-3
+DESCRIPTION:Contract ends (estimate): 2027-02-03 (start + duration)\nBuyer:
+  Die Autobahn GmbH des Bundes - NL Südwest\, Stuttgart\nIncumbent: Instit
+ ut für Biotopverbund und Artenschutz\nAward notice: https://ted.europa.eu
+ /en/notice/-/detail/145333-2025
+URL:https://ted.europa.eu/en/notice/-/detail/145333-2025
+END:VEVENT
+BEGIN:VEVENT
 UID:537611-2026@retender-radar
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20260803
@@ -20144,19 +20157,6 @@ DESCRIPTION:Contract ends (estimate): 2027-03-20 (start + duration)\nBuyer:
 URL:https://ted.europa.eu/en/notice/-/detail/198134-2026
 END:VEVENT
 BEGIN:VEVENT
-UID:416697-2025@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260920
-DTEND;VALUE=DATE:20260921
-SUMMARY:Watch for re-tender: Regenwassermanagement der Franckeschen Stiftun
- gen Halle (Saale)
-DESCRIPTION:Contract ends (estimate): 2027-03-20 (start + duration)\nBuyer:
-  Franckesche Stiftungen Halle (Saale)\, Halle (Saale)\nIncumbent: Sigma Um
- welttechnik\nAwarded value: EUR 508 k\nAward notice: https://ted.europa.eu
- /en/notice/-/detail/416697-2025
-URL:https://ted.europa.eu/en/notice/-/detail/416697-2025
-END:VEVENT
-BEGIN:VEVENT
 UID:565976-2025@retender-radar
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20260920
@@ -23145,6 +23145,19 @@ DESCRIPTION:Contract ends (estimate): 2027-04-02 (end date in notice)\nBuye
  estelle\, Heppenheim\nIncumbent: Nemko GmbH\nAwarded value: EUR 339 k\nAwa
  rd notice: https://ted.europa.eu/en/notice/-/detail/254511-2026
 URL:https://ted.europa.eu/en/notice/-/detail/254511-2026
+END:VEVENT
+BEGIN:VEVENT
+UID:416697-2025@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20261002
+DTEND;VALUE=DATE:20261003
+SUMMARY:Watch for re-tender: Regenwassermanagement der Franckeschen Stiftun
+ gen Halle (Saale)
+DESCRIPTION:Contract ends (estimate): 2027-04-02 (start + duration)\nBuyer:
+  Franckesche Stiftungen Halle (Saale)\, Halle (Saale)\nIncumbent: Sigma Um
+ welttechnik\nAwarded value: EUR 508 k\nAward notice: https://ted.europa.eu
+ /en/notice/-/detail/416697-2025
+URL:https://ted.europa.eu/en/notice/-/detail/416697-2025
 END:VEVENT
 BEGIN:VEVENT
 UID:418078-2026@retender-radar
@@ -26200,6 +26213,19 @@ DESCRIPTION:Contract ends (estimate): 2027-05-20 (start + duration)\nBuyer:
  hitektur & Projektmanagement GmbH\nAwarded value: EUR 339 k\nAward notice:
   https://ted.europa.eu/en/notice/-/detail/692895-2025
 URL:https://ted.europa.eu/en/notice/-/detail/692895-2025
+END:VEVENT
+BEGIN:VEVENT
+UID:713825-2024@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20261120
+DTEND;VALUE=DATE:20261121
+SUMMARY:Watch for re-tender: 2024-0523 Zukunftsgarten Duisburg IGA 2027 - L
+ eistungen nach Baustellenverordnung - SiGeKo (4 Lose)
+DESCRIPTION:Contract ends (estimate): 2027-05-20 (start + duration (unit gu
+ essed))\nBuyer: Wirtschaftsbetriebe Duisburg - AöR im Namen und für Rech
+ nung der Stadt Duisburg - Stabsstelle IGA\, Duisburg\nIncumbent: SLScam Gm
+ bH\nAward notice: https://ted.europa.eu/en/notice/-/detail/713825-2024
+URL:https://ted.europa.eu/en/notice/-/detail/713825-2024
 END:VEVENT
 BEGIN:VEVENT
 UID:174292-2025@retender-radar
@@ -53275,21 +53301,6 @@ DESCRIPTION:Contract ends (estimate): 2027-12-29 (end date in notice)\nBuye
 URL:https://ted.europa.eu/en/notice/-/detail/678487-2023
 END:VEVENT
 BEGIN:VEVENT
-UID:771314-2026@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20270629
-DTEND;VALUE=DATE:20270630
-SUMMARY:Watch for re-tender: HWSB Deich Kirchfährendorf km 0\,71 - 1\,466\
- , Fachbaubegleitung Los 1 - 5
-DESCRIPTION:Contract ends (estimate): 2027-12-29 (start + duration)\nBuyer:
-  Landesbetrieb für Hochwasserschutz und Wasserwirtschaft Sachsen-Anhalt\,
-  Halle (Saale)\nIncumbent: WTB Ingenieurgesellschaft\, Arete\, EISERMANN I
- ngenieure\, Geotechnisches Ingenieurbüro Dipl.-Ing. A. Pampel GmbH\nAward
- ed value: EUR 98 k\nAward notice: https://ted.europa.eu/en/notice/-/detail
- /771314-2026
-URL:https://ted.europa.eu/en/notice/-/detail/771314-2026
-END:VEVENT
-BEGIN:VEVENT
 UID:83801-2026@retender-radar
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270629
@@ -73110,21 +73121,6 @@ DESCRIPTION:Contract ends (estimate): 2028-02-22 (start + duration)\nBuyer:
 URL:https://ted.europa.eu/en/notice/-/detail/305579-2024
 END:VEVENT
 BEGIN:VEVENT
-UID:42076-2026@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20270822
-DTEND;VALUE=DATE:20270823
-SUMMARY:Watch for re-tender: Fortschreibung des Flächennutzungsplans der S
- tadt Kyritz in Losen 1-4 (Gutachten Wohnen 2035\, Konzept Photovoltaik Fre
- iflächen\, HOAI Leistungen Landschaftsplan und Flächennutzungs
-DESCRIPTION:Contract ends (estimate): 2028-02-22 (start + duration)\nBuyer:
-  Stadt Kyritz\, Kyritz\nIncumbent: empirica\, Thomas Jansen für die Biete
- rgemeinschaft (mit Thomas Jansen - Ellmann/Schulze GbR\, Hauptstraße 31\,
- 16845 Sieversdorf)\nAwarded value: EUR 491 k\nAward notice: https://ted.eu
- ropa.eu/en/notice/-/detail/42076-2026
-URL:https://ted.europa.eu/en/notice/-/detail/42076-2026
-END:VEVENT
-BEGIN:VEVENT
 UID:77306-2026@retender-radar
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270822
@@ -83026,20 +83022,6 @@ DESCRIPTION:Contract ends (estimate): 2028-05-26 (start + duration)\nBuyer:
  ergie GmbH\nAward notice: https://ted.europa.eu/en/notice/-/detail/375903-
  2026
 URL:https://ted.europa.eu/en/notice/-/detail/375903-2026
-END:VEVENT
-BEGIN:VEVENT
-UID:385331-2026@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20271126
-DTEND;VALUE=DATE:20271127
-SUMMARY:Watch for re-tender: Erstellung von hydrodynamisch-numerischen Mode
- llen der Lahn (LOS 1)\, der Mosel (LOS 2) und der Saar (LOS 3)
-DESCRIPTION:Contract ends (estimate): 2028-05-26 (start + duration)\nBuyer:
-  Bundesanstalt für Gewässerkunde\, Koblenz\nIncumbent: Hydrotec Ingenieu
- rgesellschaft für Wasser und Umwelt mbH\, sje - Ecohydraulic Engineering 
- GmbH\nAwarded value: EUR 0\nAward notice: https://ted.europa.eu/en/notice/
- -/detail/385331-2026
-URL:https://ted.europa.eu/en/notice/-/detail/385331-2026
 END:VEVENT
 BEGIN:VEVENT
 UID:404828-2025@retender-radar

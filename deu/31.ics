@@ -2012,19 +2012,6 @@ DESCRIPTION:Contract ends (estimate): 2027-07-20 (start + duration)\nBuyer:
 URL:https://ted.europa.eu/en/notice/-/detail/744033-2026
 END:VEVENT
 BEGIN:VEVENT
-UID:550072-2025@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20270121
-DTEND;VALUE=DATE:20270122
-SUMMARY:Watch for re-tender: Bekanntmachung über vergebene Auftrag: Liefer
- ung von Leuchten
-DESCRIPTION:Contract ends (estimate): 2027-07-21 (start + duration)\nBuyer:
-  Energie- und Wasserversorgung Mittleres Ruhrgebiet GmbH\, Bochum\nIncumbe
- nt: TRILUX Vertrieb GmbH\nAwarded value: EUR 805 k\nAward notice: https://
- ted.europa.eu/en/notice/-/detail/550072-2025
-URL:https://ted.europa.eu/en/notice/-/detail/550072-2025
-END:VEVENT
-BEGIN:VEVENT
 UID:327681-2026@retender-radar
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270123

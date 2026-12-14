@@ -1289,21 +1289,6 @@ DESCRIPTION:Contract ends (estimate): 2028-04-06 (start + duration)\nBuyer:
 URL:https://ted.europa.eu/en/notice/-/detail/266356-2025
 END:VEVENT
 BEGIN:VEVENT
-UID:413166-2024@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20271010
-DTEND;VALUE=DATE:20271011
-SUMMARY:Watch for re-tender: Organisation de séjours de vacances pour les 
- enfants et les jeunes de 4 à 17 ans de la commune de Châtillon (92320)
-DESCRIPTION:Contract ends (estimate): 2028-04-10 (start + duration)\nBuyer:
-  Commune de Châtillon\, Châtillon\nIncumbent: ASSOCIATION EVASION 78\, P
- LEIN TEMPS VACANCES & LOISIRS\, ASSOCIATION CONCORDE\, ASSOCIATION REGARDS
- \, ASSOCIATION ENERGIE 06\, SAS VELS\nAwarded value: EUR 1.8 M\nFramework 
- agreement\nAward notice: https://ted.europa.eu/en/notice/-/detail/413166-2
- 024
-URL:https://ted.europa.eu/en/notice/-/detail/413166-2024
-END:VEVENT
-BEGIN:VEVENT
 UID:300556-2024@retender-radar
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20271101
@@ -1341,6 +1326,20 @@ DESCRIPTION:Contract ends (estimate): 2028-05-01 (start + duration)\nBuyer:
  ed value: EUR 720 k\nFramework agreement\nAward notice: https://ted.europa
  .eu/en/notice/-/detail/341194-2024
 URL:https://ted.europa.eu/en/notice/-/detail/341194-2024
+END:VEVENT
+BEGIN:VEVENT
+UID:378697-2025@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20271105
+DTEND;VALUE=DATE:20271106
+SUMMARY:Watch for re-tender: Déménagement du siège social de la Régie T
+ 2C et fourniture de mobilier
+DESCRIPTION:Contract ends (estimate): 2028-05-05 (start + duration)\nBuyer:
+  T2C - Régie des Transports Urbains de l'Agglomération Clermontoise\, Cl
+ ermont-Ferrand\nIncumbent: GRIMALDI TRANSFERTS SA\, ZWILLER\nAwarded value
+ : EUR 905 k\nAward notice: https://ted.europa.eu/en/notice/-/detail/378697
+ -2025
+URL:https://ted.europa.eu/en/notice/-/detail/378697-2025
 END:VEVENT
 BEGIN:VEVENT
 UID:387046-2026@retender-radar
@@ -1396,5 +1395,18 @@ DESCRIPTION:Contract ends (estimate): 2028-06-01 (start + duration (unit gu
  e: EUR 2.2 M\nFramework agreement\nAward notice: https://ted.europa.eu/en/
  notice/-/detail/382816-2024
 URL:https://ted.europa.eu/en/notice/-/detail/382816-2024
+END:VEVENT
+BEGIN:VEVENT
+UID:390158-2025@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20271203
+DTEND;VALUE=DATE:20271204
+SUMMARY:Watch for re-tender: Déploiement d'un service départemental de lo
+ cation de contenants alimentaires et de gobelets réemployables
+DESCRIPTION:Contract ends (estimate): 2028-06-03 (start + duration)\nBuyer:
+  Trivalis (85)\, La Roche sur Yon Cedex\nIncumbent: ADAPEI ARIA DE VENDEE\
+ , TRAIT D'UNION\nAwarded value: EUR 462 k\nFramework agreement\nAward noti
+ ce: https://ted.europa.eu/en/notice/-/detail/390158-2025
+URL:https://ted.europa.eu/en/notice/-/detail/390158-2025
 END:VEVENT
 END:VCALENDAR

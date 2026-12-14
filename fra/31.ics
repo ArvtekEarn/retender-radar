@@ -261,19 +261,6 @@ DESCRIPTION:Contract ends (estimate): 2027-01-07 (start + duration)\nBuyer:
 URL:https://ted.europa.eu/en/notice/-/detail/24157-2026
 END:VEVENT
 BEGIN:VEVENT
-UID:420477-2026@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260708
-DTEND;VALUE=DATE:20260709
-SUMMARY:Watch for re-tender: Instruments de mesures en gamme millimétrique
-  ( 4 lots)
-DESCRIPTION:Contract ends (estimate): 2027-01-08 (start + duration)\nBuyer:
-  CNRS Délégation Régionale Hauts-de-France\, Lille Cedex\nIncumbent: RO
- HDE & SCHWARZ FRANCE\nAwarded value: EUR 343 k\nAward notice: https://ted.
- europa.eu/en/notice/-/detail/420477-2026
-URL:https://ted.europa.eu/en/notice/-/detail/420477-2026
-END:VEVENT
-BEGIN:VEVENT
 UID:44123-2026@retender-radar
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20260711
@@ -750,20 +737,6 @@ DESCRIPTION:Contract ends (estimate): 2027-04-28 (start + duration)\nBuyer:
 URL:https://ted.europa.eu/en/notice/-/detail/352870-2026
 END:VEVENT
 BEGIN:VEVENT
-UID:333940-2026@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20261030
-DTEND;VALUE=DATE:20261031
-SUMMARY:Watch for re-tender: Acquisition d’équipements scientifiques pou
- r l'Institut de Physique de Rennes (IPR) – Université de Rennes (CPER M
- AT & TRANS PHASE 5)
-DESCRIPTION:Contract ends (estimate): 2027-04-30 (start + duration)\nBuyer:
-  UNIVERSITÉ DE RENNES\, RENNES\nIncumbent: VERSYS\, FC EQUIPMENTS\, Lumib
- ird\nAwarded value: EUR 298 k\nAward notice: https://ted.europa.eu/en/noti
- ce/-/detail/333940-2026
-URL:https://ted.europa.eu/en/notice/-/detail/333940-2026
-END:VEVENT
-BEGIN:VEVENT
 UID:361869-2026@retender-radar
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20261101
@@ -841,6 +814,19 @@ DESCRIPTION:Contract ends (estimate): 2027-05-07 (start + duration)\nBuyer:
   CHOIN\, PETITJEAN\, STRADAL SAS\nAwarded value: EUR 285 M\nFramework agre
  ement\nAward notice: https://ted.europa.eu/en/notice/-/detail/328853-2025
 URL:https://ted.europa.eu/en/notice/-/detail/328853-2025
+END:VEVENT
+BEGIN:VEVENT
+UID:420477-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20261108
+DTEND;VALUE=DATE:20261109
+SUMMARY:Watch for re-tender: Instruments de mesures en gamme millimétrique
+  ( 4 lots)
+DESCRIPTION:Contract ends (estimate): 2027-05-08 (start + duration)\nBuyer:
+  CNRS Délégation Régionale Hauts-de-France\, Lille Cedex\nIncumbent: RO
+ HDE & SCHWARZ FRANCE\nAwarded value: EUR 343 k\nAward notice: https://ted.
+ europa.eu/en/notice/-/detail/420477-2026
+URL:https://ted.europa.eu/en/notice/-/detail/420477-2026
 END:VEVENT
 BEGIN:VEVENT
 UID:352159-2026@retender-radar
@@ -1053,21 +1039,6 @@ DESCRIPTION:Contract ends (estimate): 2027-06-25 (start + duration)\nBuyer:
  t: YESSS Electrique\nAwarded value: EUR 260 k\nFramework agreement\nAward 
  notice: https://ted.europa.eu/en/notice/-/detail/481091-2026
 URL:https://ted.europa.eu/en/notice/-/detail/481091-2026
-END:VEVENT
-BEGIN:VEVENT
-UID:725847-2026@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20261229
-DTEND;VALUE=DATE:20261230
-SUMMARY:Watch for re-tender: Fourniture de matériels électriques et de pi
- les pour les services du Département de Seine-Maritime et le Service Dép
- artemental d'incendie et de secours de la Seine-Maritime
-DESCRIPTION:Contract ends (estimate): 2027-06-29 (start + duration)\nBuyer:
-  SDIS76 - Service Départemental d'Incendie et de Secours de la Seine-Mari
- time\, Yvetot\nIncumbent: REXEL\, UPERGY\nAwarded value: EUR 3.5 M\nFramew
- ork agreement\nAward notice: https://ted.europa.eu/en/notice/-/detail/7258
- 47-2026
-URL:https://ted.europa.eu/en/notice/-/detail/725847-2026
 END:VEVENT
 BEGIN:VEVENT
 UID:621075-2025@retender-radar
@@ -1698,6 +1669,21 @@ DESCRIPTION:Contract ends (estimate): 2027-12-03 (start + duration)\nBuyer:
 URL:https://ted.europa.eu/en/notice/-/detail/739466-2026
 END:VEVENT
 BEGIN:VEVENT
+UID:725847-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270620
+DTEND;VALUE=DATE:20270621
+SUMMARY:Watch for re-tender: Fourniture de matériels électriques et de pi
+ les pour les services du Département de Seine-Maritime et le Service Dép
+ artemental d'incendie et de secours de la Seine-Maritime
+DESCRIPTION:Contract ends (estimate): 2027-12-20 (start + duration)\nBuyer:
+  SDIS76 - Service Départemental d'Incendie et de Secours de la Seine-Mari
+ time\, Yvetot\nIncumbent: REXEL\, UPERGY\nAwarded value: EUR 3.5 M\nFramew
+ ork agreement\nAward notice: https://ted.europa.eu/en/notice/-/detail/7258
+ 47-2026
+URL:https://ted.europa.eu/en/notice/-/detail/725847-2026
+END:VEVENT
+BEGIN:VEVENT
 UID:107689-2025@retender-radar
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270701
@@ -1900,6 +1886,19 @@ DESCRIPTION:Contract ends (estimate): 2028-01-01 (start + duration)\nBuyer:
   SIE-ELY\, MARCHEZAIS\nIncumbent: TERRALIS\nAwarded value: EUR 388 k\nAwar
  d notice: https://ted.europa.eu/en/notice/-/detail/729887-2024
 URL:https://ted.europa.eu/en/notice/-/detail/729887-2024
+END:VEVENT
+BEGIN:VEVENT
+UID:777784-2024@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270701
+DTEND;VALUE=DATE:20270702
+SUMMARY:Watch for re-tender: Achat d'électricité pour les différents poi
+ nts de livraison de la Ville de Hayange
+DESCRIPTION:Contract ends (estimate): 2028-01-01 (start + duration)\nBuyer:
+  Ville de Hayange\, Hayange\nIncumbent: TOTAL ENERGIES\, LBE BUSINESS\nAwa
+ rded value: EUR 2.1 M\nFramework agreement\nAward notice: https://ted.euro
+ pa.eu/en/notice/-/detail/777784-2024
+URL:https://ted.europa.eu/en/notice/-/detail/777784-2024
 END:VEVENT
 BEGIN:VEVENT
 UID:145807-2024@retender-radar
@@ -2191,6 +2190,20 @@ DESCRIPTION:Contract ends (estimate): 2028-04-30 (end date in notice)\nBuye
  R 360 k\nAward notice: https://ted.europa.eu/en/notice/-/detail/204362-202
  5
 URL:https://ted.europa.eu/en/notice/-/detail/204362-2025
+END:VEVENT
+BEGIN:VEVENT
+UID:333940-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20271030
+DTEND;VALUE=DATE:20271031
+SUMMARY:Watch for re-tender: Acquisition d’équipements scientifiques pou
+ r l'Institut de Physique de Rennes (IPR) – Université de Rennes (CPER M
+ AT & TRANS PHASE 5)
+DESCRIPTION:Contract ends (estimate): 2028-04-30 (start + duration)\nBuyer:
+  UNIVERSITÉ DE RENNES\, RENNES\nIncumbent: VERSYS\, FC EQUIPMENTS\, Lumib
+ ird\nAwarded value: EUR 298 k\nAward notice: https://ted.europa.eu/en/noti
+ ce/-/detail/333940-2026
+URL:https://ted.europa.eu/en/notice/-/detail/333940-2026
 END:VEVENT
 BEGIN:VEVENT
 UID:748920-2026@retender-radar

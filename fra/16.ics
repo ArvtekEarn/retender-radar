@@ -130,20 +130,6 @@ DESCRIPTION:Contract ends (estimate): 2027-01-20 (start + duration)\nBuyer:
 URL:https://ted.europa.eu/en/notice/-/detail/86389-2026
 END:VEVENT
 BEGIN:VEVENT
-UID:193552-2026@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260722
-DTEND;VALUE=DATE:20260723
-SUMMARY:Watch for re-tender: Fourniture de pièces et réparation pour trac
- teurs et faucheuses du SM3R - 5 lots
-DESCRIPTION:Contract ends (estimate): 2027-01-22 (start + duration)\nBuyer:
-  Conseil Départemental du Pas-de-Calais\, Arras\nIncumbent: CASA SERVICE 
- MACHINE\, MESSEANT\, FRUGES AGRI\, ALAMO GROUP AGRICULTURE FRANCE\, NOREMA
- T\nAwarded value: EUR 8.8 M\nFramework agreement\nAward notice: https://te
- d.europa.eu/en/notice/-/detail/193552-2026
-URL:https://ted.europa.eu/en/notice/-/detail/193552-2026
-END:VEVENT
-BEGIN:VEVENT
 UID:80005-2026@retender-radar
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20260723
@@ -251,19 +237,6 @@ DESCRIPTION:Contract ends (estimate): 2027-06-18 (end date in notice)\nBuye
 URL:https://ted.europa.eu/en/notice/-/detail/471068-2026
 END:VEVENT
 BEGIN:VEVENT
-UID:489982-2025@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20261225
-DTEND;VALUE=DATE:20261226
-SUMMARY:Watch for re-tender: FOURNITURES DE VEHICULES ELECTRIQUES A DESTINA
- TION DES JARDINS DE TRIANON ET MARLY
-DESCRIPTION:Contract ends (estimate): 2027-06-25 (start + duration)\nBuyer:
-  Etablissement Public du Château\, du Musée et domaine national de Versa
- illes\, Versailles cedex\nIncumbent: SAS CROSNIER\nAwarded value: EUR 45 k
- \nAward notice: https://ted.europa.eu/en/notice/-/detail/489982-2025
-URL:https://ted.europa.eu/en/notice/-/detail/489982-2025
-END:VEVENT
-BEGIN:VEVENT
 UID:432904-2026@retender-radar
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20261230
@@ -275,6 +248,20 @@ DESCRIPTION:Contract ends (estimate): 2027-06-30 (end date in notice)\nBuye
  T SAS\nAwarded value: EUR 140 k\nFramework agreement\nAward notice: https:
  //ted.europa.eu/en/notice/-/detail/432904-2026
 URL:https://ted.europa.eu/en/notice/-/detail/432904-2026
+END:VEVENT
+BEGIN:VEVENT
+UID:193552-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:Watch for re-tender: Fourniture de pièces et réparation pour trac
+ teurs et faucheuses du SM3R - 5 lots
+DESCRIPTION:Contract ends (estimate): 2027-07-15 (start + duration)\nBuyer:
+  Conseil Départemental du Pas-de-Calais\, Arras\nIncumbent: CASA SERVICE 
+ MACHINE\, MESSEANT\, FRUGES AGRI\, ALAMO GROUP AGRICULTURE FRANCE\, NOREMA
+ T\nAwarded value: EUR 8.8 M\nFramework agreement\nAward notice: https://te
+ d.europa.eu/en/notice/-/detail/193552-2026
+URL:https://ted.europa.eu/en/notice/-/detail/193552-2026
 END:VEVENT
 BEGIN:VEVENT
 UID:705069-2026@retender-radar

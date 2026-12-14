@@ -1377,18 +1377,6 @@ DESCRIPTION:Contract ends (estimate): 2027-03-01 (start + duration)\nBuyer:
 URL:https://ted.europa.eu/en/notice/-/detail/197525-2026
 END:VEVENT
 BEGIN:VEVENT
-UID:210372-2025@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260901
-DTEND;VALUE=DATE:20260902
-SUMMARY:Watch for re-tender: Entretien de parcs et jardins départementaux
-DESCRIPTION:Contract ends (estimate): 2027-03-01 (start + duration)\nBuyer:
-  Département des Hauts-de-Seine\, Nanterre\nIncumbent: IDVERDE\nFramework
-  agreement\nAward notice: https://ted.europa.eu/en/notice/-/detail/210372-
- 2025
-URL:https://ted.europa.eu/en/notice/-/detail/210372-2025
-END:VEVENT
-BEGIN:VEVENT
 UID:633786-2025@retender-radar
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20260901
@@ -1649,20 +1637,6 @@ DESCRIPTION:Contract ends (estimate): 2027-03-17 (start + duration)\nBuyer:
 URL:https://ted.europa.eu/en/notice/-/detail/209168-2026
 END:VEVENT
 BEGIN:VEVENT
-UID:798262-2026@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260918
-DTEND;VALUE=DATE:20260919
-SUMMARY:Watch for re-tender: DEBROUSSAILLEMENT DES ABORDS DES ROUTES DEPART
- EMENTALES ET DES TERRAINS PRIVES DES UT DU DEPARTEMENT DU GARD -2027
-DESCRIPTION:Contract ends (estimate): 2027-03-18 (start + duration)\nBuyer:
-  Conseil départemental du Gard\, Nimes\nIncumbent: S.A.R.L. ARAZEM ENVIRO
- NNEMENT\, ENVIRONNEMENT BOIS ENERGIE S.A.R.L\, PHILIP FRERES S.A.S\nAwarde
- d value: EUR 280 k\nAward notice: https://ted.europa.eu/en/notice/-/detail
- /798262-2026
-URL:https://ted.europa.eu/en/notice/-/detail/798262-2026
-END:VEVENT
-BEGIN:VEVENT
 UID:229882-2026@retender-radar
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20260923
@@ -1771,6 +1745,18 @@ DESCRIPTION:Contract ends (estimate): 2027-04-01 (end date in notice)\nBuye
 URL:https://ted.europa.eu/en/notice/-/detail/138774-2026
 END:VEVENT
 BEGIN:VEVENT
+UID:210372-2025@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20261001
+DTEND;VALUE=DATE:20261002
+SUMMARY:Watch for re-tender: Entretien de parcs et jardins départementaux
+DESCRIPTION:Contract ends (estimate): 2027-04-01 (start + duration)\nBuyer:
+  Département des Hauts-de-Seine\, Nanterre\nIncumbent: IDVERDE\nFramework
+  agreement\nAward notice: https://ted.europa.eu/en/notice/-/detail/210372-
+ 2025
+URL:https://ted.europa.eu/en/notice/-/detail/210372-2025
+END:VEVENT
+BEGIN:VEVENT
 UID:304970-2026@retender-radar
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20261001
@@ -1824,6 +1810,18 @@ DESCRIPTION:Contract ends (estimate): 2027-04-13 (start + duration)\nBuyer:
  : CLEAN GARDEN SARL\nAwarded value: EUR 50 k\nFramework agreement\nAward n
  otice: https://ted.europa.eu/en/notice/-/detail/312720-2026
 URL:https://ted.europa.eu/en/notice/-/detail/312720-2026
+END:VEVENT
+BEGIN:VEVENT
+UID:494257-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20261014
+DTEND;VALUE=DATE:20261015
+SUMMARY:Watch for re-tender: Entretien des espaces verts communautaires
+DESCRIPTION:Contract ends (estimate): 2027-04-14 (start + duration)\nBuyer:
+  Communauté d'agglomération Plaine Vallée\, Plaine vallée\nIncumbent: 
+ Pinson paysage\, Espace deco\nAwarded value: EUR 250 k\nFramework agreemen
+ t\nAward notice: https://ted.europa.eu/en/notice/-/detail/494257-2026
+URL:https://ted.europa.eu/en/notice/-/detail/494257-2026
 END:VEVENT
 BEGIN:VEVENT
 UID:314727-2026@retender-radar
@@ -2201,18 +2199,6 @@ DESCRIPTION:Contract ends (estimate): 2027-06-01 (end date in notice)\nBuye
  ue: EUR 800 k\nFramework agreement\nAward notice: https://ted.europa.eu/en
  /notice/-/detail/350313-2026
 URL:https://ted.europa.eu/en/notice/-/detail/350313-2026
-END:VEVENT
-BEGIN:VEVENT
-UID:391708-2026@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20261201
-DTEND;VALUE=DATE:20261202
-SUMMARY:Watch for re-tender: ENTRETIEN DES ESPACES VERTS
-DESCRIPTION:Contract ends (estimate): 2027-06-01 (start + duration)\nBuyer:
-  Commune de Montesson\, Montesson\nIncumbent: ALLAVOINE PARCS ET JARDINS\,
-  ANRH\, SPORTS ET PAYSAGES SEPA\nAwarded value: EUR 130 k\nAward notice: h
- ttps://ted.europa.eu/en/notice/-/detail/391708-2026
-URL:https://ted.europa.eu/en/notice/-/detail/391708-2026
 END:VEVENT
 BEGIN:VEVENT
 UID:407089-2026@retender-radar
@@ -3019,21 +3005,6 @@ DESCRIPTION:Contract ends (estimate): 2027-09-15 (start + duration)\nBuyer:
 URL:https://ted.europa.eu/en/notice/-/detail/540044-2026
 END:VEVENT
 BEGIN:VEVENT
-UID:817988-2026@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20270322
-DTEND;VALUE=DATE:20270323
-SUMMARY:Watch for re-tender: Campagne hivernale 2026-2027 de recensement et
-  de diagnostic des arbres hôtes du capricorne asiatique dans la zone dél
- imitée du foyer giennois (Ref PLACE: DRAAF_CENTRE_CAPRICORNE_
-DESCRIPTION:Contract ends (estimate): 2027-09-22 (start + duration)\nBuyer:
-  DRAAF Centre-Val de Loire\, ORLEANS CEDEX 1\nIncumbent: ONF VEGETIS\, VER
- TICAL ELAGAGE\, Groupement FREDON C-VL(mandataire)_GOUEFFON ELAGAGE\nAward
- ed value: EUR 1.0 M\nAward notice: https://ted.europa.eu/en/notice/-/detai
- l/817988-2026
-URL:https://ted.europa.eu/en/notice/-/detail/817988-2026
-END:VEVENT
-BEGIN:VEVENT
 UID:638513-2024@retender-radar
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270323
@@ -3098,6 +3069,21 @@ DESCRIPTION:Contract ends (estimate): 2027-09-29 (start + duration)\nBuyer:
  mbent: ATOUT VERT\nAwarded value: EUR 195 k\nAward notice: https://ted.eur
  opa.eu/en/notice/-/detail/786283-2026
 URL:https://ted.europa.eu/en/notice/-/detail/786283-2026
+END:VEVENT
+BEGIN:VEVENT
+UID:817988-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270329
+DTEND;VALUE=DATE:20270330
+SUMMARY:Watch for re-tender: Campagne hivernale 2026-2027 de recensement et
+  de diagnostic des arbres hôtes du capricorne asiatique dans la zone dél
+ imitée du foyer giennois (Ref PLACE: DRAAF_CENTRE_CAPRICORNE_
+DESCRIPTION:Contract ends (estimate): 2027-09-29 (start + duration)\nBuyer:
+  DRAAF Centre-Val de Loire\, ORLEANS CEDEX 1\nIncumbent: ONF VEGETIS\, VER
+ TICAL ELAGAGE\, Groupement FREDON C-VL(mandataire)_GOUEFFON ELAGAGE\nAward
+ ed value: EUR 1.0 M\nAward notice: https://ted.europa.eu/en/notice/-/detai
+ l/817988-2026
+URL:https://ted.europa.eu/en/notice/-/detail/817988-2026
 END:VEVENT
 BEGIN:VEVENT
 UID:699244-2026@retender-radar
@@ -3367,6 +3353,22 @@ DESCRIPTION:Contract ends (estimate): 2027-10-27 (start + duration)\nBuyer:
  rk agreement\nAward notice: https://ted.europa.eu/en/notice/-/detail/73208
  0-2025
 URL:https://ted.europa.eu/en/notice/-/detail/732080-2025
+END:VEVENT
+BEGIN:VEVENT
+UID:655823-2024@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270428
+DTEND;VALUE=DATE:20270429
+SUMMARY:Watch for re-tender: Marché de prestations de services pour la col
+ lecte d'échantillons biologiques\, l’estimation de la taille\, de l’
+ âge\, du sexe et le stade de maturité d’espèces de poissons de l’oc
+ éa
+DESCRIPTION:Contract ends (estimate): 2027-10-28 (start + duration)\nBuyer:
+  CNRS Délégation Occitanie Est\, Montpellier cedex 5\nIncumbent: Company
+  for Open Ocean Observations and Logging\nAwarded value: EUR 149 k\nFramew
+ ork agreement\nAward notice: https://ted.europa.eu/en/notice/-/detail/6558
+ 23-2024
+URL:https://ted.europa.eu/en/notice/-/detail/655823-2024
 END:VEVENT
 BEGIN:VEVENT
 UID:761341-2026@retender-radar
@@ -3883,20 +3885,6 @@ DESCRIPTION:Contract ends (estimate): 2028-01-15 (start + duration)\nBuyer:
 URL:https://ted.europa.eu/en/notice/-/detail/383657-2025
 END:VEVENT
 BEGIN:VEVENT
-UID:100828-2024@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20270718
-DTEND;VALUE=DATE:20270719
-SUMMARY:Watch for re-tender: Prestations d'entretien et d'embellissement de
- s espaces verts pour les différents sites des Ministères Sociaux
-DESCRIPTION:Contract ends (estimate): 2028-01-18 (start + duration)\nBuyer:
-  Ministères Sociaux\, DFAS - Sous direction des achats et du développeme
- nt durable\, Paris\nIncumbent: ARMONIA\, EU ESAT CAMILLE HERMANGE C\nAward
- ed value: EUR 400 k\nFramework agreement\nAward notice: https://ted.europa
- .eu/en/notice/-/detail/100828-2024
-URL:https://ted.europa.eu/en/notice/-/detail/100828-2024
-END:VEVENT
-BEGIN:VEVENT
 UID:110337-2026@retender-radar
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270723
@@ -4003,6 +3991,20 @@ DESCRIPTION:Contract ends (estimate): 2028-02-11 (start + duration)\nBuyer:
 URL:https://ted.europa.eu/en/notice/-/detail/199226-2026
 END:VEVENT
 BEGIN:VEVENT
+UID:100828-2024@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270812
+DTEND;VALUE=DATE:20270813
+SUMMARY:Watch for re-tender: Prestations d'entretien et d'embellissement de
+ s espaces verts pour les différents sites des Ministères Sociaux
+DESCRIPTION:Contract ends (estimate): 2028-02-12 (start + duration)\nBuyer:
+  Ministères Sociaux\, DFAS - Sous direction des achats et du développeme
+ nt durable\, Paris\nIncumbent: ARMONIA\, EU ESAT CAMILLE HERMANGE C\nAward
+ ed value: EUR 400 k\nFramework agreement\nAward notice: https://ted.europa
+ .eu/en/notice/-/detail/100828-2024
+URL:https://ted.europa.eu/en/notice/-/detail/100828-2024
+END:VEVENT
+BEGIN:VEVENT
 UID:262428-2024@retender-radar
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270815
@@ -4065,20 +4067,6 @@ DESCRIPTION:Contract ends (estimate): 2028-02-28 (end date in notice)\nBuye
  r: Crous de Paris\, Paris\nIncumbent: ID VERDE\nAwarded value: EUR 53 k\nA
  ward notice: https://ted.europa.eu/en/notice/-/detail/164675-2024
 URL:https://ted.europa.eu/en/notice/-/detail/164675-2024
-END:VEVENT
-BEGIN:VEVENT
-UID:212526-2024@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20270829
-DTEND;VALUE=DATE:20270830
-SUMMARY:Watch for re-tender: Entretien des espaces verts et aménagements p
- aysagers sur l'ensemble des sites et ouvrages de la Communauté d'Agglomé
- ration de Béthune Bruay Artois Lys Romane
-DESCRIPTION:Contract ends (estimate): 2028-02-29 (start + duration)\nBuyer:
-  CA DE BETHUNE BRUAY ARTOIS LYS ROMANE\, Bethune\nIncumbent: IDVERDE\, ESA
- T CEDATRA\nAwarded value: EUR 17 M\nFramework agreement\nAward notice: htt
- ps://ted.europa.eu/en/notice/-/detail/212526-2024
-URL:https://ted.europa.eu/en/notice/-/detail/212526-2024
 END:VEVENT
 BEGIN:VEVENT
 UID:216572-2025@retender-radar
@@ -4172,6 +4160,21 @@ DESCRIPTION:Contract ends (estimate): 2028-03-06 (start + duration)\nBuyer:
 URL:https://ted.europa.eu/en/notice/-/detail/197585-2026
 END:VEVENT
 BEGIN:VEVENT
+UID:289548-2024@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270906
+DTEND;VALUE=DATE:20270907
+SUMMARY:Watch for re-tender: 2023A0369 Débroussaillement des terrains\, de
+  la voirie et des dépendances gérés par le Département des Alpes-Marit
+ imes
+DESCRIPTION:Contract ends (estimate): 2028-03-06 (start + duration)\nBuyer:
+  CG des A-M - Direction des Routes et des Infrastructures de Transport\, N
+ ICE CEDEX 3\nIncumbent: SARL AZUR JARDINS\, LA COMPAGNIE DES FORESTIERS\nA
+ warded value: EUR 3.2 M\nFramework agreement\nAward notice: https://ted.eu
+ ropa.eu/en/notice/-/detail/289548-2024
+URL:https://ted.europa.eu/en/notice/-/detail/289548-2024
+END:VEVENT
+BEGIN:VEVENT
 UID:157229-2025@retender-radar
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270907
@@ -4211,22 +4214,6 @@ DESCRIPTION:Contract ends (estimate): 2028-03-11 (start + duration)\nBuyer:
 URL:https://ted.europa.eu/en/notice/-/detail/313962-2025
 END:VEVENT
 BEGIN:VEVENT
-UID:200128-2026@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20270912
-DTEND;VALUE=DATE:20270913
-SUMMARY:Watch for re-tender: 2026-8600-001 | Contrat de culture: semis de g
- raines fournies par l’ONF\, éducation\, arrachage\, tri et livraison de
- s plants
-DESCRIPTION:Contract ends (estimate): 2028-03-12 (start + duration)\nBuyer:
-  OFFICE NATIONAL DES FORETS\, NANCY\nIncumbent: PEPINIERES WADEL WININGER\
- , Pépinières Ferrier\, S.A PEPINIERES NAUDET\, SARL MILLON PEPINIERES\, 
- PLANFOR S.AS\, PEPINIERES LEMONNIER MICHEL SARL\, ROBIN PEPINIERES\nAwarde
- d value: EUR 513 k\nFramework agreement\nAward notice: https://ted.europa.
- eu/en/notice/-/detail/200128-2026
-URL:https://ted.europa.eu/en/notice/-/detail/200128-2026
-END:VEVENT
-BEGIN:VEVENT
 UID:206093-2024@retender-radar
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270919
@@ -4252,6 +4239,20 @@ DESCRIPTION:Contract ends (estimate): 2028-03-26 (start + duration)\nBuyer:
  ARVEL\nAwarded value: EUR 240 k\nFramework agreement\nAward notice: https:
  //ted.europa.eu/en/notice/-/detail/261288-2025
 URL:https://ted.europa.eu/en/notice/-/detail/261288-2025
+END:VEVENT
+BEGIN:VEVENT
+UID:212526-2024@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270928
+DTEND;VALUE=DATE:20270929
+SUMMARY:Watch for re-tender: Entretien des espaces verts et aménagements p
+ aysagers sur l'ensemble des sites et ouvrages de la Communauté d'Agglomé
+ ration de Béthune Bruay Artois Lys Romane
+DESCRIPTION:Contract ends (estimate): 2028-03-28 (start + duration)\nBuyer:
+  CA DE BETHUNE BRUAY ARTOIS LYS ROMANE\, Bethune\nIncumbent: IDVERDE\, ESA
+ T CEDATRA\nAwarded value: EUR 17 M\nFramework agreement\nAward notice: htt
+ ps://ted.europa.eu/en/notice/-/detail/212526-2024
+URL:https://ted.europa.eu/en/notice/-/detail/212526-2024
 END:VEVENT
 BEGIN:VEVENT
 UID:56535-2026@retender-radar
@@ -4615,6 +4616,20 @@ DESCRIPTION:Contract ends (estimate): 2028-04-28 (end date in notice)\nBuye
  )\nAwarded value: EUR 482 k\nAward notice: https://ted.europa.eu/en/notice
  /-/detail/336072-2024
 URL:https://ted.europa.eu/en/notice/-/detail/336072-2024
+END:VEVENT
+BEGIN:VEVENT
+UID:798262-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20271101
+DTEND;VALUE=DATE:20271102
+SUMMARY:Watch for re-tender: DEBROUSSAILLEMENT DES ABORDS DES ROUTES DEPART
+ EMENTALES ET DES TERRAINS PRIVES DES UT DU DEPARTEMENT DU GARD -2027
+DESCRIPTION:Contract ends (estimate): 2028-05-01 (start + duration)\nBuyer:
+  Conseil départemental du Gard\, Nimes\nIncumbent: S.A.R.L. ARAZEM ENVIRO
+ NNEMENT\, ENVIRONNEMENT BOIS ENERGIE S.A.R.L\, PHILIP FRERES S.A.S\nAwarde
+ d value: EUR 280 k\nAward notice: https://ted.europa.eu/en/notice/-/detail
+ /798262-2026
+URL:https://ted.europa.eu/en/notice/-/detail/798262-2026
 END:VEVENT
 BEGIN:VEVENT
 UID:408324-2024@retender-radar

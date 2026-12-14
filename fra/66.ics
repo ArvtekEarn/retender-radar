@@ -1082,21 +1082,6 @@ DESCRIPTION:Contract ends (estimate): 2027-01-01 (start + duration)\nBuyer:
 URL:https://ted.europa.eu/en/notice/-/detail/836690-2025
 END:VEVENT
 BEGIN:VEVENT
-UID:837919-2026@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260701
-DTEND;VALUE=DATE:20260702
-SUMMARY:Watch for re-tender: Assurances pour les besoins de de la Caisse de
-  Prévoyance et de Retraite des Notaires
-DESCRIPTION:Contract ends (estimate): 2027-01-01 (start + duration)\nBuyer:
-  CAISSE DE PREVOYANCE ET DE RETRAITE DES NOTAIRES (CPRN)\, PARIS\nIncumben
- t: LSN Assurances\, Allianz IARD\, AXA FRANCE IARD\, BEAZLEY SOLUTIONS INT
- ERNATIONAL LTD\, SOCIETE ANONYME DE TRANSACTIONS ET COURTAGE (SATEC)\, CHU
- BB European Group SE\nAwarded value: EUR 144 k\nAward notice: https://ted.
- europa.eu/en/notice/-/detail/837919-2026
-URL:https://ted.europa.eu/en/notice/-/detail/837919-2026
-END:VEVENT
-BEGIN:VEVENT
 UID:839329-2025@retender-radar
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20260701
@@ -1352,20 +1337,6 @@ DESCRIPTION:Contract ends (estimate): 2027-03-01 (end date in notice)\nBuye
 URL:https://ted.europa.eu/en/notice/-/detail/113379-2026
 END:VEVENT
 BEGIN:VEVENT
-UID:72112-2025@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260901
-DTEND;VALUE=DATE:20260902
-SUMMARY:Watch for re-tender: Marchés d'assurance en matière de risques co
- nstruction pour les travaux de construction des Ateliers de la danse et de
-  réhabilitation du site Neyret
-DESCRIPTION:Contract ends (estimate): 2027-03-01 (start + duration)\nBuyer:
-  Ville de Lyon\, Lyon\nIncumbent: SOC MUTUELLE D'ASSURANCE DU BTP\nAwarded
-  value: EUR 318 k\nAward notice: https://ted.europa.eu/en/notice/-/detail/
- 72112-2025
-URL:https://ted.europa.eu/en/notice/-/detail/72112-2025
-END:VEVENT
-BEGIN:VEVENT
 UID:693298-2024@retender-radar
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20260902
@@ -1441,34 +1412,6 @@ DESCRIPTION:Contract ends (estimate): 2027-03-13 (start + duration)\nBuyer:
  amework agreement\nAward notice: https://ted.europa.eu/en/notice/-/detail/
  391587-2025
 URL:https://ted.europa.eu/en/notice/-/detail/391587-2025
-END:VEVENT
-BEGIN:VEVENT
-UID:34823-2025@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260916
-DTEND;VALUE=DATE:20260917
-SUMMARY:Watch for re-tender: ASSURANCES RELATIFS AUX RISQUES CONSTRUCTION D
- E L'OPÉRATION DE CONSTRUCTION D'UN NOUVEAU DÉPÔT DE BUS À BAUD CHARDON
- NET
-DESCRIPTION:Contract ends (estimate): 2027-03-16 (start + duration)\nBuyer:
-  Rennes Métropole\, Rennes\nIncumbent: AXA France IARD\nAwarded value: EU
- R 383 k\nAward notice: https://ted.europa.eu/en/notice/-/detail/34823-2025
-URL:https://ted.europa.eu/en/notice/-/detail/34823-2025
-END:VEVENT
-BEGIN:VEVENT
-UID:203496-2025@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260926
-DTEND;VALUE=DATE:20260927
-SUMMARY:Watch for re-tender: Assurances relatives à la construction d'un n
- ouveau bâtiment sur le Campus de l'IFA Marcel Sauvage : Tous risques chan
- tier\, Dommages ouvrage et Garantie collective complémentaire 
-DESCRIPTION:Contract ends (estimate): 2027-03-26 (start + duration)\nBuyer:
-  CCI Rouen Métropole\, Rouen cedex 1\nIncumbent: GOUPIL ASSURANCES\, AXA 
- FRANCE IARD\, VERSPIEREN\, MUTUELLE ARCHITECTES FRANCAIS\, MSIG INSURANCE 
- EUROPE AG\nAwarded value: EUR 225 k\nAward notice: https://ted.europa.eu/e
- n/notice/-/detail/203496-2025
-URL:https://ted.europa.eu/en/notice/-/detail/203496-2025
 END:VEVENT
 BEGIN:VEVENT
 UID:294424-2026@retender-radar
@@ -1628,20 +1571,6 @@ DESCRIPTION:Contract ends (estimate): 2027-05-01 (start + duration)\nBuyer:
  Awarded value: EUR 70 k\nAward notice: https://ted.europa.eu/en/notice/-/d
  etail/378162-2026
 URL:https://ted.europa.eu/en/notice/-/detail/378162-2026
-END:VEVENT
-BEGIN:VEVENT
-UID:632240-2026@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20261101
-DTEND;VALUE=DATE:20261102
-SUMMARY:Watch for re-tender: Passation de marchés d'assurances de type « 
- dommages à l'ouvrage » et « tous risques chantier » pour les besoins d
- e l'opération de construction d'un groupe scolaire et d'un gymnas
-DESCRIPTION:Contract ends (estimate): 2027-05-01 (start + duration)\nBuyer:
-  Ville de Beauvais\, Beauvais\nIncumbent: ADH\, SOC MUTUELLE D'ASSURANCE D
- U BTP\nAwarded value: EUR 155 k\nAward notice: https://ted.europa.eu/en/no
- tice/-/detail/632240-2026
-URL:https://ted.europa.eu/en/notice/-/detail/632240-2026
 END:VEVENT
 BEGIN:VEVENT
 UID:811325-2026@retender-radar
@@ -1884,6 +1813,21 @@ DESCRIPTION:Contract ends (estimate): 2027-07-05 (end date in notice)\nBuye
  \nFramework agreement\nAward notice: https://ted.europa.eu/en/notice/-/det
  ail/466916-2026
 URL:https://ted.europa.eu/en/notice/-/detail/466916-2026
+END:VEVENT
+BEGIN:VEVENT
+UID:837919-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270107
+DTEND;VALUE=DATE:20270108
+SUMMARY:Watch for re-tender: Assurances pour les besoins de de la Caisse de
+  Prévoyance et de Retraite des Notaires
+DESCRIPTION:Contract ends (estimate): 2027-07-07 (start + duration)\nBuyer:
+  CAISSE DE PREVOYANCE ET DE RETRAITE DES NOTAIRES (CPRN)\, PARIS\nIncumben
+ t: LSN Assurances\, Allianz IARD\, AXA FRANCE IARD\, BEAZLEY SOLUTIONS INT
+ ERNATIONAL LTD\, SOCIETE ANONYME DE TRANSACTIONS ET COURTAGE (SATEC)\, CHU
+ BB European Group SE\nAwarded value: EUR 144 k\nAward notice: https://ted.
+ europa.eu/en/notice/-/detail/837919-2026
+URL:https://ted.europa.eu/en/notice/-/detail/837919-2026
 END:VEVENT
 BEGIN:VEVENT
 UID:778325-2025@retender-radar
@@ -3687,21 +3631,6 @@ DESCRIPTION:Contract ends (estimate): 2027-12-31 (end date in notice)\nBuye
 URL:https://ted.europa.eu/en/notice/-/detail/864330-2025
 END:VEVENT
 BEGIN:VEVENT
-UID:115293-2024@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20270701
-DTEND;VALUE=DATE:20270702
-SUMMARY:Watch for re-tender: Services d'assurances au bénéfice des Etabli
- ssements parties du Groupement hospitalier Brocéliande Atlantique et de l
- 'EHPAD La Rose des Vents
-DESCRIPTION:Contract ends (estimate): 2028-01-01 (start + duration)\nBuyer:
-  Centre hospitalier Bretagne Atlantique\, Vannes cedex\nIncumbent: Sarre e
- t Moselle\, Relyens Mutual Insurance\, SEP Le Diberder et David\, Yvelin\n
- Awarded value: EUR 5.4 M\nAward notice: https://ted.europa.eu/en/notice/-/
- detail/115293-2024
-URL:https://ted.europa.eu/en/notice/-/detail/115293-2024
-END:VEVENT
-BEGIN:VEVENT
 UID:116829-2024@retender-radar
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270701
@@ -3975,21 +3904,6 @@ DESCRIPTION:Contract ends (estimate): 2028-01-01 (start + duration)\nBuyer:
  rk agreement\nAward notice: https://ted.europa.eu/en/notice/-/detail/69724
  2-2026
 URL:https://ted.europa.eu/en/notice/-/detail/697242-2026
-END:VEVENT
-BEGIN:VEVENT
-UID:70420-2024@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20270701
-DTEND;VALUE=DATE:20270702
-SUMMARY:Watch for re-tender: Marché de services d'assurances pour la Commu
- ne de L'Union
-DESCRIPTION:Contract ends (estimate): 2028-01-01 (start + duration (unit gu
- essed))\nBuyer: Mairie de L'Union\, L'Union\nIncumbent: SMACL ASSURANCES S
- A (Mandataire)\, SMACL ASSURANCES (Co-traitant)\, Paris Nord Assurances Se
- rvices (Mandataire)\, Areas Dommage (Co-traitant)\, Yvelin S.A.S (Mandatai
- re)\, Groupama Protection Juridique (Co-traitant)\nAwarded value: EUR 507 
- k\nAward notice: https://ted.europa.eu/en/notice/-/detail/70420-2024
-URL:https://ted.europa.eu/en/notice/-/detail/70420-2024
 END:VEVENT
 BEGIN:VEVENT
 UID:707498-2024@retender-radar
@@ -4302,6 +4216,21 @@ DESCRIPTION:Contract ends (estimate): 2028-01-01 (start + duration)\nBuyer:
 URL:https://ted.europa.eu/en/notice/-/detail/98397-2024
 END:VEVENT
 BEGIN:VEVENT
+UID:70420-2024@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270704
+DTEND;VALUE=DATE:20270705
+SUMMARY:Watch for re-tender: Marché de services d'assurances pour la Commu
+ ne de L'Union
+DESCRIPTION:Contract ends (estimate): 2028-01-04 (start + duration (unit gu
+ essed))\nBuyer: Mairie de L'Union\, L'Union\nIncumbent: SMACL ASSURANCES S
+ A (Mandataire)\, SMACL ASSURANCES (Co-traitant)\, Paris Nord Assurances Se
+ rvices (Mandataire)\, Areas Dommage (Co-traitant)\, Yvelin S.A.S (Mandatai
+ re)\, Groupama Protection Juridique (Co-traitant)\nAwarded value: EUR 507 
+ k\nAward notice: https://ted.europa.eu/en/notice/-/detail/70420-2024
+URL:https://ted.europa.eu/en/notice/-/detail/70420-2024
+END:VEVENT
+BEGIN:VEVENT
 UID:3956-2026@retender-radar
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270705
@@ -4595,6 +4524,21 @@ DESCRIPTION:Contract ends (estimate): 2028-03-31 (end date in notice)\nBuye
 URL:https://ted.europa.eu/en/notice/-/detail/362439-2026
 END:VEVENT
 BEGIN:VEVENT
+UID:115293-2024@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20271001
+DTEND;VALUE=DATE:20271002
+SUMMARY:Watch for re-tender: Services d'assurances au bénéfice des Etabli
+ ssements parties du Groupement hospitalier Brocéliande Atlantique et de l
+ 'EHPAD La Rose des Vents
+DESCRIPTION:Contract ends (estimate): 2028-04-01 (start + duration)\nBuyer:
+  Centre hospitalier Bretagne Atlantique\, Vannes cedex\nIncumbent: Sarre e
+ t Moselle\, Relyens Mutual Insurance\, SEP Le Diberder et David\, Yvelin\n
+ Awarded value: EUR 5.4 M\nAward notice: https://ted.europa.eu/en/notice/-/
+ detail/115293-2024
+URL:https://ted.europa.eu/en/notice/-/detail/115293-2024
+END:VEVENT
+BEGIN:VEVENT
 UID:45098-2024@retender-radar
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20271001
@@ -4633,20 +4577,6 @@ DESCRIPTION:Contract ends (estimate): 2028-04-01 (start + duration)\nBuyer:
  alue: EUR 6.0 M\nFramework agreement\nAward notice: https://ted.europa.eu/
  en/notice/-/detail/72584-2024
 URL:https://ted.europa.eu/en/notice/-/detail/72584-2024
-END:VEVENT
-BEGIN:VEVENT
-UID:14682-2025@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20271003
-DTEND;VALUE=DATE:20271004
-SUMMARY:Watch for re-tender: Marché public d'assurances pour l'opération 
- de construction de la nouvelle École Supérieure d'Art et de Design de Re
- ims
-DESCRIPTION:Contract ends (estimate): 2028-04-03 (start + duration)\nBuyer:
-  Communauté urbaine du Grand Reims\, Reims cedex\nIncumbent: Willis Tower
- s Watson France\nAwarded value: EUR 280 k\nAward notice: https://ted.europ
- a.eu/en/notice/-/detail/14682-2025
-URL:https://ted.europa.eu/en/notice/-/detail/14682-2025
 END:VEVENT
 BEGIN:VEVENT
 UID:307557-2024@retender-radar
@@ -4743,6 +4673,20 @@ DESCRIPTION:Contract ends (estimate): 2028-05-15 (start + duration (unit gu
  eux\nIncumbent: EDENRED FRANCE\nAward notice: https://ted.europa.eu/en/not
  ice/-/detail/326386-2024
 URL:https://ted.europa.eu/en/notice/-/detail/326386-2024
+END:VEVENT
+BEGIN:VEVENT
+UID:632240-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20271115
+DTEND;VALUE=DATE:20271116
+SUMMARY:Watch for re-tender: Passation de marchés d'assurances de type « 
+ dommages à l'ouvrage » et « tous risques chantier » pour les besoins d
+ e l'opération de construction d'un groupe scolaire et d'un gymnas
+DESCRIPTION:Contract ends (estimate): 2028-05-15 (start + duration)\nBuyer:
+  Ville de Beauvais\, Beauvais\nIncumbent: ADH\, SOC MUTUELLE D'ASSURANCE D
+ U BTP\nAwarded value: EUR 155 k\nAward notice: https://ted.europa.eu/en/no
+ tice/-/detail/632240-2026
+URL:https://ted.europa.eu/en/notice/-/detail/632240-2026
 END:VEVENT
 BEGIN:VEVENT
 UID:379308-2024@retender-radar

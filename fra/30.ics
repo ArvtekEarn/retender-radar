@@ -962,20 +962,6 @@ DESCRIPTION:Contract ends (estimate): 2027-02-03 (start + duration)\nBuyer:
 URL:https://ted.europa.eu/en/notice/-/detail/111631-2025
 END:VEVENT
 BEGIN:VEVENT
-UID:553626-2026@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260803
-DTEND;VALUE=DATE:20260804
-SUMMARY:Watch for re-tender: Fourniture de matériels informatiques et pres
- tations associées
-DESCRIPTION:Contract ends (estimate): 2027-02-03 (start + duration)\nBuyer:
-  Ville du Havre\, Le Havre\nIncumbent: BELTA\, HELIAQ\, SCC FRANCE\, NET R
- AM\, OFFICEXPRESS\, JMB INFORMATIQUE ET AUDIO VISUEL\nAwarded value: EUR 2
- .2 M\nFramework agreement\nAward notice: https://ted.europa.eu/en/notice/-
- /detail/553626-2026
-URL:https://ted.europa.eu/en/notice/-/detail/553626-2026
-END:VEVENT
-BEGIN:VEVENT
 UID:101174-2026@retender-radar
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20260806
@@ -1645,6 +1631,20 @@ DESCRIPTION:Contract ends (estimate): 2027-06-10 (start + duration)\nBuyer:
  ue: EUR 360 k\nFramework agreement\nAward notice: https://ted.europa.eu/en
  /notice/-/detail/463132-2026
 URL:https://ted.europa.eu/en/notice/-/detail/463132-2026
+END:VEVENT
+BEGIN:VEVENT
+UID:553626-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20261210
+DTEND;VALUE=DATE:20261211
+SUMMARY:Watch for re-tender: Fourniture de matériels informatiques et pres
+ tations associées
+DESCRIPTION:Contract ends (estimate): 2027-06-10 (start + duration)\nBuyer:
+  Ville du Havre\, Le Havre\nIncumbent: BELTA\, HELIAQ\, SCC FRANCE\, NET R
+ AM\, OFFICEXPRESS\, JMB INFORMATIQUE ET AUDIO VISUEL\nAwarded value: EUR 2
+ .2 M\nFramework agreement\nAward notice: https://ted.europa.eu/en/notice/-
+ /detail/553626-2026
+URL:https://ted.europa.eu/en/notice/-/detail/553626-2026
 END:VEVENT
 BEGIN:VEVENT
 UID:424108-2026@retender-radar
@@ -2458,19 +2458,6 @@ DESCRIPTION:Contract ends (estimate): 2027-11-06 (start + duration)\nBuyer:
  1 M\nFramework agreement\nAward notice: https://ted.europa.eu/en/notice/-/
  detail/847182-2026
 URL:https://ted.europa.eu/en/notice/-/detail/847182-2026
-END:VEVENT
-BEGIN:VEVENT
-UID:793958-2026@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20270512
-DTEND;VALUE=DATE:20270513
-SUMMARY:Watch for re-tender: Achat de fournitures administratives\, scolair
- es et pédagogiques
-DESCRIPTION:Contract ends (estimate): 2027-11-12 (start + duration)\nBuyer:
-  Mairie de Montgeron\, Montgeron\nIncumbent: LACOSTE Dactyl Bureau et Ecol
- e\, PAPETERIES PICHON SAS\nAwarded value: EUR 210 k\nFramework agreement\n
- Award notice: https://ted.europa.eu/en/notice/-/detail/793958-2026
-URL:https://ted.europa.eu/en/notice/-/detail/793958-2026
 END:VEVENT
 BEGIN:VEVENT
 UID:768379-2024@retender-radar

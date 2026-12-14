@@ -815,6 +815,21 @@ DESCRIPTION:Contract ends (estimate): 2027-03-11 (start + duration)\nBuyer:
 URL:https://ted.europa.eu/en/notice/-/detail/272935-2026
 END:VEVENT
 BEGIN:VEVENT
+UID:82195-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20260912
+DTEND;VALUE=DATE:20260913
+SUMMARY:Watch for re-tender: Marché de travaux ayant pour objet la réhabi
+ litation du bâtiment des Vestiaires comme première zone de croissance de
+  l’Ecosystème Cleantech\, à la Porte Ouest de Charleroi
+DESCRIPTION:Contract ends (estimate): 2027-03-12 (start + duration)\nBuyer:
+  Igretec\, Charleroi\nIncumbent: RETRIVAL\, SOTRELCO\, RENOVATION DE.CONST
+ RUCTION\, Entreprises générales Louis Duchene\, COLLIGNON ENG.\nAwarded 
+ value: EUR 7.1 M\nAward notice: https://ted.europa.eu/en/notice/-/detail/8
+ 2195-2026
+URL:https://ted.europa.eu/en/notice/-/detail/82195-2026
+END:VEVENT
+BEGIN:VEVENT
 UID:58694-2026@retender-radar
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20260913
@@ -950,19 +965,6 @@ DESCRIPTION:Contract ends (estimate): 2027-03-24 (start + duration)\nBuyer:
   Aquafin NV\, Aartselaar\nIncumbent: DCA INFRA\nAwarded value: EUR 13 M\nA
  ward notice: https://ted.europa.eu/en/notice/-/detail/860563-2025
 URL:https://ted.europa.eu/en/notice/-/detail/860563-2025
-END:VEVENT
-BEGIN:VEVENT
-UID:754894-2026@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260925
-DTEND;VALUE=DATE:20260926
-SUMMARY:Watch for re-tender: Rénovation de 80 logements - Clos de Stoupré
- \, Résidence Kennedy à Thuin et Quartier de la Couture à La Buissière
-DESCRIPTION:Contract ends (estimate): 2027-03-25 (start + duration)\nBuyer:
-  Le Foyer de la Haute Sambre SRL\, Thuin\nIncumbent: SBMI\nAwarded value: 
- EUR 3.2 M\nAward notice: https://ted.europa.eu/en/notice/-/detail/754894-2
- 026
-URL:https://ted.europa.eu/en/notice/-/detail/754894-2026
 END:VEVENT
 BEGIN:VEVENT
 UID:643564-2025@retender-radar
@@ -1158,6 +1160,19 @@ DESCRIPTION:Contract ends (estimate): 2027-04-12 (start + duration)\nBuyer:
   Igretec\, Charleroi\nIncumbent: SM Balteau - WANTY\nAwarded value: EUR 6.
  3 M\nAward notice: https://ted.europa.eu/en/notice/-/detail/353294-2026
 URL:https://ted.europa.eu/en/notice/-/detail/353294-2026
+END:VEVENT
+BEGIN:VEVENT
+UID:754894-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20261014
+DTEND;VALUE=DATE:20261015
+SUMMARY:Watch for re-tender: Rénovation de 80 logements - Clos de Stoupré
+ \, Résidence Kennedy à Thuin et Quartier de la Couture à La Buissière
+DESCRIPTION:Contract ends (estimate): 2027-04-14 (start + duration)\nBuyer:
+  Le Foyer de la Haute Sambre SRL\, Thuin\nIncumbent: SBMI\nAwarded value: 
+ EUR 3.2 M\nAward notice: https://ted.europa.eu/en/notice/-/detail/754894-2
+ 026
+URL:https://ted.europa.eu/en/notice/-/detail/754894-2026
 END:VEVENT
 BEGIN:VEVENT
 UID:866088-2026@retender-radar
@@ -1430,19 +1445,6 @@ DESCRIPTION:Contract ends (estimate): 2027-05-08 (start + duration)\nBuyer:
 URL:https://ted.europa.eu/en/notice/-/detail/377099-2025
 END:VEVENT
 BEGIN:VEVENT
-UID:74922-2024@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20261108
-DTEND;VALUE=DATE:20261109
-SUMMARY:Watch for re-tender: Construction de 6 unités de vie de 6 personne
- s présentant un handicap moteur
-DESCRIPTION:Contract ends (estimate): 2027-05-08 (start + duration (unit gu
- essed))\nBuyer: Le Château Vert asbl\, Ben-Ahin\nIncumbent: Toitures Jaco
- bs\, Wycor\nAward notice: https://ted.europa.eu/en/notice/-/detail/74922-2
- 024
-URL:https://ted.europa.eu/en/notice/-/detail/74922-2024
-END:VEVENT
-BEGIN:VEVENT
 UID:843989-2025@retender-radar
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20261108
@@ -1688,19 +1690,6 @@ DESCRIPTION:Contract ends (estimate): 2027-06-01 (start + duration)\nBuyer:
 URL:https://ted.europa.eu/en/notice/-/detail/521437-2025
 END:VEVENT
 BEGIN:VEVENT
-UID:682723-2026@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20261201
-DTEND;VALUE=DATE:20261202
-SUMMARY:Watch for re-tender: 57/52/2/24/018 - Herconfiguratie station Aarsc
- hot - Kant Hasselt
-DESCRIPTION:Contract ends (estimate): 2027-06-01 (start + duration)\nBuyer:
-  Infrabel nv\, Gent\nIncumbent: Taveirne Algemene Ondernemingen BV\, Equan
- s NV\, Mobix NV\nAwarded value: EUR 3.0 M\nAward notice: https://ted.europ
- a.eu/en/notice/-/detail/682723-2026
-URL:https://ted.europa.eu/en/notice/-/detail/682723-2026
-END:VEVENT
-BEGIN:VEVENT
 UID:730364-2025@retender-radar
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20261201
@@ -1774,6 +1763,19 @@ DESCRIPTION:Contract ends (estimate): 2027-06-14 (start + duration)\nBuyer:
   Aquafin NV\, Aartselaar\nIncumbent: WILLEMEN INFRA\nAwarded value: EUR 12
   M\nAward notice: https://ted.europa.eu/en/notice/-/detail/541603-2026
 URL:https://ted.europa.eu/en/notice/-/detail/541603-2026
+END:VEVENT
+BEGIN:VEVENT
+UID:682723-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20261215
+DTEND;VALUE=DATE:20261216
+SUMMARY:Watch for re-tender: 57/52/2/24/018 - Herconfiguratie station Aarsc
+ hot - Kant Hasselt
+DESCRIPTION:Contract ends (estimate): 2027-06-15 (start + duration)\nBuyer:
+  Infrabel nv\, Gent\nIncumbent: Taveirne Algemene Ondernemingen BV\, Equan
+ s NV\, Mobix NV\nAwarded value: EUR 3.0 M\nAward notice: https://ted.europ
+ a.eu/en/notice/-/detail/682723-2026
+URL:https://ted.europa.eu/en/notice/-/detail/682723-2026
 END:VEVENT
 BEGIN:VEVENT
 UID:640799-2026@retender-radar
@@ -1990,6 +1992,20 @@ DESCRIPTION:Contract ends (estimate): 2027-07-16 (start + duration)\nBuyer:
  MING DRIESEN\nAwarded value: EUR 7.7 M\nAward notice: https://ted.europa.e
  u/en/notice/-/detail/205428-2026
 URL:https://ted.europa.eu/en/notice/-/detail/205428-2026
+END:VEVENT
+BEGIN:VEVENT
+UID:672970-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270116
+DTEND;VALUE=DATE:20270117
+SUMMARY:Watch for re-tender: Travaux de démolition des pavillons existants
+  sur le site et aux travaux de construction d’un bâtiment scolaire mult
+ ifonctionnel ainsi que la réalisation des cours de récréation\, 
+DESCRIPTION:Contract ends (estimate): 2027-07-16 (start + duration)\nBuyer:
+  Commune d'Ixelles - Gemeente Elsene\, Elsene\nIncumbent: HENS\nAwarded va
+ lue: EUR 143 k\nAward notice: https://ted.europa.eu/en/notice/-/detail/672
+ 970-2026
+URL:https://ted.europa.eu/en/notice/-/detail/672970-2026
 END:VEVENT
 BEGIN:VEVENT
 UID:9529-2025@retender-radar
@@ -2848,19 +2864,6 @@ DESCRIPTION:Contract ends (estimate): 2027-11-12 (start + duration)\nBuyer:
 URL:https://ted.europa.eu/en/notice/-/detail/351102-2026
 END:VEVENT
 BEGIN:VEVENT
-UID:716801-2023@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20270513
-DTEND;VALUE=DATE:20270514
-SUMMARY:Watch for re-tender: Raamovereenkomst voor het herstel en onderhoud
-  van daken en goten
-DESCRIPTION:Contract ends (estimate): 2027-11-13 (start + duration (unit gu
- essed))\nBuyer: Stad Gent\, Gent\nIncumbent: Van Severen nv\, Bouwwerken D
- e Raedt Ivan nv\nAwarded value: EUR 7.2 M\nAward notice: https://ted.europ
- a.eu/en/notice/-/detail/716801-2023
-URL:https://ted.europa.eu/en/notice/-/detail/716801-2023
-END:VEVENT
-BEGIN:VEVENT
 UID:313934-2026@retender-radar
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270515
@@ -3069,19 +3072,6 @@ DESCRIPTION:Contract ends (estimate): 2027-12-16 (start + duration)\nBuyer:
  RT WYCKAERT\nAwarded value: EUR 15 M\nAward notice: https://ted.europa.eu/
  en/notice/-/detail/341634-2026
 URL:https://ted.europa.eu/en/notice/-/detail/341634-2026
-END:VEVENT
-BEGIN:VEVENT
-UID:258318-2026@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20270620
-DTEND;VALUE=DATE:20270621
-SUMMARY:Watch for re-tender: 125.602_PLAN RENO - P8 / DAVY
-DESCRIPTION:Contract ends (estimate): 2027-12-20 (start + duration)\nBuyer:
-  La Maison Sérésienne\, Seraing\nIncumbent: Société simple momentanée
-  BATITEC-SERBI\, Société simple momentanée WUST-MOURY\nAwarded value: E
- UR 22 M\nAward notice: https://ted.europa.eu/en/notice/-/detail/258318-202
- 6
-URL:https://ted.europa.eu/en/notice/-/detail/258318-2026
 END:VEVENT
 BEGIN:VEVENT
 UID:364659-2026@retender-radar
@@ -3651,6 +3641,19 @@ DESCRIPTION:Contract ends (estimate): 2028-03-31 (end date in notice)\nBuye
  e: EUR 840 k\nAward notice: https://ted.europa.eu/en/notice/-/detail/78172
  2-2026
 URL:https://ted.europa.eu/en/notice/-/detail/781722-2026
+END:VEVENT
+BEGIN:VEVENT
+UID:230394-2024@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20271001
+DTEND;VALUE=DATE:20271002
+SUMMARY:Watch for re-tender: Nieuwbouw voor permanent en tijdelijk verblijf
+  voor personen met een beperking
+DESCRIPTION:Contract ends (estimate): 2028-04-01 (start + duration (unit gu
+ essed))\nBuyer: Havinet vzw - site Eigen Thuis\, Grimbergen\nIncumbent: CI
+ T BLATON SA\nAwarded value: EUR 12 M\nAward notice: https://ted.europa.eu/
+ en/notice/-/detail/230394-2024
+URL:https://ted.europa.eu/en/notice/-/detail/230394-2024
 END:VEVENT
 BEGIN:VEVENT
 UID:492049-2024@retender-radar

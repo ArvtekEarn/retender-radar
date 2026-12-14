@@ -1129,20 +1129,6 @@ DESCRIPTION:Contract ends (estimate): 2027-01-12 (start + duration)\nBuyer:
 URL:https://ted.europa.eu/en/notice/-/detail/792885-2026
 END:VEVENT
 BEGIN:VEVENT
-UID:840488-2026@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260712
-DTEND;VALUE=DATE:20260713
-SUMMARY:Watch for re-tender: Beschaffung von Labor-\, Mess- und Analyseger
- äten
-DESCRIPTION:Contract ends (estimate): 2027-01-12 (start + duration)\nBuyer:
-  Technische Hochschule Wildau\, Wildau\nIncumbent: Bruker BioSpin GmbH & C
- o. KG\, LAT - Labor- und Analysen-Technik GmbH\, BMG LABTECH GmbH\, KRÜSS
-  GmbH\, ATV Systems GmbH\, Thorlabs GmbH\nAwarded value: EUR 551 k\nAward 
- notice: https://ted.europa.eu/en/notice/-/detail/840488-2026
-URL:https://ted.europa.eu/en/notice/-/detail/840488-2026
-END:VEVENT
-BEGIN:VEVENT
 UID:709902-2026@retender-radar
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20260713
@@ -1547,6 +1533,18 @@ DESCRIPTION:Contract ends (estimate): 2027-02-05 (start + duration)\nBuyer:
 URL:https://ted.europa.eu/en/notice/-/detail/394677-2026
 END:VEVENT
 BEGIN:VEVENT
+UID:477136-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20260809
+DTEND;VALUE=DATE:20260810
+SUMMARY:Watch for re-tender: Diverse Zubehörteile für Unterwassergeräte
+DESCRIPTION:Contract ends (estimate): 2027-02-09 (start + duration)\nBuyer:
+  GEOMAR Helmholtz-Zentrum für Ozeanforschung Kiel\, Kiel\nIncumbent: J. B
+ ornhöft Industriegeräte GmbH\nAward notice: https://ted.europa.eu/en/not
+ ice/-/detail/477136-2026
+URL:https://ted.europa.eu/en/notice/-/detail/477136-2026
+END:VEVENT
+BEGIN:VEVENT
 UID:657758-2026@retender-radar
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20260812
@@ -1744,6 +1742,20 @@ DESCRIPTION:Contract ends (estimate): 2027-03-09 (end date in notice)\nBuye
  nschaften und Gebäudemanagement\, Halle (Saale)\nIncumbent: not published
  \nAward notice: https://ted.europa.eu/en/notice/-/detail/480170-2026
 URL:https://ted.europa.eu/en/notice/-/detail/480170-2026
+END:VEVENT
+BEGIN:VEVENT
+UID:840488-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20260909
+DTEND;VALUE=DATE:20260910
+SUMMARY:Watch for re-tender: Beschaffung von Labor-\, Mess- und Analyseger
+ äten
+DESCRIPTION:Contract ends (estimate): 2027-03-09 (start + duration)\nBuyer:
+  Technische Hochschule Wildau\, Wildau\nIncumbent: Bruker BioSpin GmbH & C
+ o. KG\, LAT - Labor- und Analysen-Technik GmbH\, BMG LABTECH GmbH\, KRÜSS
+  GmbH\, ATV Systems GmbH\, Thorlabs GmbH\nAwarded value: EUR 551 k\nAward 
+ notice: https://ted.europa.eu/en/notice/-/detail/840488-2026
+URL:https://ted.europa.eu/en/notice/-/detail/840488-2026
 END:VEVENT
 BEGIN:VEVENT
 UID:169960-2025@retender-radar
@@ -3936,19 +3948,6 @@ DESCRIPTION:Contract ends (estimate): 2028-02-20 (start + duration)\nBuyer:
  agreement\nAward notice: https://ted.europa.eu/en/notice/-/detail/135413-2
  026
 URL:https://ted.europa.eu/en/notice/-/detail/135413-2026
-END:VEVENT
-BEGIN:VEVENT
-UID:514231-2024@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20270823
-DTEND;VALUE=DATE:20270824
-SUMMARY:Watch for re-tender: Erstausstattung Laborgeräte
-DESCRIPTION:Contract ends (estimate): 2028-02-23 (start + duration (unit gu
- essed))\nBuyer: Universität des Saarlandes - Dezernat Zentrale Beschaffun
- g und Dienste\, Saarbrücken\nIncumbent: BÜCHI Labortechnik GmbH\, IKA-We
- rke GmbH & Co. KG\, VWR International GmbH\, Faust Lab Science GmbH\nAward
-  notice: https://ted.europa.eu/en/notice/-/detail/514231-2024
-URL:https://ted.europa.eu/en/notice/-/detail/514231-2024
 END:VEVENT
 BEGIN:VEVENT
 UID:176982-2024@retender-radar

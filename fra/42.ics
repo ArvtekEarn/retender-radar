@@ -366,6 +366,20 @@ DESCRIPTION:Contract ends (estimate): 2027-01-06 (start + duration)\nBuyer:
 URL:https://ted.europa.eu/en/notice/-/detail/21214-2025
 END:VEVENT
 BEGIN:VEVENT
+UID:41017-2025@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20260720
+DTEND;VALUE=DATE:20260721
+SUMMARY:Watch for re-tender: Acquisition et installation d'équipements pé
+ dagogiques pour la formation CIEL (Cybersécurité\, Informatique et rése
+ aux\, Électronique) à destination de 24 lycées publics de la Régio
+DESCRIPTION:Contract ends (estimate): 2027-01-20 (start + duration)\nBuyer:
+  Région Grand Est\, Strasbourg\nIncumbent: Le Circuit Imprimé Français\
+ , DISTRAME\nAwarded value: EUR 705 k\nAward notice: https://ted.europa.eu/
+ en/notice/-/detail/41017-2025
+URL:https://ted.europa.eu/en/notice/-/detail/41017-2025
+END:VEVENT
+BEGIN:VEVENT
 UID:348814-2025@retender-radar
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20260721
@@ -1697,19 +1711,6 @@ DESCRIPTION:Contract ends (estimate): 2028-05-19 (start + duration)\nBuyer:
   SGA/SHD\, Vincennes\nIncumbent: OBERA\nAwarded value: EUR 500 k\nAward no
  tice: https://ted.europa.eu/en/notice/-/detail/349685-2026
 URL:https://ted.europa.eu/en/notice/-/detail/349685-2026
-END:VEVENT
-BEGIN:VEVENT
-UID:519170-2026@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20271120
-DTEND;VALUE=DATE:20271121
-SUMMARY:Watch for re-tender: Acquisition d'équipements dans le cadre du CP
- ER CYMOCOD Projets CPER CyMoCoD Rennes Phase 4c & 5
-DESCRIPTION:Contract ends (estimate): 2028-05-20 (start + duration)\nBuyer:
-  UNIVERSITE DE RENNES\, RENNES\nIncumbent: ATEA\, KERN MICROTECHNIK\nAward
- ed value: EUR 877 k\nAward notice: https://ted.europa.eu/en/notice/-/detai
- l/519170-2026
-URL:https://ted.europa.eu/en/notice/-/detail/519170-2026
 END:VEVENT
 BEGIN:VEVENT
 UID:311893-2024@retender-radar

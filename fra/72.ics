@@ -851,6 +851,18 @@ DESCRIPTION:Contract ends (estimate): 2027-02-10 (start + duration)\nBuyer:
 URL:https://ted.europa.eu/en/notice/-/detail/120644-2026
 END:VEVENT
 BEGIN:VEVENT
+UID:189568-2025@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20260810
+DTEND;VALUE=DATE:20260811
+SUMMARY:Watch for re-tender: Développement d'applications et de sites web
+DESCRIPTION:Contract ends (estimate): 2027-02-10 (start + duration)\nBuyer:
+  Conseil Départemental de la Gironde\, Bordeaux\nIncumbent: SCALIAN\, CLE
+ VER AGE\nFramework agreement\nAward notice: https://ted.europa.eu/en/notic
+ e/-/detail/189568-2025
+URL:https://ted.europa.eu/en/notice/-/detail/189568-2025
+END:VEVENT
+BEGIN:VEVENT
 UID:472018-2026@retender-radar
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20260810
@@ -983,19 +995,6 @@ DESCRIPTION:Contract ends (estimate): 2027-03-01 (start + duration)\nBuyer:
 URL:https://ted.europa.eu/en/notice/-/detail/147628-2025
 END:VEVENT
 BEGIN:VEVENT
-UID:149300-2025@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260901
-DTEND;VALUE=DATE:20260902
-SUMMARY:Watch for re-tender: Maintenance\, prestations spécifiques et four
- nitures associées aux outils Alfresco\, I-Parapheur et Pastell
-DESCRIPTION:Contract ends (estimate): 2027-03-01 (start + duration)\nBuyer:
-  Département de la Vendée\, La Roche Sur Yon\nIncumbent: ATOL CONSEILS E
- T DEVELOPPEMENTS\, Libriciel SCOP\nFramework agreement\nAward notice: http
- s://ted.europa.eu/en/notice/-/detail/149300-2025
-URL:https://ted.europa.eu/en/notice/-/detail/149300-2025
-END:VEVENT
-BEGIN:VEVENT
 UID:174656-2024@retender-radar
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20260901
@@ -1101,6 +1100,19 @@ DESCRIPTION:Contract ends (estimate): 2027-03-10 (start + duration)\nBuyer:
  rded value: EUR 1.4 M\nFramework agreement\nAward notice: https://ted.euro
  pa.eu/en/notice/-/detail/211974-2026
 URL:https://ted.europa.eu/en/notice/-/detail/211974-2026
+END:VEVENT
+BEGIN:VEVENT
+UID:149300-2025@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20260911
+DTEND;VALUE=DATE:20260912
+SUMMARY:Watch for re-tender: Maintenance\, prestations spécifiques et four
+ nitures associées aux outils Alfresco\, I-Parapheur et Pastell
+DESCRIPTION:Contract ends (estimate): 2027-03-11 (start + duration)\nBuyer:
+  Département de la Vendée\, La Roche Sur Yon\nIncumbent: ATOL CONSEILS E
+ T DEVELOPPEMENTS\, Libriciel SCOP\nFramework agreement\nAward notice: http
+ s://ted.europa.eu/en/notice/-/detail/149300-2025
+URL:https://ted.europa.eu/en/notice/-/detail/149300-2025
 END:VEVENT
 BEGIN:VEVENT
 UID:199870-2025@retender-radar
@@ -3967,6 +3979,20 @@ DESCRIPTION:Contract ends (estimate): 2028-01-01 (start + duration)\nBuyer:
  ed value: EUR 200 k\nFramework agreement\nAward notice: https://ted.europa
  .eu/en/notice/-/detail/709391-2026
 URL:https://ted.europa.eu/en/notice/-/detail/709391-2026
+END:VEVENT
+BEGIN:VEVENT
+UID:74071-2025@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270701
+DTEND;VALUE=DATE:20270702
+SUMMARY:Watch for re-tender: Refonte de la charte de graphique\, du site we
+ b et mise à disposition d'un outil d'exploration des centres d'intérêts
+  professionnels et des métiers
+DESCRIPTION:Contract ends (estimate): 2028-01-01 (start + duration)\nBuyer:
+  Région Hauts-de-France\, Lille\nIncumbent: LEMON INTERACTIVE\nAwarded va
+ lue: EUR 250 k\nAward notice: https://ted.europa.eu/en/notice/-/detail/740
+ 71-2025
+URL:https://ted.europa.eu/en/notice/-/detail/74071-2025
 END:VEVENT
 BEGIN:VEVENT
 UID:777643-2026@retender-radar

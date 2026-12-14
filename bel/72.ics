@@ -4,19 +4,6 @@ PRODID:-//ArvtekEarn//Re-tender Radar//EN
 CALSCALE:GREGORIAN
 X-WR-CALNAME:Re-tender Radar: IT services (Belgium)
 BEGIN:VEVENT
-UID:783414-2024@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260616
-DTEND;VALUE=DATE:20260617
-SUMMARY:Watch for re-tender: Marché public de services de maintenance appl
- icative\, de licences associées et de support pour le logiciel ArcGIS
-DESCRIPTION:Contract ends (estimate): 2026-12-16 (start + duration)\nBuyer:
-  Compagnie Intercommunale Liégeoise des Eaux\, Angleur\nIncumbent: ESRI B
- ELUX SA\, NSI SA\nAwarded value: EUR 3.0 M\nAward notice: https://ted.euro
- pa.eu/en/notice/-/detail/783414-2024
-URL:https://ted.europa.eu/en/notice/-/detail/783414-2024
-END:VEVENT
-BEGIN:VEVENT
 UID:43424-2024@retender-radar
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20260618
@@ -40,6 +27,19 @@ DESCRIPTION:Contract ends (estimate): 2026-12-18 (start + duration (unit gu
  d\nAwarded value: EUR 687 k\nAward notice: https://ted.europa.eu/en/notice
  /-/detail/660676-2023
 URL:https://ted.europa.eu/en/notice/-/detail/660676-2023
+END:VEVENT
+BEGIN:VEVENT
+UID:783414-2024@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20260618
+DTEND;VALUE=DATE:20260619
+SUMMARY:Watch for re-tender: Marché public de services de maintenance appl
+ icative\, de licences associées et de support pour le logiciel ArcGIS
+DESCRIPTION:Contract ends (estimate): 2026-12-18 (start + duration)\nBuyer:
+  Compagnie Intercommunale Liégeoise des Eaux\, Angleur\nIncumbent: ESRI B
+ ELUX SA\, NSI SA\nAwarded value: EUR 3.0 M\nAward notice: https://ted.euro
+ pa.eu/en/notice/-/detail/783414-2024
+URL:https://ted.europa.eu/en/notice/-/detail/783414-2024
 END:VEVENT
 BEGIN:VEVENT
 UID:385820-2025@retender-radar
@@ -363,19 +363,6 @@ DESCRIPTION:Contract ends (estimate): 2027-02-28 (start + duration)\nBuyer:
   Smals\, Sint-Gillis\nIncumbent: SoftwareONE BE\nAwarded value: EUR 36 k\n
  Award notice: https://ted.europa.eu/en/notice/-/detail/233188-2026
 URL:https://ted.europa.eu/en/notice/-/detail/233188-2026
-END:VEVENT
-BEGIN:VEVENT
-UID:773771-2023@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260901
-DTEND;VALUE=DATE:20260902
-SUMMARY:Watch for re-tender: Procédure ouverte pour la prolongation du sup
- port à la bibliothèque de bandes SL3000 des services ICT du SPF Finances
-  et pour l’extension du Pro Support Plus existant pour l'envir
-DESCRIPTION:Contract ends (estimate): 2027-03-01 (start + duration (unit gu
- essed))\nBuyer: SPF Finances\, Schaarbeek\nIncumbent: not published\nAward
-  notice: https://ted.europa.eu/en/notice/-/detail/773771-2023
-URL:https://ted.europa.eu/en/notice/-/detail/773771-2023
 END:VEVENT
 BEGIN:VEVENT
 UID:177479-2025@retender-radar
@@ -1996,6 +1983,19 @@ DESCRIPTION:Contract ends (estimate): 2028-03-04 (start + duration (unit gu
  greement\nAward notice: https://ted.europa.eu/en/notice/-/detail/534508-20
  24
 URL:https://ted.europa.eu/en/notice/-/detail/534508-2024
+END:VEVENT
+BEGIN:VEVENT
+UID:773771-2023@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270913
+DTEND;VALUE=DATE:20270914
+SUMMARY:Watch for re-tender: Procédure ouverte pour la prolongation du sup
+ port à la bibliothèque de bandes SL3000 des services ICT du SPF Finances
+  et pour l’extension du Pro Support Plus existant pour l'envir
+DESCRIPTION:Contract ends (estimate): 2028-03-13 (start + duration (unit gu
+ essed))\nBuyer: SPF Finances\, Schaarbeek\nIncumbent: not published\nAward
+  notice: https://ted.europa.eu/en/notice/-/detail/773771-2023
+URL:https://ted.europa.eu/en/notice/-/detail/773771-2023
 END:VEVENT
 BEGIN:VEVENT
 UID:688802-2024@retender-radar

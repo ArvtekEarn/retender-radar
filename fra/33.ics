@@ -47,21 +47,6 @@ DESCRIPTION:Contract ends (estimate): 2026-12-19 (start + duration)\nBuyer:
 URL:https://ted.europa.eu/en/notice/-/detail/219299-2026
 END:VEVENT
 BEGIN:VEVENT
-UID:648227-2026@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260624
-DTEND;VALUE=DATE:20260625
-SUMMARY:Watch for re-tender: Ght_DMS_2025-224_AO095
-DESCRIPTION:Contract ends (estimate): 2026-12-24 (start + duration)\nBuyer:
-  CHU DE SAINT ETIENNE\, SAINT ETIENNE\nIncumbent: Boston Scientific S.A.S.
- \, SANTEN SAS\, Bentley Innomed GmbH\, MICRO-TECH FRANCE\, NOVATECH SA\, S
- AS PETERS SURGICAL\, METZE SAS\, LABELIANS – Groupe CML ID\, B. BRAUN ME
- DICAL\, PAJUNK Système Médical\, Albino Dias de Andrade\nAwarded value: 
- EUR 7.1 M\nFramework agreement\nAward notice: https://ted.europa.eu/en/not
- ice/-/detail/648227-2026
-URL:https://ted.europa.eu/en/notice/-/detail/648227-2026
-END:VEVENT
-BEGIN:VEVENT
 UID:6051-2026@retender-radar
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20260629
@@ -1250,21 +1235,6 @@ DESCRIPTION:Contract ends (estimate): 2027-06-08 (start + duration)\nBuyer:
 URL:https://ted.europa.eu/en/notice/-/detail/634281-2026
 END:VEVENT
 BEGIN:VEVENT
-UID:369887-2026@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20261211
-DTEND;VALUE=DATE:20261212
-SUMMARY:Watch for re-tender: Ght_DMS_2025-160_AOO93
-DESCRIPTION:Contract ends (estimate): 2027-06-11 (start + duration)\nBuyer:
-  CHU SAINT ETIENNE\, SAINT ETIENNE\nIncumbent: CORMEDICA SAS\, EDIMEX\, ME
- DTRONIC FRANCE SAS\, NOVATECH SA\, OPTIMED\, VYGON S.A.S.\, GUERBET France
- \, MICROVENTION EUROPE\, DIMED CARE\, IVASCULAR FRANCE SAS\, ASAHI INTECC 
- EUROPE B.V.\, TERUMO France S.A.S.\nAwarded value: EUR 360 M\nFramework ag
- reement\nAward notice: https://ted.europa.eu/en/notice/-/detail/369887-202
- 6
-URL:https://ted.europa.eu/en/notice/-/detail/369887-2026
-END:VEVENT
-BEGIN:VEVENT
 UID:497864-2025@retender-radar
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20261212
@@ -1537,20 +1507,6 @@ DESCRIPTION:Contract ends (estimate): 2027-07-01 (start + duration)\nBuyer:
  \nFramework agreement\nAward notice: https://ted.europa.eu/en/notice/-/det
  ail/459168-2026
 URL:https://ted.europa.eu/en/notice/-/detail/459168-2026
-END:VEVENT
-BEGIN:VEVENT
-UID:528458-2026@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20270101
-DTEND;VALUE=DATE:20270102
-SUMMARY:Watch for re-tender: 25V1849 - Achat de vaccins pour le service des
-  vaccinations de la ville de Nice
-DESCRIPTION:Contract ends (estimate): 2027-07-01 (start + duration)\nBuyer:
-  VILLE DE NICE\, Nice\nIncumbent: MSD FRANCE\, LABORATOIRE GLAXOSMITHKLINE
- \, SANOFI WINTHROP INDUSTRIE\, PFIZER\nAwarded value: EUR 1.4 M\nFramework
-  agreement\nAward notice: https://ted.europa.eu/en/notice/-/detail/528458-
- 2026
-URL:https://ted.europa.eu/en/notice/-/detail/528458-2026
 END:VEVENT
 BEGIN:VEVENT
 UID:590659-2026@retender-radar
@@ -2850,20 +2806,6 @@ DESCRIPTION:Contract ends (estimate): 2028-02-29 (start + duration)\nBuyer:
 URL:https://ted.europa.eu/en/notice/-/detail/138905-2024
 END:VEVENT
 BEGIN:VEVENT
-UID:225882-2025@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20270901
-DTEND;VALUE=DATE:20270902
-SUMMARY:Watch for re-tender: Marché de fourniture et de livraison des disp
- ositifs de microbiopsie pour les centres de lutte contre le cancer (CLCC)
-DESCRIPTION:Contract ends (estimate): 2028-03-01 (start + duration)\nBuyer:
-  UNICANCER ACHATS\, PARIS\nIncumbent: EDIMEX\, BECTON DICKINSON\, EURO DIF
- FUSION MEDICALE\, RT-IDea International BV\nAwarded value: EUR 1.5 M\nFram
- ework agreement\nAward notice: https://ted.europa.eu/en/notice/-/detail/22
- 5882-2025
-URL:https://ted.europa.eu/en/notice/-/detail/225882-2025
-END:VEVENT
-BEGIN:VEVENT
 UID:526297-2025@retender-radar
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270901
@@ -2922,6 +2864,20 @@ DESCRIPTION:Contract ends (estimate): 2028-03-13 (start + duration)\nBuyer:
  UTE ET PARFUMS\nAwarded value: EUR 10 k\nFramework agreement\nAward notice
  : https://ted.europa.eu/en/notice/-/detail/527546-2024
 URL:https://ted.europa.eu/en/notice/-/detail/527546-2024
+END:VEVENT
+BEGIN:VEVENT
+UID:225882-2025@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270915
+DTEND;VALUE=DATE:20270916
+SUMMARY:Watch for re-tender: Marché de fourniture et de livraison des disp
+ ositifs de microbiopsie pour les centres de lutte contre le cancer (CLCC)
+DESCRIPTION:Contract ends (estimate): 2028-03-15 (start + duration)\nBuyer:
+  UNICANCER ACHATS\, PARIS\nIncumbent: EDIMEX\, BECTON DICKINSON\, EURO DIF
+ FUSION MEDICALE\, RT-IDea International BV\nAwarded value: EUR 1.5 M\nFram
+ ework agreement\nAward notice: https://ted.europa.eu/en/notice/-/detail/22
+ 5882-2025
+URL:https://ted.europa.eu/en/notice/-/detail/225882-2025
 END:VEVENT
 BEGIN:VEVENT
 UID:184046-2025@retender-radar

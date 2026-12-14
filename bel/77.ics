@@ -453,12 +453,12 @@ END:VEVENT
 BEGIN:VEVENT
 UID:335626-2025@retender-radar
 DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20261120
-DTEND;VALUE=DATE:20261121
+DTSTART;VALUE=DATE:20261121
+DTEND;VALUE=DATE:20261122
 SUMMARY:Watch for re-tender: 57/52/1/23/043 Vegetatiebeheer op verschillend
  e Maintenance Infrastructuur sites van Infrabel in Maintenance Region 1 (B
  russels Hoofdstedelijk Gewest\, voorheen area Center) en de 
-DESCRIPTION:Contract ends (estimate): 2027-05-20 (start + duration)\nBuyer:
+DESCRIPTION:Contract ends (estimate): 2027-05-21 (start + duration)\nBuyer:
   Infrabel sa\, Sint-Gillis\nIncumbent: ABOG-A2\, SOCIETE de TRAVAUX de LIE
  GE\, KRINKELS\nAwarded value: EUR 6.6 M\nFramework agreement\nAward notice
  : https://ted.europa.eu/en/notice/-/detail/335626-2025
@@ -1158,11 +1158,11 @@ END:VEVENT
 BEGIN:VEVENT
 UID:467390-2024@retender-radar
 DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20270911
-DTEND;VALUE=DATE:20270912
+DTSTART;VALUE=DATE:20270913
+DTEND;VALUE=DATE:20270914
 SUMMARY:Watch for re-tender: Cahier Spécial des Charges n°57/52/4/23/017 
  Gestion de la végétation dans l'Area South-East
-DESCRIPTION:Contract ends (estimate): 2028-03-11 (start + duration (unit gu
+DESCRIPTION:Contract ends (estimate): 2028-03-13 (start + duration (unit gu
  essed))\nBuyer: Infrabel sa\, Liège\nIncumbent: Demgro S.A.\, Sotraliège
   S.A.\, Krinkels S.A.\, A2 / Abog société momentanée\nAwarded value: EU
  R 15 M\nFramework agreement\nAward notice: https://ted.europa.eu/en/notice

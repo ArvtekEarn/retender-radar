@@ -385,20 +385,6 @@ DESCRIPTION:Contract ends (estimate): 2027-01-19 (start + duration)\nBuyer:
 URL:https://ted.europa.eu/en/notice/-/detail/855054-2026
 END:VEVENT
 BEGIN:VEVENT
-UID:212468-2026@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260720
-DTEND;VALUE=DATE:20260721
-SUMMARY:Watch for re-tender: FOURNITURE D'EQUIPEMENTS DE LABORATOIRE ET PRE
- STATIONS ASSOCIEES
-DESCRIPTION:Contract ends (estimate): 2027-01-20 (start + duration)\nBuyer:
-  GIP RESAH\, Paris\nIncumbent: TRIONYX SA\, TECHINTERLAB\, ADGENIX SARL\, 
- DOMINIQUE DUTSCHER S.A\, M-M France\, V W R INTERNATIONAL\, HETTICH\, EVID
- ENT EUROPE GMBH\, MILLIPORE\nAwarded value: EUR 46 M\nFramework agreement\
- nAward notice: https://ted.europa.eu/en/notice/-/detail/212468-2026
-URL:https://ted.europa.eu/en/notice/-/detail/212468-2026
-END:VEVENT
-BEGIN:VEVENT
 UID:482790-2025@retender-radar
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20260721
@@ -767,18 +753,6 @@ DESCRIPTION:Contract ends (estimate): 2027-03-18 (start + duration)\nBuyer:
  d value: EUR 510 k\nAward notice: https://ted.europa.eu/en/notice/-/detail
  /193206-2026
 URL:https://ted.europa.eu/en/notice/-/detail/193206-2026
-END:VEVENT
-BEGIN:VEVENT
-UID:234162-2026@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260920
-DTEND;VALUE=DATE:20260921
-SUMMARY:Watch for re-tender: 2025071AOF
-DESCRIPTION:Contract ends (estimate): 2027-03-20 (start + duration)\nBuyer:
-  UNIVERSITE DE RENNES\, RENNES\nIncumbent: DEMCON TSST B.V.\, MS VISION SA
- RL\, AMETEK SAS\, Bruker France S.A.S.\nAwarded value: EUR 703 k\nAward no
- tice: https://ted.europa.eu/en/notice/-/detail/234162-2026
-URL:https://ted.europa.eu/en/notice/-/detail/234162-2026
 END:VEVENT
 BEGIN:VEVENT
 UID:660385-2026@retender-radar
@@ -1311,20 +1285,6 @@ DESCRIPTION:Contract ends (estimate): 2027-06-18 (start + duration)\nBuyer:
 URL:https://ted.europa.eu/en/notice/-/detail/430963-2026
 END:VEVENT
 BEGIN:VEVENT
-UID:267450-2026@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20261225
-DTEND;VALUE=DATE:20261226
-SUMMARY:Watch for re-tender: Acquisition d’un ensemble d’équipements p
- our l’Institut FOTON (CPER Photbreizh phase 1 \; ENSSAT de Lannion)
-DESCRIPTION:Contract ends (estimate): 2027-06-25 (start + duration)\nBuyer:
-  UNIVERSITE DE RENNES\, RENNES\nIncumbent: MICRO CONTROLE Spectra-Physics 
- SAS\, QUANTUM DESIGN\, Silentsys SAS\, EXAIL SAS\, EXAIL\, Rohde & Schwarz
-  France SAS\nAwarded value: EUR 203 k\nAward notice: https://ted.europa.eu
- /en/notice/-/detail/267450-2026
-URL:https://ted.europa.eu/en/notice/-/detail/267450-2026
-END:VEVENT
-BEGIN:VEVENT
 UID:455650-2026@retender-radar
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20261226
@@ -1591,6 +1551,20 @@ DESCRIPTION:Contract ends (estimate): 2027-07-23 (start + duration)\nBuyer:
  NAL\nAwarded value: EUR 158 k\nAward notice: https://ted.europa.eu/en/noti
  ce/-/detail/101899-2025
 URL:https://ted.europa.eu/en/notice/-/detail/101899-2025
+END:VEVENT
+BEGIN:VEVENT
+UID:267450-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270125
+DTEND;VALUE=DATE:20270126
+SUMMARY:Watch for re-tender: Acquisition d’un ensemble d’équipements p
+ our l’Institut FOTON (CPER Photbreizh phase 1 \; ENSSAT de Lannion)
+DESCRIPTION:Contract ends (estimate): 2027-07-25 (start + duration)\nBuyer:
+  UNIVERSITE DE RENNES\, RENNES\nIncumbent: MICRO CONTROLE Spectra-Physics 
+ SAS\, QUANTUM DESIGN\, Silentsys SAS\, EXAIL SAS\, EXAIL\, Rohde & Schwarz
+  France SAS\nAwarded value: EUR 203 k\nAward notice: https://ted.europa.eu
+ /en/notice/-/detail/267450-2026
+URL:https://ted.europa.eu/en/notice/-/detail/267450-2026
 END:VEVENT
 BEGIN:VEVENT
 UID:450606-2024@retender-radar
@@ -2008,20 +1982,6 @@ DESCRIPTION:Contract ends (estimate): 2027-10-15 (start + duration)\nBuyer:
 URL:https://ted.europa.eu/en/notice/-/detail/745971-2026
 END:VEVENT
 BEGIN:VEVENT
-UID:518623-2026@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20270420
-DTEND;VALUE=DATE:20270421
-SUMMARY:Watch for re-tender: Acquisition d’un ensemble d’équipements p
- our l’Institut FOTON\, l’IETR et l’ISCR CPER Phot’Breizh site de R
- ennes Phase 4
-DESCRIPTION:Contract ends (estimate): 2027-10-20 (start + duration)\nBuyer:
-  UNIVERSITE DE RENNES\, RENNES\nIncumbent: CT SYSTEMES SARL\, Hamamatsu Ph
- otonics France\, BT Electronics\, ALTEC equipment\nAwarded value: EUR 128 
- k\nAward notice: https://ted.europa.eu/en/notice/-/detail/518623-2026
-URL:https://ted.europa.eu/en/notice/-/detail/518623-2026
-END:VEVENT
-BEGIN:VEVENT
 UID:737697-2026@retender-radar
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270420
@@ -2034,20 +1994,6 @@ DESCRIPTION:Contract ends (estimate): 2027-10-20 (start + duration)\nBuyer:
  nAwarded value: EUR 154 k\nAward notice: https://ted.europa.eu/en/notice/-
  /detail/737697-2026
 URL:https://ted.europa.eu/en/notice/-/detail/737697-2026
-END:VEVENT
-BEGIN:VEVENT
-UID:624208-2026@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20270422
-DTEND;VALUE=DATE:20270423
-SUMMARY:Watch for re-tender: Acquisition d’un ensemble d’équipements p
- our l’Institut FOTON \; CPER Photbreizh phase 4 \; Site de Lannion
-DESCRIPTION:Contract ends (estimate): 2027-10-22 (start + duration)\nBuyer:
-  UNIVERSITE DE RENNES\, RENNES\nIncumbent: Équipements Scientifiques\, Ox
- xius SA\, OPTON LASER INTERNATIONAL\, QUANTUM OPUS LLC\, LUMIBIRD\, Thorla
- bs SAS\, NANO-GIGA SASU\, SILENTSYS SAS\nAwarded value: EUR 436 k\nAward n
- otice: https://ted.europa.eu/en/notice/-/detail/624208-2026
-URL:https://ted.europa.eu/en/notice/-/detail/624208-2026
 END:VEVENT
 BEGIN:VEVENT
 UID:776649-2025@retender-radar
@@ -2114,21 +2060,6 @@ DESCRIPTION:Contract ends (estimate): 2027-11-13 (start + duration)\nBuyer:
   value: EUR 479 k\nAward notice: https://ted.europa.eu/en/notice/-/detail/
  714829-2026
 URL:https://ted.europa.eu/en/notice/-/detail/714829-2026
-END:VEVENT
-BEGIN:VEVENT
-UID:424610-2026@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20270517
-DTEND;VALUE=DATE:20270518
-SUMMARY:Watch for re-tender: Acquisition de Métrologie Hyperfréquence\, S
- pectroscopie Portable et Robot Quadrupède pour l'IRISA (site de Rennes) e
- t l'IETR (sites de Rennes et de l'ENSSAT de Lannion) Projets CP
-DESCRIPTION:Contract ends (estimate): 2027-11-17 (start + duration)\nBuyer:
-  UNIVERSITE DE RENNES\, RENNES\nIncumbent: ETS - LINDGREN OY\, EAGLEPROJEC
- TS S.P.A.\, PRO-LITE TECHNOLOGY FRANCE SAS\, Keysight Technologies France\
- nAwarded value: EUR 887 k\nAward notice: https://ted.europa.eu/en/notice/-
- /detail/424610-2026
-URL:https://ted.europa.eu/en/notice/-/detail/424610-2026
 END:VEVENT
 BEGIN:VEVENT
 UID:827430-2026@retender-radar
@@ -2302,6 +2233,20 @@ DESCRIPTION:Contract ends (estimate): 2027-12-17 (end date in notice)\nBuye
  value: EUR 155 k\nAward notice: https://ted.europa.eu/en/notice/-/detail/2
  787-2026
 URL:https://ted.europa.eu/en/notice/-/detail/2787-2026
+END:VEVENT
+BEGIN:VEVENT
+UID:212468-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270620
+DTEND;VALUE=DATE:20270621
+SUMMARY:Watch for re-tender: FOURNITURE D'EQUIPEMENTS DE LABORATOIRE ET PRE
+ STATIONS ASSOCIEES
+DESCRIPTION:Contract ends (estimate): 2027-12-20 (start + duration)\nBuyer:
+  GIP RESAH\, Paris\nIncumbent: TRIONYX SA\, TECHINTERLAB\, ADGENIX SARL\, 
+ DOMINIQUE DUTSCHER S.A\, M-M France\, V W R INTERNATIONAL\, HETTICH\, EVID
+ ENT EUROPE GMBH\, MILLIPORE\nAwarded value: EUR 46 M\nFramework agreement\
+ nAward notice: https://ted.europa.eu/en/notice/-/detail/212468-2026
+URL:https://ted.europa.eu/en/notice/-/detail/212468-2026
 END:VEVENT
 BEGIN:VEVENT
 UID:850110-2025@retender-radar
@@ -2584,6 +2529,18 @@ DESCRIPTION:Contract ends (estimate): 2028-03-12 (end date in notice)\nBuye
  ent: CSA\nAwarded value: EUR 180 k\nAward notice: https://ted.europa.eu/en
  /notice/-/detail/332174-2024
 URL:https://ted.europa.eu/en/notice/-/detail/332174-2024
+END:VEVENT
+BEGIN:VEVENT
+UID:234162-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270920
+DTEND;VALUE=DATE:20270921
+SUMMARY:Watch for re-tender: 2025071AOF
+DESCRIPTION:Contract ends (estimate): 2028-03-20 (start + duration)\nBuyer:
+  UNIVERSITE DE RENNES\, RENNES\nIncumbent: DEMCON TSST B.V.\, MS VISION SA
+ RL\, AMETEK SAS\, Bruker France S.A.S.\nAwarded value: EUR 703 k\nAward no
+ tice: https://ted.europa.eu/en/notice/-/detail/234162-2026
+URL:https://ted.europa.eu/en/notice/-/detail/234162-2026
 END:VEVENT
 BEGIN:VEVENT
 UID:206645-2026@retender-radar
@@ -2907,6 +2864,21 @@ DESCRIPTION:Contract ends (estimate): 2028-05-13 (start + duration)\nBuyer:
  d value: EUR 74 k\nAward notice: https://ted.europa.eu/en/notice/-/detail/
  113939-2026
 URL:https://ted.europa.eu/en/notice/-/detail/113939-2026
+END:VEVENT
+BEGIN:VEVENT
+UID:667007-2025@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20271116
+DTEND;VALUE=DATE:20271117
+SUMMARY:Watch for re-tender: Acquisition d'un ensemble d'équipements pour 
+ l'IETR\, IFOTON et l'ISCR\, CPER Photbreizh phase 3 Rennes
+DESCRIPTION:Contract ends (estimate): 2028-05-16 (start + duration)\nBuyer:
+  Université de Rennes\, Rennes\nIncumbent: PerkinElmer Scientific (France
+ ) SAS\, BioLogic SAS\, WATERS SAS Division TA instruments\, OPTON LASER IN
+ TERNATIONAL\, Rohde & Schwarz FRANCE SAS\, MICRO CONTROLE Spectra-Physics 
+ SAS\, TELEDYNE LECROY SARL\nAwarded value: EUR 445 k\nAward notice: https:
+ //ted.europa.eu/en/notice/-/detail/667007-2025
+URL:https://ted.europa.eu/en/notice/-/detail/667007-2025
 END:VEVENT
 BEGIN:VEVENT
 UID:491621-2025@retender-radar

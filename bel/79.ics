@@ -811,20 +811,6 @@ DESCRIPTION:Contract ends (estimate): 2027-05-20 (start + duration)\nBuyer:
 URL:https://ted.europa.eu/en/notice/-/detail/423480-2026
 END:VEVENT
 BEGIN:VEVENT
-UID:627146-2026@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20261120
-DTEND;VALUE=DATE:20261121
-SUMMARY:Watch for re-tender: Cahier spécial des charges Marché de service
- s relatif aux trois évaluations in itinere de la contribution des mesures
-  du programme « FEDER-FTJ Wallonie 2021-2027 » aux objectifs f
-DESCRIPTION:Contract ends (estimate): 2027-05-20 (start + duration)\nBuyer:
-  Service public de wallonie\, Namur\nIncumbent: Technopolis France\, BDO A
- DVISORY\, KPMG ADVISORY\nAwarded value: EUR 311 k\nAward notice: https://t
- ed.europa.eu/en/notice/-/detail/627146-2026
-URL:https://ted.europa.eu/en/notice/-/detail/627146-2026
-END:VEVENT
-BEGIN:VEVENT
 UID:787863-2025@retender-radar
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20261121
@@ -1231,6 +1217,20 @@ DESCRIPTION:Contract ends (estimate): 2027-08-14 (start + duration)\nBuyer:
  ELGIUM NV\nAwarded value: EUR 623 k\nAward notice: https://ted.europa.eu/e
  n/notice/-/detail/260510-2026
 URL:https://ted.europa.eu/en/notice/-/detail/260510-2026
+END:VEVENT
+BEGIN:VEVENT
+UID:627146-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270220
+DTEND;VALUE=DATE:20270221
+SUMMARY:Watch for re-tender: Cahier spécial des charges Marché de service
+ s relatif aux trois évaluations in itinere de la contribution des mesures
+  du programme « FEDER-FTJ Wallonie 2021-2027 » aux objectifs f
+DESCRIPTION:Contract ends (estimate): 2027-08-20 (start + duration)\nBuyer:
+  Service public de wallonie\, Namur\nIncumbent: Technopolis France\, BDO A
+ DVISORY\, KPMG ADVISORY\nAwarded value: EUR 311 k\nAward notice: https://t
+ ed.europa.eu/en/notice/-/detail/627146-2026
+URL:https://ted.europa.eu/en/notice/-/detail/627146-2026
 END:VEVENT
 BEGIN:VEVENT
 UID:707011-2025@retender-radar

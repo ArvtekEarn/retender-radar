@@ -5,20 +5,6 @@ CALSCALE:GREGORIAN
 X-WR-CALNAME:Re-tender Radar: Other community\, social and personal service
  s (France)
 BEGIN:VEVENT
-UID:312392-2026@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260617
-DTEND;VALUE=DATE:20260618
-SUMMARY:Watch for re-tender: Appel à candidature pour la réalisation de p
- restations de services pour la consolidation des équipements portuaires d
- es Ports de Commerce de Bastia et de l’Ile-Rousse.
-DESCRIPTION:Contract ends (estimate): 2026-12-17 (start + duration)\nBuyer:
-  EPCI-C\, Bastia\nIncumbent: SARL TRAVAUX SOUS MARINS CORSE\nAwarded value
- : EUR 1.1 M\nFramework agreement\nAward notice: https://ted.europa.eu/en/n
- otice/-/detail/312392-2026
-URL:https://ted.europa.eu/en/notice/-/detail/312392-2026
-END:VEVENT
-BEGIN:VEVENT
 UID:4160-2026@retender-radar
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20260619
@@ -464,6 +450,20 @@ DESCRIPTION:Contract ends (estimate): 2027-04-08 (start + duration)\nBuyer:
  cumbent: Kareo Horizon\nAwarded value: EUR 749 k\nFramework agreement\nAwa
  rd notice: https://ted.europa.eu/en/notice/-/detail/347685-2026
 URL:https://ted.europa.eu/en/notice/-/detail/347685-2026
+END:VEVENT
+BEGIN:VEVENT
+UID:312392-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20261027
+DTEND;VALUE=DATE:20261028
+SUMMARY:Watch for re-tender: Appel à candidature pour la réalisation de p
+ restations de services pour la consolidation des équipements portuaires d
+ es Ports de Commerce de Bastia et de l’Ile-Rousse.
+DESCRIPTION:Contract ends (estimate): 2027-04-27 (start + duration)\nBuyer:
+  EPCI-C\, Bastia\nIncumbent: SARL TRAVAUX SOUS MARINS CORSE\nAwarded value
+ : EUR 1.1 M\nFramework agreement\nAward notice: https://ted.europa.eu/en/n
+ otice/-/detail/312392-2026
+URL:https://ted.europa.eu/en/notice/-/detail/312392-2026
 END:VEVENT
 BEGIN:VEVENT
 UID:385928-2026@retender-radar

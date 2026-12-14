@@ -812,6 +812,19 @@ DESCRIPTION:Contract ends (estimate): 2026-12-22 (start + duration)\nBuyer:
 URL:https://ted.europa.eu/en/notice/-/detail/733975-2026
 END:VEVENT
 BEGIN:VEVENT
+UID:792956-2024@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20260622
+DTEND;VALUE=DATE:20260623
+SUMMARY:Watch for re-tender: Freiwillige Feuerwehr Flensburg-Jürgensby\, L
+ ieferung eines Löschfahrzeugs LF 10
+DESCRIPTION:Contract ends (estimate): 2026-12-22 (start + duration)\nBuyer:
+  Stadt Flensburg - Zentrale Vergabestelle\, Flensburg\nIncumbent: MAN Truc
+ k & Bus Deutschland GmbH\, Rosenbauer Deutschland GmbH\nAward notice: http
+ s://ted.europa.eu/en/notice/-/detail/792956-2024
+URL:https://ted.europa.eu/en/notice/-/detail/792956-2024
+END:VEVENT
+BEGIN:VEVENT
 UID:858912-2025@retender-radar
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20260622
@@ -4079,6 +4092,21 @@ DESCRIPTION:Contract ends (estimate): 2027-01-11 (end date in notice)\nBuye
 URL:https://ted.europa.eu/en/notice/-/detail/768664-2025
 END:VEVENT
 BEGIN:VEVENT
+UID:428511-2024@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20260712
+DTEND;VALUE=DATE:20260713
+SUMMARY:Watch for re-tender: Lieferung eines Tanklöschfahrzeuges TLF 4000 
+ für die Freiwillige Feuerwehr Gallin
+DESCRIPTION:Contract ends (estimate): 2027-01-12 (start + duration (unit gu
+ essed))\nBuyer: Gemeinde Gallin über Amt Zarrentin\, Zarrentin am Schaals
+ ee\nIncumbent: Daimler Truck AG Mercedes-Benz Nutzfahrzeugzentrum Berlin-B
+ randenburg\, Rosenbauer Deutschland GmbH\, Brandschutztechnik NORD GmbH & 
+ Co. KG\nAwarded value: EUR 483 k\nAward notice: https://ted.europa.eu/en/n
+ otice/-/detail/428511-2024
+URL:https://ted.europa.eu/en/notice/-/detail/428511-2024
+END:VEVENT
+BEGIN:VEVENT
 UID:252162-2026@retender-radar
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20260713
@@ -4212,6 +4240,18 @@ DESCRIPTION:Contract ends (estimate): 2027-01-15 (start + duration)\nBuyer:
 URL:https://ted.europa.eu/en/notice/-/detail/470821-2025
 END:VEVENT
 BEGIN:VEVENT
+UID:65155-2025@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20260715
+DTEND;VALUE=DATE:20260716
+SUMMARY:Watch for re-tender: Wolfratshausen GW-W
+DESCRIPTION:Contract ends (estimate): 2027-01-15 (start + duration (unit gu
+ essed))\nBuyer: Stadt Wolfratshausen\, Wolfratshausen\nIncumbent: Iveco Wa
+ gner GmbH & Co.KG\, BAS Vertriebs GmbH\nAwarded value: EUR 106 k\nAward no
+ tice: https://ted.europa.eu/en/notice/-/detail/65155-2025
+URL:https://ted.europa.eu/en/notice/-/detail/65155-2025
+END:VEVENT
+BEGIN:VEVENT
 UID:767750-2025@retender-radar
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20260715
@@ -4327,17 +4367,16 @@ DESCRIPTION:Contract ends (estimate): 2027-01-21 (start + duration)\nBuyer:
 URL:https://ted.europa.eu/en/notice/-/detail/137111-2025
 END:VEVENT
 BEGIN:VEVENT
-UID:138878-2025@retender-radar
+UID:205963-2025@retender-radar
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20260721
 DTEND;VALUE=DATE:20260722
-SUMMARY:Watch for re-tender: Beschaffung eines Löschfahrzeugs (LF 20) für
-  die Feuerwehr Konstanz - Abteilung Dingelsdorf
-DESCRIPTION:Contract ends (estimate): 2027-01-21 (start + duration)\nBuyer:
-  Stadt Konstanz\, Personal- und Organisationsamt-Zentrale Vergabestelle\, 
- Konstanz\nIncumbent: Josef Lentner GmbH\, Wilhelm Barth GmbH u. Co. KG\nAw
- ard notice: https://ted.europa.eu/en/notice/-/detail/138878-2025
-URL:https://ted.europa.eu/en/notice/-/detail/138878-2025
+SUMMARY:Watch for re-tender: Sachsen 3x HLF 20
+DESCRIPTION:Contract ends (estimate): 2027-01-21 (start + duration (unit gu
+ essed))\nBuyer: Gemeinde Sachsen b.Ansbach\, Sachsen\nIncumbent: Magirus G
+ mbH\, Wolfgang Jahn GmbH\, 112 Store GmbH\nAwarded value: EUR 1.5 M\nAward
+  notice: https://ted.europa.eu/en/notice/-/detail/205963-2025
+URL:https://ted.europa.eu/en/notice/-/detail/205963-2025
 END:VEVENT
 BEGIN:VEVENT
 UID:652039-2026@retender-radar
@@ -4945,18 +4984,6 @@ DESCRIPTION:Contract ends (estimate): 2027-02-05 (end date in notice)\nBuye
  Feuerwehr- und Umwelttechnik GmbH\nAwarded value: EUR 1.8 M\nAward notice:
   https://ted.europa.eu/en/notice/-/detail/514543-2025
 URL:https://ted.europa.eu/en/notice/-/detail/514543-2025
-END:VEVENT
-BEGIN:VEVENT
-UID:90338-2025@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260805
-DTEND;VALUE=DATE:20260806
-SUMMARY:Watch for re-tender: Weißenhorn HLF 20
-DESCRIPTION:Contract ends (estimate): 2027-02-05 (start + duration (unit gu
- essed))\nBuyer: Stadt Weißenhorn\, Weißenhorn\nIncumbent: Schlingmann Gm
- bH Co. KG\, Denzel Fireequipment GmbH & CO. KG\nAwarded value: EUR 540 k\n
- Award notice: https://ted.europa.eu/en/notice/-/detail/90338-2025
-URL:https://ted.europa.eu/en/notice/-/detail/90338-2025
 END:VEVENT
 BEGIN:VEVENT
 UID:471950-2024@retender-radar
@@ -5915,18 +5942,6 @@ DESCRIPTION:Contract ends (estimate): 2027-03-03 (end date in notice)\nBuye
 URL:https://ted.europa.eu/en/notice/-/detail/97408-2025
 END:VEVENT
 BEGIN:VEVENT
-UID:153044-2026@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260904
-DTEND;VALUE=DATE:20260905
-SUMMARY:Watch for re-tender: Stlf 20 für die Feuerwehr Biebergemünd
-DESCRIPTION:Contract ends (estimate): 2027-03-04 (start + duration)\nBuyer:
-  Gemeinde Biebergemünd\, Biebergemünd\nIncumbent: MAN Truck & Bus Deutsc
- hland GmbH\nAwarded value: EUR 126 k\nAward notice: https://ted.europa.eu/
- en/notice/-/detail/153044-2026
-URL:https://ted.europa.eu/en/notice/-/detail/153044-2026
-END:VEVENT
-BEGIN:VEVENT
 UID:323779-2026@retender-radar
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20260905
@@ -6255,6 +6270,21 @@ DESCRIPTION:Contract ends (estimate): 2027-03-17 (end date in notice)\nBuye
 URL:https://ted.europa.eu/en/notice/-/detail/553962-2025
 END:VEVENT
 BEGIN:VEVENT
+UID:474741-2025@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20260918
+DTEND;VALUE=DATE:20260919
+SUMMARY:Watch for re-tender: Beschaffung von zwei Tragkraftspritzenfahrzeug
+ en Wasser (TSF-W)
+DESCRIPTION:Contract ends (estimate): 2027-03-18 (start + duration)\nBuyer:
+  Zentrale Vergabestelle der Verbandsgemeinden Annweiler am Trifels\, Hauen
+ stein\, Edenkoben und Maikammer\, Annweiler am Trifels\nIncumbent: Wiss Fe
+ uerwehrfahrzeuge GmbH & Co. KG\, Rosenbauer Deutschland GmbH\, Fritz Masso
+ ng GmbH\nAwarded value: EUR 479 k\nAward notice: https://ted.europa.eu/en/
+ notice/-/detail/474741-2025
+URL:https://ted.europa.eu/en/notice/-/detail/474741-2025
+END:VEVENT
+BEGIN:VEVENT
 UID:155478-2025@retender-radar
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20260919
@@ -6411,6 +6441,19 @@ DESCRIPTION:Contract ends (estimate): 2027-03-23 (start + duration)\nBuyer:
 URL:https://ted.europa.eu/en/notice/-/detail/793202-2026
 END:VEVENT
 BEGIN:VEVENT
+UID:9146-2025@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20260923
+DTEND;VALUE=DATE:20260924
+SUMMARY:Watch for re-tender: Lieferung von mind. 12 Löschgruppen LF bzw. H
+ LF 10 für die Hansestadt Lübeck
+DESCRIPTION:Contract ends (estimate): 2027-03-23 (start + duration)\nBuyer:
+  Hansestadt Lübeck\, Lübeck\nIncumbent: MAN Truck & Bus Deutschland GmbH
+ \, Rosenbauer Deutschland GmbH\nAwarded value: EUR 4.2 M\nFramework agreem
+ ent\nAward notice: https://ted.europa.eu/en/notice/-/detail/9146-2025
+URL:https://ted.europa.eu/en/notice/-/detail/9146-2025
+END:VEVENT
+BEGIN:VEVENT
 UID:227273-2025@retender-radar
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20260925
@@ -6423,6 +6466,19 @@ DESCRIPTION:Contract ends (estimate): 2027-03-25 (start + duration)\nBuyer:
  rfahrzeug GmbH\nAward notice: https://ted.europa.eu/en/notice/-/detail/227
  273-2025
 URL:https://ted.europa.eu/en/notice/-/detail/227273-2025
+END:VEVENT
+BEGIN:VEVENT
+UID:229738-2025@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20260926
+DTEND;VALUE=DATE:20260927
+SUMMARY:Watch for re-tender: Leasing von verschiedenen PKW
+DESCRIPTION:Contract ends (estimate): 2027-03-26 (start + duration)\nBuyer:
+  Polizeiverwaltungsamt Logistikzentrum\, Markkleeberg\nIncumbent: Auto Cen
+ ter Süd NL der Auto Center Nord GmbH\, Mercedes-Benz Leasing Deutschland 
+ GmbH\, Volkswagen Leasing GmbH\nAwarded value: EUR 0\nAward notice: https:
+ //ted.europa.eu/en/notice/-/detail/229738-2025
+URL:https://ted.europa.eu/en/notice/-/detail/229738-2025
 END:VEVENT
 BEGIN:VEVENT
 UID:449773-2025@retender-radar
@@ -6602,6 +6658,19 @@ DESCRIPTION:Contract ends (estimate): 2027-03-30 (end date in notice)\nBuye
   Bahntechnik GmbH\nAward notice: https://ted.europa.eu/en/notice/-/detail/
  724914-2026
 URL:https://ted.europa.eu/en/notice/-/detail/724914-2026
+END:VEVENT
+BEGIN:VEVENT
+UID:753029-2024@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20260930
+DTEND;VALUE=DATE:20261001
+SUMMARY:Watch for re-tender: Kauf eines Hilfeleistungslöschfahrzeuges HLF 
+ 20
+DESCRIPTION:Contract ends (estimate): 2027-03-30 (start + duration)\nBuyer:
+  Große Kreisstadt Germering\, Germering\nIncumbent: Fa. MAN Truck+Bus Deu
+ tschland GmbH\, Fa. Josef Lentner GmbH\, Fa. Stirner GmbH\nAwarded value: 
+ EUR 3\nAward notice: https://ted.europa.eu/en/notice/-/detail/753029-2024
+URL:https://ted.europa.eu/en/notice/-/detail/753029-2024
 END:VEVENT
 BEGIN:VEVENT
 UID:789764-2024@retender-radar
@@ -6809,6 +6878,19 @@ DESCRIPTION:Contract ends (estimate): 2027-03-31 (start + duration)\nBuyer:
 URL:https://ted.europa.eu/en/notice/-/detail/207918-2025
 END:VEVENT
 BEGIN:VEVENT
+UID:216722-2025@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20261001
+DTEND;VALUE=DATE:20261002
+SUMMARY:Watch for re-tender: Plattling-Pankofen LF 20
+DESCRIPTION:Contract ends (estimate): 2027-03-31 (start + duration (unit gu
+ essed))\nBuyer: Stadt Plattling\, Plattling\nIncumbent: MAN Truck & Bus De
+ utschland GmbH\, Albert Ziegler GmbH\, Sturm Feuerschutz GmbH\nAwarded val
+ ue: EUR 520 k\nAward notice: https://ted.europa.eu/en/notice/-/detail/2167
+ 22-2025
+URL:https://ted.europa.eu/en/notice/-/detail/216722-2025
+END:VEVENT
+BEGIN:VEVENT
 UID:225571-2025@retender-radar
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20261001
@@ -6832,19 +6914,6 @@ DESCRIPTION:Contract ends (estimate): 2027-03-31 (start + duration)\nBuyer:
  \nFramework agreement\nAward notice: https://ted.europa.eu/en/notice/-/det
  ail/225980-2026
 URL:https://ted.europa.eu/en/notice/-/detail/225980-2026
-END:VEVENT
-BEGIN:VEVENT
-UID:227279-2026@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20261001
-DTEND;VALUE=DATE:20261002
-SUMMARY:Watch for re-tender: Lieferung eines Hilfeleistungslöschgruppenfah
- rzeuges HLF 20
-DESCRIPTION:Contract ends (estimate): 2027-03-31 (start + duration)\nBuyer:
-  Stadt Groitzsch\, Groitzsch\nIncumbent: Albert Ziegler GmbH\, G.B.S. Hand
- elsgesellschaft mbH\nAwarded value: EUR 619 k\nAward notice: https://ted.e
- uropa.eu/en/notice/-/detail/227279-2026
-URL:https://ted.europa.eu/en/notice/-/detail/227279-2026
 END:VEVENT
 BEGIN:VEVENT
 UID:235067-2025@retender-radar
@@ -8218,6 +8287,19 @@ DESCRIPTION:Contract ends (estimate): 2027-04-28 (end date in notice)\nBuye
 URL:https://ted.europa.eu/en/notice/-/detail/770744-2024
 END:VEVENT
 BEGIN:VEVENT
+UID:792257-2025@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20261029
+DTEND;VALUE=DATE:20261030
+SUMMARY:Watch for re-tender: Füssen DL
+DESCRIPTION:Contract ends (estimate): 2027-04-29 (start + duration)\nBuyer:
+  Stadt Füssen\, Füssen\nIncumbent: MAN Truck+Bus Deutschland GmbH\, Magi
+ rus GmbH\, Fischer Feuerlösch- und Arbeitsschutzgeräte GmbH\nAwarded val
+ ue: EUR 1.0 M\nAward notice: https://ted.europa.eu/en/notice/-/detail/7922
+ 57-2025
+URL:https://ted.europa.eu/en/notice/-/detail/792257-2025
+END:VEVENT
+BEGIN:VEVENT
 UID:162470-2025@retender-radar
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20261030
@@ -8802,6 +8884,19 @@ DESCRIPTION:Contract ends (estimate): 2027-05-01 (end date in notice)\nBuye
 URL:https://ted.europa.eu/en/notice/-/detail/679481-2024
 END:VEVENT
 BEGIN:VEVENT
+UID:713161-2024@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20261101
+DTEND;VALUE=DATE:20261102
+SUMMARY:Watch for re-tender: Beschaffung eines Tanklöschfahrzeuges 3000 mi
+ t Staffelkabine
+DESCRIPTION:Contract ends (estimate): 2027-05-01 (start + duration)\nBuyer:
+  Stadt Hof\, Hof\nIncumbent: MAN Truck & Bus Deutschland GmbH\, Albert Zie
+ gler GmbH\, Ludwig Feuerschutz GmbH\nAwarded value: EUR 469 k\nAward notic
+ e: https://ted.europa.eu/en/notice/-/detail/713161-2024
+URL:https://ted.europa.eu/en/notice/-/detail/713161-2024
+END:VEVENT
+BEGIN:VEVENT
 UID:803684-2025@retender-radar
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20261101
@@ -9061,18 +9156,6 @@ DESCRIPTION:Contract ends (estimate): 2027-05-10 (end date in notice)\nBuye
 URL:https://ted.europa.eu/en/notice/-/detail/747477-2026
 END:VEVENT
 BEGIN:VEVENT
-UID:323211-2026@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20261111
-DTEND;VALUE=DATE:20261112
-SUMMARY:Watch for re-tender: Beschaffung einer Drehleiter - Lose 2 bis 4
-DESCRIPTION:Contract ends (estimate): 2027-05-11 (start + duration)\nBuyer:
-  Stadt Witten\, Zentrales Vergabeamt\, Witten\nIncumbent: Carl Henkel GmbH
-  & Co. KG\, Comtec GmbH\nAward notice: https://ted.europa.eu/en/notice/-/d
- etail/323211-2026
-URL:https://ted.europa.eu/en/notice/-/detail/323211-2026
-END:VEVENT
-BEGIN:VEVENT
 UID:326246-2026@retender-radar
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20261111
@@ -9175,20 +9258,6 @@ DESCRIPTION:Contract ends (estimate): 2027-05-15 (start + duration (unit gu
  ntner GmbH\nAwarded value: EUR 246 k\nAward notice: https://ted.europa.eu/
  en/notice/-/detail/64916-2025
 URL:https://ted.europa.eu/en/notice/-/detail/64916-2025
-END:VEVENT
-BEGIN:VEVENT
-UID:24383-2026@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20261116
-DTEND;VALUE=DATE:20261117
-SUMMARY:Watch for re-tender: Beschaffung von fünf Löschgruppenfahrzeugen 
- für die Feuerwehr Rastatt
-DESCRIPTION:Contract ends (estimate): 2027-05-16 (start + duration)\nBuyer:
-  Stadtverwaltung Rastatt\, Rastatt\nIncumbent: MAN Truck und Bus Deutschla
- nd GmbH\, Josef Lentner GmbH\, BTL Feuerwehrtechnik GmbH & Co. KG\nAwarded
-  value: EUR 3.1 M\nAward notice: https://ted.europa.eu/en/notice/-/detail/
- 24383-2026
-URL:https://ted.europa.eu/en/notice/-/detail/24383-2026
 END:VEVENT
 BEGIN:VEVENT
 UID:324889-2025@retender-radar
@@ -10006,6 +10075,20 @@ DESCRIPTION:Contract ends (estimate): 2027-06-02 (start + duration)\nBuyer:
 URL:https://ted.europa.eu/en/notice/-/detail/333212-2025
 END:VEVENT
 BEGIN:VEVENT
+UID:362014-2025@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20261203
+DTEND;VALUE=DATE:20261204
+SUMMARY:Watch for re-tender: Lieferleistung eines Hilfeleistungs-Löschgrup
+ penfahrzeug HLF 20 nach DIN 14530 T 27
+DESCRIPTION:Contract ends (estimate): 2027-06-03 (start + duration)\nBuyer:
+  Große Kreisstadt Winnenden\, Winnenden\nIncumbent: MAN Truck & Bus Deuts
+ chland GmbH\, Magirus GmbH\, Wilhelm Barth GmbH u. Co. KG\nAwarded value: 
+ EUR 703 k\nAward notice: https://ted.europa.eu/en/notice/-/detail/362014-2
+ 025
+URL:https://ted.europa.eu/en/notice/-/detail/362014-2025
+END:VEVENT
+BEGIN:VEVENT
 UID:397629-2025@retender-radar
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20261203
@@ -10433,6 +10516,19 @@ DESCRIPTION:Contract ends (estimate): 2027-06-23 (start + duration)\nBuyer:
  value: EUR 1 k\nAward notice: https://ted.europa.eu/en/notice/-/detail/436
  741-2026
 URL:https://ted.europa.eu/en/notice/-/detail/436741-2026
+END:VEVENT
+BEGIN:VEVENT
+UID:472085-2025@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20261223
+DTEND;VALUE=DATE:20261224
+SUMMARY:Watch for re-tender: Lieferung eines Hilfeleistungslöschgruppenfah
+ rzeuges HLF 20
+DESCRIPTION:Contract ends (estimate): 2027-06-23 (start + duration)\nBuyer:
+  Stadt Naunhof\, Naunhof\nIncumbent: Magirus GmbH\, MAN Truck&Bus Deutschl
+ and GmbH\nAwarded value: EUR 535 k\nAward notice: https://ted.europa.eu/en
+ /notice/-/detail/472085-2025
+URL:https://ted.europa.eu/en/notice/-/detail/472085-2025
 END:VEVENT
 BEGIN:VEVENT
 UID:432436-2026@retender-radar
@@ -12002,19 +12098,6 @@ DESCRIPTION:Contract ends (estimate): 2027-07-06 (end date in notice)\nBuye
 URL:https://ted.europa.eu/en/notice/-/detail/781877-2025
 END:VEVENT
 BEGIN:VEVENT
-UID:505277-2026@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20270107
-DTEND;VALUE=DATE:20270108
-SUMMARY:Watch for re-tender: Lieferung eines Rüstwagens nach DIN 14 555-3:
-  2025-11
-DESCRIPTION:Contract ends (estimate): 2027-07-07 (start + duration)\nBuyer:
-  Stadt Pfullingen\, Pfullingen\nIncumbent: MAN Truck und Bus Deutschland G
- mbH\, Rosenbauer Deutschland GmbH\, Wilhelm Barth GmbH u. Co. KG\nAward no
- tice: https://ted.europa.eu/en/notice/-/detail/505277-2026
-URL:https://ted.europa.eu/en/notice/-/detail/505277-2026
-END:VEVENT
-BEGIN:VEVENT
 UID:545978-2025@retender-radar
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270107
@@ -12131,19 +12214,6 @@ DESCRIPTION:Contract ends (estimate): 2027-07-15 (end date in notice)\nBuye
 URL:https://ted.europa.eu/en/notice/-/detail/550585-2026
 END:VEVENT
 BEGIN:VEVENT
-UID:610016-2026@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20270115
-DTEND;VALUE=DATE:20270116
-SUMMARY:Watch for re-tender: Kauf eines Rüstwagen Kran RW-Kran mit Allradf
- ahrgestell
-DESCRIPTION:Contract ends (estimate): 2027-07-15 (start + duration)\nBuyer:
-  Stadt Dillingen/Saar\, Dillingen/Saar\nIncumbent: Motoren-Baader GmbH\, E
- MPL Fahrzeugwerk GmbH\nAward notice: https://ted.europa.eu/en/notice/-/det
- ail/610016-2026
-URL:https://ted.europa.eu/en/notice/-/detail/610016-2026
-END:VEVENT
-BEGIN:VEVENT
 UID:332227-2026@retender-radar
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270116
@@ -12234,21 +12304,6 @@ DESCRIPTION:Contract ends (estimate): 2027-07-20 (start + duration (unit gu
 URL:https://ted.europa.eu/en/notice/-/detail/55035-2025
 END:VEVENT
 BEGIN:VEVENT
-UID:599619-2026@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20270120
-DTEND;VALUE=DATE:20270121
-SUMMARY:Watch for re-tender: Lieferung von drei Mannschaftstransportfahrzeu
- gen MTF für die Stadt Kaltenkirchen und eines Tanklöschfahrzeugs TLF 400
- 0 für die Stadt Bad Segeberg
-DESCRIPTION:Contract ends (estimate): 2027-07-20 (start + duration)\nBuyer:
-  Stadt Kaltenkirchen / Stadt Bad Segeberg\, Kaltenkirchen / Bad Segeberg\n
- Incumbent: Martin Schäfer GmbH\, WISS GmbH und Co. KG Feuerwehrfahrzeuge\
- , Albert Ziegler GmbH\nAwarded value: EUR 4\nAward notice: https://ted.eur
- opa.eu/en/notice/-/detail/599619-2026
-URL:https://ted.europa.eu/en/notice/-/detail/599619-2026
-END:VEVENT
-BEGIN:VEVENT
 UID:710958-2026@retender-radar
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270120
@@ -12300,19 +12355,6 @@ DESCRIPTION:Contract ends (estimate): 2027-07-22 (start + duration)\nBuyer:
  bH\, Rosenbauer Deutschland GmbH\nAwarded value: EUR 851 k\nAward notice: 
  https://ted.europa.eu/en/notice/-/detail/518408-2025
 URL:https://ted.europa.eu/en/notice/-/detail/518408-2025
-END:VEVENT
-BEGIN:VEVENT
-UID:654919-2026@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20270122
-DTEND;VALUE=DATE:20270123
-SUMMARY:Watch for re-tender: Kauf von 15 Pressmüllfahrzeugen
-DESCRIPTION:Contract ends (estimate): 2027-07-22 (start + duration)\nBuyer:
-  Landeshauptstadt München\, Direktorium\, Vergabestelle 1\, SG 3\, Münch
- en\nIncumbent: Scania Vertrieb und Service GmbH\, FAUN Umwelttechnik GmbH 
- & Co. KG\nAward notice: https://ted.europa.eu/en/notice/-/detail/654919-20
- 26
-URL:https://ted.europa.eu/en/notice/-/detail/654919-2026
 END:VEVENT
 BEGIN:VEVENT
 UID:92658-2025@retender-radar
@@ -12390,6 +12432,19 @@ DESCRIPTION:Contract ends (estimate): 2027-07-25 (start + duration)\nBuyer:
  mbH\, Junghanns Fahrzeugbau GmbH & Co.KG\nAwarded value: EUR 240 k\nAward 
  notice: https://ted.europa.eu/en/notice/-/detail/745330-2025
 URL:https://ted.europa.eu/en/notice/-/detail/745330-2025
+END:VEVENT
+BEGIN:VEVENT
+UID:205895-2025@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270126
+DTEND;VALUE=DATE:20270127
+SUMMARY:Watch for re-tender: Pforzen LF 20 KatS
+DESCRIPTION:Contract ends (estimate): 2027-07-26 (start + duration (unit gu
+ essed))\nBuyer: Gemeinde Pforzen\, Pforzen\nIncumbent: MAN Truck & Bus Deu
+ tschland GmbH\, Josef Lentner GmbH\, Fischer Feuerlösch- und Arbeitsschut
+ zgeräte GmbH\nAwarded value: EUR 474 k\nAward notice: https://ted.europa.
+ eu/en/notice/-/detail/205895-2025
+URL:https://ted.europa.eu/en/notice/-/detail/205895-2025
 END:VEVENT
 BEGIN:VEVENT
 UID:200897-2026@retender-radar
@@ -13279,6 +13334,19 @@ DESCRIPTION:Contract ends (estimate): 2027-08-11 (start + duration (unit gu
 URL:https://ted.europa.eu/en/notice/-/detail/197362-2025
 END:VEVENT
 BEGIN:VEVENT
+UID:397368-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270212
+DTEND;VALUE=DATE:20270213
+SUMMARY:Watch for re-tender: Lieferung Geräteträger Unimog und Anbaugerä
+ t Frontausleger\, Stadt Homberg
+DESCRIPTION:Contract ends (estimate): 2027-08-12 (start + duration)\nBuyer:
+  Magistrat der Stadt Homberg (Ohm)\, Homberg (Ohm)\nIncumbent: Merbag Mitt
+ e-West GmbH\nAward notice: https://ted.europa.eu/en/notice/-/detail/397368
+ -2026
+URL:https://ted.europa.eu/en/notice/-/detail/397368-2026
+END:VEVENT
+BEGIN:VEVENT
 UID:565098-2026@retender-radar
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270212
@@ -13489,6 +13557,18 @@ DESCRIPTION:Contract ends (estimate): 2027-08-23 (start + duration)\nBuyer:
  ded value: EUR 280 k\nAward notice: https://ted.europa.eu/en/notice/-/deta
  il/860528-2025
 URL:https://ted.europa.eu/en/notice/-/detail/860528-2025
+END:VEVENT
+BEGIN:VEVENT
+UID:273636-2025@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270224
+DTEND;VALUE=DATE:20270225
+SUMMARY:Watch for re-tender: Kammlach LF 10
+DESCRIPTION:Contract ends (estimate): 2027-08-24 (start + duration (unit gu
+ essed))\nBuyer: Gemeinde Kammlach\, Kammlach\nIncumbent: MAN Truck & Bus D
+ eutschland GmbH\, Josef Lentner GmbH\nAwarded value: EUR 428 k\nAward noti
+ ce: https://ted.europa.eu/en/notice/-/detail/273636-2025
+URL:https://ted.europa.eu/en/notice/-/detail/273636-2025
 END:VEVENT
 BEGIN:VEVENT
 UID:589825-2026@retender-radar
@@ -14204,6 +14284,20 @@ DESCRIPTION:Contract ends (estimate): 2027-09-15 (end date in notice)\nBuye
 URL:https://ted.europa.eu/en/notice/-/detail/842151-2026
 END:VEVENT
 BEGIN:VEVENT
+UID:405614-2025@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270316
+DTEND;VALUE=DATE:20270317
+SUMMARY:Watch for re-tender: Beschaffung zweier HLF 20 nach DIN EN 1846 und
+  DIN 14530-27
+DESCRIPTION:Contract ends (estimate): 2027-09-16 (start + duration)\nBuyer:
+  Stadt Konstanz\, Personal- und Organisationsamt-Zentrale Vergabestelle\, 
+ Konstanz\nIncumbent: Daimler Truck AG\, Schmitz Feuerwehrtechnik\, Wilhelm
+  Barth GmbH u. Co. KG\nAward notice: https://ted.europa.eu/en/notice/-/det
+ ail/405614-2025
+URL:https://ted.europa.eu/en/notice/-/detail/405614-2025
+END:VEVENT
+BEGIN:VEVENT
 UID:192093-2026@retender-radar
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270317
@@ -14255,6 +14349,18 @@ DESCRIPTION:Contract ends (estimate): 2027-09-18 (start + duration)\nBuyer:
   GmbH\nAwarded value: EUR 1.0 M\nAward notice: https://ted.europa.eu/en/no
  tice/-/detail/205963-2026
 URL:https://ted.europa.eu/en/notice/-/detail/205963-2026
+END:VEVENT
+BEGIN:VEVENT
+UID:394521-2025@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270319
+DTEND;VALUE=DATE:20270320
+SUMMARY:Watch for re-tender: Weilheim HLF 20 + LF 20
+DESCRIPTION:Contract ends (estimate): 2027-09-19 (start + duration)\nBuyer:
+  Stadt Weilheim i. OB.\, Weilheim\nIncumbent: MAN Truck+Bus Deutschland Gm
+ bH\, Josef Lentner GmbH\, BAS Vertriebs GmbH\nAwarded value: EUR 1.1 M\nAw
+ ard notice: https://ted.europa.eu/en/notice/-/detail/394521-2025
+URL:https://ted.europa.eu/en/notice/-/detail/394521-2025
 END:VEVENT
 BEGIN:VEVENT
 UID:620511-2025@retender-radar
@@ -15229,6 +15335,21 @@ DESCRIPTION:Contract ends (estimate): 2027-10-15 (end date in notice)\nBuye
  ughydraulik GmbH\nAward notice: https://ted.europa.eu/en/notice/-/detail/8
  18165-2025
 URL:https://ted.europa.eu/en/notice/-/detail/818165-2025
+END:VEVENT
+BEGIN:VEVENT
+UID:687742-2025@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270417
+DTEND;VALUE=DATE:20270418
+SUMMARY:Watch for re-tender: Lieferung von Einsatzfahrzeugen für Feuerwehr
+  und Rettungsdienst der Stadt Leipzig
+DESCRIPTION:Contract ends (estimate): 2027-10-17 (start + duration)\nBuyer:
+  Stadt Leipzig\, Leipzig\nIncumbent: BTS Brandschutztechnik Stolpen GmbH K
+ arosserie- und Fahrzeugbau\, Rosenbauer Deutschland GmbH\, BTL Brandschutz
+  Technik GmbH Leipzig\, Heavy Rescue Germany - FWnetz GmbH\, Iveco Magirus
+  AG\, G.B.S. Handelsgesellschaft mbH\nAward notice: https://ted.europa.eu/
+ en/notice/-/detail/687742-2025
+URL:https://ted.europa.eu/en/notice/-/detail/687742-2025
 END:VEVENT
 BEGIN:VEVENT
 UID:727961-2026@retender-radar
@@ -16468,6 +16589,19 @@ DESCRIPTION:Contract ends (estimate): 2027-11-20 (start + duration)\nBuyer:
 URL:https://ted.europa.eu/en/notice/-/detail/815332-2026
 END:VEVENT
 BEGIN:VEVENT
+UID:138878-2025@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270521
+DTEND;VALUE=DATE:20270522
+SUMMARY:Watch for re-tender: Beschaffung eines Löschfahrzeugs (LF 20) für
+  die Feuerwehr Konstanz - Abteilung Dingelsdorf
+DESCRIPTION:Contract ends (estimate): 2027-11-21 (start + duration)\nBuyer:
+  Stadt Konstanz\, Personal- und Organisationsamt-Zentrale Vergabestelle\, 
+ Konstanz\nIncumbent: Josef Lentner GmbH\, Wilhelm Barth GmbH u. Co. KG\nAw
+ ard notice: https://ted.europa.eu/en/notice/-/detail/138878-2025
+URL:https://ted.europa.eu/en/notice/-/detail/138878-2025
+END:VEVENT
+BEGIN:VEVENT
 UID:514166-2025@retender-radar
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270522
@@ -17348,20 +17482,6 @@ DESCRIPTION:Contract ends (estimate): 2027-12-05 (end date in notice)\nBuye
 URL:https://ted.europa.eu/en/notice/-/detail/81767-2025
 END:VEVENT
 BEGIN:VEVENT
-UID:799205-2026@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20270606
-DTEND;VALUE=DATE:20270607
-SUMMARY:Watch for re-tender: Kauf von einem LKW-Fahrgestell mit einem Aufba
- u Gerätewagen Dekon [E] und feuerwehrtechnischer Beladung
-DESCRIPTION:Contract ends (estimate): 2027-12-06 (start + duration)\nBuyer:
-  Landeshauptstadt München\, Direktorium\, Vergabestelle 1\, SG 3\, Münch
- en\nIncumbent: MAN Truck & Bus Deutschland GmbH\, ITURRI Feuerwehr- und Um
- welttechnik GmbH\, BAS Vertriebs GmbH\nAward notice: https://ted.europa.eu
- /en/notice/-/detail/799205-2026
-URL:https://ted.europa.eu/en/notice/-/detail/799205-2026
-END:VEVENT
-BEGIN:VEVENT
 UID:832057-2026@retender-radar
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270606
@@ -17447,6 +17567,18 @@ DESCRIPTION:Contract ends (estimate): 2027-12-10 (end date in notice)\nBuye
  r: Bundesstadt Bonn - Referat Vergabedienste\, Bonn\nIncumbent: Hecka GmbH
  \nAward notice: https://ted.europa.eu/en/notice/-/detail/364746-2026
 URL:https://ted.europa.eu/en/notice/-/detail/364746-2026
+END:VEVENT
+BEGIN:VEVENT
+UID:385947-2025@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270610
+DTEND;VALUE=DATE:20270611
+SUMMARY:Watch for re-tender: Rüstwagen Feuerwehr
+DESCRIPTION:Contract ends (estimate): 2027-12-10 (start + duration)\nBuyer:
+  Stadtverwaltung Frankenthal (Pfalz)\, Frankenthal (Pfalz)\nIncumbent: Mot
+ oren Baader GmbH\, Walser GmbH\, Fritz Massong GmbH\nAward notice: https:/
+ /ted.europa.eu/en/notice/-/detail/385947-2025
+URL:https://ted.europa.eu/en/notice/-/detail/385947-2025
 END:VEVENT
 BEGIN:VEVENT
 UID:4281-2024@retender-radar
@@ -17767,6 +17899,20 @@ DESCRIPTION:Contract ends (estimate): 2027-12-15 (start + duration)\nBuyer:
  ded value: EUR 6.0 M\nFramework agreement\nAward notice: https://ted.europ
  a.eu/en/notice/-/detail/854131-2025
 URL:https://ted.europa.eu/en/notice/-/detail/854131-2025
+END:VEVENT
+BEGIN:VEVENT
+UID:24383-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270616
+DTEND;VALUE=DATE:20270617
+SUMMARY:Watch for re-tender: Beschaffung von fünf Löschgruppenfahrzeugen 
+ für die Feuerwehr Rastatt
+DESCRIPTION:Contract ends (estimate): 2027-12-16 (start + duration)\nBuyer:
+  Stadtverwaltung Rastatt\, Rastatt\nIncumbent: MAN Truck und Bus Deutschla
+ nd GmbH\, Josef Lentner GmbH\, BTL Feuerwehrtechnik GmbH & Co. KG\nAwarded
+  value: EUR 3.1 M\nAward notice: https://ted.europa.eu/en/notice/-/detail/
+ 24383-2026
+URL:https://ted.europa.eu/en/notice/-/detail/24383-2026
 END:VEVENT
 BEGIN:VEVENT
 UID:318569-2025@retender-radar
@@ -20870,31 +21016,6 @@ DESCRIPTION:Contract ends (estimate): 2028-01-03 (end date in notice)\nBuye
 URL:https://ted.europa.eu/en/notice/-/detail/504285-2025
 END:VEVENT
 BEGIN:VEVENT
-UID:718614-2026@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20270705
-DTEND;VALUE=DATE:20270706
-SUMMARY:Watch for re-tender: Löschgruppenfahrzeuge SH-5 nach DIN 14530-05-
- DIN 14530-26 bzw. DIN 14530-11-DIN 14530-27 für Gemeinden in Schleswig-Ho
- lstein
-DESCRIPTION:Contract ends (estimate): 2028-01-05 (start + duration)\nBuyer:
-  Gemeinde Handewitt / Gemeinde Timmendorfer Strand / Amt Oeversee / Gemein
- de St. Michaelisdonn\, Amt Burg-St. Michaelisdonn / Gemeinde Lägerdorf\, 
- Amt Breitenburg / Gemeinde Oersberg\, Amt Kappeln-Land / Gemeinde Wesenber
- g\, Amt Nordstormarn / Gemeinde Rabenkirchen-Faulück\, Amt Kappeln-Land /
-  Gemeinde Lütjenwestedt\, Amt Mittelholstein / Gemeinde Tangstedt\, Amt P
- innau / Gemeinde Dannewerk\, Amt Haddeby / Gemeinde Ratekau / Gemeinde Tü
- ttendorf\, Amt Dänischer Wohld / Gemeinde Jevenstedt\, Amt Jevenstedt / G
- emeinde Berkenthin\, Amt Berkenthin / Gemeinde Pölitz\, Amt Bad Oldesloe-
- Land\, Handewitt / Timmendorfer Strand / Tarp / Burg (Dithm.) / Breitenbur
- g / Kappeln / Reinfeld (Holstein) / Kappeln / Hohenwestedt / Rellingen / B
- usdorf / Ratekau / Gettorf / Jevenstedt / Berkenthien / Bad Oldesloe\nIncu
- mbent: MAN Truck & Bus Deutschland GmbH\, Albert Ziegler GmbH\nAwarded val
- ue: EUR 1\nAward notice: https://ted.europa.eu/en/notice/-/detail/718614-2
- 026
-URL:https://ted.europa.eu/en/notice/-/detail/718614-2026
-END:VEVENT
-BEGIN:VEVENT
 UID:446652-2026@retender-radar
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270707
@@ -21167,6 +21288,19 @@ DESCRIPTION:Contract ends (estimate): 2028-01-21 (end date in notice)\nBuye
   Co. KG\nAwarded value: EUR 492 k\nAward notice: https://ted.europa.eu/en/
  notice/-/detail/9877-2025
 URL:https://ted.europa.eu/en/notice/-/detail/9877-2025
+END:VEVENT
+BEGIN:VEVENT
+UID:654919-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270722
+DTEND;VALUE=DATE:20270723
+SUMMARY:Watch for re-tender: Kauf von 15 Pressmüllfahrzeugen
+DESCRIPTION:Contract ends (estimate): 2028-01-22 (start + duration)\nBuyer:
+  Landeshauptstadt München\, Direktorium\, Vergabestelle 1\, SG 3\, Münch
+ en\nIncumbent: Scania Vertrieb und Service GmbH\, FAUN Umwelttechnik GmbH 
+ & Co. KG\nAward notice: https://ted.europa.eu/en/notice/-/detail/654919-20
+ 26
+URL:https://ted.europa.eu/en/notice/-/detail/654919-2026
 END:VEVENT
 BEGIN:VEVENT
 UID:73197-2025@retender-radar
@@ -21564,6 +21698,18 @@ DESCRIPTION:Contract ends (estimate): 2028-02-05 (start + duration)\nBuyer:
  cumbent: POLYMA Energiesysteme GmbH\nAwarded value: EUR 602 k\nAward notic
  e: https://ted.europa.eu/en/notice/-/detail/608005-2026
 URL:https://ted.europa.eu/en/notice/-/detail/608005-2026
+END:VEVENT
+BEGIN:VEVENT
+UID:90338-2025@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270805
+DTEND;VALUE=DATE:20270806
+SUMMARY:Watch for re-tender: Weißenhorn HLF 20
+DESCRIPTION:Contract ends (estimate): 2028-02-05 (start + duration (unit gu
+ essed))\nBuyer: Stadt Weißenhorn\, Weißenhorn\nIncumbent: Schlingmann Gm
+ bH Co. KG\, Denzel Fireequipment GmbH & CO. KG\nAwarded value: EUR 540 k\n
+ Award notice: https://ted.europa.eu/en/notice/-/detail/90338-2025
+URL:https://ted.europa.eu/en/notice/-/detail/90338-2025
 END:VEVENT
 BEGIN:VEVENT
 UID:685437-2025@retender-radar
@@ -22376,20 +22522,6 @@ DESCRIPTION:Contract ends (estimate): 2028-03-17 (start + duration)\nBuyer:
 URL:https://ted.europa.eu/en/notice/-/detail/807547-2025
 END:VEVENT
 BEGIN:VEVENT
-UID:651199-2025@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20270918
-DTEND;VALUE=DATE:20270919
-SUMMARY:Watch for re-tender: EU-weite Ausschreibung der Lieferung eines Rü
- stwagens (RW) für die Ortsfeuerwehr Georgsmarienhütte der Stadt Georgsma
- rienhütte
-DESCRIPTION:Contract ends (estimate): 2028-03-18 (start + duration)\nBuyer:
-  Stadt Georgsmarienhütte\, Georgsmarienhütte\nIncumbent: MAN Truck & Bus
-  Deutschland GmbH\, Schlingmann GmbH & Co. KG\nAwarded value: EUR 0\nAward
-  notice: https://ted.europa.eu/en/notice/-/detail/651199-2025
-URL:https://ted.europa.eu/en/notice/-/detail/651199-2025
-END:VEVENT
-BEGIN:VEVENT
 UID:287038-2026@retender-radar
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270919
@@ -22426,6 +22558,19 @@ DESCRIPTION:Contract ends (estimate): 2028-03-20 (end date in notice)\nBuye
  gung GmbH\nAwarded value: EUR 0\nAward notice: https://ted.europa.eu/en/no
  tice/-/detail/721578-2026
 URL:https://ted.europa.eu/en/notice/-/detail/721578-2026
+END:VEVENT
+BEGIN:VEVENT
+UID:664916-2025@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270922
+DTEND;VALUE=DATE:20270923
+SUMMARY:Watch for re-tender: Lieferung eines Gerätewagens-Logisitk GW-L1 n
+ ach DIN 14555-21
+DESCRIPTION:Contract ends (estimate): 2028-03-22 (start + duration)\nBuyer:
+  Gemeinde Hosenfeld\, Hosenfeld\nIncumbent: MAN Truck & Bus Deutschland Gm
+ bH\, Logiroll\nAwarded value: EUR 268 k\nAward notice: https://ted.europa.
+ eu/en/notice/-/detail/664916-2025
+URL:https://ted.europa.eu/en/notice/-/detail/664916-2025
 END:VEVENT
 BEGIN:VEVENT
 UID:202637-2026@retender-radar
@@ -22654,6 +22799,19 @@ DESCRIPTION:Contract ends (estimate): 2028-03-31 (end date in notice)\nBuye
  lue: EUR 515 k\nAward notice: https://ted.europa.eu/en/notice/-/detail/224
  225-2026
 URL:https://ted.europa.eu/en/notice/-/detail/224225-2026
+END:VEVENT
+BEGIN:VEVENT
+UID:227279-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20271001
+DTEND;VALUE=DATE:20271002
+SUMMARY:Watch for re-tender: Lieferung eines Hilfeleistungslöschgruppenfah
+ rzeuges HLF 20
+DESCRIPTION:Contract ends (estimate): 2028-03-31 (start + duration)\nBuyer:
+  Stadt Groitzsch\, Groitzsch\nIncumbent: Albert Ziegler GmbH\, G.B.S. Hand
+ elsgesellschaft mbH\nAwarded value: EUR 619 k\nAward notice: https://ted.e
+ uropa.eu/en/notice/-/detail/227279-2026
+URL:https://ted.europa.eu/en/notice/-/detail/227279-2026
 END:VEVENT
 BEGIN:VEVENT
 UID:240512-2026@retender-radar

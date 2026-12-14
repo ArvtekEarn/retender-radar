@@ -28468,6 +28468,19 @@ DESCRIPTION:Contract ends (estimate): 2028-03-19 (start + duration (unit gu
 URL:https://ted.europa.eu/en/notice/-/detail/503517-2024
 END:VEVENT
 BEGIN:VEVENT
+UID:200465-2024@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270922
+DTEND;VALUE=DATE:20270923
+SUMMARY:Watch for re-tender: Transport und Verwertung von Kanalsand (ASN 20
+ 0306)
+DESCRIPTION:Contract ends (estimate): 2028-03-22 (start + duration (unit gu
+ essed))\nBuyer: Berliner Wasserbetriebe\, Berlin\nIncumbent: afu GmbH\nAwa
+ rded value: EUR 1.7 M\nFramework agreement\nAward notice: https://ted.euro
+ pa.eu/en/notice/-/detail/200465-2024
+URL:https://ted.europa.eu/en/notice/-/detail/200465-2024
+END:VEVENT
+BEGIN:VEVENT
 UID:200463-2026@retender-radar
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270923
@@ -33250,19 +33263,6 @@ DESCRIPTION:Contract ends (estimate): 2028-05-05 (end date in notice)\nBuye
  nd Götz\nAwarded value: EUR 54 k\nAward notice: https://ted.europa.eu/en/
  notice/-/detail/361044-2026
 URL:https://ted.europa.eu/en/notice/-/detail/361044-2026
-END:VEVENT
-BEGIN:VEVENT
-UID:369842-2026@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20271106
-DTEND;VALUE=DATE:20271107
-SUMMARY:Watch for re-tender: Rahmenvereinbarung für die Lieferung von Sch
- ädlingsbekämpfungsmittel für die Kanalisation
-DESCRIPTION:Contract ends (estimate): 2028-05-06 (start + duration)\nBuyer:
-  Berliner Wasserbetriebe\, Berlin\nIncumbent: Anticimex GmbH & Co. KG\, ba
- ll-b GmbH & Co KG\nAwarded value: EUR 2\nFramework agreement\nAward notice
- : https://ted.europa.eu/en/notice/-/detail/369842-2026
-URL:https://ted.europa.eu/en/notice/-/detail/369842-2026
 END:VEVENT
 BEGIN:VEVENT
 UID:658197-2025@retender-radar

@@ -725,17 +725,6 @@ DESCRIPTION:Contract ends (estimate): 2027-02-03 (start + duration)\nBuyer:
 URL:https://ted.europa.eu/en/notice/-/detail/79330-2026
 END:VEVENT
 BEGIN:VEVENT
-UID:823769-2026@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260803
-DTEND;VALUE=DATE:20260804
-SUMMARY:Watch for re-tender: Access - EcoCastAero Aufstockung III
-DESCRIPTION:Contract ends (estimate): 2027-02-03 (start + duration)\nBuyer:
-  Access e.V.\, Aachen\nIncumbent: Lithoz GmbH\nAward notice: https://ted.e
- uropa.eu/en/notice/-/detail/823769-2026
-URL:https://ted.europa.eu/en/notice/-/detail/823769-2026
-END:VEVENT
-BEGIN:VEVENT
 UID:541837-2026@retender-radar
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20260804
@@ -773,6 +762,19 @@ DESCRIPTION:Contract ends (estimate): 2027-02-07 (start + duration)\nBuyer:
  Wolf Energetik next generation GmbH\nAward notice: https://ted.europa.eu/e
  n/notice/-/detail/243270-2026
 URL:https://ted.europa.eu/en/notice/-/detail/243270-2026
+END:VEVENT
+BEGIN:VEVENT
+UID:602606-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20260815
+DTEND;VALUE=DATE:20260816
+SUMMARY:Watch for re-tender: Access - EcoCastAero Aufstockung II
+DESCRIPTION:Contract ends (estimate): 2027-02-15 (start + duration)\nBuyer:
+  Access e.V.\, Aachen\nIncumbent: Lithoz GmbH\, Anton Paar Germany GmbH\, 
+ Bruker AXS SE\, NETZSCH-Gerätebau GmbH\, GDW Drehmaschinen\, Cut Solution
+ s GmbH\nAwarded value: EUR 1.3 M\nAward notice: https://ted.europa.eu/en/n
+ otice/-/detail/602606-2026
+URL:https://ted.europa.eu/en/notice/-/detail/602606-2026
 END:VEVENT
 BEGIN:VEVENT
 UID:749030-2026@retender-radar
@@ -2683,6 +2685,17 @@ DESCRIPTION:Contract ends (estimate): 2027-12-31 (end date in notice)\nBuye
  ndeswehr\, Bonn\nIncumbent: not published\nFramework agreement\nAward noti
  ce: https://ted.europa.eu/en/notice/-/detail/823562-2025
 URL:https://ted.europa.eu/en/notice/-/detail/823562-2025
+END:VEVENT
+BEGIN:VEVENT
+UID:823769-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270719
+DTEND;VALUE=DATE:20270720
+SUMMARY:Watch for re-tender: Access - EcoCastAero Aufstockung III
+DESCRIPTION:Contract ends (estimate): 2028-01-19 (start + duration)\nBuyer:
+  Access e.V.\, Aachen\nIncumbent: Lithoz GmbH\nAward notice: https://ted.e
+ uropa.eu/en/notice/-/detail/823769-2026
+URL:https://ted.europa.eu/en/notice/-/detail/823769-2026
 END:VEVENT
 BEGIN:VEVENT
 UID:776478-2023@retender-radar

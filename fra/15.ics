@@ -1511,21 +1511,6 @@ DESCRIPTION:Contract ends (estimate): 2027-05-20 (start + duration)\nBuyer:
 URL:https://ted.europa.eu/en/notice/-/detail/457260-2026
 END:VEVENT
 BEGIN:VEVENT
-UID:643348-2026@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20261128
-DTEND;VALUE=DATE:20261129
-SUMMARY:Watch for re-tender: Approvisionnement en pains et viennoiseries à
-  l'état frais au profit des restaurants des cercles de Metz\, Thionville\
- , Lunéville\, Toul et Ochey
-DESCRIPTION:Contract ends (estimate): 2027-05-28 (start + duration)\nBuyer:
-  PLATE-FORME COMMISSARIAT EST\, METZ CEDEX 1\nIncumbent: LE FOURNIL DE LA 
- VALLEE DE L'ORNE\, LE PAIN CROUSTILLANT\nAwarded value: EUR 2.0 M\nFramewo
- rk agreement\nAward notice: https://ted.europa.eu/en/notice/-/detail/64334
- 8-2026
-URL:https://ted.europa.eu/en/notice/-/detail/643348-2026
-END:VEVENT
-BEGIN:VEVENT
 UID:23138-2025@retender-radar
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20261201
@@ -1541,20 +1526,6 @@ DESCRIPTION:Contract ends (estimate): 2027-06-01 (start + duration)\nBuyer:
 URL:https://ted.europa.eu/en/notice/-/detail/23138-2025
 END:VEVENT
 BEGIN:VEVENT
-UID:628590-2026@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20261201
-DTEND;VALUE=DATE:20261202
-SUMMARY:Watch for re-tender: APPROVISIONNEMENT EN PAINS À L'ETAT FRAIS AU 
- PROFIT DU CERCLE INTERARMEES DE LA BASE DE DEFENSE DE PHALSBOURG - LOT 1 :
-  PHALSBOURG - LOT 2 : SARREBOURG - LOT 3 : BITCHE
-DESCRIPTION:Contract ends (estimate): 2027-06-01 (start + duration)\nBuyer:
-  PLATE-FORME COMMISSARIAT EST\, METZ CEDEX 1\nIncumbent: BOULANGERIE HOFFM
- ANN\nFramework agreement\nAward notice: https://ted.europa.eu/en/notice/-/
- detail/628590-2026
-URL:https://ted.europa.eu/en/notice/-/detail/628590-2026
-END:VEVENT
-BEGIN:VEVENT
 UID:635244-2026@retender-radar
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20261201
@@ -1567,6 +1538,21 @@ DESCRIPTION:Contract ends (estimate): 2027-06-01 (start + duration)\nBuyer:
  \, JYCO\nAwarded value: EUR 25 M\nFramework agreement\nAward notice: https
  ://ted.europa.eu/en/notice/-/detail/635244-2026
 URL:https://ted.europa.eu/en/notice/-/detail/635244-2026
+END:VEVENT
+BEGIN:VEVENT
+UID:643348-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20261201
+DTEND;VALUE=DATE:20261202
+SUMMARY:Watch for re-tender: Approvisionnement en pains et viennoiseries à
+  l'état frais au profit des restaurants des cercles de Metz\, Thionville\
+ , Lunéville\, Toul et Ochey
+DESCRIPTION:Contract ends (estimate): 2027-06-01 (start + duration)\nBuyer:
+  PLATE-FORME COMMISSARIAT EST\, METZ CEDEX 1\nIncumbent: LE FOURNIL DE LA 
+ VALLEE DE L'ORNE\, LE PAIN CROUSTILLANT\nAwarded value: EUR 2.0 M\nFramewo
+ rk agreement\nAward notice: https://ted.europa.eu/en/notice/-/detail/64334
+ 8-2026
+URL:https://ted.europa.eu/en/notice/-/detail/643348-2026
 END:VEVENT
 BEGIN:VEVENT
 UID:705848-2026@retender-radar
@@ -1644,6 +1630,20 @@ DESCRIPTION:Contract ends (estimate): 2027-06-23 (start + duration)\nBuyer:
   EUR 250 k\nFramework agreement\nAward notice: https://ted.europa.eu/en/no
  tice/-/detail/554966-2026
 URL:https://ted.europa.eu/en/notice/-/detail/554966-2026
+END:VEVENT
+BEGIN:VEVENT
+UID:628590-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20261229
+DTEND;VALUE=DATE:20261230
+SUMMARY:Watch for re-tender: APPROVISIONNEMENT EN PAINS À L'ETAT FRAIS AU 
+ PROFIT DU CERCLE INTERARMEES DE LA BASE DE DEFENSE DE PHALSBOURG - LOT 1 :
+  PHALSBOURG - LOT 2 : SARREBOURG - LOT 3 : BITCHE
+DESCRIPTION:Contract ends (estimate): 2027-06-29 (start + duration)\nBuyer:
+  PLATE-FORME COMMISSARIAT EST\, METZ CEDEX 1\nIncumbent: BOULANGERIE HOFFM
+ ANN\nFramework agreement\nAward notice: https://ted.europa.eu/en/notice/-/
+ detail/628590-2026
+URL:https://ted.europa.eu/en/notice/-/detail/628590-2026
 END:VEVENT
 BEGIN:VEVENT
 UID:149117-2026@retender-radar
@@ -3133,11 +3133,11 @@ END:VEVENT
 BEGIN:VEVENT
 UID:143569-2024@retender-radar
 DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20270821
-DTEND;VALUE=DATE:20270822
+DTSTART;VALUE=DATE:20270826
+DTEND;VALUE=DATE:20270827
 SUMMARY:Watch for re-tender: Fourniture de denrées alimentaires pour le re
  staurant municipal de la Ville de Neuilly-sur-Seine
-DESCRIPTION:Contract ends (estimate): 2028-02-21 (start + duration)\nBuyer:
+DESCRIPTION:Contract ends (estimate): 2028-02-26 (start + duration)\nBuyer:
   Commune de Neuilly-sur-Seine\, Neuilly-sur-Seine\nIncumbent: POMONA TERRE
  AZUR IDF WISSOUS\, UNION PRIMEURS LAURANCE\, SOCOPA VIANDES\nAwarded value
  : EUR 440 k\nFramework agreement\nAward notice: https://ted.europa.eu/en/n

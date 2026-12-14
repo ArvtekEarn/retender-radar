@@ -2124,6 +2124,19 @@ DESCRIPTION:Contract ends (estimate): 2027-07-20 (start + duration)\nBuyer:
 URL:https://ted.europa.eu/en/notice/-/detail/642873-2026
 END:VEVENT
 BEGIN:VEVENT
+UID:483510-2025@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270121
+DTEND;VALUE=DATE:20270122
+SUMMARY:Watch for re-tender: Amélioration de l'accueil et des équipements
+  sur les berges du Gardon
+DESCRIPTION:Contract ends (estimate): 2027-07-21 (start + duration)\nBuyer:
+  Communauté de communes du Pont du Gard\, REMOULINS\nIncumbent: BOIS et V
+ IA\nAwarded value: EUR 139 k\nAward notice: https://ted.europa.eu/en/notic
+ e/-/detail/483510-2025
+URL:https://ted.europa.eu/en/notice/-/detail/483510-2025
+END:VEVENT
+BEGIN:VEVENT
 UID:510172-2026@retender-radar
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270121
@@ -2264,20 +2277,6 @@ DESCRIPTION:Contract ends (estimate): 2027-08-01 (end date in notice)\nBuye
  EUR 200 k\nFramework agreement\nAward notice: https://ted.europa.eu/en/not
  ice/-/detail/493185-2024
 URL:https://ted.europa.eu/en/notice/-/detail/493185-2024
-END:VEVENT
-BEGIN:VEVENT
-UID:768608-2026@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20270201
-DTEND;VALUE=DATE:20270202
-SUMMARY:Watch for re-tender: Fourniture de petits matériels
-DESCRIPTION:Contract ends (estimate): 2027-08-01 (start + duration)\nBuyer:
-  Ville de Woippy\, Woippy\nIncumbent: Jefco peintures\, WURTH FRANCE\, TRE
- NOIS DECAMPS\, SIDER\, FOUSSIER\, DISTRIBUTION SANITAIRE CHAUFFAGE\, SOCIE
- TE D'EQUIPEMENT POUR L'ENVIRONNEMENT\nAwarded value: EUR 4.4 M\nFramework 
- agreement\nAward notice: https://ted.europa.eu/en/notice/-/detail/768608-2
- 026
-URL:https://ted.europa.eu/en/notice/-/detail/768608-2026
 END:VEVENT
 BEGIN:VEVENT
 UID:769827-2026@retender-radar
@@ -2751,23 +2750,6 @@ DESCRIPTION:Contract ends (estimate): 2027-10-14 (start + duration)\nBuyer:
 URL:https://ted.europa.eu/en/notice/-/detail/544534-2025
 END:VEVENT
 BEGIN:VEVENT
-UID:838471-2026@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20270416
-DTEND;VALUE=DATE:20270417
-SUMMARY:Watch for re-tender: Marché de fournitures pour les travaux en ré
- gie pour le compte du groupement de commandes de la commune de la Tour-du-
- Pin
-DESCRIPTION:Contract ends (estimate): 2027-10-16 (start + duration)\nBuyer:
-  MAIRIE DE LA TOUR DU PIN / CCAS de la Tour-du-Pin / Résidence autonomie\
- , LA TOUR DU PIN / LA TOUR DU PIN / LA TOUR DU PIN\nIncumbent: THEODORE MA
- ISON DE PEINTURE\, DESCOURS et CABAUD\, LEGALLAIS\, REXEL\, TRENOIS DECAMP
- S\, SIGNAUX GIROD\, CHAUSSON MATERIAUX\nAwarded value: EUR 207 k\nFramewor
- k agreement\nAward notice: https://ted.europa.eu/en/notice/-/detail/838471
- -2026
-URL:https://ted.europa.eu/en/notice/-/detail/838471-2026
-END:VEVENT
-BEGIN:VEVENT
 UID:13024-2025@retender-radar
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270418
@@ -3047,6 +3029,23 @@ DESCRIPTION:Contract ends (estimate): 2027-12-13 (start + duration)\nBuyer:
   MEDUANE HABITAT\, LAVAL\nIncumbent: VILLALARD\nAwarded value: EUR 360 k\n
  Award notice: https://ted.europa.eu/en/notice/-/detail/70424-2025
 URL:https://ted.europa.eu/en/notice/-/detail/70424-2025
+END:VEVENT
+BEGIN:VEVENT
+UID:838471-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270616
+DTEND;VALUE=DATE:20270617
+SUMMARY:Watch for re-tender: Marché de fournitures pour les travaux en ré
+ gie pour le compte du groupement de commandes de la commune de la Tour-du-
+ Pin
+DESCRIPTION:Contract ends (estimate): 2027-12-16 (start + duration)\nBuyer:
+  MAIRIE DE LA TOUR DU PIN / CCAS de la Tour-du-Pin / Résidence autonomie\
+ , LA TOUR DU PIN / LA TOUR DU PIN / LA TOUR DU PIN\nIncumbent: THEODORE MA
+ ISON DE PEINTURE\, DESCOURS et CABAUD\, LEGALLAIS\, REXEL\, TRENOIS DECAMP
+ S\, SIGNAUX GIROD\, CHAUSSON MATERIAUX\nAwarded value: EUR 207 k\nFramewor
+ k agreement\nAward notice: https://ted.europa.eu/en/notice/-/detail/838471
+ -2026
+URL:https://ted.europa.eu/en/notice/-/detail/838471-2026
 END:VEVENT
 BEGIN:VEVENT
 UID:119282-2024@retender-radar
@@ -3802,21 +3801,6 @@ DESCRIPTION:Contract ends (estimate): 2028-04-01 (start + duration)\nBuyer:
 URL:https://ted.europa.eu/en/notice/-/detail/245728-2024
 END:VEVENT
 BEGIN:VEVENT
-UID:335839-2024@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20271001
-DTEND;VALUE=DATE:20271002
-SUMMARY:Watch for re-tender: Fourniture de matériaux destinés aux atelier
- s des services techniques de la Régie du port de plaisance Les Marines de
-  Cogolin
-DESCRIPTION:Contract ends (estimate): 2028-04-01 (start + duration)\nBuyer:
-  Régie du Port de Plaisance des Marines de Cogolin\, COGOLIN\nIncumbent: 
- CEF - YESSS ELECTRIQUE\, CIFFREO BONA\, BFSA\, Würth France Sa\nAwarded v
- alue: EUR 400 k\nFramework agreement\nAward notice: https://ted.europa.eu/
- en/notice/-/detail/335839-2024
-URL:https://ted.europa.eu/en/notice/-/detail/335839-2024
-END:VEVENT
-BEGIN:VEVENT
 UID:350190-2025@retender-radar
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20271001
@@ -3842,6 +3826,21 @@ DESCRIPTION:Contract ends (estimate): 2028-04-01 (start + duration)\nBuyer:
  SAS IOA-Oteis\nAwarded value: EUR 9.0 M\nFramework agreement\nAward notice
  : https://ted.europa.eu/en/notice/-/detail/385965-2026
 URL:https://ted.europa.eu/en/notice/-/detail/385965-2026
+END:VEVENT
+BEGIN:VEVENT
+UID:335839-2024@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20271002
+DTEND;VALUE=DATE:20271003
+SUMMARY:Watch for re-tender: Fourniture de matériaux destinés aux atelier
+ s des services techniques de la Régie du port de plaisance Les Marines de
+  Cogolin
+DESCRIPTION:Contract ends (estimate): 2028-04-02 (start + duration)\nBuyer:
+  Régie du Port de Plaisance des Marines de Cogolin\, COGOLIN\nIncumbent: 
+ CEF - YESSS ELECTRIQUE\, CIFFREO BONA\, BFSA\, Würth France Sa\nAwarded v
+ alue: EUR 400 k\nFramework agreement\nAward notice: https://ted.europa.eu/
+ en/notice/-/detail/335839-2024
+URL:https://ted.europa.eu/en/notice/-/detail/335839-2024
 END:VEVENT
 BEGIN:VEVENT
 UID:229133-2024@retender-radar
@@ -4139,19 +4138,6 @@ DESCRIPTION:Contract ends (estimate): 2028-06-02 (start + duration)\nBuyer:
 URL:https://ted.europa.eu/en/notice/-/detail/399546-2025
 END:VEVENT
 BEGIN:VEVENT
-UID:506875-2026@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20271204
-DTEND;VALUE=DATE:20271205
-SUMMARY:Watch for re-tender: Fourniture et livraison de matériaux pour le 
- carreleur
-DESCRIPTION:Contract ends (estimate): 2028-06-04 (start + duration)\nBuyer:
-  AFPA\, Montreuil sous Bois\nIncumbent: CHAUSSON MATERIAUX\, Saint-Gobain 
- Distribution Batiment Fr\nAwarded value: EUR 1.6 M\nFramework agreement\nA
- ward notice: https://ted.europa.eu/en/notice/-/detail/506875-2026
-URL:https://ted.europa.eu/en/notice/-/detail/506875-2026
-END:VEVENT
-BEGIN:VEVENT
 UID:360266-2024@retender-radar
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20271207
@@ -4163,6 +4149,19 @@ DESCRIPTION:Contract ends (estimate): 2028-06-07 (start + duration (unit gu
  DMER\nIncumbent: ASTECH\nAwarded value: EUR 976 k\nFramework agreement\nAw
  ard notice: https://ted.europa.eu/en/notice/-/detail/360266-2024
 URL:https://ted.europa.eu/en/notice/-/detail/360266-2024
+END:VEVENT
+BEGIN:VEVENT
+UID:506875-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20271208
+DTEND;VALUE=DATE:20271209
+SUMMARY:Watch for re-tender: Fourniture et livraison de matériaux pour le 
+ carreleur
+DESCRIPTION:Contract ends (estimate): 2028-06-08 (start + duration)\nBuyer:
+  AFPA\, Montreuil sous Bois\nIncumbent: CHAUSSON MATERIAUX\, Saint-Gobain 
+ Distribution Batiment Fr\nAwarded value: EUR 1.6 M\nFramework agreement\nA
+ ward notice: https://ted.europa.eu/en/notice/-/detail/506875-2026
+URL:https://ted.europa.eu/en/notice/-/detail/506875-2026
 END:VEVENT
 BEGIN:VEVENT
 UID:746032-2024@retender-radar

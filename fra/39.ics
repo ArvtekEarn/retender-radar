@@ -718,20 +718,6 @@ DESCRIPTION:Contract ends (estimate): 2027-01-03 (start + duration)\nBuyer:
 URL:https://ted.europa.eu/en/notice/-/detail/100096-2026
 END:VEVENT
 BEGIN:VEVENT
-UID:16750-2026@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260706
-DTEND;VALUE=DATE:20260707
-SUMMARY:Watch for re-tender: Fourniture et installation de mobiliers\, mat
- ériels de bureau et de petite enfance pour la Ville de Neuilly-sur-Seine 
- (3 lots)
-DESCRIPTION:Contract ends (estimate): 2027-01-06 (start + duration)\nBuyer:
-  Ville de Neuilly-sur-Seine\, Neuilly-sur-Seine Cedex\nIncumbent: GOUJON B
- UREAU\, DAILLOT INTERNATIONAL\nAwarded value: EUR 600 k\nFramework agreeme
- nt\nAward notice: https://ted.europa.eu/en/notice/-/detail/16750-2026
-URL:https://ted.europa.eu/en/notice/-/detail/16750-2026
-END:VEVENT
-BEGIN:VEVENT
 UID:32498-2026@retender-radar
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20260707
@@ -744,6 +730,20 @@ DESCRIPTION:Contract ends (estimate): 2027-01-07 (start + duration)\nBuyer:
  ER GOZ' COLLECTIVITES\nAwarded value: EUR 8.8 M\nFramework agreement\nAwar
  d notice: https://ted.europa.eu/en/notice/-/detail/32498-2026
 URL:https://ted.europa.eu/en/notice/-/detail/32498-2026
+END:VEVENT
+BEGIN:VEVENT
+UID:16750-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20260708
+DTEND;VALUE=DATE:20260709
+SUMMARY:Watch for re-tender: Fourniture et installation de mobiliers\, mat
+ ériels de bureau et de petite enfance pour la Ville de Neuilly-sur-Seine 
+ (3 lots)
+DESCRIPTION:Contract ends (estimate): 2027-01-08 (start + duration)\nBuyer:
+  Ville de Neuilly-sur-Seine\, Neuilly-sur-Seine Cedex\nIncumbent: GOUJON B
+ UREAU\, DAILLOT INTERNATIONAL\nAwarded value: EUR 600 k\nFramework agreeme
+ nt\nAward notice: https://ted.europa.eu/en/notice/-/detail/16750-2026
+URL:https://ted.europa.eu/en/notice/-/detail/16750-2026
 END:VEVENT
 BEGIN:VEVENT
 UID:62125-2026@retender-radar
@@ -1271,20 +1271,6 @@ DESCRIPTION:Contract ends (estimate): 2027-03-04 (start + duration)\nBuyer:
  : GOUJON BUREAU\nAwarded value: EUR 75 k\nFramework agreement\nAward notic
  e: https://ted.europa.eu/en/notice/-/detail/209047-2026
 URL:https://ted.europa.eu/en/notice/-/detail/209047-2026
-END:VEVENT
-BEGIN:VEVENT
-UID:746007-2025@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260904
-DTEND;VALUE=DATE:20260905
-SUMMARY:Watch for re-tender: FOURNITURE DE PRODUITS ET MATÉRIELS D'ENTRETI
- EN ET DE NETTOYAGE (3 LOTS)
-DESCRIPTION:Contract ends (estimate): 2027-03-04 (start + duration)\nBuyer:
-  Ville d'Orléans / Orléans Métropole / CCAS d'Orléans\, Orléans / Orl
- eans / Orleans\nIncumbent: FICHOT HYGIENE\, GROUPE PLG\, ASS POUR INSERTIO
- N HANDICAPES THIERACHE\nAwarded value: EUR 6.9 M\nFramework agreement\nAwa
- rd notice: https://ted.europa.eu/en/notice/-/detail/746007-2025
-URL:https://ted.europa.eu/en/notice/-/detail/746007-2025
 END:VEVENT
 BEGIN:VEVENT
 UID:175314-2026@retender-radar
@@ -2783,19 +2769,6 @@ DESCRIPTION:Contract ends (estimate): 2027-07-17 (start + duration (unit gu
 URL:https://ted.europa.eu/en/notice/-/detail/420802-2024
 END:VEVENT
 BEGIN:VEVENT
-UID:488907-2025@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20270117
-DTEND;VALUE=DATE:20270118
-SUMMARY:Watch for re-tender: AMENAGEMENT DES ESPACES TERTIAIRES ETACHAT DE 
- MOBILIER NOUVEAU SITE AUSTERLITZ
-DESCRIPTION:Contract ends (estimate): 2027-07-17 (start + duration)\nBuyer:
-  Agence Française de Développement\, Paris cedex 12\nIncumbent: SEC SILV
- ERA\, BC.n\nAwarded value: EUR 21 M\nFramework agreement\nAward notice: ht
- tps://ted.europa.eu/en/notice/-/detail/488907-2025
-URL:https://ted.europa.eu/en/notice/-/detail/488907-2025
-END:VEVENT
-BEGIN:VEVENT
 UID:534528-2026@retender-radar
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270117
@@ -2899,22 +2872,6 @@ DESCRIPTION:Contract ends (estimate): 2027-07-27 (start + duration)\nBuyer:
  nAwarded value: EUR 270 k\nFramework agreement\nAward notice: https://ted.
  europa.eu/en/notice/-/detail/566686-2026
 URL:https://ted.europa.eu/en/notice/-/detail/566686-2026
-END:VEVENT
-BEGIN:VEVENT
-UID:625162-2026@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20270127
-DTEND;VALUE=DATE:20270128
-SUMMARY:Watch for re-tender: FOURNITURE ET MISE EN SERVICE D’ÉQUIPEMENTS
-  PÉDAGOGIQUES DESTINÉS À L'INSTITUT DE FORMATION DES TECHNIQUES ET DE L
- ’ENERGIE D’ARDÈCHE (IFTEA)
-DESCRIPTION:Contract ends (estimate): 2027-07-27 (start + duration)\nBuyer:
-  CCI de l'Ardèche\, Aubenas\nIncumbent: DIDATEC\, ERM Automatismes Indust
- riels\, SONEPAR FRANCE DISTRIBUTION\, Ets Descours & Cabaud PROLIANS RAA V
- alence\, TRENOIS DECAMPS VALENCE\, SARL MTS\, REXEL France\nAwarded value:
-  EUR 250 k\nFramework agreement\nAward notice: https://ted.europa.eu/en/no
- tice/-/detail/625162-2026
-URL:https://ted.europa.eu/en/notice/-/detail/625162-2026
 END:VEVENT
 BEGIN:VEVENT
 UID:527256-2026@retender-radar
@@ -3157,6 +3114,20 @@ DESCRIPTION:Contract ends (estimate): 2027-08-18 (start + duration)\nBuyer:
  arded value: EUR 198 k\nAward notice: https://ted.europa.eu/en/notice/-/de
  tail/156841-2025
 URL:https://ted.europa.eu/en/notice/-/detail/156841-2025
+END:VEVENT
+BEGIN:VEVENT
+UID:746007-2025@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270218
+DTEND;VALUE=DATE:20270219
+SUMMARY:Watch for re-tender: FOURNITURE DE PRODUITS ET MATÉRIELS D'ENTRETI
+ EN ET DE NETTOYAGE (3 LOTS)
+DESCRIPTION:Contract ends (estimate): 2027-08-18 (start + duration)\nBuyer:
+  Ville d'Orléans / Orléans Métropole / CCAS d'Orléans\, Orléans / Orl
+ eans / Orleans\nIncumbent: FICHOT HYGIENE\, GROUPE PLG\, ASS POUR INSERTIO
+ N HANDICAPES THIERACHE\nAwarded value: EUR 6.9 M\nFramework agreement\nAwa
+ rd notice: https://ted.europa.eu/en/notice/-/detail/746007-2025
+URL:https://ted.europa.eu/en/notice/-/detail/746007-2025
 END:VEVENT
 BEGIN:VEVENT
 UID:592302-2026@retender-radar
@@ -4950,12 +4921,12 @@ END:VEVENT
 BEGIN:VEVENT
 UID:284114-2024@retender-radar
 DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20270822
-DTEND;VALUE=DATE:20270823
+DTSTART;VALUE=DATE:20270823
+DTEND;VALUE=DATE:20270824
 SUMMARY:Watch for re-tender: Acquisition et maintenance de meubles et d'app
  areils électroménagers de restauration collective pour la commune et le 
  CCAS de Châtillon (92320) (lots 1 et 2)
-DESCRIPTION:Contract ends (estimate): 2028-02-22 (start + duration)\nBuyer:
+DESCRIPTION:Contract ends (estimate): 2028-02-23 (start + duration)\nBuyer:
   CCAS de Châtillon / Commune de Châtillon\, Châtillon / Châtillon\nInc
  umbent: IDEM CUISINES SAS\, MEDINOX\nAwarded value: EUR 1.0 M\nFramework a
  greement\nAward notice: https://ted.europa.eu/en/notice/-/detail/284114-20
@@ -5082,20 +5053,6 @@ DESCRIPTION:Contract ends (estimate): 2028-03-16 (start + duration)\nBuyer:
  USCULE\nAwarded value: EUR 1.1 M\nFramework agreement\nAward notice: https
  ://ted.europa.eu/en/notice/-/detail/237176-2024
 URL:https://ted.europa.eu/en/notice/-/detail/237176-2024
-END:VEVENT
-BEGIN:VEVENT
-UID:449542-2026@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20270916
-DTEND;VALUE=DATE:20270917
-SUMMARY:Watch for re-tender: Accord-cadre de Fourniture et installation de 
- mobilier de bureau pour l’Université de Tours pour la période 2026 –
-  2030
-DESCRIPTION:Contract ends (estimate): 2028-03-16 (start + duration)\nBuyer:
-  Université de Tours\, Tours\nIncumbent: MARCIREAU\, MANUTANT COLLECTIVIT
- ES\, SAS DPC\, MARCIREAU 2\nAwarded value: EUR 1.9 M\nFramework agreement\
- nAward notice: https://ted.europa.eu/en/notice/-/detail/449542-2026
-URL:https://ted.europa.eu/en/notice/-/detail/449542-2026
 END:VEVENT
 BEGIN:VEVENT
 UID:238883-2024@retender-radar
@@ -5392,21 +5349,6 @@ DESCRIPTION:Contract ends (estimate): 2028-05-07 (start + duration)\nBuyer:
 URL:https://ted.europa.eu/en/notice/-/detail/298275-2025
 END:VEVENT
 BEGIN:VEVENT
-UID:375736-2026@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20271112
-DTEND;VALUE=DATE:20271113
-SUMMARY:Watch for re-tender: ACQUISITION D'ÉQUIPEMENTS PÉDAGOGIQUES POUR 
- LE NOUVEAU LYCÉE POLYVALENT À SAINT PHILBERT DE GRAND LIEU (44) - LOTS 1
- \,2\,3\,6\,10\,12\,13\,18 (AOO)
-DESCRIPTION:Contract ends (estimate): 2028-05-12 (start + duration)\nBuyer:
-  REGION DES PAYS DE LA LOIRE\, NANTES cedex\nIncumbent: GROUPE ATELIERS DE
-  VILLETANEUSE (ARMABO ATV SYSTEMES)\, JEULIN\, BEMA\, LE CIRCUIT IMPRIME F
- RANCAIS\, DIDATEC\nAwarded value: EUR 748 k\nAward notice: https://ted.eur
- opa.eu/en/notice/-/detail/375736-2026
-URL:https://ted.europa.eu/en/notice/-/detail/375736-2026
-END:VEVENT
-BEGIN:VEVENT
 UID:438315-2025@retender-radar
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20271112
@@ -5475,20 +5417,6 @@ DESCRIPTION:Contract ends (estimate): 2028-05-17 (start + duration)\nBuyer:
 URL:https://ted.europa.eu/en/notice/-/detail/296759-2024
 END:VEVENT
 BEGIN:VEVENT
-UID:388864-2024@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20271117
-DTEND;VALUE=DATE:20271118
-SUMMARY:Watch for re-tender: FOURNITURE ET LIVRAISON DE COMPOSTEURS ET MATE
- RIELS DE COMPOSTAGE
-DESCRIPTION:Contract ends (estimate): 2028-05-17 (start + duration (unit gu
- essed))\nBuyer: Syded\, PANAZOL\nIncumbent: CONTAINEUR TRADING WFW\, FONDA
- TION DES AMIS DE L'ATELIER\, SULO FRANCE\, FM DEVELOPPEMENT\nAwarded value
- : EUR 2.3 M\nFramework agreement\nAward notice: https://ted.europa.eu/en/n
- otice/-/detail/388864-2024
-URL:https://ted.europa.eu/en/notice/-/detail/388864-2024
-END:VEVENT
-BEGIN:VEVENT
 UID:365182-2026@retender-radar
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20271118
@@ -5500,6 +5428,21 @@ DESCRIPTION:Contract ends (estimate): 2028-05-18 (start + duration)\nBuyer:
  : EUR 500 k\nFramework agreement\nAward notice: https://ted.europa.eu/en/n
  otice/-/detail/365182-2026
 URL:https://ted.europa.eu/en/notice/-/detail/365182-2026
+END:VEVENT
+BEGIN:VEVENT
+UID:375736-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20271118
+DTEND;VALUE=DATE:20271119
+SUMMARY:Watch for re-tender: ACQUISITION D'ÉQUIPEMENTS PÉDAGOGIQUES POUR 
+ LE NOUVEAU LYCÉE POLYVALENT À SAINT PHILBERT DE GRAND LIEU (44) - LOTS 1
+ \,2\,3\,6\,10\,12\,13\,18 (AOO)
+DESCRIPTION:Contract ends (estimate): 2028-05-18 (start + duration)\nBuyer:
+  REGION DES PAYS DE LA LOIRE\, NANTES cedex\nIncumbent: GROUPE ATELIERS DE
+  VILLETANEUSE (ARMABO ATV SYSTEMES)\, JEULIN\, BEMA\, LE CIRCUIT IMPRIME F
+ RANCAIS\, DIDATEC\nAwarded value: EUR 748 k\nAward notice: https://ted.eur
+ opa.eu/en/notice/-/detail/375736-2026
+URL:https://ted.europa.eu/en/notice/-/detail/375736-2026
 END:VEVENT
 BEGIN:VEVENT
 UID:282934-2024@retender-radar
@@ -5661,6 +5604,20 @@ DESCRIPTION:Contract ends (estimate): 2028-06-02 (end date in notice)\nBuye
  AGEMENT\, ART PROG SAS\, EUROSIT\nAwarded value: EUR 500 k\nFramework agre
  ement\nAward notice: https://ted.europa.eu/en/notice/-/detail/407181-2024
 URL:https://ted.europa.eu/en/notice/-/detail/407181-2024
+END:VEVENT
+BEGIN:VEVENT
+UID:449542-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20271202
+DTEND;VALUE=DATE:20271203
+SUMMARY:Watch for re-tender: Accord-cadre de Fourniture et installation de 
+ mobilier de bureau pour l’Université de Tours pour la période 2026 –
+  2030
+DESCRIPTION:Contract ends (estimate): 2028-06-02 (start + duration)\nBuyer:
+  Université de Tours\, Tours\nIncumbent: MARCIREAU\, MANUTANT COLLECTIVIT
+ ES\, SAS DPC\, MARCIREAU 2\nAwarded value: EUR 1.9 M\nFramework agreement\
+ nAward notice: https://ted.europa.eu/en/notice/-/detail/449542-2026
+URL:https://ted.europa.eu/en/notice/-/detail/449542-2026
 END:VEVENT
 BEGIN:VEVENT
 UID:583750-2024@retender-radar

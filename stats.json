@@ -5,20 +5,20 @@
   "BEL": {
    "notices": 18403,
    "total": 18403,
-   "dated": 13250,
-   "ending": 2641
+   "dated": 13264,
+   "ending": 2642
   },
   "DEU": {
    "notices": 184532,
    "total": 184532,
-   "dated": 135010,
-   "ending": 38556
+   "dated": 135017,
+   "ending": 38568
   },
   "FRA": {
    "notices": 103609,
    "total": 103609,
-   "dated": 53337,
-   "ending": 13121
+   "dated": 53344,
+   "ending": 13095
   },
   "LUX": {
    "notices": 2431,
@@ -30,7 +30,7 @@
    "notices": 27518,
    "total": 27518,
    "dated": 19979,
-   "ending": 5314
+   "ending": 5313
   }
  }
 }

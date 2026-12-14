@@ -3915,18 +3915,6 @@ DESCRIPTION:Contract ends (estimate): 2027-08-21 (start + duration)\nBuyer:
 URL:https://ted.europa.eu/en/notice/-/detail/511028-2024
 END:VEVENT
 BEGIN:VEVENT
-UID:597269-2025@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20270225
-DTEND;VALUE=DATE:20270226
-SUMMARY:Watch for re-tender: Storage\, Server und Supportverlängerungen
-DESCRIPTION:Contract ends (estimate): 2027-08-25 (start + duration)\nBuyer:
-  Zentraler IT-Dienstleister der Justiz des Landes Brandenburg\, Potsdam\nI
- ncumbent: scitech it solutions GmbH\nAwarded value: EUR 1.0 M\nAward notic
- e: https://ted.europa.eu/en/notice/-/detail/597269-2025
-URL:https://ted.europa.eu/en/notice/-/detail/597269-2025
-END:VEVENT
-BEGIN:VEVENT
 UID:597404-2025@retender-radar
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270225
@@ -4288,6 +4276,19 @@ DESCRIPTION:Contract ends (estimate): 2027-09-17 (start + duration)\nBuyer:
  ng\, Wiesbaden\nIncumbent: Raynet GmbH\nAwarded value: EUR 1.1 M\nAward no
  tice: https://ted.europa.eu/en/notice/-/detail/664469-2025
 URL:https://ted.europa.eu/en/notice/-/detail/664469-2025
+END:VEVENT
+BEGIN:VEVENT
+UID:593880-2024@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270319
+DTEND;VALUE=DATE:20270320
+SUMMARY:Watch for re-tender: Lizenzverlängerungen Verwaltung und Schulen
+DESCRIPTION:Contract ends (estimate): 2027-09-19 (start + duration)\nBuyer:
+  Landkreis Eichsfeld - Zentrale Vergabestelle\, Heilbad Heiligenstadt\nInc
+ umbent: WBS IT-Service GmbH\, PROFI Engineering Systems AG\, Bechtle GmbH\
+ , CODA Computer und Programme GmbH\nAwarded value: EUR 0\nAward notice: ht
+ tps://ted.europa.eu/en/notice/-/detail/593880-2024
+URL:https://ted.europa.eu/en/notice/-/detail/593880-2024
 END:VEVENT
 BEGIN:VEVENT
 UID:698859-2025@retender-radar
@@ -6519,6 +6520,19 @@ DESCRIPTION:Contract ends (estimate): 2027-12-16 (start + duration)\nBuyer:
  Y Strategy & Transactions GmbH\nAward notice: https://ted.europa.eu/en/not
  ice/-/detail/794485-2024
 URL:https://ted.europa.eu/en/notice/-/detail/794485-2024
+END:VEVENT
+BEGIN:VEVENT
+UID:8761-2025@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270616
+DTEND;VALUE=DATE:20270617
+SUMMARY:Watch for re-tender: Ausschreibung von Servern\, VMware-Lizenzen un
+ d Dienstleistungen für die Feuerwehr-Leitstelle
+DESCRIPTION:Contract ends (estimate): 2027-12-16 (start + duration (unit gu
+ essed))\nBuyer: Ennepe-Ruhr-Kreis\, Schwelm\nIncumbent: NETMOUNTAINS Group
+  GmbH\nAwarded value: EUR 211 k\nAward notice: https://ted.europa.eu/en/no
+ tice/-/detail/8761-2025
+URL:https://ted.europa.eu/en/notice/-/detail/8761-2025
 END:VEVENT
 BEGIN:VEVENT
 UID:14094-2025@retender-radar
@@ -10031,19 +10045,6 @@ DESCRIPTION:Contract ends (estimate): 2028-05-31 (end date in notice)\nBuye
  e: EUR 263 k\nAward notice: https://ted.europa.eu/en/notice/-/detail/61680
  9-2025
 URL:https://ted.europa.eu/en/notice/-/detail/616809-2025
-END:VEVENT
-BEGIN:VEVENT
-UID:387783-2026@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20271202
-DTEND;VALUE=DATE:20271203
-SUMMARY:Watch for re-tender: Servertechnik und Supportverlängerungen
-DESCRIPTION:Contract ends (estimate): 2028-06-02 (start + duration)\nBuyer:
-  Zentraler IT-Dienstleister der Justiz des Landes Brandenburg\, Potsdam\nI
- ncumbent: scitech it solutions GmbH\, FS Elektronik GmbH\nAwarded value: E
- UR 1.8 M\nAward notice: https://ted.europa.eu/en/notice/-/detail/387783-20
- 26
-URL:https://ted.europa.eu/en/notice/-/detail/387783-2026
 END:VEVENT
 BEGIN:VEVENT
 UID:457083-2025@retender-radar

@@ -18955,6 +18955,18 @@ DESCRIPTION:Contract ends (estimate): 2027-01-09 (start + duration)\nBuyer:
 URL:https://ted.europa.eu/en/notice/-/detail/399221-2026
 END:VEVENT
 BEGIN:VEVENT
+UID:470574-2025@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20260709
+DTEND;VALUE=DATE:20260710
+SUMMARY:Watch for re-tender: Rohbau
+DESCRIPTION:Contract ends (estimate): 2027-01-09 (start + duration)\nBuyer:
+  Handwerkskammer Ostwestfalen-Lippe zu Bielefeld\, Bielefeld\nIncumbent: L
+ ühn Bau GmbH & Co. KG\, Kögel Bau GmbH & Co. KG\nAward notice: https://t
+ ed.europa.eu/en/notice/-/detail/470574-2025
+URL:https://ted.europa.eu/en/notice/-/detail/470574-2025
+END:VEVENT
+BEGIN:VEVENT
 UID:506372-2026@retender-radar
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20260709
@@ -22564,20 +22576,6 @@ DESCRIPTION:Contract ends (estimate): 2027-01-20 (start + duration)\nBuyer:
  ernehmung GmbH\nAwarded value: EUR 1\nAward notice: https://ted.europa.eu/
  en/notice/-/detail/61958-2025
 URL:https://ted.europa.eu/en/notice/-/detail/61958-2025
-END:VEVENT
-BEGIN:VEVENT
-UID:622372-2026@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260720
-DTEND;VALUE=DATE:20260721
-SUMMARY:Watch for re-tender: Geothermie Gräfelfing GmbH&Co.KG - Fernwärme
- netz Tiefbau und Rohrleitungsbau
-DESCRIPTION:Contract ends (estimate): 2027-01-20 (start + duration)\nBuyer:
-  Geothermie Gräfelfing GmbH & Co. KG\, Gräfelfing\nIncumbent: Alfons Lam
- mich Tief- und Straßenbau\, WTI GmbH\, SEG Rohrbau GmbH\, STRABAG AG\, Be
- reich Rohrleitungs- u. Brückenbau\nAward notice: https://ted.europa.eu/en
- /notice/-/detail/622372-2026
-URL:https://ted.europa.eu/en/notice/-/detail/622372-2026
 END:VEVENT
 BEGIN:VEVENT
 UID:654058-2026@retender-radar
@@ -48419,6 +48417,20 @@ DESCRIPTION:Contract ends (estimate): 2027-03-15 (end date in notice)\nBuye
  ONHARD WEISS GmbH & Co. KG\nAward notice: https://ted.europa.eu/en/notice/
  -/detail/586488-2026
 URL:https://ted.europa.eu/en/notice/-/detail/586488-2026
+END:VEVENT
+BEGIN:VEVENT
+UID:622372-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20260915
+DTEND;VALUE=DATE:20260916
+SUMMARY:Watch for re-tender: Geothermie Gräfelfing GmbH&Co.KG - Fernwärme
+ netz Tiefbau und Rohrleitungsbau
+DESCRIPTION:Contract ends (estimate): 2027-03-15 (start + duration)\nBuyer:
+  Geothermie Gräfelfing GmbH & Co. KG\, Gräfelfing\nIncumbent: Alfons Lam
+ mich Tief- und Straßenbau\, WTI GmbH\, SEG Rohrbau GmbH\, STRABAG AG\, Be
+ reich Rohrleitungs- u. Brückenbau\nAward notice: https://ted.europa.eu/en
+ /notice/-/detail/622372-2026
+URL:https://ted.europa.eu/en/notice/-/detail/622372-2026
 END:VEVENT
 BEGIN:VEVENT
 UID:624862-2026@retender-radar
@@ -95781,21 +95793,6 @@ DESCRIPTION:Contract ends (estimate): 2027-07-01 (start + duration (unit gu
  n Nord GmbH\nAwarded value: EUR 3.8 M\nAward notice: https://ted.europa.eu
  /en/notice/-/detail/416501-2024
 URL:https://ted.europa.eu/en/notice/-/detail/416501-2024
-END:VEVENT
-BEGIN:VEVENT
-UID:416864-2024@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20270101
-DTEND;VALUE=DATE:20270102
-SUMMARY:Watch for re-tender: Bundesministerium der Finanzen - Instandsetzun
- g Quergebäude\, Kita im Quergebäude - Aufzugsanlagen - Los 1 Kita / Los 
- 2 Büro - Vergabe 108/2024
-DESCRIPTION:Contract ends (estimate): 2027-07-01 (start + duration (unit gu
- essed))\nBuyer: Bundesamt für Bauwesen und Raumordnung\, in Vertretung de
- r Bundesanstalt für Immobilienaufgaben\, Berlin\nIncumbent: KONE\nAwarded
-  value: EUR 75 k\nAward notice: https://ted.europa.eu/en/notice/-/detail/4
- 16864-2024
-URL:https://ted.europa.eu/en/notice/-/detail/416864-2024
 END:VEVENT
 BEGIN:VEVENT
 UID:423667-2026@retender-radar

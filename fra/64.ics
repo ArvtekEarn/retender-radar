@@ -904,20 +904,6 @@ DESCRIPTION:Contract ends (estimate): 2028-05-03 (start + duration)\nBuyer:
 URL:https://ted.europa.eu/en/notice/-/detail/835368-2026
 END:VEVENT
 BEGIN:VEVENT
-UID:433032-2024@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20271106
-DTEND;VALUE=DATE:20271107
-SUMMARY:Watch for re-tender: Services de télécommunications de la Cité d
- es Congrès de Nantes
-DESCRIPTION:Contract ends (estimate): 2028-05-06 (start + duration (unit gu
- essed))\nBuyer: La Cité des Congrès de Nantes\, Nantes Cedex 01\nIncumbe
- nt: Société Française du Radiotéléphone (SFR)\nAwarded value: EUR 345
-  k\nFramework agreement\nAward notice: https://ted.europa.eu/en/notice/-/d
- etail/433032-2024
-URL:https://ted.europa.eu/en/notice/-/detail/433032-2024
-END:VEVENT
-BEGIN:VEVENT
 UID:432689-2026@retender-radar
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20271119

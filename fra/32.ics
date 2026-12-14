@@ -717,19 +717,6 @@ DESCRIPTION:Contract ends (estimate): 2027-09-01 (start + duration)\nBuyer:
 URL:https://ted.europa.eu/en/notice/-/detail/664124-2026
 END:VEVENT
 BEGIN:VEVENT
-UID:637324-2026@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20270311
-DTEND;VALUE=DATE:20270312
-SUMMARY:Watch for re-tender: Fourniture d'équipements de son et vidéo pou
- r la grande salle du Théâtre des Sablons de Neuilly-sur-Seine (3 lots)
-DESCRIPTION:Contract ends (estimate): 2027-09-11 (start + duration)\nBuyer:
-  Ville de Neuilly-sur-Seine\, Neuilly-sur-Seine\nIncumbent: DUSHOW\, M2A\n
- Awarded value: EUR 86 k\nAward notice: https://ted.europa.eu/en/notice/-/d
- etail/637324-2026
-URL:https://ted.europa.eu/en/notice/-/detail/637324-2026
-END:VEVENT
-BEGIN:VEVENT
 UID:612839-2024@retender-radar
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270313
@@ -754,6 +741,19 @@ DESCRIPTION:Contract ends (estimate): 2027-09-13 (start + duration)\nBuyer:
  VI\nAwarded value: EUR 320 k\nFramework agreement\nAward notice: https://t
  ed.europa.eu/en/notice/-/detail/621736-2024
 URL:https://ted.europa.eu/en/notice/-/detail/621736-2024
+END:VEVENT
+BEGIN:VEVENT
+UID:637324-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270315
+DTEND;VALUE=DATE:20270316
+SUMMARY:Watch for re-tender: Fourniture d'équipements de son et vidéo pou
+ r la grande salle du Théâtre des Sablons de Neuilly-sur-Seine (3 lots)
+DESCRIPTION:Contract ends (estimate): 2027-09-15 (start + duration)\nBuyer:
+  Ville de Neuilly-sur-Seine\, Neuilly-sur-Seine\nIncumbent: DUSHOW\, M2A\n
+ Awarded value: EUR 86 k\nAward notice: https://ted.europa.eu/en/notice/-/d
+ etail/637324-2026
+URL:https://ted.europa.eu/en/notice/-/detail/637324-2026
 END:VEVENT
 BEGIN:VEVENT
 UID:665649-2026@retender-radar

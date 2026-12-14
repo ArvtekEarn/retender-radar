@@ -692,20 +692,6 @@ DESCRIPTION:Contract ends (estimate): 2027-07-04 (start + duration)\nBuyer:
 URL:https://ted.europa.eu/en/notice/-/detail/638146-2025
 END:VEVENT
 BEGIN:VEVENT
-UID:678301-2023@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20270104
-DTEND;VALUE=DATE:20270105
-SUMMARY:Watch for re-tender: Raamovereenkomst voor het leveren van steriele
-  hoezen
-DESCRIPTION:Contract ends (estimate): 2027-07-04 (start + duration (unit gu
- essed))\nBuyer: Universitair Ziekenhuis Gent\, Gent\nIncumbent: Mölnlycke
-  Health Care NV\, IMMED BENELUX BVBA\, Duomed Belgium NV\nAwarded value: E
- UR 184 k\nFramework agreement\nAward notice: https://ted.europa.eu/en/noti
- ce/-/detail/678301-2023
-URL:https://ted.europa.eu/en/notice/-/detail/678301-2023
-END:VEVENT
-BEGIN:VEVENT
 UID:84577-2026@retender-radar
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270105
@@ -861,19 +847,6 @@ DESCRIPTION:Contract ends (estimate): 2027-09-14 (end date in notice)\nBuye
 URL:https://ted.europa.eu/en/notice/-/detail/648998-2025
 END:VEVENT
 BEGIN:VEVENT
-UID:225821-2024@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20270320
-DTEND;VALUE=DATE:20270321
-SUMMARY:Watch for re-tender: Leveren hemodialysetoestellen en kunstnieren
-DESCRIPTION:Contract ends (estimate): 2027-09-20 (start + duration (unit gu
- essed))\nBuyer: Katholieke Universiteit te Leuven\, Leuven\nIncumbent: Bax
- ter Belgium srl\, Fresenius Medical Care Belgium NV\, Nipro Medical Europe
-  BV\nFramework agreement\nAward notice: https://ted.europa.eu/en/notice/-/
- detail/225821-2024
-URL:https://ted.europa.eu/en/notice/-/detail/225821-2024
-END:VEVENT
-BEGIN:VEVENT
 UID:444417-2024@retender-radar
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270401
@@ -1004,6 +977,20 @@ DESCRIPTION:Contract ends (estimate): 2027-11-03 (start + duration)\nBuyer:
 URL:https://ted.europa.eu/en/notice/-/detail/787185-2025
 END:VEVENT
 BEGIN:VEVENT
+UID:678301-2023@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270507
+DTEND;VALUE=DATE:20270508
+SUMMARY:Watch for re-tender: Raamovereenkomst voor het leveren van steriele
+  hoezen
+DESCRIPTION:Contract ends (estimate): 2027-11-07 (start + duration (unit gu
+ essed))\nBuyer: Universitair Ziekenhuis Gent\, Gent\nIncumbent: Mölnlycke
+  Health Care NV\, IMMED BENELUX BVBA\, Duomed Belgium NV\nAwarded value: E
+ UR 184 k\nFramework agreement\nAward notice: https://ted.europa.eu/en/noti
+ ce/-/detail/678301-2023
+URL:https://ted.europa.eu/en/notice/-/detail/678301-2023
+END:VEVENT
+BEGIN:VEVENT
 UID:725059-2023@retender-radar
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270507
@@ -1083,12 +1070,12 @@ END:VEVENT
 BEGIN:VEVENT
 UID:383718-2024@retender-radar
 DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20270527
-DTEND;VALUE=DATE:20270528
+DTSTART;VALUE=DATE:20270528
+DTEND;VALUE=DATE:20270529
 SUMMARY:Watch for re-tender: Accord-cadre ayant pour objet la fourniture d
  ’aiguilles\, de seringues IV\, de seringues préremplies d’NaCl 0\,9% 
  et de seringues opaques IV
-DESCRIPTION:Contract ends (estimate): 2027-11-27 (start + duration (unit gu
+DESCRIPTION:Contract ends (estimate): 2027-11-28 (start + duration (unit gu
  essed))\nBuyer: Centrale de Négociation pour les Achats Hospitaliers\, Er
  pent\nIncumbent: Mediq Medeco s.a\, Becton Dickinson Benelux s.a.\nAward n
  otice: https://ted.europa.eu/en/notice/-/detail/383718-2024
@@ -1202,20 +1189,6 @@ DESCRIPTION:Contract ends (estimate): 2027-12-07 (start + duration (unit gu
 URL:https://ted.europa.eu/en/notice/-/detail/772696-2023
 END:VEVENT
 BEGIN:VEVENT
-UID:8504-2024@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20270608
-DTEND;VALUE=DATE:20270609
-SUMMARY:Watch for re-tender: Aankoop en levering van inspuitbare cytostatic
- a voor de ziekenhuisapotheek
-DESCRIPTION:Contract ends (estimate): 2027-12-08 (start + duration (unit gu
- essed))\nBuyer: Algemeen Ziekenhuis Sint-Maria vzw\, Halle\nIncumbent: Acc
- ord Healthcare bvba\, Fresenius Kabi NV/SA\nAwarded value: EUR 173 k\nFram
- ework agreement\nAward notice: https://ted.europa.eu/en/notice/-/detail/85
- 04-2024
-URL:https://ted.europa.eu/en/notice/-/detail/8504-2024
-END:VEVENT
-BEGIN:VEVENT
 UID:55457-2024@retender-radar
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270612
@@ -1230,20 +1203,6 @@ DESCRIPTION:Contract ends (estimate): 2027-12-12 (start + duration (unit gu
  ework agreement\nAward notice: https://ted.europa.eu/en/notice/-/detail/55
  457-2024
 URL:https://ted.europa.eu/en/notice/-/detail/55457-2024
-END:VEVENT
-BEGIN:VEVENT
-UID:58104-2024@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20270612
-DTEND;VALUE=DATE:20270613
-SUMMARY:Watch for re-tender: Raamovereenkomst voor het leveren van Cytostat
- ica Oraal
-DESCRIPTION:Contract ends (estimate): 2027-12-12 (start + duration (unit gu
- essed))\nBuyer: Hospilim VZW\, Diepenbeek\nIncumbent: Accord Healthcare BV
- \, Arega Pharma BV\, Baxter Belgium srl\, Astellas Pharma B.V.\, Novartis 
- Pharma nv\, Sandoz nv\nFramework agreement\nAward notice: https://ted.euro
- pa.eu/en/notice/-/detail/58104-2024
-URL:https://ted.europa.eu/en/notice/-/detail/58104-2024
 END:VEVENT
 BEGIN:VEVENT
 UID:202695-2026@retender-radar
@@ -1371,6 +1330,34 @@ DESCRIPTION:Contract ends (estimate): 2027-12-20 (start + duration (unit gu
  ERICS\nAwarded value: EUR 295 k\nAward notice: https://ted.europa.eu/en/no
  tice/-/detail/13176-2024
 URL:https://ted.europa.eu/en/notice/-/detail/13176-2024
+END:VEVENT
+BEGIN:VEVENT
+UID:58104-2024@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270628
+DTEND;VALUE=DATE:20270629
+SUMMARY:Watch for re-tender: Raamovereenkomst voor het leveren van Cytostat
+ ica Oraal
+DESCRIPTION:Contract ends (estimate): 2027-12-28 (start + duration (unit gu
+ essed))\nBuyer: Hospilim VZW\, Diepenbeek\nIncumbent: Accord Healthcare BV
+ \, Arega Pharma BV\, Baxter Belgium srl\, Astellas Pharma B.V.\, Novartis 
+ Pharma nv\, Sandoz nv\nFramework agreement\nAward notice: https://ted.euro
+ pa.eu/en/notice/-/detail/58104-2024
+URL:https://ted.europa.eu/en/notice/-/detail/58104-2024
+END:VEVENT
+BEGIN:VEVENT
+UID:8504-2024@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270628
+DTEND;VALUE=DATE:20270629
+SUMMARY:Watch for re-tender: Aankoop en levering van inspuitbare cytostatic
+ a voor de ziekenhuisapotheek
+DESCRIPTION:Contract ends (estimate): 2027-12-28 (start + duration (unit gu
+ essed))\nBuyer: Algemeen Ziekenhuis Sint-Maria vzw\, Halle\nIncumbent: Acc
+ ord Healthcare bvba\, Fresenius Kabi NV/SA\nAwarded value: EUR 173 k\nFram
+ ework agreement\nAward notice: https://ted.europa.eu/en/notice/-/detail/85
+ 04-2024
+URL:https://ted.europa.eu/en/notice/-/detail/8504-2024
 END:VEVENT
 BEGIN:VEVENT
 UID:535934-2026@retender-radar
@@ -1513,18 +1500,6 @@ DESCRIPTION:Contract ends (estimate): 2028-01-04 (start + duration (unit gu
 URL:https://ted.europa.eu/en/notice/-/detail/16541-2024
 END:VEVENT
 BEGIN:VEVENT
-UID:71017-2024@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20270709
-DTEND;VALUE=DATE:20270710
-SUMMARY:Watch for re-tender: Fournitures pour dialyses péritonéales
-DESCRIPTION:Contract ends (estimate): 2028-01-09 (start + duration (unit gu
- essed))\nBuyer: Association iris-Achats\, Saint-Gilles\nIncumbent: FRESENI
- US MEDICAL CARE BELGIUM\nAwarded value: EUR 1.1 M\nAward notice: https://t
- ed.europa.eu/en/notice/-/detail/71017-2024
-URL:https://ted.europa.eu/en/notice/-/detail/71017-2024
-END:VEVENT
-BEGIN:VEVENT
 UID:201086-2026@retender-radar
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270711
@@ -1574,6 +1549,18 @@ DESCRIPTION:Contract ends (estimate): 2028-01-19 (start + duration (unit gu
  pent\nIncumbent: Becton Dickinson Benelux s.a.\nFramework agreement\nAward
   notice: https://ted.europa.eu/en/notice/-/detail/384076-2024
 URL:https://ted.europa.eu/en/notice/-/detail/384076-2024
+END:VEVENT
+BEGIN:VEVENT
+UID:71017-2024@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270731
+DTEND;VALUE=DATE:20270801
+SUMMARY:Watch for re-tender: Fournitures pour dialyses péritonéales
+DESCRIPTION:Contract ends (estimate): 2028-01-31 (start + duration (unit gu
+ essed))\nBuyer: Association iris-Achats\, Saint-Gilles\nIncumbent: FRESENI
+ US MEDICAL CARE BELGIUM\nAwarded value: EUR 1.1 M\nAward notice: https://t
+ ed.europa.eu/en/notice/-/detail/71017-2024
+URL:https://ted.europa.eu/en/notice/-/detail/71017-2024
 END:VEVENT
 BEGIN:VEVENT
 UID:75567-2024@retender-radar
@@ -1795,6 +1782,19 @@ DESCRIPTION:Contract ends (estimate): 2028-03-04 (start + duration (unit gu
  Framework agreement\nAward notice: https://ted.europa.eu/en/notice/-/detai
  l/135081-2024
 URL:https://ted.europa.eu/en/notice/-/detail/135081-2024
+END:VEVENT
+BEGIN:VEVENT
+UID:225821-2024@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270908
+DTEND;VALUE=DATE:20270909
+SUMMARY:Watch for re-tender: Leveren hemodialysetoestellen en kunstnieren
+DESCRIPTION:Contract ends (estimate): 2028-03-08 (start + duration (unit gu
+ essed))\nBuyer: Katholieke Universiteit te Leuven\, Leuven\nIncumbent: Bax
+ ter Belgium srl\, Fresenius Medical Care Belgium NV\, Nipro Medical Europe
+  BV\nFramework agreement\nAward notice: https://ted.europa.eu/en/notice/-/
+ detail/225821-2024
+URL:https://ted.europa.eu/en/notice/-/detail/225821-2024
 END:VEVENT
 BEGIN:VEVENT
 UID:153816-2024@retender-radar
@@ -2126,21 +2126,6 @@ DESCRIPTION:Contract ends (estimate): 2028-05-01 (start + duration (unit gu
 URL:https://ted.europa.eu/en/notice/-/detail/193473-2024
 END:VEVENT
 BEGIN:VEVENT
-UID:327984-2024@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20271101
-DTEND;VALUE=DATE:20271102
-SUMMARY:Watch for re-tender: Raamovereenkomst voor het leveren van silicone
-  verblijfsondes\, hematuriekatheters\, sondes met thermometrie en urinezak
- ken
-DESCRIPTION:Contract ends (estimate): 2028-05-01 (start + duration (unit gu
- essed))\nBuyer: Universitair Ziekenhuis Gent\, Gent\nIncumbent: KING BELGI
- UM SA\, Teleflex Medical bvba\, Coloplast Belgium nv\, Etabl. H. Nootens N
- V\nAwarded value: EUR 310 k\nFramework agreement\nAward notice: https://te
- d.europa.eu/en/notice/-/detail/327984-2024
-URL:https://ted.europa.eu/en/notice/-/detail/327984-2024
-END:VEVENT
-BEGIN:VEVENT
 UID:76263-2025@retender-radar
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20271101
@@ -2266,6 +2251,21 @@ DESCRIPTION:Contract ends (estimate): 2028-06-03 (start + duration)\nBuyer:
  amework agreement\nAward notice: https://ted.europa.eu/en/notice/-/detail/
  207722-2025
 URL:https://ted.europa.eu/en/notice/-/detail/207722-2025
+END:VEVENT
+BEGIN:VEVENT
+UID:327984-2024@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20271203
+DTEND;VALUE=DATE:20271204
+SUMMARY:Watch for re-tender: Raamovereenkomst voor het leveren van silicone
+  verblijfsondes\, hematuriekatheters\, sondes met thermometrie en urinezak
+ ken
+DESCRIPTION:Contract ends (estimate): 2028-06-03 (start + duration (unit gu
+ essed))\nBuyer: Universitair Ziekenhuis Gent\, Gent\nIncumbent: KING BELGI
+ UM SA\, Teleflex Medical bvba\, Coloplast Belgium nv\, Etabl. H. Nootens N
+ V\nAwarded value: EUR 310 k\nFramework agreement\nAward notice: https://te
+ d.europa.eu/en/notice/-/detail/327984-2024
+URL:https://ted.europa.eu/en/notice/-/detail/327984-2024
 END:VEVENT
 BEGIN:VEVENT
 UID:414749-2026@retender-radar

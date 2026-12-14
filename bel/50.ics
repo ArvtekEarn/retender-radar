@@ -210,20 +210,6 @@ DESCRIPTION:Contract ends (estimate): 2027-04-20 (end date in notice)\nBuye
 URL:https://ted.europa.eu/en/notice/-/detail/241619-2025
 END:VEVENT
 BEGIN:VEVENT
-UID:401519-2026@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20261129
-DTEND;VALUE=DATE:20261130
-SUMMARY:Watch for re-tender: WL/VW/2025/1 - Project F.A.S.T. Incidentafhand
- eling op de autosnelwegen in Provincie Limburg\, op autosnelweg E313 en E3
- 14. Takelen en afvoeren van voertuigen met Maximaal Toegelat
-DESCRIPTION:Contract ends (estimate): 2027-05-29 (start + duration)\nBuyer:
-  Vlaamse Overheid\, Brussel\nIncumbent: SCHOPS\nAwarded value: EUR 13 M\nF
- ramework agreement\nAward notice: https://ted.europa.eu/en/notice/-/detail
- /401519-2026
-URL:https://ted.europa.eu/en/notice/-/detail/401519-2026
-END:VEVENT
-BEGIN:VEVENT
 UID:562987-2026@retender-radar
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20261219
@@ -301,6 +287,20 @@ DESCRIPTION:Contract ends (estimate): 2027-07-23 (start + duration)\nBuyer:
  rded value: EUR 221 k\nAward notice: https://ted.europa.eu/en/notice/-/det
  ail/548648-2026
 URL:https://ted.europa.eu/en/notice/-/detail/548648-2026
+END:VEVENT
+BEGIN:VEVENT
+UID:401519-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270130
+DTEND;VALUE=DATE:20270131
+SUMMARY:Watch for re-tender: WL/VW/2025/1 - Project F.A.S.T. Incidentafhand
+ eling op de autosnelwegen in Provincie Limburg\, op autosnelweg E313 en E3
+ 14. Takelen en afvoeren van voertuigen met Maximaal Toegelat
+DESCRIPTION:Contract ends (estimate): 2027-07-30 (start + duration)\nBuyer:
+  Vlaamse Overheid\, Brussel\nIncumbent: SCHOPS\nAwarded value: EUR 13 M\nF
+ ramework agreement\nAward notice: https://ted.europa.eu/en/notice/-/detail
+ /401519-2026
+URL:https://ted.europa.eu/en/notice/-/detail/401519-2026
 END:VEVENT
 BEGIN:VEVENT
 UID:360472-2024@retender-radar
@@ -393,19 +393,6 @@ DESCRIPTION:Contract ends (estimate): 2027-10-14 (start + duration)\nBuyer:
  A\nAwarded value: EUR 320 k\nFramework agreement\nAward notice: https://te
  d.europa.eu/en/notice/-/detail/476641-2026
 URL:https://ted.europa.eu/en/notice/-/detail/476641-2026
-END:VEVENT
-BEGIN:VEVENT
-UID:726696-2024@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20270416
-DTEND;VALUE=DATE:20270417
-SUMMARY:Watch for re-tender: Contrat d’entretien pour une période de qua
- tre ans de divers ascenseurs du domaine public de la Ville de Bruxelles
-DESCRIPTION:Contract ends (estimate): 2027-10-16 (start + duration)\nBuyer:
-  Bruxelles\, Brussel\nIncumbent: ORONA NV\, CROMBEZ BAEYENS\, SCHINDLER SA
- \, KONE BELGIUM SA\, DE LIFT BV\nAwarded value: EUR 522 k\nAward notice: h
- ttps://ted.europa.eu/en/notice/-/detail/726696-2024
-URL:https://ted.europa.eu/en/notice/-/detail/726696-2024
 END:VEVENT
 BEGIN:VEVENT
 UID:671255-2023@retender-radar
@@ -562,6 +549,19 @@ DESCRIPTION:Contract ends (estimate): 2027-12-01 (start + duration (unit gu
   EUR 117 k\nAward notice: https://ted.europa.eu/en/notice/-/detail/22923-2
  024
 URL:https://ted.europa.eu/en/notice/-/detail/22923-2024
+END:VEVENT
+BEGIN:VEVENT
+UID:726696-2024@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270601
+DTEND;VALUE=DATE:20270602
+SUMMARY:Watch for re-tender: Contrat d’entretien pour une période de qua
+ tre ans de divers ascenseurs du domaine public de la Ville de Bruxelles
+DESCRIPTION:Contract ends (estimate): 2027-12-01 (start + duration)\nBuyer:
+  Bruxelles\, Brussel\nIncumbent: ORONA NV\, CROMBEZ BAEYENS\, SCHINDLER SA
+ \, KONE BELGIUM SA\, DE LIFT BV\nAwarded value: EUR 522 k\nAward notice: h
+ ttps://ted.europa.eu/en/notice/-/detail/726696-2024
+URL:https://ted.europa.eu/en/notice/-/detail/726696-2024
 END:VEVENT
 BEGIN:VEVENT
 UID:820090-2025@retender-radar
@@ -961,19 +961,6 @@ DESCRIPTION:Contract ends (estimate): 2028-03-02 (start + duration (unit gu
 URL:https://ted.europa.eu/en/notice/-/detail/201185-2024
 END:VEVENT
 BEGIN:VEVENT
-UID:221598-2024@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20270905
-DTEND;VALUE=DATE:20270906
-SUMMARY:Watch for re-tender: Accord-cadre relatif aux entretiens\, aux remi
- ses en état et aux petits aménagements basse tension et haute tension
-DESCRIPTION:Contract ends (estimate): 2028-03-05 (start + duration (unit gu
- essed))\nBuyer: IFAPME\, Charleroi\nIncumbent: ELECTROTECHNIQUE & MECANIQU
- E PUTMAN Frères SA\, EQUANS Services SA\nFramework agreement\nAward notic
- e: https://ted.europa.eu/en/notice/-/detail/221598-2024
-URL:https://ted.europa.eu/en/notice/-/detail/221598-2024
-END:VEVENT
-BEGIN:VEVENT
 UID:186214-2024@retender-radar
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270907
@@ -1023,6 +1010,19 @@ DESCRIPTION:Contract ends (estimate): 2028-03-24 (end date in notice)\nBuye
  V-SA\nFramework agreement\nAward notice: https://ted.europa.eu/en/notice/-
  /detail/137401-2024
 URL:https://ted.europa.eu/en/notice/-/detail/137401-2024
+END:VEVENT
+BEGIN:VEVENT
+UID:221598-2024@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270925
+DTEND;VALUE=DATE:20270926
+SUMMARY:Watch for re-tender: Accord-cadre relatif aux entretiens\, aux remi
+ ses en état et aux petits aménagements basse tension et haute tension
+DESCRIPTION:Contract ends (estimate): 2028-03-25 (start + duration (unit gu
+ essed))\nBuyer: IFAPME\, Charleroi\nIncumbent: ELECTROTECHNIQUE & MECANIQU
+ E PUTMAN Frères SA\, EQUANS Services SA\nFramework agreement\nAward notic
+ e: https://ted.europa.eu/en/notice/-/detail/221598-2024
+URL:https://ted.europa.eu/en/notice/-/detail/221598-2024
 END:VEVENT
 BEGIN:VEVENT
 UID:201966-2024@retender-radar
@@ -1104,21 +1104,6 @@ DESCRIPTION:Contract ends (estimate): 2028-04-05 (start + duration (unit gu
 URL:https://ted.europa.eu/en/notice/-/detail/204825-2024
 END:VEVENT
 BEGIN:VEVENT
-UID:221907-2024@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20271008
-DTEND;VALUE=DATE:20271009
-SUMMARY:Watch for re-tender: 2024-007 - ACCORD-CADRE DE SERVICES (ACCOMPAGN
- ÉS DE FOURNITURES CONNEXES) AYANT POUR OBJET LA RÉPARATION DES TOURS DU 
- LAVEUR DU FOUR 2 DE L’UNITÉ DE VALORISATION ÉNERGÉTIQUE (UVE)
-DESCRIPTION:Contract ends (estimate): 2028-04-08 (start + duration (unit gu
- essed))\nBuyer: Tibi - Société coopérative - Intercommunale - Entrepris
- e publique de Gestion intégrée des Déchets\, Couillet\nIncumbent: DF PL
- ASTIQUE SRL\nFramework agreement\nAward notice: https://ted.europa.eu/en/n
- otice/-/detail/221907-2024
-URL:https://ted.europa.eu/en/notice/-/detail/221907-2024
-END:VEVENT
-BEGIN:VEVENT
 UID:255827-2024@retender-radar
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20271011
@@ -1129,6 +1114,21 @@ DESCRIPTION:Contract ends (estimate): 2028-04-11 (start + duration (unit gu
  ent du Coeur du Hainaut\, Mons\nIncumbent: JACOPS\nAward notice: https://t
  ed.europa.eu/en/notice/-/detail/255827-2024
 URL:https://ted.europa.eu/en/notice/-/detail/255827-2024
+END:VEVENT
+BEGIN:VEVENT
+UID:221907-2024@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20271030
+DTEND;VALUE=DATE:20271031
+SUMMARY:Watch for re-tender: 2024-007 - ACCORD-CADRE DE SERVICES (ACCOMPAGN
+ ÉS DE FOURNITURES CONNEXES) AYANT POUR OBJET LA RÉPARATION DES TOURS DU 
+ LAVEUR DU FOUR 2 DE L’UNITÉ DE VALORISATION ÉNERGÉTIQUE (UVE)
+DESCRIPTION:Contract ends (estimate): 2028-04-30 (start + duration (unit gu
+ essed))\nBuyer: Tibi - Société coopérative - Intercommunale - Entrepris
+ e publique de Gestion intégrée des Déchets\, Couillet\nIncumbent: DF PL
+ ASTIQUE SRL\nFramework agreement\nAward notice: https://ted.europa.eu/en/n
+ otice/-/detail/221907-2024
+URL:https://ted.europa.eu/en/notice/-/detail/221907-2024
 END:VEVENT
 BEGIN:VEVENT
 UID:197333-2024@retender-radar

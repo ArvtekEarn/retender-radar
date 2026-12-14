@@ -5682,6 +5682,20 @@ DESCRIPTION:Contract ends (estimate): 2027-11-07 (start + duration)\nBuyer:
 URL:https://ted.europa.eu/en/notice/-/detail/745467-2025
 END:VEVENT
 BEGIN:VEVENT
+UID:726635-2024@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270518
+DTEND;VALUE=DATE:20270519
+SUMMARY:Watch for re-tender: Entbuschung und Altbaumpflege auf einer Streuo
+ bstwiese bei Kleinbrembach
+DESCRIPTION:Contract ends (estimate): 2027-11-18 (start + duration)\nBuyer:
+  Freistaat Thüringen c/o Thüringer Landgesellschaft mbH Weimarische Stra
+ ße 29b 99099 Erfurt\, Erfurt\nIncumbent: GSR-Landschaftspflege\, Gewässe
+ r und Tiefbau E.Krumpholz\nAwarded value: EUR 146 k\nAward notice: https:/
+ /ted.europa.eu/en/notice/-/detail/726635-2024
+URL:https://ted.europa.eu/en/notice/-/detail/726635-2024
+END:VEVENT
+BEGIN:VEVENT
 UID:124781-2025@retender-radar
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270524
@@ -6104,21 +6118,6 @@ DESCRIPTION:Contract ends (estimate): 2027-12-15 (end date in notice)\nBuye
   Leipzig\nIncumbent: ST GrünBau GmbH\nAwarded value: EUR 471 k\nAward not
  ice: https://ted.europa.eu/en/notice/-/detail/813106-2026
 URL:https://ted.europa.eu/en/notice/-/detail/813106-2026
-END:VEVENT
-BEGIN:VEVENT
-UID:509447-2024@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20270619
-DTEND;VALUE=DATE:20270620
-SUMMARY:Watch for re-tender: GP RIM Stuttgart (Aalen\, Schwb.Gmünd\, KN\, 
- RV\, RT\, TÜ\, BC)
-DESCRIPTION:Contract ends (estimate): 2027-12-19 (start + duration (unit gu
- essed))\nBuyer: Bundesagentur für Arbeit (BA)\, vertreten durch den Vorst
- and\, hier vertreten durch die Leitung des Geschäftsbereiches Einkauf im 
- BA-Service-Haus\, Nürnberg\nIncumbent: Green Haus- und Gartenservice\nFra
- mework agreement\nAward notice: https://ted.europa.eu/en/notice/-/detail/5
- 09447-2024
-URL:https://ted.europa.eu/en/notice/-/detail/509447-2024
 END:VEVENT
 BEGIN:VEVENT
 UID:134162-2026@retender-radar
@@ -7473,6 +7472,21 @@ DESCRIPTION:Contract ends (estimate): 2028-01-05 (start + duration (unit gu
  ork agreement\nAward notice: https://ted.europa.eu/en/notice/-/detail/4755
  40-2024
 URL:https://ted.europa.eu/en/notice/-/detail/475540-2024
+END:VEVENT
+BEGIN:VEVENT
+UID:509447-2024@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270719
+DTEND;VALUE=DATE:20270720
+SUMMARY:Watch for re-tender: GP RIM Stuttgart (Aalen\, Schwb.Gmünd\, KN\, 
+ RV\, RT\, TÜ\, BC)
+DESCRIPTION:Contract ends (estimate): 2028-01-19 (start + duration (unit gu
+ essed))\nBuyer: Bundesagentur für Arbeit (BA)\, vertreten durch den Vorst
+ and\, hier vertreten durch die Leitung des Geschäftsbereiches Einkauf im 
+ BA-Service-Haus\, Nürnberg\nIncumbent: Green Haus- und Gartenservice\nFra
+ mework agreement\nAward notice: https://ted.europa.eu/en/notice/-/detail/5
+ 09447-2024
+URL:https://ted.europa.eu/en/notice/-/detail/509447-2024
 END:VEVENT
 BEGIN:VEVENT
 UID:50677-2026@retender-radar

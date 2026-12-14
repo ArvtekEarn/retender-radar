@@ -847,28 +847,15 @@ END:VEVENT
 BEGIN:VEVENT
 UID:221574-2026@retender-radar
 DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20261023
-DTEND;VALUE=DATE:20261024
+DTSTART;VALUE=DATE:20261025
+DTEND;VALUE=DATE:20261026
 SUMMARY:Watch for re-tender: Prestations de transport d'enfants et d'adulte
  s par autocars
-DESCRIPTION:Contract ends (estimate): 2027-04-23 (start + duration)\nBuyer:
+DESCRIPTION:Contract ends (estimate): 2027-04-25 (start + duration)\nBuyer:
   Mairie de Morangis\, Morangis\nIncumbent: CARS NEDROMA\nAwarded value: EU
  R 400 k\nFramework agreement\nAward notice: https://ted.europa.eu/en/notic
  e/-/detail/221574-2026
 URL:https://ted.europa.eu/en/notice/-/detail/221574-2026
-END:VEVENT
-BEGIN:VEVENT
-UID:307980-2025@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20261028
-DTEND;VALUE=DATE:20261029
-SUMMARY:Watch for re-tender: Transport scolaire et périscolaire pour la vi
- lle de Couëron
-DESCRIPTION:Contract ends (estimate): 2027-04-28 (start + duration)\nBuyer:
-  Mairie de Coueron\, Coueron\nIncumbent: STAO\nAwarded value: EUR 680 k\nF
- ramework agreement\nAward notice: https://ted.europa.eu/en/notice/-/detail
- /307980-2025
-URL:https://ted.europa.eu/en/notice/-/detail/307980-2025
 END:VEVENT
 BEGIN:VEVENT
 UID:60752-2026@retender-radar
@@ -1155,19 +1142,6 @@ DESCRIPTION:Contract ends (estimate): 2027-07-01 (end date in notice)\nBuye
 URL:https://ted.europa.eu/en/notice/-/detail/506259-2026
 END:VEVENT
 BEGIN:VEVENT
-UID:603589-2026@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20270101
-DTEND;VALUE=DATE:20270102
-SUMMARY:Watch for re-tender: TRANSPORTS SCOLAIRES\, PERI SCOLAIRES ET LOCAT
- ION D'UN BUS
-DESCRIPTION:Contract ends (estimate): 2027-07-01 (start + duration)\nBuyer:
-  Mairie Hericourt\, Hericourt\nIncumbent: AUTOCARS MARON\nAwarded value: E
- UR 123 k\nAward notice: https://ted.europa.eu/en/notice/-/detail/603589-20
- 26
-URL:https://ted.europa.eu/en/notice/-/detail/603589-2026
-END:VEVENT
-BEGIN:VEVENT
 UID:605927-2025@retender-radar
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270101
@@ -1330,20 +1304,6 @@ DESCRIPTION:Contract ends (estimate): 2027-07-17 (start + duration)\nBuyer:
 URL:https://ted.europa.eu/en/notice/-/detail/770932-2025
 END:VEVENT
 BEGIN:VEVENT
-UID:539734-2026@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20270118
-DTEND;VALUE=DATE:20270119
-SUMMARY:Watch for re-tender: Services publics réguliers de transport scola
- ire 2026/2027/2028 - 7 lots
-DESCRIPTION:Contract ends (estimate): 2027-07-18 (start + duration)\nBuyer:
-  Région Guadeloupe\, Basse-Terre\nIncumbent: SARL PAJAMANDY ET FILS\, EPE
-  (ENTREPRISE PAJAMANDY ERIC)\, TRANSLOM\, TRANSPORT LES SIX F\, SAS TRANSP
- ORT APPATORE\nAwarded value: EUR 790 k\nAward notice: https://ted.europa.e
- u/en/notice/-/detail/539734-2026
-URL:https://ted.europa.eu/en/notice/-/detail/539734-2026
-END:VEVENT
-BEGIN:VEVENT
 UID:518591-2026@retender-radar
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270120
@@ -1466,6 +1426,19 @@ DESCRIPTION:Contract ends (estimate): 2027-07-31 (end date in notice)\nBuye
  r: Communauté d'Agglomération du Sud\, Tampon cedex\nIncumbent: not publ
  ished\nAward notice: https://ted.europa.eu/en/notice/-/detail/406123-2025
 URL:https://ted.europa.eu/en/notice/-/detail/406123-2025
+END:VEVENT
+BEGIN:VEVENT
+UID:603589-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
+SUMMARY:Watch for re-tender: TRANSPORTS SCOLAIRES\, PERI SCOLAIRES ET LOCAT
+ ION D'UN BUS
+DESCRIPTION:Contract ends (estimate): 2027-07-31 (start + duration)\nBuyer:
+  Mairie Hericourt\, Hericourt\nIncumbent: AUTOCARS MARON\nAwarded value: E
+ UR 123 k\nAward notice: https://ted.europa.eu/en/notice/-/detail/603589-20
+ 26
+URL:https://ted.europa.eu/en/notice/-/detail/603589-2026
 END:VEVENT
 BEGIN:VEVENT
 UID:430623-2025@retender-radar
@@ -2007,22 +1980,6 @@ DESCRIPTION:Contract ends (estimate): 2027-09-01 (end date in notice)\nBuye
 URL:https://ted.europa.eu/en/notice/-/detail/454703-2026
 END:VEVENT
 BEGIN:VEVENT
-UID:544784-2026@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20270301
-DTEND;VALUE=DATE:20270302
-SUMMARY:Watch for re-tender: Exploitation de lignes régulières et scolair
- es de transport routier non urbains sur le réseau régional des Hautes-Al
- pes
-DESCRIPTION:Contract ends (estimate): 2027-09-01 (start + duration)\nBuyer:
-  Région Provence-Alpes-Côte d'Azur\, Marseille\nIncumbent: RESALP\, AUTO
- CARS IMBERT\, EMBRUN BUS\, CARS GIRAUD\, SARL REVEL MICHEL\, SOCIETE DES C
- ARS ALPES LITTORAL\, SOCIETE DES AUTOCARS PINET\, AUTOCARS DU LARAGNAIS\nA
- warded value: EUR 128 M\nAward notice: https://ted.europa.eu/en/notice/-/d
- etail/544784-2026
-URL:https://ted.europa.eu/en/notice/-/detail/544784-2026
-END:VEVENT
-BEGIN:VEVENT
 UID:559493-2026@retender-radar
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270301
@@ -2231,20 +2188,6 @@ DESCRIPTION:Contract ends (estimate): 2027-10-14 (start + duration)\nBuyer:
  rk agreement\nAward notice: https://ted.europa.eu/en/notice/-/detail/79696
  0-2026
 URL:https://ted.europa.eu/en/notice/-/detail/796960-2026
-END:VEVENT
-BEGIN:VEVENT
-UID:127216-2024@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20270421
-DTEND;VALUE=DATE:20270422
-SUMMARY:Watch for re-tender: Fourniture de divers véhicules pour le compte
-  des établissements du Groupement Hospitalier de Territoire de la Mayenne
-  et du Haut Anjou
-DESCRIPTION:Contract ends (estimate): 2027-10-21 (start + duration)\nBuyer:
-  Centre Hospitalier de Laval (53)\, Laval Cedex\nIncumbent: GCA HYUNDAI\, 
- LEASE GREEN\, DIAC\nAwarded value: EUR 243 k\nAward notice: https://ted.eu
- ropa.eu/en/notice/-/detail/127216-2024
-URL:https://ted.europa.eu/en/notice/-/detail/127216-2024
 END:VEVENT
 BEGIN:VEVENT
 UID:340130-2026@retender-radar
@@ -2941,19 +2884,6 @@ DESCRIPTION:Contract ends (estimate): 2028-04-17 (start + duration)\nBuyer:
 URL:https://ted.europa.eu/en/notice/-/detail/246048-2024
 END:VEVENT
 BEGIN:VEVENT
-UID:432821-2026@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20271022
-DTEND;VALUE=DATE:20271023
-SUMMARY:Watch for re-tender: AT03_TAD_10lots_2026
-DESCRIPTION:Contract ends (estimate): 2028-04-22 (start + duration)\nBuyer:
-  Région Auvergne Rhône Alpes\, Lyon cedex 2\nIncumbent: DILICO\, SAS FRA
- MONT BOUFFERET\, SAS TRANSARC AQUILLON\nAwarded value: EUR 827 k\nFramewor
- k agreement\nAward notice: https://ted.europa.eu/en/notice/-/detail/432821
- -2026
-URL:https://ted.europa.eu/en/notice/-/detail/432821-2026
-END:VEVENT
-BEGIN:VEVENT
 UID:762470-2024@retender-radar
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20271030
@@ -3063,21 +2993,6 @@ DESCRIPTION:Contract ends (estimate): 2028-05-28 (start + duration)\nBuyer:
 URL:https://ted.europa.eu/en/notice/-/detail/350909-2024
 END:VEVENT
 BEGIN:VEVENT
-UID:463316-2024@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20271129
-DTEND;VALUE=DATE:20271130
-SUMMARY:Watch for re-tender: Prestations de déménagements et d'emménagem
- ents (mobiliers\, effets personnels) des logements des personnels des forc
- es armées aux Antilles et de transport des objets lourds (coffr
-DESCRIPTION:Contract ends (estimate): 2028-05-29 (start + duration)\nBuyer:
-  Ministère des Armées direction du commissariat d'outre-mer aux Antilles
- \, Fort-de-france\nIncumbent: not published\nAwarded value: EUR 175 k\nFra
- mework agreement\nAward notice: https://ted.europa.eu/en/notice/-/detail/4
- 63316-2024
-URL:https://ted.europa.eu/en/notice/-/detail/463316-2024
-END:VEVENT
-BEGIN:VEVENT
 UID:2222-2025@retender-radar
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20271201
@@ -3133,19 +3048,6 @@ DESCRIPTION:Contract ends (estimate): 2028-06-01 (start + duration)\nBuyer:
 URL:https://ted.europa.eu/en/notice/-/detail/306792-2024
 END:VEVENT
 BEGIN:VEVENT
-UID:332100-2024@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20271201
-DTEND;VALUE=DATE:20271202
-SUMMARY:Watch for re-tender: RELANCE - VILLE DE DIJON - Transports d'enfant
- s
-DESCRIPTION:Contract ends (estimate): 2028-06-01 (start + duration (unit gu
- essed))\nBuyer: Ville de Dijon\, Dijon\nIncumbent: TRANSARC\, KEOLIS BOURG
- OGNE\, TRANSDEV BFC EST\nAwarded value: EUR 1.1 M\nFramework agreement\nAw
- ard notice: https://ted.europa.eu/en/notice/-/detail/332100-2024
-URL:https://ted.europa.eu/en/notice/-/detail/332100-2024
-END:VEVENT
-BEGIN:VEVENT
 UID:34042-2026@retender-radar
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20271201
@@ -3174,19 +3076,19 @@ DESCRIPTION:Contract ends (estimate): 2028-06-02 (start + duration)\nBuyer:
 URL:https://ted.europa.eu/en/notice/-/detail/360740-2025
 END:VEVENT
 BEGIN:VEVENT
-UID:452057-2025@retender-radar
+UID:463316-2024@retender-radar
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20271205
 DTEND;VALUE=DATE:20271206
-SUMMARY:Watch for re-tender: Exécution de services publics de transports s
- colaires sur le territoire de la Charente à compter de la rentrée 2025/2
- 026
+SUMMARY:Watch for re-tender: Prestations de déménagements et d'emménagem
+ ents (mobiliers\, effets personnels) des logements des personnels des forc
+ es armées aux Antilles et de transport des objets lourds (coffr
 DESCRIPTION:Contract ends (estimate): 2028-06-05 (start + duration)\nBuyer:
-  Région Nouvelle-Aquitaine\, Bordeaux\nIncumbent: SAS ARNOUX AUTOPRESTIGE
- \, LACHAUD VOYAGES SAS\, Gendron Françoise\, SCOP TITI FLORIS SA\, JC MOU
- LINIER VOYAGES\, CITRAM CHARENTE\nAwarded value: EUR 14 M\nFramework agree
- ment\nAward notice: https://ted.europa.eu/en/notice/-/detail/452057-2025
-URL:https://ted.europa.eu/en/notice/-/detail/452057-2025
+  Ministère des Armées direction du commissariat d'outre-mer aux Antilles
+ \, Fort-de-france\nIncumbent: not published\nAwarded value: EUR 175 k\nFra
+ mework agreement\nAward notice: https://ted.europa.eu/en/notice/-/detail/4
+ 63316-2024
+URL:https://ted.europa.eu/en/notice/-/detail/463316-2024
 END:VEVENT
 BEGIN:VEVENT
 UID:797768-2024@retender-radar

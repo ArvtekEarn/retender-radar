@@ -596,21 +596,6 @@ DESCRIPTION:Contract ends (estimate): 2028-04-04 (end date in notice)\nBuye
 URL:https://ted.europa.eu/en/notice/-/detail/228465-2024
 END:VEVENT
 BEGIN:VEVENT
-UID:249460-2024@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20271015
-DTEND;VALUE=DATE:20271016
-SUMMARY:Watch for re-tender: Marché de fournitures portant sur l’acquisi
- tion\, la livraison et l’installation de 98 écrans interactifs pour l
- ’ITCF de Morlanwelz\, l’Athénée royal Paul Brusson (Montegnée)\, l
- ’EAF
-DESCRIPTION:Contract ends (estimate): 2028-04-15 (start + duration (unit gu
- essed))\nBuyer: Wallonie Bruxelles Enseignement (WBE)\, Bruxelles\nIncumbe
- nt: not published\nAward notice: https://ted.europa.eu/en/notice/-/detail/
- 249460-2024
-URL:https://ted.europa.eu/en/notice/-/detail/249460-2024
-END:VEVENT
-BEGIN:VEVENT
 UID:6681-2025@retender-radar
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20271016

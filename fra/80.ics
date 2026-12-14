@@ -687,24 +687,6 @@ DESCRIPTION:Contract ends (estimate): 2027-07-23 (start + duration)\nBuyer:
 URL:https://ted.europa.eu/en/notice/-/detail/623317-2026
 END:VEVENT
 BEGIN:VEVENT
-UID:807495-2026@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20270127
-DTEND;VALUE=DATE:20270128
-SUMMARY:Watch for re-tender: FORMATIONS PROFESSIONNELLES QUALIFIANTES 1ère
-  CAMPAGNE 2026
-DESCRIPTION:Contract ends (estimate): 2027-07-27 (start + duration)\nBuyer:
-  Région Nouvelle Aquitaine\, Bordeaux cedex\nIncumbent: EPLEFPA DES LANDE
- S\, EPLEFPA DE MONTMORILLON\, ASS FORMA ACTION SOCIALE ECURIE COURSES\, EP
- LEFPA DE SAINTONGE\, CFPPA TERRES ET PAYSAGES SUD DEUX-SEVRES\, EPLEFPA DA
- NIELLE MATHIRON DE THURE\, EPLEFPA du Nord HAUTE VIENNE\, EPLEFPA DE BRIVE
- -VOUTEZAC\, EPLEFPA DE PAU MONTARDON\, EPA CITE DE LA FORMATION MARMANDE\,
-  MFR DE TRIACLAUTRAIT\, EPLEFPA DE L'OISELLERIE\nAwarded value: EUR 35 M\n
- Framework agreement\nAward notice: https://ted.europa.eu/en/notice/-/detai
- l/807495-2026
-URL:https://ted.europa.eu/en/notice/-/detail/807495-2026
-END:VEVENT
-BEGIN:VEVENT
 UID:533723-2026@retender-radar
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270130
@@ -996,6 +978,24 @@ DESCRIPTION:Contract ends (estimate): 2027-11-14 (start + duration)\nBuyer:
 URL:https://ted.europa.eu/en/notice/-/detail/37779-2026
 END:VEVENT
 BEGIN:VEVENT
+UID:807495-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270527
+DTEND;VALUE=DATE:20270528
+SUMMARY:Watch for re-tender: FORMATIONS PROFESSIONNELLES QUALIFIANTES 1ère
+  CAMPAGNE 2026
+DESCRIPTION:Contract ends (estimate): 2027-11-27 (start + duration)\nBuyer:
+  Région Nouvelle Aquitaine\, Bordeaux cedex\nIncumbent: EPLEFPA DES LANDE
+ S\, EPLEFPA DE MONTMORILLON\, ASS FORMA ACTION SOCIALE ECURIE COURSES\, EP
+ LEFPA DE SAINTONGE\, CFPPA TERRES ET PAYSAGES SUD DEUX-SEVRES\, EPLEFPA DA
+ NIELLE MATHIRON DE THURE\, EPLEFPA du Nord HAUTE VIENNE\, EPLEFPA DE BRIVE
+ -VOUTEZAC\, EPLEFPA DE PAU MONTARDON\, EPA CITE DE LA FORMATION MARMANDE\,
+  MFR DE TRIACLAUTRAIT\, EPLEFPA DE L'OISELLERIE\nAwarded value: EUR 35 M\n
+ Framework agreement\nAward notice: https://ted.europa.eu/en/notice/-/detai
+ l/807495-2026
+URL:https://ted.europa.eu/en/notice/-/detail/807495-2026
+END:VEVENT
+BEGIN:VEVENT
 UID:852298-2025@retender-radar
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270609
@@ -1093,11 +1093,11 @@ END:VEVENT
 BEGIN:VEVENT
 UID:82257-2024@retender-radar
 DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20270710
-DTEND;VALUE=DATE:20270711
+DTSTART;VALUE=DATE:20270711
+DTEND;VALUE=DATE:20270712
 SUMMARY:Watch for re-tender: Prestations de formation dans le domaine de la
   prévention
-DESCRIPTION:Contract ends (estimate): 2028-01-10 (start + duration (unit gu
+DESCRIPTION:Contract ends (estimate): 2028-01-11 (start + duration (unit gu
  essed))\nBuyer: COMMUNAUTE DE COMMUNES DU PAYS DE L'ARBRESLE\, L’ARBRESL
  E\nIncumbent: CERTIGO\, SafetyFirst Formation\nAwarded value: EUR 241 k\nF
  ramework agreement\nAward notice: https://ted.europa.eu/en/notice/-/detail
@@ -1388,19 +1388,6 @@ DESCRIPTION:Contract ends (estimate): 2028-04-01 (start + duration)\nBuyer:
  \nFramework agreement\nAward notice: https://ted.europa.eu/en/notice/-/det
  ail/262674-2024
 URL:https://ted.europa.eu/en/notice/-/detail/262674-2024
-END:VEVENT
-BEGIN:VEVENT
-UID:477858-2024@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20271009
-DTEND;VALUE=DATE:20271010
-SUMMARY:Watch for re-tender: AOO
-DESCRIPTION:Contract ends (estimate): 2028-04-09 (start + duration)\nBuyer:
-  Ministère de l'économie des finances de la souveraineté industrielle e
- t numérique\, Paris\nIncumbent: ARRC\, Excellens formation\nAwarded value
- : EUR 280 k\nFramework agreement\nAward notice: https://ted.europa.eu/en/n
- otice/-/detail/477858-2024
-URL:https://ted.europa.eu/en/notice/-/detail/477858-2024
 END:VEVENT
 BEGIN:VEVENT
 UID:332878-2026@retender-radar

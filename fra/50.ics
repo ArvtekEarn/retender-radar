@@ -2129,20 +2129,6 @@ DESCRIPTION:Contract ends (estimate): 2027-01-20 (start + duration)\nBuyer:
 URL:https://ted.europa.eu/en/notice/-/detail/61615-2025
 END:VEVENT
 BEGIN:VEVENT
-UID:67916-2025@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260720
-DTEND;VALUE=DATE:20260721
-SUMMARY:Watch for re-tender: Entretien et réparation des véhicules léger
- s inférieurs à 3\,5 tonnes de la Métropole de Lyon.? Lot 1 : Entretien 
- et réparation des Véhicules Essence\, Diesels et Électriques.? Lot 
-DESCRIPTION:Contract ends (estimate): 2027-01-20 (start + duration)\nBuyer:
-  GRANDLYON Métropole\, Lyon\nIncumbent: DURAND SERVICES\, SERENICAR LYON 
- 9 GENEVOIS\nFramework agreement\nAward notice: https://ted.europa.eu/en/no
- tice/-/detail/67916-2025
-URL:https://ted.europa.eu/en/notice/-/detail/67916-2025
-END:VEVENT
-BEGIN:VEVENT
 UID:89817-2026@retender-radar
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20260720
@@ -2632,21 +2618,6 @@ DESCRIPTION:Contract ends (estimate): 2027-02-19 (start + duration)\nBuyer:
 URL:https://ted.europa.eu/en/notice/-/detail/151454-2026
 END:VEVENT
 BEGIN:VEVENT
-UID:136224-2026@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260820
-DTEND;VALUE=DATE:20260821
-SUMMARY:Watch for re-tender: Prestations de maintenance curative ou préven
- tive et fournitures de pièces détachées pour les véhicules de la Ville
-  de Neuilly-sur-Seine (12 lots)
-DESCRIPTION:Contract ends (estimate): 2027-02-20 (start + duration)\nBuyer:
-  Ville de Neuilly-sur-Seine\, Neuilly-sur-Seine\nIncumbent: START AIR\, CM
- AR\, TENAX\, EUROPE SERVICE\, BAILLY DEPANNAGE-DEPANN2000\nAwarded value: 
- EUR 1.2 M\nFramework agreement\nAward notice: https://ted.europa.eu/en/not
- ice/-/detail/136224-2026
-URL:https://ted.europa.eu/en/notice/-/detail/136224-2026
-END:VEVENT
-BEGIN:VEVENT
 UID:348111-2026@retender-radar
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20260822
@@ -2671,6 +2642,21 @@ DESCRIPTION:Contract ends (estimate): 2027-02-23 (start + duration)\nBuyer:
  B FRANCE\nAwarded value: EUR 13 M\nFramework agreement\nAward notice: http
  s://ted.europa.eu/en/notice/-/detail/434575-2026
 URL:https://ted.europa.eu/en/notice/-/detail/434575-2026
+END:VEVENT
+BEGIN:VEVENT
+UID:136224-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20260824
+DTEND;VALUE=DATE:20260825
+SUMMARY:Watch for re-tender: Prestations de maintenance curative ou préven
+ tive et fournitures de pièces détachées pour les véhicules de la Ville
+  de Neuilly-sur-Seine (12 lots)
+DESCRIPTION:Contract ends (estimate): 2027-02-24 (start + duration)\nBuyer:
+  Ville de Neuilly-sur-Seine\, Neuilly-sur-Seine\nIncumbent: START AIR\, CM
+ AR\, TENAX\, EUROPE SERVICE\, BAILLY DEPANNAGE-DEPANN2000\nAwarded value: 
+ EUR 1.2 M\nFramework agreement\nAward notice: https://ted.europa.eu/en/not
+ ice/-/detail/136224-2026
+URL:https://ted.europa.eu/en/notice/-/detail/136224-2026
 END:VEVENT
 BEGIN:VEVENT
 UID:141193-2026@retender-radar
@@ -3254,6 +3240,20 @@ DESCRIPTION:Contract ends (estimate): 2027-03-16 (start + duration)\nBuyer:
 URL:https://ted.europa.eu/en/notice/-/detail/585513-2026
 END:VEVENT
 BEGIN:VEVENT
+UID:67916-2025@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20260918
+DTEND;VALUE=DATE:20260919
+SUMMARY:Watch for re-tender: Entretien et réparation des véhicules léger
+ s inférieurs à 3\,5 tonnes de la Métropole de Lyon.? Lot 1 : Entretien 
+ et réparation des Véhicules Essence\, Diesels et Électriques.? Lot 
+DESCRIPTION:Contract ends (estimate): 2027-03-18 (start + duration)\nBuyer:
+  GRANDLYON Métropole\, Lyon\nIncumbent: DURAND SERVICES\, SERENICAR LYON 
+ 9 GENEVOIS\nFramework agreement\nAward notice: https://ted.europa.eu/en/no
+ tice/-/detail/67916-2025
+URL:https://ted.europa.eu/en/notice/-/detail/67916-2025
+END:VEVENT
+BEGIN:VEVENT
 UID:239053-2026@retender-radar
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20260923
@@ -3427,18 +3427,6 @@ DESCRIPTION:Contract ends (estimate): 2027-04-01 (start + duration)\nBuyer:
  ed value: EUR 1.0 M\nFramework agreement\nAward notice: https://ted.europa
  .eu/en/notice/-/detail/146202-2026
 URL:https://ted.europa.eu/en/notice/-/detail/146202-2026
-END:VEVENT
-BEGIN:VEVENT
-UID:210555-2025@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20261001
-DTEND;VALUE=DATE:20261002
-SUMMARY:Watch for re-tender: 2025-014 - Maintenance et travaux des appareil
- s de levage des Hôpitaux Publics de l'Artois
-DESCRIPTION:Contract ends (estimate): 2027-04-01 (start + duration)\nBuyer:
-  Centre Hospitalier de Lens\, Lens\nIncumbent: OTIS\nAwarded value: EUR 15
- 7 k\nAward notice: https://ted.europa.eu/en/notice/-/detail/210555-2025
-URL:https://ted.europa.eu/en/notice/-/detail/210555-2025
 END:VEVENT
 BEGIN:VEVENT
 UID:240667-2026@retender-radar
@@ -3956,6 +3944,18 @@ DESCRIPTION:Contract ends (estimate): 2027-04-30 (start + duration)\nBuyer:
 URL:https://ted.europa.eu/en/notice/-/detail/467084-2026
 END:VEVENT
 BEGIN:VEVENT
+UID:210555-2025@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20261101
+DTEND;VALUE=DATE:20261102
+SUMMARY:Watch for re-tender: 2025-014 - Maintenance et travaux des appareil
+ s de levage des Hôpitaux Publics de l'Artois
+DESCRIPTION:Contract ends (estimate): 2027-05-01 (start + duration)\nBuyer:
+  Centre Hospitalier de Lens\, Lens\nIncumbent: OTIS\nAwarded value: EUR 15
+ 7 k\nAward notice: https://ted.europa.eu/en/notice/-/detail/210555-2025
+URL:https://ted.europa.eu/en/notice/-/detail/210555-2025
+END:VEVENT
+BEGIN:VEVENT
 UID:281688-2025@retender-radar
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20261101
@@ -4075,20 +4075,6 @@ DESCRIPTION:Contract ends (estimate): 2027-05-05 (start + duration)\nBuyer:
  ent: RUANO-CAPSYS FERMETURE\nAwarded value: EUR 50 k\nFramework agreement\
  nAward notice: https://ted.europa.eu/en/notice/-/detail/360053-2026
 URL:https://ted.europa.eu/en/notice/-/detail/360053-2026
-END:VEVENT
-BEGIN:VEVENT
-UID:557609-2026@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20261105
-DTEND;VALUE=DATE:20261106
-SUMMARY:Watch for re-tender: Appel à candidature pour l'aménagement\, la 
- réhabilitation et la consolidation des installations électriques du Port
-  de Commerce de Bastia.
-DESCRIPTION:Contract ends (estimate): 2027-05-05 (start + duration)\nBuyer:
-  EPCI-C\, Bastia\nIncumbent: SAS SOCIETE CORSE APPLICATION DES ENERGIES\, 
- SAS RAFFALLI PAUL MATHIEU\nAwarded value: EUR 600 k\nFramework agreement\n
- Award notice: https://ted.europa.eu/en/notice/-/detail/557609-2026
-URL:https://ted.europa.eu/en/notice/-/detail/557609-2026
 END:VEVENT
 BEGIN:VEVENT
 UID:333769-2026@retender-radar
@@ -5016,20 +5002,6 @@ DESCRIPTION:Contract ends (estimate): 2027-06-24 (start + duration)\nBuyer:
 URL:https://ted.europa.eu/en/notice/-/detail/443665-2026
 END:VEVENT
 BEGIN:VEVENT
-UID:455829-2026@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20261224
-DTEND;VALUE=DATE:20261225
-SUMMARY:Watch for re-tender: Entretien\, maintenance\, réalisation de trav
- aux neufs et fourniture de pièces détachées pour les réseaux d'arrosag
- e automatique de la Ville de Neuilly-sur-Seine (2 lots)
-DESCRIPTION:Contract ends (estimate): 2027-06-24 (start + duration)\nBuyer:
-  Ville de Neuilly-sur-Seine\, Neuilly-sur-Seine\nIncumbent: N 2 B ARROSAGE
- \, ESPACE ARROSAGE 2000\nAwarded value: EUR 1.1 M\nAward notice: https://t
- ed.europa.eu/en/notice/-/detail/455829-2026
-URL:https://ted.europa.eu/en/notice/-/detail/455829-2026
-END:VEVENT
-BEGIN:VEVENT
 UID:587367-2026@retender-radar
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20261224
@@ -5164,6 +5136,20 @@ DESCRIPTION:Contract ends (estimate): 2027-06-30 (end date in notice)\nBuye
  ork agreement\nAward notice: https://ted.europa.eu/en/notice/-/detail/4493
  10-2025
 URL:https://ted.europa.eu/en/notice/-/detail/449310-2025
+END:VEVENT
+BEGIN:VEVENT
+UID:455829-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20261230
+DTEND;VALUE=DATE:20261231
+SUMMARY:Watch for re-tender: Entretien\, maintenance\, réalisation de trav
+ aux neufs et fourniture de pièces détachées pour les réseaux d'arrosag
+ e automatique de la Ville de Neuilly-sur-Seine (2 lots)
+DESCRIPTION:Contract ends (estimate): 2027-06-30 (start + duration)\nBuyer:
+  Ville de Neuilly-sur-Seine\, Neuilly-sur-Seine\nIncumbent: N 2 B ARROSAGE
+ \, ESPACE ARROSAGE 2000\nAwarded value: EUR 1.1 M\nAward notice: https://t
+ ed.europa.eu/en/notice/-/detail/455829-2026
+URL:https://ted.europa.eu/en/notice/-/detail/455829-2026
 END:VEVENT
 BEGIN:VEVENT
 UID:455938-2026@retender-radar
@@ -5367,21 +5353,6 @@ DESCRIPTION:Contract ends (estimate): 2027-07-01 (start + duration)\nBuyer:
  es\nAwarded value: EUR 1.8 M\nAward notice: https://ted.europa.eu/en/notic
  e/-/detail/439059-2025
 URL:https://ted.europa.eu/en/notice/-/detail/439059-2025
-END:VEVENT
-BEGIN:VEVENT
-UID:440179-2025@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20270101
-DTEND;VALUE=DATE:20270102
-SUMMARY:Watch for re-tender: Marché de fourniture de combustibles\, d'expl
- oitation des installations collectives de chauffage\, de production ECS av
- ec gros entretien du patrimoine de TOIT ET JOIE- Poste Habitat
-DESCRIPTION:Contract ends (estimate): 2027-07-01 (start + duration)\nBuyer:
-  SA HLM Toit et Joie / POSTE HABITAT NORMANDIE\, Paris cedex 15 / Gisors\n
- Incumbent: CIEC S.A.S. (Société par Actions Simplifiée)\, Dalkia S.A\, 
- ENGIE Solutions\, ENGIE SOLUTIONS\nAwarded value: EUR 280 M\nFramework agr
- eement\nAward notice: https://ted.europa.eu/en/notice/-/detail/440179-2025
-URL:https://ted.europa.eu/en/notice/-/detail/440179-2025
 END:VEVENT
 BEGIN:VEVENT
 UID:460369-2026@retender-radar
@@ -5967,19 +5938,6 @@ DESCRIPTION:Contract ends (estimate): 2027-07-30 (start + duration)\nBuyer:
 URL:https://ted.europa.eu/en/notice/-/detail/535540-2026
 END:VEVENT
 BEGIN:VEVENT
-UID:567366-2026@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20270130
-DTEND;VALUE=DATE:20270131
-SUMMARY:Watch for re-tender: AAPC435A - Contrat d'exploitation de chauffage
-  collectif
-DESCRIPTION:Contract ends (estimate): 2027-07-30 (start + duration)\nBuyer:
-  STB - SAINTE BARBE SAS\, Freyming merlebach\nIncumbent: Missenard climati
- que\, ENGIE ENERGIE SERVICES ENGIE Solutions\, DALKIA\nAwarded value: EUR 
- 473 k\nAward notice: https://ted.europa.eu/en/notice/-/detail/567366-2026
-URL:https://ted.europa.eu/en/notice/-/detail/567366-2026
-END:VEVENT
-BEGIN:VEVENT
 UID:610615-2026@retender-radar
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270130
@@ -6159,6 +6117,20 @@ DESCRIPTION:Contract ends (estimate): 2027-08-03 (start + duration)\nBuyer:
   RESEAU 31\, Toulouse\nIncumbent: agtherm\nAwarded value: EUR 400 k\nAward
   notice: https://ted.europa.eu/en/notice/-/detail/549747-2026
 URL:https://ted.europa.eu/en/notice/-/detail/549747-2026
+END:VEVENT
+BEGIN:VEVENT
+UID:557609-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270203
+DTEND;VALUE=DATE:20270204
+SUMMARY:Watch for re-tender: Appel à candidature pour l'aménagement\, la 
+ réhabilitation et la consolidation des installations électriques du Port
+  de Commerce de Bastia.
+DESCRIPTION:Contract ends (estimate): 2027-08-03 (start + duration)\nBuyer:
+  EPCI-C\, Bastia\nIncumbent: SAS SOCIETE CORSE APPLICATION DES ENERGIES\, 
+ SAS RAFFALLI PAUL MATHIEU\nAwarded value: EUR 600 k\nFramework agreement\n
+ Award notice: https://ted.europa.eu/en/notice/-/detail/557609-2026
+URL:https://ted.europa.eu/en/notice/-/detail/557609-2026
 END:VEVENT
 BEGIN:VEVENT
 UID:581312-2026@retender-radar
@@ -7142,6 +7114,21 @@ DESCRIPTION:Contract ends (estimate): 2027-10-01 (start + duration)\nBuyer:
 URL:https://ted.europa.eu/en/notice/-/detail/13225-2026
 END:VEVENT
 BEGIN:VEVENT
+UID:440179-2025@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270401
+DTEND;VALUE=DATE:20270402
+SUMMARY:Watch for re-tender: Marché de fourniture de combustibles\, d'expl
+ oitation des installations collectives de chauffage\, de production ECS av
+ ec gros entretien du patrimoine de TOIT ET JOIE- Poste Habitat
+DESCRIPTION:Contract ends (estimate): 2027-10-01 (start + duration)\nBuyer:
+  SA HLM Toit et Joie / POSTE HABITAT NORMANDIE\, Paris cedex 15 / Gisors\n
+ Incumbent: CIEC S.A.S. (Société par Actions Simplifiée)\, Dalkia S.A\, 
+ ENGIE Solutions\, ENGIE SOLUTIONS\nAwarded value: EUR 280 M\nFramework agr
+ eement\nAward notice: https://ted.europa.eu/en/notice/-/detail/440179-2025
+URL:https://ted.europa.eu/en/notice/-/detail/440179-2025
+END:VEVENT
+BEGIN:VEVENT
 UID:576655-2024@retender-radar
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270401
@@ -7400,6 +7387,19 @@ DESCRIPTION:Contract ends (estimate): 2027-10-06 (start + duration)\nBuyer:
  ECT SECURITE\nAwarded value: EUR 21 k\nFramework agreement\nAward notice: 
  https://ted.europa.eu/en/notice/-/detail/724040-2026
 URL:https://ted.europa.eu/en/notice/-/detail/724040-2026
+END:VEVENT
+BEGIN:VEVENT
+UID:846647-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270406
+DTEND;VALUE=DATE:20270407
+SUMMARY:Watch for re-tender: Remplacement et entretien des pompes d'assaini
+ ssement sous vide du port
+DESCRIPTION:Contract ends (estimate): 2027-10-06 (start + duration)\nBuyer:
+  VILLE DE SAINT-TROPEZ\, SAINT-TROPEZ CEDEX 9\nIncumbent: SOC\nAwarded val
+ ue: EUR 107 k\nAward notice: https://ted.europa.eu/en/notice/-/detail/8466
+ 47-2026
+URL:https://ted.europa.eu/en/notice/-/detail/846647-2026
 END:VEVENT
 BEGIN:VEVENT
 UID:668161-2025@retender-radar
@@ -8162,19 +8162,6 @@ DESCRIPTION:Contract ends (estimate): 2027-11-21 (start + duration)\nBuyer:
 URL:https://ted.europa.eu/en/notice/-/detail/854726-2026
 END:VEVENT
 BEGIN:VEVENT
-UID:710156-2026@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20270522
-DTEND;VALUE=DATE:20270523
-SUMMARY:Watch for re-tender: 2026-SA0061_Maintenance des équipements des i
- nfrastructures réseaux du Département de la Moselle
-DESCRIPTION:Contract ends (estimate): 2027-11-22 (start + duration)\nBuyer:
-  Département de la Moselle\, Metz\nIncumbent: SPIE ICS\, SOCIETE FRANCAIS
- E DU RADIOTELEPHONE - SFR\nAwarded value: EUR 2.8 M\nFramework agreement\n
- Award notice: https://ted.europa.eu/en/notice/-/detail/710156-2026
-URL:https://ted.europa.eu/en/notice/-/detail/710156-2026
-END:VEVENT
-BEGIN:VEVENT
 UID:840711-2026@retender-radar
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270523
@@ -8424,6 +8411,19 @@ DESCRIPTION:Contract ends (estimate): 2027-12-04 (start + duration)\nBuyer:
   Cedex 9\nIncumbent: SPIE FACILITIES\nAwarded value: EUR 516 k\nAward noti
  ce: https://ted.europa.eu/en/notice/-/detail/822911-2025
 URL:https://ted.europa.eu/en/notice/-/detail/822911-2025
+END:VEVENT
+BEGIN:VEVENT
+UID:710156-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270605
+DTEND;VALUE=DATE:20270606
+SUMMARY:Watch for re-tender: 2026-SA0061_Maintenance des équipements des i
+ nfrastructures réseaux du Département de la Moselle
+DESCRIPTION:Contract ends (estimate): 2027-12-05 (start + duration)\nBuyer:
+  Département de la Moselle\, Metz\nIncumbent: SPIE ICS\, SOCIETE FRANCAIS
+ E DU RADIOTELEPHONE - SFR\nAwarded value: EUR 2.8 M\nFramework agreement\n
+ Award notice: https://ted.europa.eu/en/notice/-/detail/710156-2026
+URL:https://ted.europa.eu/en/notice/-/detail/710156-2026
 END:VEVENT
 BEGIN:VEVENT
 UID:818449-2025@retender-radar
@@ -10878,11 +10878,11 @@ END:VEVENT
 BEGIN:VEVENT
 UID:184177-2024@retender-radar
 DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20270928
-DTEND;VALUE=DATE:20270929
+DTSTART;VALUE=DATE:20270929
+DTEND;VALUE=DATE:20270930
 SUMMARY:Watch for re-tender: Maintenance préventive et corrective des ondu
  leurs et des groupes électrogènes du GHT Nord Franche-Comté.
-DESCRIPTION:Contract ends (estimate): 2028-03-28 (start + duration)\nBuyer:
+DESCRIPTION:Contract ends (estimate): 2028-03-29 (start + duration)\nBuyer:
   HOPITAL NORD FRANCHE COMTE\, Trevenans\nIncumbent: LEGRAND ENERGIES SOLUT
  IONS\, CAP GENERATEUR\nAwarded value: EUR 119 k\nFramework agreement\nAwar
  d notice: https://ted.europa.eu/en/notice/-/detail/184177-2024
@@ -11342,20 +11342,6 @@ DESCRIPTION:Contract ends (estimate): 2028-04-19 (end date in notice)\nBuye
 URL:https://ted.europa.eu/en/notice/-/detail/150398-2026
 END:VEVENT
 BEGIN:VEVENT
-UID:377765-2024@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20271019
-DTEND;VALUE=DATE:20271020
-SUMMARY:Watch for re-tender: Maintenance des réseaux biogaz\, torchères e
- t débitmètres sur les sites métropolitains Aix-Marseille-Provence
-DESCRIPTION:Contract ends (estimate): 2028-04-19 (start + duration)\nBuyer:
-  Métropole Aix Marseille Provence\, MARSEILLE\nIncumbent: GEOBIO\, PRODEV
- AL\, COMPAGNONS BATISSEURS PROVENCE\nAwarded value: EUR 386 k\nFramework a
- greement\nAward notice: https://ted.europa.eu/en/notice/-/detail/377765-20
- 24
-URL:https://ted.europa.eu/en/notice/-/detail/377765-2024
-END:VEVENT
-BEGIN:VEVENT
 UID:402383-2025@retender-radar
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20271020
@@ -11381,6 +11367,20 @@ DESCRIPTION:Contract ends (estimate): 2028-04-22 (start + duration)\nBuyer:
  HNOLOGY SERVICES\, ARTERIA\nAwarded value: EUR 5.2 M\nFramework agreement\
  nAward notice: https://ted.europa.eu/en/notice/-/detail/286159-2025
 URL:https://ted.europa.eu/en/notice/-/detail/286159-2025
+END:VEVENT
+BEGIN:VEVENT
+UID:377765-2024@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20271022
+DTEND;VALUE=DATE:20271023
+SUMMARY:Watch for re-tender: Maintenance des réseaux biogaz\, torchères e
+ t débitmètres sur les sites métropolitains Aix-Marseille-Provence
+DESCRIPTION:Contract ends (estimate): 2028-04-22 (start + duration)\nBuyer:
+  Métropole Aix Marseille Provence\, MARSEILLE\nIncumbent: GEOBIO\, PRODEV
+ AL\, COMPAGNONS BATISSEURS PROVENCE\nAwarded value: EUR 386 k\nFramework a
+ greement\nAward notice: https://ted.europa.eu/en/notice/-/detail/377765-20
+ 24
+URL:https://ted.europa.eu/en/notice/-/detail/377765-2024
 END:VEVENT
 BEGIN:VEVENT
 UID:249563-2024@retender-radar
@@ -11529,20 +11529,6 @@ DESCRIPTION:Contract ends (estimate): 2028-04-30 (start + duration)\nBuyer:
  ded value: EUR 19 k\nFramework agreement\nAward notice: https://ted.europa
  .eu/en/notice/-/detail/303529-2024
 URL:https://ted.europa.eu/en/notice/-/detail/303529-2024
-END:VEVENT
-BEGIN:VEVENT
-UID:321326-2026@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20271030
-DTEND;VALUE=DATE:20271031
-SUMMARY:Watch for re-tender: Maintenance préventive et curative des équip
- ements de CVC pour le compte du GHT du Rouergue
-DESCRIPTION:Contract ends (estimate): 2028-04-30 (start + duration)\nBuyer:
-  Centre Hospitalier de Rodez\, établissement support du GHT DU ROUERGUE\,
-  RODEZ\nIncumbent: MAINTENANCE EXPLOITATION TELEGESTION\nAwarded value: EU
- R 682 k\nAward notice: https://ted.europa.eu/en/notice/-/detail/321326-202
- 6
-URL:https://ted.europa.eu/en/notice/-/detail/321326-2026
 END:VEVENT
 BEGIN:VEVENT
 UID:268198-2024@retender-radar

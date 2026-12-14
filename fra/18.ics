@@ -166,20 +166,6 @@ DESCRIPTION:Contract ends (estimate): 2027-01-01 (start + duration)\nBuyer:
 URL:https://ted.europa.eu/en/notice/-/detail/475204-2026
 END:VEVENT
 BEGIN:VEVENT
-UID:772313-2025@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260701
-DTEND;VALUE=DATE:20260702
-SUMMARY:Watch for re-tender: Achat de vêtements de travail et d'équipemen
- ts de protection individuelle pour les besoins d'Orvitis\, Domanys\, Grand
-  Dole Habitat\, Chaumont Habitat et Hamaris.
-DESCRIPTION:Contract ends (estimate): 2027-01-01 (start + duration)\nBuyer:
-  IDELIANS\, Dijon\nIncumbent: TRENOIS DESCAMPS\, LYRECO France\, AUX TRAVA
- ILLEURS REUNIS\nAwarded value: EUR 105 k\nFramework agreement\nAward notic
- e: https://ted.europa.eu/en/notice/-/detail/772313-2025
-URL:https://ted.europa.eu/en/notice/-/detail/772313-2025
-END:VEVENT
-BEGIN:VEVENT
 UID:10953-2026@retender-radar
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20260706
@@ -458,11 +444,11 @@ END:VEVENT
 BEGIN:VEVENT
 UID:286449-2026@retender-radar
 DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20261007
-DTEND;VALUE=DATE:20261008
+DTSTART;VALUE=DATE:20261008
+DTEND;VALUE=DATE:20261009
 SUMMARY:Watch for re-tender: Habillement des sapeurs-pompiers du SDIS du Ch
  er et de ses services techniques
-DESCRIPTION:Contract ends (estimate): 2027-04-07 (start + duration)\nBuyer:
+DESCRIPTION:Contract ends (estimate): 2027-04-08 (start + duration)\nBuyer:
   SDIS du Cher\, BOURGES\nIncumbent: SAS KERMASPORT\, EUROPA KIMACHE\, EURL
   DI BARTOLOMEO BLANC\, MARCK ET BALSAN\nAwarded value: EUR 30 k\nFramework
   agreement\nAward notice: https://ted.europa.eu/en/notice/-/detail/286449-
@@ -1167,12 +1153,12 @@ END:VEVENT
 BEGIN:VEVENT
 UID:143234-2024@retender-radar
 DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20270820
-DTEND;VALUE=DATE:20270821
+DTSTART;VALUE=DATE:20270821
+DTEND;VALUE=DATE:20270822
 SUMMARY:Watch for re-tender: Fourniture de vêtements de ville\, vêtements
   de travail et d'équipements de protection individuelle (Epi) pour les ag
  ents de la Ville de Neuilly-Sur-Seine
-DESCRIPTION:Contract ends (estimate): 2028-02-20 (start + duration)\nBuyer:
+DESCRIPTION:Contract ends (estimate): 2028-02-21 (start + duration)\nBuyer:
   Commune de Neuilly-sur-Seine\, Neuilly-sur-Seine\nIncumbent: SAS CREA'TOP
  \, RS COMPONENTS\nAwarded value: EUR 1.0 M\nFramework agreement\nAward not
  ice: https://ted.europa.eu/en/notice/-/detail/143234-2024
