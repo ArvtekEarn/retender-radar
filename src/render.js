@@ -95,7 +95,7 @@ ${alt}
 <header><a href="${esc(up + pagePath(lang, 'index.html'))}">${esc(t.brand)}</a> · ${esc(t.tagline)}<span class="lang">${switcher}</span></header>
 <main>${body}</main>
 <footer>${t.footer} <a href="${esc(up + pagePath(lang, 'method.html'))}">${esc(M[lang].methodLink)}</a>.</footer>
-</body></html>
+<script data-counter="retender-radar">/* anonymous page-load count: no cookie, no id, no page URL */try{fetch('https://abacus.jasoncameron.dev/hit/arvtekearn-pages/retender-radar',{mode:'no-cors',credentials:'omit',cache:'no-store',keepalive:true,referrerPolicy:'no-referrer'}).catch(function(){})}catch(e){}</script></body></html>
 `;
 }
 
