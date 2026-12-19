@@ -5,33 +5,6 @@ CALSCALE:GREGORIAN
 X-WR-CALNAME:Re-tender Radar: Agriculture\, farming\, fishing and forestry 
  products (Germany)
 BEGIN:VEVENT
-UID:728461-2026@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260614
-DTEND;VALUE=DATE:20260615
-SUMMARY:Watch for re-tender: Lieferung Bäume und Sträucher für den Kommu
- nalbetrieb Krefeld AöR
-DESCRIPTION:Contract ends (estimate): 2026-12-14 (start + duration)\nBuyer:
-  Kommunalbetrieb Krefeld AöR\, Krefeld\nIncumbent: Baum & Bonheur GmbH\, 
- Lorberg Quality Plants GmbH & Co KG\, Wilhelm Ley GmbH\nAwarded value: EUR
-  424 k\nAward notice: https://ted.europa.eu/en/notice/-/detail/728461-2026
-URL:https://ted.europa.eu/en/notice/-/detail/728461-2026
-END:VEVENT
-BEGIN:VEVENT
-UID:374752-2026@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260618
-DTEND;VALUE=DATE:20260619
-SUMMARY:Watch for re-tender: Lieferung von Faschinen für den Küstenschutz
-  (19 Lose)
-DESCRIPTION:Contract ends (estimate): 2026-12-18 (end date in notice)\nBuye
- r: Landesbetrieb für Küstenschutz (LKN.SH)\, Husum\, Nordsee\nIncumbent:
-  Max Kemski\, Jürgen Oellrich GmbH\, C&D Ölservice GmbH\, Heinrich Tepke
- r GmbH & Co. KG\nAwarded value: EUR 1.6 M\nAward notice: https://ted.europ
- a.eu/en/notice/-/detail/374752-2026
-URL:https://ted.europa.eu/en/notice/-/detail/374752-2026
-END:VEVENT
-BEGIN:VEVENT
 UID:266508-2025@retender-radar
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20260701

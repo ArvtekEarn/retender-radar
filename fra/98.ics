@@ -626,6 +626,19 @@ DESCRIPTION:Contract ends (estimate): 2027-06-30 (end date in notice)\nBuye
 URL:https://ted.europa.eu/en/notice/-/detail/807760-2025
 END:VEVENT
 BEGIN:VEVENT
+UID:876206-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20261230
+DTEND;VALUE=DATE:20261231
+SUMMARY:Watch for re-tender: Déplacements professionnels individuels et de
+  petits groupes (jusqu'à 9 personnes)
+DESCRIPTION:Contract ends (estimate): 2027-06-30 (end date in notice)\nBuye
+ r: Ville de Lyon\, Lyon cedex 01\nIncumbent: HAVAS VOYAGES\nAwarded value:
+  EUR 3.0 M\nFramework agreement\nAward notice: https://ted.europa.eu/en/no
+ tice/-/detail/876206-2026
+URL:https://ted.europa.eu/en/notice/-/detail/876206-2026
+END:VEVENT
+BEGIN:VEVENT
 UID:480685-2026@retender-radar
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270107
@@ -1059,6 +1072,20 @@ DESCRIPTION:Contract ends (estimate): 2028-02-02 (start + duration)\nBuyer:
 URL:https://ted.europa.eu/en/notice/-/detail/82261-2026
 END:VEVENT
 BEGIN:VEVENT
+UID:882989-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270815
+DTEND;VALUE=DATE:20270816
+SUMMARY:Watch for re-tender: REALISATION DES MANUTENTIONS DANS LE CADRE DU 
+ TRANSFERT DU CENTRE HOSPITALIER UNVIVERSITAIRE DE GUYANE - SITE CAYENNE (C
+ HC)
+DESCRIPTION:Contract ends (estimate): 2028-02-15 (start + duration)\nBuyer:
+  Centre Hospitalier de Cayenne "Andrée ROSEMON"\, Cayenne Cedex\nIncumben
+ t: AGS Guyane\nAwarded value: EUR 400 k\nFramework agreement\nAward notice
+ : https://ted.europa.eu/en/notice/-/detail/882989-2026
+URL:https://ted.europa.eu/en/notice/-/detail/882989-2026
+END:VEVENT
+BEGIN:VEVENT
 UID:150848-2024@retender-radar
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270819
@@ -1298,5 +1325,18 @@ DESCRIPTION:Contract ends (estimate): 2028-06-02 (start + duration)\nBuyer:
  ION EQUIPEMENTS\nAwarded value: EUR 1.9 M\nAward notice: https://ted.europ
  a.eu/en/notice/-/detail/372356-2025
 URL:https://ted.europa.eu/en/notice/-/detail/372356-2025
+END:VEVENT
+BEGIN:VEVENT
+UID:364656-2024@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20271217
+DTEND;VALUE=DATE:20271218
+SUMMARY:Watch for re-tender: ENTRETIEN\, CONTROLE ET REPARATION DES TEXTILE
+ S DE FEU
+DESCRIPTION:Contract ends (estimate): 2028-06-17 (start + duration)\nBuyer:
+  SDIS (17)\, Perigny\nIncumbent: EPI SERVICES\nAwarded value: EUR 600 k\nF
+ ramework agreement\nAward notice: https://ted.europa.eu/en/notice/-/detail
+ /364656-2024
+URL:https://ted.europa.eu/en/notice/-/detail/364656-2024
 END:VEVENT
 END:VCALENDAR

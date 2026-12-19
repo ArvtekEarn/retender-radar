@@ -4,80 +4,6 @@ PRODID:-//ArvtekEarn//Re-tender Radar//EN
 CALSCALE:GREGORIAN
 X-WR-CALNAME:Re-tender Radar: Agricultural machinery (Germany)
 BEGIN:VEVENT
-UID:155265-2026@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260615
-DTEND;VALUE=DATE:20260616
-SUMMARY:Watch for re-tender: Lieferung eines Harvesters
-DESCRIPTION:Contract ends (estimate): 2026-12-15 (end date in notice)\nBuye
- r: Staatsbetrieb Sachsenforst Geschäftsleitung\, Pirna OT Graupa\nIncumbe
- nt: Komatsu Forest GmbH\nAward notice: https://ted.europa.eu/en/notice/-/d
- etail/155265-2026
-URL:https://ted.europa.eu/en/notice/-/detail/155265-2026
-END:VEVENT
-BEGIN:VEVENT
-UID:80717-2026@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260615
-DTEND;VALUE=DATE:20260616
-SUMMARY:Watch for re-tender: Lieferung eines Forwarders
-DESCRIPTION:Contract ends (estimate): 2026-12-15 (end date in notice)\nBuye
- r: Staatsbetrieb Sachsenforst Geschäftsleitung\, Pirna OT Graupa\nIncumbe
- nt: FOREX GmbH & Co.KG.\nAward notice: https://ted.europa.eu/en/notice/-/d
- etail/80717-2026
-URL:https://ted.europa.eu/en/notice/-/detail/80717-2026
-END:VEVENT
-BEGIN:VEVENT
-UID:595697-2026@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260617
-DTEND;VALUE=DATE:20260618
-SUMMARY:Watch for re-tender: Wiesenmulcher
-DESCRIPTION:Contract ends (estimate): 2026-12-17 (end date in notice)\nBuye
- r: Landesbetrieb Forst Brandenburg\, Eberswalde\nIncumbent: TLG Handels Gm
- bH\nAward notice: https://ted.europa.eu/en/notice/-/detail/595697-2026
-URL:https://ted.europa.eu/en/notice/-/detail/595697-2026
-END:VEVENT
-BEGIN:VEVENT
-UID:171919-2025@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260618
-DTEND;VALUE=DATE:20260619
-SUMMARY:Watch for re-tender: Lieferung eines Forstschleppers für den städ
- tischen Forstbetrieb
-DESCRIPTION:Contract ends (estimate): 2026-12-18 (end date in notice)\nBuye
- r: Stadt Ettlingen - Justitiariat - Zentrale Vergabestelle\, Ettlingen\nIn
- cumbent: Kälber Landmaschinen GmbH\nAward notice: https://ted.europa.eu/e
- n/notice/-/detail/171919-2025
-URL:https://ted.europa.eu/en/notice/-/detail/171919-2025
-END:VEVENT
-BEGIN:VEVENT
-UID:213705-2026@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260618
-DTEND;VALUE=DATE:20260619
-SUMMARY:Watch for re-tender: Beschaffung von einem Harvester und einem Forw
- arder
-DESCRIPTION:Contract ends (estimate): 2026-12-18 (end date in notice)\nBuye
- r: Landesforstanstalt Mecklenburg-Vorpommern\, Malchin\nIncumbent: Wahlers
-  Forsttechnik GmbH & Co. KG\nAward notice: https://ted.europa.eu/en/notice
- /-/detail/213705-2026
-URL:https://ted.europa.eu/en/notice/-/detail/213705-2026
-END:VEVENT
-BEGIN:VEVENT
-UID:532714-2026@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260618
-DTEND;VALUE=DATE:20260619
-SUMMARY:Watch for re-tender: Lieferung von 2 Traktoren für den Fachbereich
-  51
-DESCRIPTION:Contract ends (estimate): 2026-12-18 (end date in notice)\nBuye
- r: Landesbetrieb für Küstenschutz (LKN.SH)\, Husum\, Nordsee\nIncumbent:
-  Wüstenberg Landtechnik GmbH & Co.KG\nAwarded value: EUR 283 k\nAward not
- ice: https://ted.europa.eu/en/notice/-/detail/532714-2026
-URL:https://ted.europa.eu/en/notice/-/detail/532714-2026
-END:VEVENT
-BEGIN:VEVENT
 UID:151090-2026@retender-radar
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20260622
@@ -657,6 +583,20 @@ DESCRIPTION:Contract ends (estimate): 2027-12-31 (end date in notice)\nBuye
  nFramework agreement\nAward notice: https://ted.europa.eu/en/notice/-/deta
  il/631441-2026
 URL:https://ted.europa.eu/en/notice/-/detail/631441-2026
+END:VEVENT
+BEGIN:VEVENT
+UID:871466-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270701
+DTEND;VALUE=DATE:20270702
+SUMMARY:Watch for re-tender: Lieferung eines Forstspezialschlepper mit Knic
+ klenkung\, Doppeltrommelseilwinde und Rückekran für die HRO
+DESCRIPTION:Contract ends (estimate): 2027-12-31 (end date in notice)\nBuye
+ r: Hanse- und Universitätsstadt Rostock\, Die Oberbürgermeisterin\, Rech
+ ts- und Vergabeamt\, SG Zentrale Vergabe und Beschaffung\, Rostock\nIncumb
+ ent: Hohenloher Spezial-Maschinenbau GmbH & Co. KG\nAward notice: https://
+ ted.europa.eu/en/notice/-/detail/871466-2026
+URL:https://ted.europa.eu/en/notice/-/detail/871466-2026
 END:VEVENT
 BEGIN:VEVENT
 UID:680879-2026@retender-radar

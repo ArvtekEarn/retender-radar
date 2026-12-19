@@ -5,42 +5,6 @@ CALSCALE:GREGORIAN
 X-WR-CALNAME:Re-tender Radar: Medical equipment and pharmaceuticals (Belgiu
  m)
 BEGIN:VEVENT
-UID:718526-2026@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260614
-DTEND;VALUE=DATE:20260615
-SUMMARY:Watch for re-tender: Equipements d'autotransfusion peropératoires
-DESCRIPTION:Contract ends (estimate): 2026-12-14 (end date in notice)\nBuye
- r: ASBL CHU HELORA\, MONS\nIncumbent: LIVANOVA BELGIUM NV\nAwarded value: 
- EUR 630 k\nAward notice: https://ted.europa.eu/en/notice/-/detail/718526-2
- 026
-URL:https://ted.europa.eu/en/notice/-/detail/718526-2026
-END:VEVENT
-BEGIN:VEVENT
-UID:711965-2026@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260616
-DTEND;VALUE=DATE:20260617
-SUMMARY:Watch for re-tender: upgrade de la table de coronarographie
-DESCRIPTION:Contract ends (estimate): 2026-12-16 (end date in notice)\nBuye
- r: CHR de la Haute Senne\, Soignies\nIncumbent: GE HEALTHCARE\nAwarded val
- ue: EUR 486 k\nAward notice: https://ted.europa.eu/en/notice/-/detail/7119
- 65-2026
-URL:https://ted.europa.eu/en/notice/-/detail/711965-2026
-END:VEVENT
-BEGIN:VEVENT
-UID:722761-2026@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260617
-DTEND;VALUE=DATE:20260618
-SUMMARY:Watch for re-tender: SYSTÈME DE TOMOGRAPHIE VOLUMIQUE À FAISCEAU 
- CONIQUE (CBCT)
-DESCRIPTION:Contract ends (estimate): 2026-12-17 (start + duration)\nBuyer:
-  ASBL CHU HELORA\, MONS\nIncumbent: EKI'P DENTAL SA\nAwarded value: EUR 13
- 4 k\nAward notice: https://ted.europa.eu/en/notice/-/detail/722761-2026
-URL:https://ted.europa.eu/en/notice/-/detail/722761-2026
-END:VEVENT
-BEGIN:VEVENT
 UID:795910-2024@retender-radar
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20260620
@@ -143,6 +107,20 @@ DESCRIPTION:Contract ends (estimate): 2027-01-08 (end date in notice)\nBuye
  lue: EUR 432 k\nAward notice: https://ted.europa.eu/en/notice/-/detail/866
  480-2026
 URL:https://ted.europa.eu/en/notice/-/detail/866480-2026
+END:VEVENT
+BEGIN:VEVENT
+UID:868797-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20260713
+DTEND;VALUE=DATE:20260714
+SUMMARY:Watch for re-tender: Levering\, plaatsing\, indienststelling\, ople
+ iding en onderhoud van een incubator voor hemoculturen met hun verbruiksgo
+ ederen met verplicht plaatsbezoek 10 september.
+DESCRIPTION:Contract ends (estimate): 2027-01-13 (end date in notice)\nBuye
+ r: AZ Sint-Jan Brugge AV\, Brugge\nIncumbent: bioMérieux Benelux\nAwarded
+  value: EUR 1.6 M\nAward notice: https://ted.europa.eu/en/notice/-/detail/
+ 868797-2026
+URL:https://ted.europa.eu/en/notice/-/detail/868797-2026
 END:VEVENT
 BEGIN:VEVENT
 UID:854103-2026@retender-radar
@@ -629,6 +607,20 @@ DESCRIPTION:Contract ends (estimate): 2027-05-11 (end date in notice)\nBuye
 URL:https://ted.europa.eu/en/notice/-/detail/320558-2025
 END:VEVENT
 BEGIN:VEVENT
+UID:869469-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20261123
+DTEND;VALUE=DATE:20261124
+SUMMARY:Watch for re-tender: Levering\, plaatsing\, indienststelling\, ople
+ iding en onderhoud van een 1\,5T High End MRI toestel Met verplicht plaats
+ bezoek op 14 juli 2026
+DESCRIPTION:Contract ends (estimate): 2027-05-23 (end date in notice)\nBuye
+ r: AZ Sint-Jan Brugge AV\, Brugge\nIncumbent: GE HEALTHCARE\nAwarded value
+ : EUR 2.5 M\nAward notice: https://ted.europa.eu/en/notice/-/detail/869469
+ -2026
+URL:https://ted.europa.eu/en/notice/-/detail/869469-2026
+END:VEVENT
+BEGIN:VEVENT
 UID:764089-2026@retender-radar
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20261201
@@ -808,6 +800,19 @@ DESCRIPTION:Contract ends (estimate): 2027-09-08 (start + duration (unit gu
  hcare Netherlands B.V.\nAwarded value: EUR 854 k\nAward notice: https://te
  d.europa.eu/en/notice/-/detail/685058-2023
 URL:https://ted.europa.eu/en/notice/-/detail/685058-2023
+END:VEVENT
+BEGIN:VEVENT
+UID:874625-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270308
+DTEND;VALUE=DATE:20270309
+SUMMARY:Watch for re-tender: Fourniture\, installation et mise en service d
+ 'un autoclave pour l'animalerie SPF de l'ULiège\, y compris la formation
+DESCRIPTION:Contract ends (estimate): 2027-09-08 (start + duration)\nBuyer:
+  Université de Liège\, Liège\nIncumbent: Palex Belgium\nAwarded value: 
+ EUR 333 k\nAward notice: https://ted.europa.eu/en/notice/-/detail/874625-2
+ 026
+URL:https://ted.europa.eu/en/notice/-/detail/874625-2026
 END:VEVENT
 BEGIN:VEVENT
 UID:647677-2025@retender-radar
@@ -2336,5 +2341,32 @@ DESCRIPTION:Contract ends (estimate): 2028-06-12 (start + duration)\nBuyer:
  ramework agreement\nAward notice: https://ted.europa.eu/en/notice/-/detail
  /608526-2024
 URL:https://ted.europa.eu/en/notice/-/detail/608526-2024
+END:VEVENT
+BEGIN:VEVENT
+UID:460941-2024@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20271216
+DTEND;VALUE=DATE:20271217
+SUMMARY:Watch for re-tender: Acquisition et installation de matériel d'end
+ oscopie pour le service de Pneumologie et consommables
+DESCRIPTION:Contract ends (estimate): 2028-06-16 (end date in notice)\nBuye
+ r: CHR Verviers\, Verviers\nIncumbent: Duomed Belgium SA\nAwarded value: E
+ UR 349 k\nAward notice: https://ted.europa.eu/en/notice/-/detail/460941-20
+ 24
+URL:https://ted.europa.eu/en/notice/-/detail/460941-2024
+END:VEVENT
+BEGIN:VEVENT
+UID:384781-2024@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20271219
+DTEND;VALUE=DATE:20271220
+SUMMARY:Watch for re-tender: La fourniture de matériel d’oxygénothérap
+ ie et d’aérosolthérapie
+DESCRIPTION:Contract ends (estimate): 2028-06-19 (start + duration (unit gu
+ essed))\nBuyer: Centrale de Négociation pour les Achats Hospitaliers\, Er
+ pent\nIncumbent: Intersurgical Benelux BV\, Medline International Belgium\
+ nFramework agreement\nAward notice: https://ted.europa.eu/en/notice/-/deta
+ il/384781-2024
+URL:https://ted.europa.eu/en/notice/-/detail/384781-2024
 END:VEVENT
 END:VCALENDAR

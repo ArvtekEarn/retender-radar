@@ -4,44 +4,6 @@ PRODID:-//ArvtekEarn//Re-tender Radar//EN
 CALSCALE:GREGORIAN
 X-WR-CALNAME:Re-tender Radar: Transport equipment (Belgium)
 BEGIN:VEVENT
-UID:831493-2026@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260615
-DTEND;VALUE=DATE:20260616
-SUMMARY:Watch for re-tender: PE 20260008 - LOCATION D'UNE BALAYEUSE AVEC OP
- TION D'ACHAT
-DESCRIPTION:Contract ends (estimate): 2026-12-15 (end date in notice)\nBuye
- r: Commune de Ramillies\, Ramillies\nIncumbent: I.T.M. Sales and Services\
- nAwarded value: EUR 327 k\nAward notice: https://ted.europa.eu/en/notice/-
- /detail/831493-2026
-URL:https://ted.europa.eu/en/notice/-/detail/831493-2026
-END:VEVENT
-BEGIN:VEVENT
-UID:658663-2026@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260616
-DTEND;VALUE=DATE:20260617
-SUMMARY:Watch for re-tender: Dienstwagens Nederland (P4) - Erkenningssystee
- m voor de aankoop van wagens
-DESCRIPTION:Contract ends (estimate): 2026-12-16 (end date in notice)\nBuye
- r: North Sea Port Flanders nv van publiek recht\, Gent\nIncumbent: Automob
- ielbedrijf Moret BV\nAwarded value: EUR 251 k\nAward notice: https://ted.e
- uropa.eu/en/notice/-/detail/658663-2026
-URL:https://ted.europa.eu/en/notice/-/detail/658663-2026
-END:VEVENT
-BEGIN:VEVENT
-UID:851017-2025@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260616
-DTEND;VALUE=DATE:20260617
-SUMMARY:Watch for re-tender: Contre-rails
-DESCRIPTION:Contract ends (estimate): 2026-12-16 (start + duration)\nBuyer:
-  Infrabel sa\, Sint-Gillis\nIncumbent: Voest-Alpine Schienen\nFramework ag
- reement\nAward notice: https://ted.europa.eu/en/notice/-/detail/851017-202
- 5
-URL:https://ted.europa.eu/en/notice/-/detail/851017-2025
-END:VEVENT
-BEGIN:VEVENT
 UID:793223-2024@retender-radar
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20260630
@@ -454,6 +416,18 @@ DESCRIPTION:Contract ends (estimate): 2027-04-02 (end date in notice)\nBuye
  EUR 237 k\nFramework agreement\nAward notice: https://ted.europa.eu/en/not
  ice/-/detail/238256-2025
 URL:https://ted.europa.eu/en/notice/-/detail/238256-2025
+END:VEVENT
+BEGIN:VEVENT
+UID:874427-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20261008
+DTEND;VALUE=DATE:20261009
+SUMMARY:Watch for re-tender: Aankoop van een veegwagen
+DESCRIPTION:Contract ends (estimate): 2027-04-08 (end date in notice)\nBuye
+ r: Gemeente Bocholt\, BOCHOLT\nIncumbent: Frissen Groen Techniek BV\nAward
+ ed value: EUR 234 k\nAward notice: https://ted.europa.eu/en/notice/-/detai
+ l/874427-2026
+URL:https://ted.europa.eu/en/notice/-/detail/874427-2026
 END:VEVENT
 BEGIN:VEVENT
 UID:529825-2026@retender-radar
@@ -1462,5 +1436,17 @@ DESCRIPTION:Contract ends (estimate): 2028-06-03 (start + duration (unit gu
  & Co nv\nAwarded value: EUR 1.3 M\nFramework agreement\nAward notice: http
  s://ted.europa.eu/en/notice/-/detail/514883-2024
 URL:https://ted.europa.eu/en/notice/-/detail/514883-2024
+END:VEVENT
+BEGIN:VEVENT
+UID:792984-2024@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20271216
+DTEND;VALUE=DATE:20271217
+SUMMARY:Watch for re-tender: RAAM_2024_PATRIMONIUMBEHEER_wagenpark Woonboog
+ _personenwagens en bestelwagens_ID2664
+DESCRIPTION:Contract ends (estimate): 2028-06-16 (end date in notice)\nBuye
+ r: WOONBOOG\, Turnhout\nIncumbent: not published\nFramework agreement\nAwa
+ rd notice: https://ted.europa.eu/en/notice/-/detail/792984-2024
+URL:https://ted.europa.eu/en/notice/-/detail/792984-2024
 END:VEVENT
 END:VCALENDAR

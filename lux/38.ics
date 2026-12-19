@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ArvtekEarn//Re-tender Radar//EN
+CALSCALE:GREGORIAN
+X-WR-CALNAME:Re-tender Radar: Laboratory\, optical and precision equipment 
+ (Luxembourg)
+BEGIN:VEVENT
+UID:875675-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270209
+DTEND;VALUE=DATE:20270210
+SUMMARY:Watch for re-tender: Purchase of Two Portable Gamma Ray Imaging Spe
+ ctrometers
+DESCRIPTION:Contract ends (estimate): 2027-08-09 (start + duration)\nBuyer:
+  European Commission\, DG ENER - Energy\, LUXEMBOURG\nIncumbent: Scannix\n
+ Awarded value: EUR 299 k\nAward notice: https://ted.europa.eu/en/notice/-/
+ detail/875675-2026
+URL:https://ted.europa.eu/en/notice/-/detail/875675-2026
+END:VEVENT
+END:VCALENDAR

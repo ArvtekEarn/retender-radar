@@ -4,19 +4,6 @@ PRODID:-//ArvtekEarn//Re-tender Radar//EN
 CALSCALE:GREGORIAN
 X-WR-CALNAME:Re-tender Radar: Installation services (France)
 BEGIN:VEVENT
-UID:841438-2025@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260615
-DTEND;VALUE=DATE:20260616
-SUMMARY:Watch for re-tender: Location de groupes électrogènes\, matériel
- s de raccordement et signalisations
-DESCRIPTION:Contract ends (estimate): 2026-12-15 (start + duration)\nBuyer:
-  SRD - Energies (86)\, Poitiers\nIncumbent: LOCASER\nAwarded value: EUR 16
- 8 k\nFramework agreement\nAward notice: https://ted.europa.eu/en/notice/-/
- detail/841438-2025
-URL:https://ted.europa.eu/en/notice/-/detail/841438-2025
-END:VEVENT
-BEGIN:VEVENT
 UID:344083-2026@retender-radar
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20260630
@@ -741,5 +728,18 @@ DESCRIPTION:Contract ends (estimate): 2028-06-03 (start + duration)\nBuyer:
   600 k\nFramework agreement\nAward notice: https://ted.europa.eu/en/notice
  /-/detail/347498-2024
 URL:https://ted.europa.eu/en/notice/-/detail/347498-2024
+END:VEVENT
+BEGIN:VEVENT
+UID:271201-2024@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20271217
+DTEND;VALUE=DATE:20271218
+SUMMARY:Watch for re-tender: Marché maintenance et d'installation de syst
+ èmes de vidéosurveillance multi-sites sur le patrimoine de MC HABITAT
+DESCRIPTION:Contract ends (estimate): 2028-06-17 (start + duration (unit gu
+ essed))\nBuyer: MC HABITAT\, Chelles\nIncumbent: ISOPROTECH\nAwarded value
+ : EUR 423 k\nAward notice: https://ted.europa.eu/en/notice/-/detail/271201
+ -2024
+URL:https://ted.europa.eu/en/notice/-/detail/271201-2024
 END:VEVENT
 END:VCALENDAR

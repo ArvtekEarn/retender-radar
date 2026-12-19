@@ -4,43 +4,6 @@ PRODID:-//ArvtekEarn//Re-tender Radar//EN
 CALSCALE:GREGORIAN
 X-WR-CALNAME:Re-tender Radar: Research and development services (Germany)
 BEGIN:VEVENT
-UID:24216-2026@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260615
-DTEND;VALUE=DATE:20260616
-SUMMARY:Watch for re-tender: Leistungen zum Betrieb einer Sächsischen Komp
- etenzstelle für Wasserstoff
-DESCRIPTION:Contract ends (estimate): 2026-12-15 (start + duration)\nBuyer:
-  Sächsisches Staatsministerium für Wirtschaft\, Arbeit\, Energie und Kli
- maschutz\, Dresden\nIncumbent: Energy Saxony e.V.\nFramework agreement\nAw
- ard notice: https://ted.europa.eu/en/notice/-/detail/24216-2026
-URL:https://ted.europa.eu/en/notice/-/detail/24216-2026
-END:VEVENT
-BEGIN:VEVENT
-UID:577241-2026@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260617
-DTEND;VALUE=DATE:20260618
-SUMMARY:Watch for re-tender: Kultivierung und Prozessierung einer Ölhefe
-DESCRIPTION:Contract ends (estimate): 2026-12-17 (start + duration)\nBuyer:
-  Technische Universität München\, München\nIncumbent: Fraunhofer-Zentru
- m für Chemisch-Biotechnologische Prozesse\nAward notice: https://ted.euro
- pa.eu/en/notice/-/detail/577241-2026
-URL:https://ted.europa.eu/en/notice/-/detail/577241-2026
-END:VEVENT
-BEGIN:VEVENT
-UID:107672-2024@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260618
-DTEND;VALUE=DATE:20260619
-SUMMARY:Watch for re-tender: Beschichtungs von Teleskopspiegel
-DESCRIPTION:Contract ends (estimate): 2026-12-18 (end date in notice)\nBuye
- r: Max-Planck-Institut für Sonnensystemforschung\, Göttingen\nIncumbent:
-  optiX fab GmbH\nAward notice: https://ted.europa.eu/en/notice/-/detail/10
- 7672-2024
-URL:https://ted.europa.eu/en/notice/-/detail/107672-2024
-END:VEVENT
-BEGIN:VEVENT
 UID:11085-2025@retender-radar
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20260620
@@ -3653,5 +3616,29 @@ DESCRIPTION:Contract ends (estimate): 2028-06-13 (start + duration)\nBuyer:
  Disposal of Radioactive Waste (NAGRA)\nAwarded value: EUR 266 k\nAward not
  ice: https://ted.europa.eu/en/notice/-/detail/389059-2025
 URL:https://ted.europa.eu/en/notice/-/detail/389059-2025
+END:VEVENT
+BEGIN:VEVENT
+UID:879778-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20271214
+DTEND;VALUE=DATE:20271215
+SUMMARY:Watch for re-tender: European Social Survey (ESS)
+DESCRIPTION:Contract ends (estimate): 2028-06-14 (start + duration)\nBuyer:
+  GESIS Leibniz-Institut für Sozialwissenschaften\, Mannheim\nIncumbent: V
+ erian\, Mantle Germany GmbH\nAward notice: https://ted.europa.eu/en/notice
+ /-/detail/879778-2026
+URL:https://ted.europa.eu/en/notice/-/detail/879778-2026
+END:VEVENT
+BEGIN:VEVENT
+UID:341483-2024@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20271217
+DTEND;VALUE=DATE:20271218
+SUMMARY:Watch for re-tender: CRO Fire-9 PORT
+DESCRIPTION:Contract ends (estimate): 2028-06-17 (start + duration (unit gu
+ essed))\nBuyer: Charité - Universitätsmedizin Berlin\, Berlin\nIncumbent
+ : Institut für Klinische Krebsforschung IKF GmbH\nAwarded value: EUR 1\nA
+ ward notice: https://ted.europa.eu/en/notice/-/detail/341483-2024
+URL:https://ted.europa.eu/en/notice/-/detail/341483-2024
 END:VEVENT
 END:VCALENDAR

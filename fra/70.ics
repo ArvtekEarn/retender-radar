@@ -487,6 +487,19 @@ DESCRIPTION:Contract ends (estimate): 2027-12-07 (start + duration)\nBuyer:
 URL:https://ted.europa.eu/en/notice/-/detail/861827-2026
 END:VEVENT
 BEGIN:VEVENT
+UID:870035-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270609
+DTEND;VALUE=DATE:20270610
+SUMMARY:Watch for re-tender: MISSION DE MANDAT POUR LA GESTION DU POLE MEDI
+ A DE LA BELLE DE MAI
+DESCRIPTION:Contract ends (estimate): 2027-12-09 (start + duration)\nBuyer:
+  Ville de Marseille\, Marseille Cedex 20\nIncumbent: VALMONT MAINE IMMOBIL
+ IER TERTIAIRE\nAwarded value: EUR 96 k\nAward notice: https://ted.europa.e
+ u/en/notice/-/detail/870035-2026
+URL:https://ted.europa.eu/en/notice/-/detail/870035-2026
+END:VEVENT
+BEGIN:VEVENT
 UID:269083-2024@retender-radar
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270630

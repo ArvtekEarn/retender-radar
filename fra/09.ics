@@ -5,35 +5,6 @@ CALSCALE:GREGORIAN
 X-WR-CALNAME:Re-tender Radar: Petroleum\, fuel\, electricity and energy (Fr
  ance)
 BEGIN:VEVENT
-UID:99559-2026@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260615
-DTEND;VALUE=DATE:20260616
-SUMMARY:Watch for re-tender: FOURNITURE DE CARBURANTS ET PRESTATIONS ASSOCI
- EES POUR LES BESOINS DE LA COMMUNAUTE DE COMMUNES SUD VENDEE LITTORAL - 6 
- lots
-DESCRIPTION:Contract ends (estimate): 2026-12-15 (start + duration)\nBuyer:
-  Communauté de Communes Sud Vendée Littoral\, LUÇON\nIncumbent: DKV EUR
- O SERVICE GmbH + Co. KG\, Greenway\, TotalEnergies Proxi Nord-Ouest (sas).
-  – T-PNO\, SAS PICOTY OUEST\, Oleo100- SAIPOL\nAwarded value: EUR 2.7 M\
- nFramework agreement\nAward notice: https://ted.europa.eu/en/notice/-/deta
- il/99559-2026
-URL:https://ted.europa.eu/en/notice/-/detail/99559-2026
-END:VEVENT
-BEGIN:VEVENT
-UID:13129-2026@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260616
-DTEND;VALUE=DATE:20260617
-SUMMARY:Watch for re-tender: Fourniture de carburant en station-service et 
- services associés par cartes accréditives
-DESCRIPTION:Contract ends (estimate): 2026-12-16 (start + duration)\nBuyer:
-  Mairie de Coueron\, Coueron\nIncumbent: FLEET PRO\nAwarded value: EUR 70 
- k\nFramework agreement\nAward notice: https://ted.europa.eu/en/notice/-/de
- tail/13129-2026
-URL:https://ted.europa.eu/en/notice/-/detail/13129-2026
-END:VEVENT
-BEGIN:VEVENT
 UID:869655-2025@retender-radar
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20260623
@@ -1171,6 +1142,20 @@ DESCRIPTION:Contract ends (estimate): 2027-10-31 (end date in notice)\nBuye
 URL:https://ted.europa.eu/en/notice/-/detail/823984-2026
 END:VEVENT
 BEGIN:VEVENT
+UID:881217-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270501
+DTEND;VALUE=DATE:20270502
+SUMMARY:Watch for re-tender: FOURNITURES DE CARBURANTS POUR LES 3 SITES DE 
+ LA COMMUNE DE FLEURY D'AUDE ( Saint-Pierre La Mer\, Fleury d'Aude\, Les Ca
+ banes de Fleury)
+DESCRIPTION:Contract ends (estimate): 2027-11-01 (end date in notice)\nBuye
+ r: Mairie de Fleury d'Aude\, Fleury D'Aude\nIncumbent: BOURREL\nAwarded va
+ lue: EUR 118 k\nFramework agreement\nAward notice: https://ted.europa.eu/e
+ n/notice/-/detail/881217-2026
+URL:https://ted.europa.eu/en/notice/-/detail/881217-2026
+END:VEVENT
+BEGIN:VEVENT
 UID:864821-2026@retender-radar
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270502
@@ -1252,6 +1237,19 @@ DESCRIPTION:Contract ends (estimate): 2027-11-18 (start + duration)\nBuyer:
 URL:https://ted.europa.eu/en/notice/-/detail/716821-2024
 END:VEVENT
 BEGIN:VEVENT
+UID:880688-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270518
+DTEND;VALUE=DATE:20270519
+SUMMARY:Watch for re-tender: Fourniture en électricité et services associ
+ és
+DESCRIPTION:Contract ends (estimate): 2027-11-18 (start + duration)\nBuyer:
+  SEM BRETAGNE ARMOR PECHE\, Saint brieuc\nIncumbent: HELLIO SOLUTIONS\nAwa
+ rded value: EUR 359 k\nAward notice: https://ted.europa.eu/en/notice/-/det
+ ail/880688-2026
+URL:https://ted.europa.eu/en/notice/-/detail/880688-2026
+END:VEVENT
+BEGIN:VEVENT
 UID:453533-2024@retender-radar
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270519
@@ -1328,6 +1326,19 @@ DESCRIPTION:Contract ends (estimate): 2027-11-27 (start + duration)\nBuyer:
  M\nFramework agreement\nAward notice: https://ted.europa.eu/en/notice/-/de
  tail/848656-2026
 URL:https://ted.europa.eu/en/notice/-/detail/848656-2026
+END:VEVENT
+BEGIN:VEVENT
+UID:880879-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270530
+DTEND;VALUE=DATE:20270531
+SUMMARY:Watch for re-tender: Fourniture de fioul domestique sur le patrimoi
+ ne d'OPAC SAVOIE - Accord-cadre à bons de commande
+DESCRIPTION:Contract ends (estimate): 2027-11-30 (end date in notice)\nBuye
+ r: OPAC SAVOIE\, Chambery Cedex\nIncumbent: TD DISTRIBUTION THEVENIN DUCRO
+ T DISTRIBUTION\nAwarded value: EUR 10 M\nFramework agreement\nAward notice
+ : https://ted.europa.eu/en/notice/-/detail/880879-2026
+URL:https://ted.europa.eu/en/notice/-/detail/880879-2026
 END:VEVENT
 BEGIN:VEVENT
 UID:4309-2026@retender-radar
@@ -1813,6 +1824,20 @@ DESCRIPTION:Contract ends (estimate): 2027-12-31 (end date in notice)\nBuye
  ROGARDE SAS\nAwarded value: EUR 1.8 M\nFramework agreement\nAward notice: 
  https://ted.europa.eu/en/notice/-/detail/869009-2025
 URL:https://ted.europa.eu/en/notice/-/detail/869009-2025
+END:VEVENT
+BEGIN:VEVENT
+UID:883885-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270701
+DTEND;VALUE=DATE:20270702
+SUMMARY:Watch for re-tender: Fourniture de carburant à la pompe avec carte
+ s accréditives pour les véhicules et engins de la ville des Pennes Mirab
+ eau
+DESCRIPTION:Contract ends (estimate): 2027-12-31 (end date in notice)\nBuye
+ r: VILLE DES PENNES MIRABEAU\, Les Pennes Mirabeau\nIncumbent: MOONGROUP\n
+ Awarded value: EUR 200 k\nFramework agreement\nAward notice: https://ted.e
+ uropa.eu/en/notice/-/detail/883885-2026
+URL:https://ted.europa.eu/en/notice/-/detail/883885-2026
 END:VEVENT
 BEGIN:VEVENT
 UID:115910-2025@retender-radar
@@ -2772,5 +2797,29 @@ DESCRIPTION:Contract ends (estimate): 2028-06-13 (start + duration)\nBuyer:
  : EUR 212 M\nFramework agreement\nAward notice: https://ted.europa.eu/en/n
  otice/-/detail/553144-2025
 URL:https://ted.europa.eu/en/notice/-/detail/553144-2025
+END:VEVENT
+BEGIN:VEVENT
+UID:416410-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20271215
+DTEND;VALUE=DATE:20271216
+SUMMARY:Watch for re-tender: Fourniture de carburant avec cartes accréditi
+ ves
+DESCRIPTION:Contract ends (estimate): 2028-06-15 (start + duration)\nBuyer:
+  Précoval\, Bernay\nIncumbent: GREENWAY\nAwarded value: EUR 880 k\nAward 
+ notice: https://ted.europa.eu/en/notice/-/detail/416410-2026
+URL:https://ted.europa.eu/en/notice/-/detail/416410-2026
+END:VEVENT
+BEGIN:VEVENT
+UID:396974-2025@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20271217
+DTEND;VALUE=DATE:20271218
+SUMMARY:Watch for re-tender: Accord cadre de fournitures courantes
+DESCRIPTION:Contract ends (estimate): 2028-06-17 (start + duration)\nBuyer:
+  Ville de Thann (68)\, Thann\nIncumbent: ALSEN\, ENGIE\nAwarded value: EUR
+  700 k\nFramework agreement\nAward notice: https://ted.europa.eu/en/notice
+ /-/detail/396974-2025
+URL:https://ted.europa.eu/en/notice/-/detail/396974-2025
 END:VEVENT
 END:VCALENDAR

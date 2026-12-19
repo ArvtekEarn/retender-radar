@@ -4,19 +4,6 @@ PRODID:-//ArvtekEarn//Re-tender Radar//EN
 CALSCALE:GREGORIAN
 X-WR-CALNAME:Re-tender Radar: Printed matter (France)
 BEGIN:VEVENT
-UID:846327-2025@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260616
-DTEND;VALUE=DATE:20260617
-SUMMARY:Watch for re-tender: Fourniture de chèques d'accompagnement person
- nalisé
-DESCRIPTION:Contract ends (estimate): 2026-12-16 (start + duration)\nBuyer:
-  Conseil Départemental Haute-Vienne\, LIMOGES\nIncumbent: EDENRED FRANCE\
- nAwarded value: EUR 1.0 M\nFramework agreement\nAward notice: https://ted.
- europa.eu/en/notice/-/detail/846327-2025
-URL:https://ted.europa.eu/en/notice/-/detail/846327-2025
-END:VEVENT
-BEGIN:VEVENT
 UID:35741-2026@retender-radar
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20260623

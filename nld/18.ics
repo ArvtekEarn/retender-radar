@@ -598,4 +598,16 @@ DESCRIPTION:Contract ends (estimate): 2028-05-31 (end date in notice)\nBuye
  otice/-/detail/411709-2026
 URL:https://ted.europa.eu/en/notice/-/detail/411709-2026
 END:VEVENT
+BEGIN:VEVENT
+UID:437672-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20271215
+DTEND;VALUE=DATE:20271216
+SUMMARY:Watch for re-tender: Bedrijfskleding en PBM
+DESCRIPTION:Contract ends (estimate): 2028-06-15 (start + duration)\nBuyer:
+  Hoogheemraadschap van Schieland en de Krimpenerwaard\, Rotterdam\nIncumbe
+ nt: Baan Bedrijfskleding B.V.\nAwarded value: EUR 648 k\nFramework agreeme
+ nt\nAward notice: https://ted.europa.eu/en/notice/-/detail/437672-2026
+URL:https://ted.europa.eu/en/notice/-/detail/437672-2026
+END:VEVENT
 END:VCALENDAR

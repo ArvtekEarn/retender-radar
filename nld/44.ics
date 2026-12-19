@@ -5,19 +5,6 @@ CALSCALE:GREGORIAN
 X-WR-CALNAME:Re-tender Radar: Construction structures and materials (Nether
  lands)
 BEGIN:VEVENT
-UID:579295-2026@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260618
-DTEND;VALUE=DATE:20260619
-SUMMARY:Watch for re-tender: Levering Stelconplaten P+R Noordzijde Westersc
- heldetunnel
-DESCRIPTION:Contract ends (estimate): 2026-12-18 (end date in notice)\nBuye
- r: Provincie Zeeland\, Middelburg\nIncumbent: De Meteoor Beton B.V.\nAward
- ed value: EUR 2.4 M\nAward notice: https://ted.europa.eu/en/notice/-/detai
- l/579295-2026
-URL:https://ted.europa.eu/en/notice/-/detail/579295-2026
-END:VEVENT
-BEGIN:VEVENT
 UID:491920-2025@retender-radar
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20260701
@@ -724,5 +711,17 @@ DESCRIPTION:Contract ends (estimate): 2028-06-01 (end date in notice)\nBuye
  EUR 4.1 M\nFramework agreement\nAward notice: https://ted.europa.eu/en/not
  ice/-/detail/392929-2026
 URL:https://ted.europa.eu/en/notice/-/detail/392929-2026
+END:VEVENT
+BEGIN:VEVENT
+UID:440776-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20271218
+DTEND;VALUE=DATE:20271219
+SUMMARY:Watch for re-tender: Levering betonklinkers
+DESCRIPTION:Contract ends (estimate): 2028-06-18 (start + duration)\nBuyer:
+  Gemeente Rotterdam\, Rotterdam\nIncumbent: not published\nAwarded value: 
+ EUR 7.0 M\nFramework agreement\nAward notice: https://ted.europa.eu/en/not
+ ice/-/detail/440776-2026
+URL:https://ted.europa.eu/en/notice/-/detail/440776-2026
 END:VEVENT
 END:VCALENDAR

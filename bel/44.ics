@@ -5,18 +5,6 @@ CALSCALE:GREGORIAN
 X-WR-CALNAME:Re-tender Radar: Construction structures and materials (Belgiu
  m)
 BEGIN:VEVENT
-UID:748694-2024@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260617
-DTEND;VALUE=DATE:20260618
-SUMMARY:Watch for re-tender: Matériel d'emballage en carton
-DESCRIPTION:Contract ends (estimate): 2026-12-17 (end date in notice)\nBuye
- r: Loterie Nationale S.A. de droit public\, Etterbeek\nIncumbent: IGEPA BE
- LUX\nFramework agreement\nAward notice: https://ted.europa.eu/en/notice/-/
- detail/748694-2024
-URL:https://ted.europa.eu/en/notice/-/detail/748694-2024
-END:VEVENT
-BEGIN:VEVENT
 UID:52576-2026@retender-radar
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20260701
@@ -334,6 +322,19 @@ DESCRIPTION:Contract ends (estimate): 2027-08-04 (start + duration)\nBuyer:
  Framework agreement\nAward notice: https://ted.europa.eu/en/notice/-/detai
  l/768243-2026
 URL:https://ted.europa.eu/en/notice/-/detail/768243-2026
+END:VEVENT
+BEGIN:VEVENT
+UID:882009-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270303
+DTEND;VALUE=DATE:20270304
+SUMMARY:Watch for re-tender: Leveren\, plaatsing en indienstname van 8 behu
+ izingen voor het telemetrisch meetnet
+DESCRIPTION:Contract ends (estimate): 2027-09-03 (start + duration)\nBuyer:
+  Vlaamse Milieumaatschappij\, Aalst\nIncumbent: EIFFAGE ENERGIE SYSTEMES -
+  INFRA\nAwarded value: EUR 494 k\nAward notice: https://ted.europa.eu/en/n
+ otice/-/detail/882009-2026
+URL:https://ted.europa.eu/en/notice/-/detail/882009-2026
 END:VEVENT
 BEGIN:VEVENT
 UID:290787-2024@retender-radar
@@ -694,5 +695,32 @@ DESCRIPTION:Contract ends (estimate): 2028-06-13 (end date in notice)\nBuye
  a\, SADINTER SOGECOMEX sa\nAwarded value: EUR 3.6 M\nFramework agreement\n
  Award notice: https://ted.europa.eu/en/notice/-/detail/386950-2024
 URL:https://ted.europa.eu/en/notice/-/detail/386950-2024
+END:VEVENT
+BEGIN:VEVENT
+UID:354455-2024@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20271216
+DTEND;VALUE=DATE:20271217
+SUMMARY:Watch for re-tender: Raamovereenkomst voor het leveren van sluitpla
+ nnen\, sloten\, sleutels\, cilinders en kluizen\, inclusief projectonderst
+ euning en interventies
+DESCRIPTION:Contract ends (estimate): 2028-06-16 (end date in notice)\nBuye
+ r: Stad Gent\, Gent\nIncumbent: Lecot\, Inbraakveilig Gent bv\nAwarded val
+ ue: EUR 2.2 M\nFramework agreement\nAward notice: https://ted.europa.eu/en
+ /notice/-/detail/354455-2024
+URL:https://ted.europa.eu/en/notice/-/detail/354455-2024
+END:VEVENT
+BEGIN:VEVENT
+UID:395586-2025@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20271216
+DTEND;VALUE=DATE:20271217
+SUMMARY:Watch for re-tender: Raamcontract: Aankoop materialen voor werken i
+ n eigen beheer
+DESCRIPTION:Contract ends (estimate): 2028-06-16 (start + duration)\nBuyer:
+  Gemeente Dilbeek / Dilbeek\, Dilbeek / Dilbeek\nIncumbent: SPEKKING\nAwar
+ ded value: EUR 117 k\nFramework agreement\nAward notice: https://ted.europ
+ a.eu/en/notice/-/detail/395586-2025
+URL:https://ted.europa.eu/en/notice/-/detail/395586-2025
 END:VEVENT
 END:VCALENDAR

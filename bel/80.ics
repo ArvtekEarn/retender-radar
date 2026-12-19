@@ -4,21 +4,6 @@ PRODID:-//ArvtekEarn//Re-tender Radar//EN
 CALSCALE:GREGORIAN
 X-WR-CALNAME:Re-tender Radar: Education and training services (Belgium)
 BEGIN:VEVENT
-UID:782241-2024@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260617
-DTEND;VALUE=DATE:20260618
-SUMMARY:Watch for re-tender: Pilot project EU space data and services in su
- pport of the EU disaster resilience goals
-DESCRIPTION:Contract ends (estimate): 2026-12-17 (start + duration)\nBuyer:
-  European Commission\, DG DEFIS - Defence Industry and Space\, Brussels\nI
- ncumbent: TELESPAZIO FRANCE SAS\, ALSO SPACE\, UNIVERSITE DE STRASBOURG\, 
- FDC SARL\, Amélie Grangeat\, EUROPEAN EMERGENCY NUMBER ASSOCIATION ASBL\,
-  INDUSTRIEANLAGEN BETRIEBSGESELLSCHAFT MBH\nAwarded value: EUR 1.8 M\nAwar
- d notice: https://ted.europa.eu/en/notice/-/detail/782241-2024
-URL:https://ted.europa.eu/en/notice/-/detail/782241-2024
-END:VEVENT
-BEGIN:VEVENT
 UID:224355-2025@retender-radar
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20260701

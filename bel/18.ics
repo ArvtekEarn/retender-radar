@@ -288,4 +288,16 @@ DESCRIPTION:Contract ends (estimate): 2028-06-11 (start + duration (unit gu
  uropa.eu/en/notice/-/detail/373213-2024
 URL:https://ted.europa.eu/en/notice/-/detail/373213-2024
 END:VEVENT
+BEGIN:VEVENT
+UID:44782-2025@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20271217
+DTEND;VALUE=DATE:20271218
+SUMMARY:Watch for re-tender: Achat de matériel promotionnel
+DESCRIPTION:Contract ends (estimate): 2028-06-17 (start + duration)\nBuyer:
+  Mutualité Solidaris Wallonie\, Saint-Servais\nIncumbent: not published\n
+ Framework agreement\nAward notice: https://ted.europa.eu/en/notice/-/detai
+ l/44782-2025
+URL:https://ted.europa.eu/en/notice/-/detail/44782-2025
+END:VEVENT
 END:VCALENDAR

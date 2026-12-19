@@ -1872,4 +1872,17 @@ DESCRIPTION:Contract ends (estimate): 2028-06-12 (start + duration)\nBuyer:
  \nAward notice: https://ted.europa.eu/en/notice/-/detail/571121-2026
 URL:https://ted.europa.eu/en/notice/-/detail/571121-2026
 END:VEVENT
+BEGIN:VEVENT
+UID:539292-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20271217
+DTEND;VALUE=DATE:20271218
+SUMMARY:Watch for re-tender: Körperschutzanzug\, Grundschutz der CBRN-PSA
+DESCRIPTION:Contract ends (estimate): 2028-06-17 (start + duration)\nBuyer:
+  Bundesrepublik Deutschland\, vertreten durch das Bundesministerium des In
+ nern und für Heimat\, vertreten durch das Beschaffungsamt des BMI\, Bonn\
+ nIncumbent: GOETZLOFF - Gesellschaft mbH\nFramework agreement\nAward notic
+ e: https://ted.europa.eu/en/notice/-/detail/539292-2026
+URL:https://ted.europa.eu/en/notice/-/detail/539292-2026
+END:VEVENT
 END:VCALENDAR

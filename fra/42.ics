@@ -4,83 +4,6 @@ PRODID:-//ArvtekEarn//Re-tender Radar//EN
 CALSCALE:GREGORIAN
 X-WR-CALNAME:Re-tender Radar: Industrial machinery (France)
 BEGIN:VEVENT
-UID:28445-2025@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260615
-DTEND;VALUE=DATE:20260616
-SUMMARY:Watch for re-tender: Aménagement des véhicules de -3.5 tonnes pou
- r les besoins du SDIS44
-DESCRIPTION:Contract ends (estimate): 2026-12-15 (start + duration)\nBuyer:
-  SDIS44\, La chapelle sur erdre\nIncumbent: TIB\, SAS NEUFOCA\nAwarded val
- ue: EUR 1.7 M\nFramework agreement\nAward notice: https://ted.europa.eu/en
- /notice/-/detail/28445-2025
-URL:https://ted.europa.eu/en/notice/-/detail/28445-2025
-END:VEVENT
-BEGIN:VEVENT
-UID:812567-2026@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260615
-DTEND;VALUE=DATE:20260616
-SUMMARY:Watch for re-tender: Acquisition de deux chargeurs télescopiques
-DESCRIPTION:Contract ends (estimate): 2026-12-15 (end date in notice)\nBuye
- r: CA RODEZ AGGLOMERATION\, Rodez\nIncumbent: LIEBHERR DISTRIBUTION ET SER
- VICES\nAwarded value: EUR 211 k\nAward notice: https://ted.europa.eu/en/no
- tice/-/detail/812567-2026
-URL:https://ted.europa.eu/en/notice/-/detail/812567-2026
-END:VEVENT
-BEGIN:VEVENT
-UID:772016-2024@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260616
-DTEND;VALUE=DATE:20260617
-SUMMARY:Watch for re-tender: Acquisition d'une presse chauffante et refroid
- issante pour matériaux composites
-DESCRIPTION:Contract ends (estimate): 2026-12-16 (end date in notice)\nBuye
- r: Nantes Université\, Nantes\nIncumbent: Pinette Emidecau Industries\nAw
- arded value: EUR 218 k\nAward notice: https://ted.europa.eu/en/notice/-/de
- tail/772016-2024
-URL:https://ted.europa.eu/en/notice/-/detail/772016-2024
-END:VEVENT
-BEGIN:VEVENT
-UID:134943-2025@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260617
-DTEND;VALUE=DATE:20260618
-SUMMARY:Watch for re-tender: Acquisition cellule usinage robotisée pour l'
- IUT Saint-Etienne de l'Université Jean Monnet
-DESCRIPTION:Contract ends (estimate): 2026-12-17 (start + duration)\nBuyer:
-  Université Jean Monnet\, Saint-Étienne\nIncumbent: SOMAB\nAwarded value
- : EUR 222 k\nAward notice: https://ted.europa.eu/en/notice/-/detail/134943
- -2025
-URL:https://ted.europa.eu/en/notice/-/detail/134943-2025
-END:VEVENT
-BEGIN:VEVENT
-UID:7490-2026@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260618
-DTEND;VALUE=DATE:20260619
-SUMMARY:Watch for re-tender: Fourniture\, installation et maintenance d’u
- ne cellule de soudage cobotisée pour l’Usine-Ecole de Pad’Occ
-DESCRIPTION:Contract ends (estimate): 2026-12-18 (end date in notice)\nBuye
- r: Comue de Toulouse\, Toulouse\nIncumbent: SUPRATEC ENOMAX\nAwarded value
- : EUR 228 k\nAward notice: https://ted.europa.eu/en/notice/-/detail/7490-2
- 026
-URL:https://ted.europa.eu/en/notice/-/detail/7490-2026
-END:VEVENT
-BEGIN:VEVENT
-UID:787375-2024@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260618
-DTEND;VALUE=DATE:20260619
-SUMMARY:Watch for re-tender: Fourniture et installation des équipements im
- mergés du puits producteur
-DESCRIPTION:Contract ends (estimate): 2026-12-18 (start + duration)\nBuyer:
-  SIPPEREC\, Paris\nIncumbent: IDEX ENERGIES RESEAUX ÎLE DE FRANCE\nAwarde
- d value: EUR 1.2 M\nFramework agreement\nAward notice: https://ted.europa.
- eu/en/notice/-/detail/787375-2024
-URL:https://ted.europa.eu/en/notice/-/detail/787375-2024
-END:VEVENT
-BEGIN:VEVENT
 UID:287829-2026@retender-radar
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20260623
@@ -1096,6 +1019,19 @@ DESCRIPTION:Contract ends (estimate): 2027-09-01 (start + duration)\nBuyer:
 URL:https://ted.europa.eu/en/notice/-/detail/774798-2026
 END:VEVENT
 BEGIN:VEVENT
+UID:870514-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270316
+DTEND;VALUE=DATE:20270317
+SUMMARY:Watch for re-tender: Accord-cadre pour la fourniture et le remplace
+ ment d'élévateurs à vérins pour véhicules poids lourds
+DESCRIPTION:Contract ends (estimate): 2027-09-16 (start + duration)\nBuyer:
+  SEMITAN\, Nantes\nIncumbent: J.A.Becker & Söhne GmbH u. Co KG\nAwarded v
+ alue: EUR 800 k\nFramework agreement\nAward notice: https://ted.europa.eu/
+ en/notice/-/detail/870514-2026
+URL:https://ted.europa.eu/en/notice/-/detail/870514-2026
+END:VEVENT
+BEGIN:VEVENT
 UID:705205-2026@retender-radar
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270328
@@ -1528,6 +1464,20 @@ DESCRIPTION:Contract ends (estimate): 2028-02-07 (start + duration)\nBuyer:
 URL:https://ted.europa.eu/en/notice/-/detail/120209-2024
 END:VEVENT
 BEGIN:VEVENT
+UID:869375-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270807
+DTEND;VALUE=DATE:20270808
+SUMMARY:Watch for re-tender: Réalisation d’un portique de largage\, dit 
+ GPSA\, au profit de DGA Essais en Vol (DGA EV) site de Cazaux
+DESCRIPTION:Contract ends (estimate): 2028-02-07 (start + duration)\nBuyer:
+  Direction Générale de l’Armement / DOMN / Service des achats de l’A
+ rmement\, La Teste-de-Buch Cedex\nIncumbent: ETS J CRUANAS\nAwarded value:
+  EUR 575 k\nAward notice: https://ted.europa.eu/en/notice/-/detail/869375-
+ 2026
+URL:https://ted.europa.eu/en/notice/-/detail/869375-2026
+END:VEVENT
+BEGIN:VEVENT
 UID:116415-2024@retender-radar
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270808
@@ -1815,5 +1765,33 @@ DESCRIPTION:Contract ends (estimate): 2028-06-12 (start + duration)\nBuyer:
  ergie Systèmes\nAwarded value: EUR 580 k\nFramework agreement\nAward noti
  ce: https://ted.europa.eu/en/notice/-/detail/543424-2026
 URL:https://ted.europa.eu/en/notice/-/detail/543424-2026
+END:VEVENT
+BEGIN:VEVENT
+UID:419599-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20271215
+DTEND;VALUE=DATE:20271216
+SUMMARY:Watch for re-tender: Acquisition d'engins et matériels de levage\,
+  manutention et agricole
+DESCRIPTION:Contract ends (estimate): 2028-06-15 (start + duration)\nBuyer:
+  PRECOVAL\, Bernay\nIncumbent: RUAUX AGRICOLE\, CIMME MANUTENTION\, SOCIET
+ E NOUVELLE DEPUSSAY\, JOSSE\, SOMTP NORMANDIE\, BLANCHARD AGRICULTURE\, RE
+ GIS BRISOIRE MANUTENTION\, APROLIS\, RL 27\, SOCIETE ANONYME DE MATERIEL A
+ GRICOLE\nAwarded value: EUR 300 k\nAward notice: https://ted.europa.eu/en/
+ notice/-/detail/419599-2026
+URL:https://ted.europa.eu/en/notice/-/detail/419599-2026
+END:VEVENT
+BEGIN:VEVENT
+UID:438310-2024@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20271215
+DTEND;VALUE=DATE:20271216
+SUMMARY:Watch for re-tender: Acquisition de stations de surpression pneumat
+ ique mobile 300 bars oxygène et prestations associées.
+DESCRIPTION:Contract ends (estimate): 2028-06-15 (start + duration)\nBuyer:
+  MARINE/DCSSF/DSSF/TOULON\, Toulon\nIncumbent: SERVICE INDUSTRIE MARINE\nA
+ warded value: EUR 1.5 M\nFramework agreement\nAward notice: https://ted.eu
+ ropa.eu/en/notice/-/detail/438310-2024
+URL:https://ted.europa.eu/en/notice/-/detail/438310-2024
 END:VEVENT
 END:VCALENDAR

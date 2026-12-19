@@ -4,147 +4,6 @@ PRODID:-//ArvtekEarn//Re-tender Radar//EN
 CALSCALE:GREGORIAN
 X-WR-CALNAME:Re-tender Radar: Construction work (Netherlands)
 BEGIN:VEVENT
-UID:441564-2026@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260614
-DTEND;VALUE=DATE:20260615
-SUMMARY:Watch for re-tender: Renovatie/Onderhoud RWZI Tilburg LTAP VBT’s\
- , NBT’s en BBT’s
-DESCRIPTION:Contract ends (estimate): 2026-12-14 (end date in notice)\nBuye
- r: Waterschap De Dommel\, Boxtel\nIncumbent: Van Boekel Bouw & Infra\nAwar
- ded value: EUR 2.0 M\nAward notice: https://ted.europa.eu/en/notice/-/deta
- il/441564-2026
-URL:https://ted.europa.eu/en/notice/-/detail/441564-2026
-END:VEVENT
-BEGIN:VEVENT
-UID:836906-2025@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260614
-DTEND;VALUE=DATE:20260615
-SUMMARY:Watch for re-tender: Europees niet-openbare aanbesteding: Nieuwbouw
-  Kindcentrum Willibrordus te Esch Uitvoerende werkzaamheden - Bouwkundig
-DESCRIPTION:Contract ends (estimate): 2026-12-14 (end date in notice)\nBuye
- r: Cadans Primair (Stichting kath en interconf PO Gem St. Michielsgestel) 
- ism gemeente Boxtel\, SINT-MICHIELSGESTEL\nIncumbent: Aannemersbedrijf Hen
- nie van Boven B.V.\nAwarded value: EUR 3.6 M\nAward notice: https://ted.eu
- ropa.eu/en/notice/-/detail/836906-2025
-URL:https://ted.europa.eu/en/notice/-/detail/836906-2025
-END:VEVENT
-BEGIN:VEVENT
-UID:837534-2025@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260614
-DTEND;VALUE=DATE:20260615
-SUMMARY:Watch for re-tender: Europees niet-openbare aanbesteding: Nieuwbouw
-  Kindcentrum Willibrordus te Esch Uitvoerende werkzaamheden - E-installati
- es
-DESCRIPTION:Contract ends (estimate): 2026-12-14 (end date in notice)\nBuye
- r: Cadans Primair (Stichting kath en interconf PO Gem St. Michielsgestel) 
- ism gemeente Boxtel\, SINT-MICHIELSGESTEL\nIncumbent: Gabriels Elektro\nAw
- arded value: EUR 443 k\nAward notice: https://ted.europa.eu/en/notice/-/de
- tail/837534-2025
-URL:https://ted.europa.eu/en/notice/-/detail/837534-2025
-END:VEVENT
-BEGIN:VEVENT
-UID:840405-2025@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260614
-DTEND;VALUE=DATE:20260615
-SUMMARY:Watch for re-tender: Europees niet-openbare aanbesteding: Nieuwbouw
-  Kindcentrum Willibrordus te Esch Uitvoerende werkzaamheden - W-installati
- es
-DESCRIPTION:Contract ends (estimate): 2026-12-14 (end date in notice)\nBuye
- r: Cadans Primair (Stichting kath en interconf PO Gem St. Michielsgestel) 
- ism gemeente Boxtel\, SINT-MICHIELSGESTEL\nIncumbent: Installatiebedrijf G
- ebr. Janssen B.V.\nAwarded value: EUR 1.2 M\nAward notice: https://ted.eur
- opa.eu/en/notice/-/detail/840405-2025
-URL:https://ted.europa.eu/en/notice/-/detail/840405-2025
-END:VEVENT
-BEGIN:VEVENT
-UID:7503-2025@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260615
-DTEND;VALUE=DATE:20260616
-SUMMARY:Watch for re-tender: 26386| Nieuwe huisvesting Domeinen Roerende Za
- ken (DRZ) te Dronten
-DESCRIPTION:Contract ends (estimate): 2026-12-15 (end date in notice)\nBuye
- r: Rijksvastgoedbedrijf\, Den Haag\nIncumbent: BINX Smartility B.V.\nAward
- ed value: EUR 43 M\nAward notice: https://ted.europa.eu/en/notice/-/detail
- /7503-2025
-URL:https://ted.europa.eu/en/notice/-/detail/7503-2025
-END:VEVENT
-BEGIN:VEVENT
-UID:251038-2025@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260616
-DTEND;VALUE=DATE:20260617
-SUMMARY:Watch for re-tender: Groot onderhoud verhardingen 2025-2028
-DESCRIPTION:Contract ends (estimate): 2026-12-16 (start + duration)\nBuyer:
-  Gemeente Valkenburg aan de Geul\, Valkenburg aan de Geul\nIncumbent: Gebr
- s. Kurvers B.V.\nAwarded value: EUR 10 M\nFramework agreement\nAward notic
- e: https://ted.europa.eu/en/notice/-/detail/251038-2025
-URL:https://ted.europa.eu/en/notice/-/detail/251038-2025
-END:VEVENT
-BEGIN:VEVENT
-UID:113480-2025@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260617
-DTEND;VALUE=DATE:20260618
-SUMMARY:Watch for re-tender: Nieuwbouw Kindcentrum De Vliertuin
-DESCRIPTION:Contract ends (estimate): 2026-12-17 (end date in notice)\nBuye
- r: Gemeente Oirschot / Bizob\, Oirschot / Oirschot\nIncumbent: Aarts B.V.\
- nAwarded value: EUR 7.3 M\nAward notice: https://ted.europa.eu/en/notice/-
- /detail/113480-2025
-URL:https://ted.europa.eu/en/notice/-/detail/113480-2025
-END:VEVENT
-BEGIN:VEVENT
-UID:138534-2026@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260617
-DTEND;VALUE=DATE:20260618
-SUMMARY:Watch for re-tender: Hoge Mors fase 2
-DESCRIPTION:Contract ends (estimate): 2026-12-17 (start + duration)\nBuyer:
-  Gemeente Leiden\, Leiden\nIncumbent: Compeer - Huybens\nAwarded value: EU
- R 17 M\nAward notice: https://ted.europa.eu/en/notice/-/detail/138534-2026
-URL:https://ted.europa.eu/en/notice/-/detail/138534-2026
-END:VEVENT
-BEGIN:VEVENT
-UID:107462-2026@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260618
-DTEND;VALUE=DATE:20260619
-SUMMARY:Watch for re-tender: Overkluizing Grotiusplaats
-DESCRIPTION:Contract ends (estimate): 2026-12-18 (end date in notice)\nBuye
- r: Gemeente Den Haag\, Den Haag\nIncumbent: not published\nAward notice: h
- ttps://ted.europa.eu/en/notice/-/detail/107462-2026
-URL:https://ted.europa.eu/en/notice/-/detail/107462-2026
-END:VEVENT
-BEGIN:VEVENT
-UID:12546-2026@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260618
-DTEND;VALUE=DATE:20260619
-SUMMARY:Watch for re-tender: Nieuwbouw Obadjaschool Urk Engineer & Build
-DESCRIPTION:Contract ends (estimate): 2026-12-18 (start + duration)\nBuyer:
-  Stichting voor Speciaal Onderwijs op Gereformeerde Grondslag\, Zwolle\nIn
- cumbent: BBS Huisvesting B.V.\nAwarded value: EUR 3.2 M\nAward notice: htt
- ps://ted.europa.eu/en/notice/-/detail/12546-2026
-URL:https://ted.europa.eu/en/notice/-/detail/12546-2026
-END:VEVENT
-BEGIN:VEVENT
-UID:249847-2025@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260618
-DTEND;VALUE=DATE:20260619
-SUMMARY:Watch for re-tender: Rioolvervanging\, ophoging en herinrichting Ka
- denbuurt Fase 1
-DESCRIPTION:Contract ends (estimate): 2026-12-18 (end date in notice)\nBuye
- r: Gemeente Gouda\, GOUDA\nIncumbent: Jos Scholman infra\nAwarded value: E
- UR 4.0 M\nAward notice: https://ted.europa.eu/en/notice/-/detail/249847-20
- 25
-URL:https://ted.europa.eu/en/notice/-/detail/249847-2025
-END:VEVENT
-BEGIN:VEVENT
 UID:356611-2025@retender-radar
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20260619
@@ -4749,6 +4608,18 @@ DESCRIPTION:Contract ends (estimate): 2027-12-18 (end date in notice)\nBuye
  .\nAwarded value: EUR 9.8 M\nAward notice: https://ted.europa.eu/en/notice
  /-/detail/106046-2026
 URL:https://ted.europa.eu/en/notice/-/detail/106046-2026
+END:VEVENT
+BEGIN:VEVENT
+UID:871502-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270618
+DTEND;VALUE=DATE:20270619
+SUMMARY:Watch for re-tender: Dijkverbetering Amsteldijk West
+DESCRIPTION:Contract ends (estimate): 2027-12-18 (start + duration)\nBuyer:
+  Stichting Waternet\, Amsterdam\nIncumbent: Combinatie Ploegam B.V. – Du
+ ra Vermeer Infra Regionale Projecten B.V.\nAwarded value: EUR 13 M\nAward 
+ notice: https://ted.europa.eu/en/notice/-/detail/871502-2026
+URL:https://ted.europa.eu/en/notice/-/detail/871502-2026
 END:VEVENT
 BEGIN:VEVENT
 UID:129839-2026@retender-radar

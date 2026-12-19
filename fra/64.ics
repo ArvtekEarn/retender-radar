@@ -970,4 +970,16 @@ DESCRIPTION:Contract ends (estimate): 2028-06-05 (start + duration)\nBuyer:
  //ted.europa.eu/en/notice/-/detail/392250-2024
 URL:https://ted.europa.eu/en/notice/-/detail/392250-2024
 END:VEVENT
+BEGIN:VEVENT
+UID:373193-2024@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20271219
+DTEND;VALUE=DATE:20271220
+SUMMARY:Watch for re-tender: SERVICES DE TELECOMMUNICATION
+DESCRIPTION:Contract ends (estimate): 2028-06-19 (start + duration)\nBuyer:
+  SDIS (17)\, Perigny\nIncumbent: ADISTA\, ORANGE\nAwarded value: EUR 1.0 M
+ \nFramework agreement\nAward notice: https://ted.europa.eu/en/notice/-/det
+ ail/373193-2024
+URL:https://ted.europa.eu/en/notice/-/detail/373193-2024
+END:VEVENT
 END:VCALENDAR

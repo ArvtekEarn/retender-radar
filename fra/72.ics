@@ -4,32 +4,6 @@ PRODID:-//ArvtekEarn//Re-tender Radar//EN
 CALSCALE:GREGORIAN
 X-WR-CALNAME:Re-tender Radar: IT services (France)
 BEGIN:VEVENT
-UID:190025-2026@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260615
-DTEND;VALUE=DATE:20260616
-SUMMARY:Watch for re-tender: Assistance à maitrise d'ouvrage en pilotage o
- pérationnel auprès de la Solideo Alpes 2030
-DESCRIPTION:Contract ends (estimate): 2026-12-15 (start + duration)\nBuyer:
-  SOLIDEO ALPES 2030\, Marseille\nIncumbent: SETEC ORGANISATION\nAwarded va
- lue: EUR 7.0 M\nFramework agreement\nAward notice: https://ted.europa.eu/e
- n/notice/-/detail/190025-2026
-URL:https://ted.europa.eu/en/notice/-/detail/190025-2026
-END:VEVENT
-BEGIN:VEVENT
-UID:778222-2024@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260617
-DTEND;VALUE=DATE:20260618
-SUMMARY:Watch for re-tender: Marché relatif aux prestations de paramétrag
- e\, accompagnement technique et fonctionnel de l'ERP XRP ULTIMATE
-DESCRIPTION:Contract ends (estimate): 2026-12-17 (start + duration)\nBuyer:
-  GUSTAVE ROUSSY\, Villejuif cedex\nIncumbent: SYXPERIANE\, LUCEM GROUP\nAw
- arded value: EUR 150 k\nFramework agreement\nAward notice: https://ted.eur
- opa.eu/en/notice/-/detail/778222-2024
-URL:https://ted.europa.eu/en/notice/-/detail/778222-2024
-END:VEVENT
-BEGIN:VEVENT
 UID:610287-2025@retender-radar
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20260619
@@ -5529,5 +5503,59 @@ DESCRIPTION:Contract ends (estimate): 2028-06-14 (start + duration)\nBuyer:
  value: EUR 400 k\nFramework agreement\nAward notice: https://ted.europa.eu
  /en/notice/-/detail/797386-2025
 URL:https://ted.europa.eu/en/notice/-/detail/797386-2025
+END:VEVENT
+BEGIN:VEVENT
+UID:406670-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20271215
+DTEND;VALUE=DATE:20271216
+SUMMARY:Watch for re-tender: Hébergement agréé des données de santé po
+ ur le Conseil départemental des Yvelines
+DESCRIPTION:Contract ends (estimate): 2028-06-15 (start + duration)\nBuyer:
+  Conseil Départemental des Yvelines\, Versailles\nIncumbent: OSPI SAS\nAw
+ arded value: EUR 1.2 M\nFramework agreement\nAward notice: https://ted.eur
+ opa.eu/en/notice/-/detail/406670-2026
+URL:https://ted.europa.eu/en/notice/-/detail/406670-2026
+END:VEVENT
+BEGIN:VEVENT
+UID:520143-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20271216
+DTEND;VALUE=DATE:20271217
+SUMMARY:Watch for re-tender: ASSISTANCE A MAÎTRISE D’OUVRAGE DE SYSTEMES
+  D’INFORMATION DE LA DNID ET PRESTATIONS D’ENCHERES EN LIGNE
+DESCRIPTION:Contract ends (estimate): 2028-06-16 (start + duration)\nBuyer:
+  D.N.I.D\, Saint-Maurice\nIncumbent: REDSEN France\, Onepoint Défense & S
+ écurité\, FLEXIA\, DROUOT SI\nAwarded value: EUR 32 M\nFramework agreeme
+ nt\nAward notice: https://ted.europa.eu/en/notice/-/detail/520143-2026
+URL:https://ted.europa.eu/en/notice/-/detail/520143-2026
+END:VEVENT
+BEGIN:VEVENT
+UID:488801-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20271218
+DTEND;VALUE=DATE:20271219
+SUMMARY:Watch for re-tender: L’accord-cadre mono-attributaire a pour obje
+ t les développement\, maintenance et tierce maintenance applicative de l
+ ’application informatique Plate-forme PFro (road-operator platfo
+DESCRIPTION:Contract ends (estimate): 2028-06-18 (start + duration)\nBuyer:
+  Ministère des Transports\, La Défense\nIncumbent: CEGELEC MOBILITY\nAwa
+ rded value: EUR 1.7 M\nFramework agreement\nAward notice: https://ted.euro
+ pa.eu/en/notice/-/detail/488801-2026
+URL:https://ted.europa.eu/en/notice/-/detail/488801-2026
+END:VEVENT
+BEGIN:VEVENT
+UID:519726-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20271218
+DTEND;VALUE=DATE:20271219
+SUMMARY:Watch for re-tender: Développements\, maintenance et prestations c
+ omplémentaires des sites internet / intranet de la ville de Lille et ses 
+ communes associées Lomme et Hellemmes
+DESCRIPTION:Contract ends (estimate): 2028-06-18 (end date in notice)\nBuye
+ r: Ville de Lille\, LILLE\nIncumbent: MGDIS\, ADIMEO SAS\nAwarded value: E
+ UR 500 k\nFramework agreement\nAward notice: https://ted.europa.eu/en/noti
+ ce/-/detail/519726-2026
+URL:https://ted.europa.eu/en/notice/-/detail/519726-2026
 END:VEVENT
 END:VCALENDAR

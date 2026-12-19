@@ -5,198 +5,6 @@ CALSCALE:GREGORIAN
 X-WR-CALNAME:Re-tender Radar: Software packages and information systems (Ge
  rmany)
 BEGIN:VEVENT
-UID:568970-2025@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260614
-DTEND;VALUE=DATE:20260615
-SUMMARY:Watch for re-tender: Offenes Verfahren nach der VgV zur Beschaffung
-  von Lizenzen des Herstellers Atlassian durch die BITMARCK Technik GmbH\, 
- die BITMARCK Software GmbH und die BITMARCK Service GmbH
-DESCRIPTION:Contract ends (estimate): 2026-12-14 (start + duration)\nBuyer:
-  BITMARCK Technik GmbH\, Hamburg\nIncumbent: SVA System Vertrieb Alexander
-  GmbH\nAwarded value: EUR 1.5 M\nAward notice: https://ted.europa.eu/en/no
- tice/-/detail/568970-2025
-URL:https://ted.europa.eu/en/notice/-/detail/568970-2025
-END:VEVENT
-BEGIN:VEVENT
-UID:794121-2026@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260614
-DTEND;VALUE=DATE:20260615
-SUMMARY:Watch for re-tender: PolBln 371_26 Bildmanagementsystem EU
-DESCRIPTION:Contract ends (estimate): 2026-12-14 (end date in notice)\nBuye
- r: Polizei Berlin\, Berlin\nIncumbent: PIC Systems AG\nAwarded value: EUR 
- 301 k\nAward notice: https://ted.europa.eu/en/notice/-/detail/794121-2026
-URL:https://ted.europa.eu/en/notice/-/detail/794121-2026
-END:VEVENT
-BEGIN:VEVENT
-UID:100720-2026@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260615
-DTEND;VALUE=DATE:20260616
-SUMMARY:Watch for re-tender: Sicherheitssystem durch kooperative OnBoard un
- d Offboard Laufzeitüberwachungen für zuverlässiges hochautomatisiertes 
- Shuttle
-DESCRIPTION:Contract ends (estimate): 2026-12-15 (end date in notice)\nBuye
- r: Technische Universität Clausthal - Institute of Software and Systems E
- ngineering\, Clausthal-Zellerfeld\nIncumbent: iTUBS mbH\nAwarded value: EU
- R 168 k\nAward notice: https://ted.europa.eu/en/notice/-/detail/100720-202
- 6
-URL:https://ted.europa.eu/en/notice/-/detail/100720-2026
-END:VEVENT
-BEGIN:VEVENT
-UID:513527-2024@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260615
-DTEND;VALUE=DATE:20260616
-SUMMARY:Watch for re-tender: Lizenz-Verlängerung und Erweiterung einer vor
- handenen Veritas Enterprise Vault-Umgebung
-DESCRIPTION:Contract ends (estimate): 2026-12-15 (end date in notice)\nBuye
- r: Lecos GmbH - Ausschreibungsstelle\, Leipzig\nIncumbent: PMCS GmbH & Co.
-  KG\nFramework agreement\nAward notice: https://ted.europa.eu/en/notice/-/
- detail/513527-2024
-URL:https://ted.europa.eu/en/notice/-/detail/513527-2024
-END:VEVENT
-BEGIN:VEVENT
-UID:540957-2025@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260615
-DTEND;VALUE=DATE:20260616
-SUMMARY:Watch for re-tender: Ausschreibung Personalmanagementsystem (PMS)
-DESCRIPTION:Contract ends (estimate): 2026-12-15 (end date in notice)\nBuye
- r: Zentrum für Psychiatrie Emmendingen\, Emmendingen\nIncumbent: rexx sys
- tems GmbH\nAward notice: https://ted.europa.eu/en/notice/-/detail/540957-2
- 025
-URL:https://ted.europa.eu/en/notice/-/detail/540957-2025
-END:VEVENT
-BEGIN:VEVENT
-UID:720674-2026@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260615
-DTEND;VALUE=DATE:20260616
-SUMMARY:Watch for re-tender: Speichererweiterung für Huawei OceanProtect X
- 8000 Backup System
-DESCRIPTION:Contract ends (estimate): 2026-12-15 (end date in notice)\nBuye
- r: Leibniz-Institut für Pflanzengenetik und Kulturpflanzenforschung (IPK)
- \, Seeland\nIncumbent: WBS IT-Service GmbH\nAwarded value: EUR 335 k\nAwar
- d notice: https://ted.europa.eu/en/notice/-/detail/720674-2026
-URL:https://ted.europa.eu/en/notice/-/detail/720674-2026
-END:VEVENT
-BEGIN:VEVENT
-UID:45494-2026@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260616
-DTEND;VALUE=DATE:20260617
-SUMMARY:Watch for re-tender: "VMware vSphere Enterprise Plus“ inkl. Suppo
- rt und Wartung und Pflege
-DESCRIPTION:Contract ends (estimate): 2026-12-16 (start + duration)\nBuyer:
-  Freistaat Thüringen\, endvertreten durch den Präsidenten des Thüringer
-  Oberlandesgerichts\, Jena\nIncumbent: evoila GmbH\nAwarded value: EUR 1\n
- Award notice: https://ted.europa.eu/en/notice/-/detail/45494-2026
-URL:https://ted.europa.eu/en/notice/-/detail/45494-2026
-END:VEVENT
-BEGIN:VEVENT
-UID:779166-2024@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260616
-DTEND;VALUE=DATE:20260617
-SUMMARY:Watch for re-tender: Vertragsschließung über die Einführung eine
- s E-Mail-Verschlüsselungsprogramms
-DESCRIPTION:Contract ends (estimate): 2026-12-16 (start + duration (unit gu
- essed))\nBuyer: Hamburger Stadtentwässerung AöR\, Hamburg\nIncumbent: UP
- ONU GmbH\nAward notice: https://ted.europa.eu/en/notice/-/detail/779166-20
- 24
-URL:https://ted.europa.eu/en/notice/-/detail/779166-2024
-END:VEVENT
-BEGIN:VEVENT
-UID:781226-2024@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260617
-DTEND;VALUE=DATE:20260618
-SUMMARY:Watch for re-tender: Beschaffung eines Geographischen Informationss
- ystems für Neumünster
-DESCRIPTION:Contract ends (estimate): 2026-12-17 (start + duration)\nBuyer:
-  Stadt Neumünster - Fachdienst Stadtplanung und Stadtentwicklung Abt. - 6
- 1.2\, Neumünster\nIncumbent: IP SYSCON GmbH\nAward notice: https://ted.eu
- ropa.eu/en/notice/-/detail/781226-2024
-URL:https://ted.europa.eu/en/notice/-/detail/781226-2024
-END:VEVENT
-BEGIN:VEVENT
-UID:1169-2026@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260618
-DTEND;VALUE=DATE:20260619
-SUMMARY:Watch for re-tender: Wartungsverlängerung Storage Protect Suite (T
- B-Modell)
-DESCRIPTION:Contract ends (estimate): 2026-12-18 (start + duration)\nBuyer:
-  Bayerische Versorgungskammer\, München\nIncumbent: SVA System Vertrieb A
- lexander GmbH\nAwarded value: EUR 1\nAward notice: https://ted.europa.eu/e
- n/notice/-/detail/1169-2026
-URL:https://ted.europa.eu/en/notice/-/detail/1169-2026
-END:VEVENT
-BEGIN:VEVENT
-UID:386592-2024@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260618
-DTEND;VALUE=DATE:20260619
-SUMMARY:Watch for re-tender: A 11-24: ITCSneo - Digitalisierung im Zugverke
- hr des Karlsruher Modells
-DESCRIPTION:Contract ends (estimate): 2026-12-18 (end date in notice)\nBuye
- r: Albtal-Verkehrs-Gesellschaft mbH\, Karlsruhe\nIncumbent: ETC Solutions 
- GmbH\nAward notice: https://ted.europa.eu/en/notice/-/detail/386592-2024
-URL:https://ted.europa.eu/en/notice/-/detail/386592-2024
-END:VEVENT
-BEGIN:VEVENT
-UID:814411-2026@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260618
-DTEND;VALUE=DATE:20260619
-SUMMARY:Watch for re-tender: Kauf von vier Rack-Servern für die VDI-Umgebu
- ng der Studienstiftung des deutschen Volkes e.V
-DESCRIPTION:Contract ends (estimate): 2026-12-18 (end date in notice)\nBuye
- r: Studienstiftung des deutschen Volkes e. V.\, Bonn\nIncumbent: SVA Syste
- m Vertrieb Alexander GmbH\nAward notice: https://ted.europa.eu/en/notice/-
- /detail/814411-2026
-URL:https://ted.europa.eu/en/notice/-/detail/814411-2026
-END:VEVENT
-BEGIN:VEVENT
-UID:848197-2025@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260618
-DTEND;VALUE=DATE:20260619
-SUMMARY:Watch for re-tender: Softwarepflege für ein Produkt des Hersteller
- s BMC
-DESCRIPTION:Contract ends (estimate): 2026-12-18 (start + duration)\nBuyer:
-  Informationstechnikzentrum Bund (ITZBund)\, Bonn\nIncumbent: Materna Info
- rmation & Communications SE\nAward notice: https://ted.europa.eu/en/notice
- /-/detail/848197-2025
-URL:https://ted.europa.eu/en/notice/-/detail/848197-2025
-END:VEVENT
-BEGIN:VEVENT
-UID:851006-2025@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260618
-DTEND;VALUE=DATE:20260619
-SUMMARY:Watch for re-tender: Software CrystalBridge
-DESCRIPTION:Contract ends (estimate): 2026-12-18 (start + duration)\nBuyer:
-  Informationstechnikzentrum Bund (ITZBund)\, Bonn\nIncumbent: IBM Deutschl
- and GmbH\nAward notice: https://ted.europa.eu/en/notice/-/detail/851006-20
- 25
-URL:https://ted.europa.eu/en/notice/-/detail/851006-2025
-END:VEVENT
-BEGIN:VEVENT
-UID:851684-2025@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260618
-DTEND;VALUE=DATE:20260619
-SUMMARY:Watch for re-tender: Überlassung und Pflege von Lizenzen
-DESCRIPTION:Contract ends (estimate): 2026-12-18 (start + duration)\nBuyer:
-  Zentrale Polizeidirektion Niedersachsen\, Hannover\nIncumbent: Maltego Te
- chnologies GmbH\nAwarded value: EUR 471 k\nAward notice: https://ted.europ
- a.eu/en/notice/-/detail/851684-2025
-URL:https://ted.europa.eu/en/notice/-/detail/851684-2025
-END:VEVENT
-BEGIN:VEVENT
 UID:24900-2025@retender-radar
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20260620
@@ -6596,6 +6404,19 @@ DESCRIPTION:Contract ends (estimate): 2027-12-17 (start + duration)\nBuyer:
 URL:https://ted.europa.eu/en/notice/-/detail/844272-2025
 END:VEVENT
 BEGIN:VEVENT
+UID:881348-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270617
+DTEND;VALUE=DATE:20270618
+SUMMARY:Watch for re-tender: Pflege von Softwareprodukten des Herstellers B
+ MC
+DESCRIPTION:Contract ends (estimate): 2027-12-17 (start + duration)\nBuyer:
+  Informationstechnikzentrum Bund (ITZBund)\, Bonn\nIncumbent: Materna Info
+ rmation & Communications SE\nAward notice: https://ted.europa.eu/en/notice
+ /-/detail/881348-2026
+URL:https://ted.europa.eu/en/notice/-/detail/881348-2026
+END:VEVENT
+BEGIN:VEVENT
 UID:33073-2026@retender-radar
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270618
@@ -7703,6 +7524,18 @@ DESCRIPTION:Contract ends (estimate): 2027-12-31 (end date in notice)\nBuye
  center AG & Co oHG\nAward notice: https://ted.europa.eu/en/notice/-/detail
  /863051-2026
 URL:https://ted.europa.eu/en/notice/-/detail/863051-2026
+END:VEVENT
+BEGIN:VEVENT
+UID:874785-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270701
+DTEND;VALUE=DATE:20270702
+SUMMARY:Watch for re-tender: VMware Lizenzen
+DESCRIPTION:Contract ends (estimate): 2027-12-31 (end date in notice)\nBuye
+ r: Kliniken der Stadt Köln gGmbH\, Köln\nIncumbent: PROFI Engineering Sy
+ stems AG\nAwarded value: EUR 0\nAward notice: https://ted.europa.eu/en/not
+ ice/-/detail/874785-2026
+URL:https://ted.europa.eu/en/notice/-/detail/874785-2026
 END:VEVENT
 BEGIN:VEVENT
 UID:90993-2026@retender-radar
@@ -10170,5 +10003,66 @@ DESCRIPTION:Contract ends (estimate): 2028-06-13 (start + duration)\nBuyer:
   FernUniversität in Hagen\, Hagen\nIncumbent: SoftwareONE Deutschland Gmb
  H\nAward notice: https://ted.europa.eu/en/notice/-/detail/414772-2025
 URL:https://ted.europa.eu/en/notice/-/detail/414772-2025
+END:VEVENT
+BEGIN:VEVENT
+UID:426916-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20271216
+DTEND;VALUE=DATE:20271217
+SUMMARY:Watch for re-tender: RVC2026 - Rahmenvertrag Commvault Lizenzen 202
+ 6
+DESCRIPTION:Contract ends (estimate): 2028-06-16 (start + duration)\nBuyer:
+  Mobil ISC GmbH\, Lehrte-Ahlten\nIncumbent: Fsas Technologies GmbH\nAwarde
+ d value: EUR 1.5 M\nFramework agreement\nAward notice: https://ted.europa.
+ eu/en/notice/-/detail/426916-2026
+URL:https://ted.europa.eu/en/notice/-/detail/426916-2026
+END:VEVENT
+BEGIN:VEVENT
+UID:480571-2025@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20271216
+DTEND;VALUE=DATE:20271217
+SUMMARY:Watch for re-tender: Digitales Entlassmanagement
+DESCRIPTION:Contract ends (estimate): 2028-06-16 (start + duration)\nBuyer:
+  Universitätsklinikum Frankfurt\, Frankfurt am Main\nIncumbent: nubedian 
+ GmbH\nAwarded value: EUR 1\nAward notice: https://ted.europa.eu/en/notice/
+ -/detail/480571-2025
+URL:https://ted.europa.eu/en/notice/-/detail/480571-2025
+END:VEVENT
+BEGIN:VEVENT
+UID:538788-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20271217
+DTEND;VALUE=DATE:20271218
+SUMMARY:Watch for re-tender: Social Media Management Tool
+DESCRIPTION:Contract ends (estimate): 2028-06-17 (start + duration)\nBuyer:
+  Bundesrepublik Deutschland\, vertreten durch das Bundesministerium des In
+ nern\, vertreten durch das Beschaffungsamt des BMI\, Bonn\nIncumbent: Malo
+ on GmbH\nAwarded value: EUR 381 k\nFramework agreement\nAward notice: http
+ s://ted.europa.eu/en/notice/-/detail/538788-2026
+URL:https://ted.europa.eu/en/notice/-/detail/538788-2026
+END:VEVENT
+BEGIN:VEVENT
+UID:375793-2024@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20271218
+DTEND;VALUE=DATE:20271219
+SUMMARY:Watch for re-tender: Checkmk Enterprise Standard Edition
+DESCRIPTION:Contract ends (estimate): 2028-06-18 (end date in notice)\nBuye
+ r: Deutsche Rentenversicherung Bund Betriebswirtschaftlicher Service\, Ber
+ lin\nIncumbent: Kuhn & Rueß GmbH\nFramework agreement\nAward notice: http
+ s://ted.europa.eu/en/notice/-/detail/375793-2024
+URL:https://ted.europa.eu/en/notice/-/detail/375793-2024
+END:VEVENT
+BEGIN:VEVENT
+UID:877959-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20271219
+DTEND;VALUE=DATE:20271220
+SUMMARY:Watch for re-tender: Nuance Dragon Medical One
+DESCRIPTION:Contract ends (estimate): 2028-06-19 (start + duration)\nBuyer:
+  Universitätsmedizin Greifswald KöR\, Greifswald\nIncumbent: not publish
+ ed\nAward notice: https://ted.europa.eu/en/notice/-/detail/877959-2026
+URL:https://ted.europa.eu/en/notice/-/detail/877959-2026
 END:VEVENT
 END:VCALENDAR

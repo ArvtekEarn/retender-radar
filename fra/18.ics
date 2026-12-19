@@ -4,20 +4,6 @@ PRODID:-//ArvtekEarn//Re-tender Radar//EN
 CALSCALE:GREGORIAN
 X-WR-CALNAME:Re-tender Radar: Clothing\, footwear and accessories (France)
 BEGIN:VEVENT
-UID:58223-2026@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260615
-DTEND;VALUE=DATE:20260616
-SUMMARY:Watch for re-tender: Acquisition d'équipements de protection indiv
- iduelle et de vêtements de travail
-DESCRIPTION:Contract ends (estimate): 2026-12-15 (start + duration)\nBuyer:
-  VILLE DE LAVAL / LAVAL AGGLOMÉRATION / CENTRE COMMUNAL D'ACTION SOCIALE 
- DE LAVAL\, Laval cedex / LAVAL cedex / LAVAL\nIncumbent: FOUSSIER\, LYRECO
-  FRANCE SAS\nAwarded value: EUR 190 k\nFramework agreement\nAward notice: 
- https://ted.europa.eu/en/notice/-/detail/58223-2026
-URL:https://ted.europa.eu/en/notice/-/detail/58223-2026
-END:VEVENT
-BEGIN:VEVENT
 UID:4745-2026@retender-radar
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20260619
@@ -1030,6 +1016,18 @@ DESCRIPTION:Contract ends (estimate): 2027-12-31 (end date in notice)\nBuye
  arded value: EUR 50 M\nFramework agreement\nAward notice: https://ted.euro
  pa.eu/en/notice/-/detail/702265-2024
 URL:https://ted.europa.eu/en/notice/-/detail/702265-2024
+END:VEVENT
+BEGIN:VEVENT
+UID:879954-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270701
+DTEND;VALUE=DATE:20270702
+SUMMARY:Watch for re-tender: Fourniture de vêtements de travail et EPI
+DESCRIPTION:Contract ends (estimate): 2028-01-01 (start + duration)\nBuyer:
+  SYNDICAT AZUR\, Argenteuil\nIncumbent: CAP COLLECTIVITES ILE DE FRANCE\nA
+ warded value: EUR 500 k\nFramework agreement\nAward notice: https://ted.eu
+ ropa.eu/en/notice/-/detail/879954-2026
+URL:https://ted.europa.eu/en/notice/-/detail/879954-2026
 END:VEVENT
 BEGIN:VEVENT
 UID:5506-2026@retender-radar

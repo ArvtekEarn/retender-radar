@@ -5,20 +5,6 @@ CALSCALE:GREGORIAN
 X-WR-CALNAME:Re-tender Radar: Agriculture\, farming\, fishing and forestry 
  products (France)
 BEGIN:VEVENT
-UID:57380-2026@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260618
-DTEND;VALUE=DATE:20260619
-SUMMARY:Watch for re-tender: Fourniture de végétaux et de matériels de j
- ardinage pour l’académie d’Aix-Marseille dans le cadre du dispositif 
- « AMI IFS refondation des temps de l’enfant » porté par la DSDEN 13
-DESCRIPTION:Contract ends (estimate): 2026-12-18 (start + duration)\nBuyer:
-  Rectorat Aix Marseille\, Aix en provence\nIncumbent: DECORATION FLORALE R
- ICARD\nAwarded value: EUR 300 k\nFramework agreement\nAward notice: https:
- //ted.europa.eu/en/notice/-/detail/57380-2026
-URL:https://ted.europa.eu/en/notice/-/detail/57380-2026
-END:VEVENT
-BEGIN:VEVENT
 UID:30484-2026@retender-radar
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20260701

@@ -43,6 +43,18 @@ DESCRIPTION:Contract ends (estimate): 2027-05-07 (start + duration)\nBuyer:
 URL:https://ted.europa.eu/en/notice/-/detail/402861-2026
 END:VEVENT
 BEGIN:VEVENT
+UID:877812-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20261108
+DTEND;VALUE=DATE:20261109
+SUMMARY:Watch for re-tender: Fish Finder
+DESCRIPTION:Contract ends (estimate): 2027-05-08 (start + duration)\nBuyer:
+  Stichting Nederlandse Wetenschappelijk Onderzoek Instituten (NWO-I)\, UTR
+ ECHT\nIncumbent: Kongsberg Discovery Netherlands B.V.\nAwarded value: EUR 
+ 354 k\nAward notice: https://ted.europa.eu/en/notice/-/detail/877812-2026
+URL:https://ted.europa.eu/en/notice/-/detail/877812-2026
+END:VEVENT
+BEGIN:VEVENT
 UID:411484-2024@retender-radar
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20261230

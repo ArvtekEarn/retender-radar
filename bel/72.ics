@@ -4,44 +4,6 @@ PRODID:-//ArvtekEarn//Re-tender Radar//EN
 CALSCALE:GREGORIAN
 X-WR-CALNAME:Re-tender Radar: IT services (Belgium)
 BEGIN:VEVENT
-UID:43424-2024@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260618
-DTEND;VALUE=DATE:20260619
-SUMMARY:Watch for re-tender: CMS-platform voor woonmaatschappijen
-DESCRIPTION:Contract ends (estimate): 2026-12-18 (end date in notice)\nBuye
- r: Vlaamse Maatschappij voor Sociaal Wonen\, Brussel\nIncumbent: EUROPEAN 
- SERVICE NETWORK sa\nFramework agreement\nAward notice: https://ted.europa.
- eu/en/notice/-/detail/43424-2024
-URL:https://ted.europa.eu/en/notice/-/detail/43424-2024
-END:VEVENT
-BEGIN:VEVENT
-UID:660676-2023@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260618
-DTEND;VALUE=DATE:20260619
-SUMMARY:Watch for re-tender: Marché relatif à l’acquisition des droits 
- d’utilisation des licences COTS CAD (Computer Aided Design)
-DESCRIPTION:Contract ends (estimate): 2026-12-18 (start + duration (unit gu
- essed))\nBuyer: Ministère de la Défense\, Evere\nIncumbent: not publishe
- d\nAwarded value: EUR 687 k\nAward notice: https://ted.europa.eu/en/notice
- /-/detail/660676-2023
-URL:https://ted.europa.eu/en/notice/-/detail/660676-2023
-END:VEVENT
-BEGIN:VEVENT
-UID:783414-2024@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260618
-DTEND;VALUE=DATE:20260619
-SUMMARY:Watch for re-tender: Marché public de services de maintenance appl
- icative\, de licences associées et de support pour le logiciel ArcGIS
-DESCRIPTION:Contract ends (estimate): 2026-12-18 (start + duration)\nBuyer:
-  Compagnie Intercommunale Liégeoise des Eaux\, Angleur\nIncumbent: ESRI B
- ELUX SA\, NSI SA\nAwarded value: EUR 3.0 M\nAward notice: https://ted.euro
- pa.eu/en/notice/-/detail/783414-2024
-URL:https://ted.europa.eu/en/notice/-/detail/783414-2024
-END:VEVENT
-BEGIN:VEVENT
 UID:385820-2025@retender-radar
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20260621
@@ -1497,6 +1459,19 @@ DESCRIPTION:Contract ends (estimate): 2027-12-31 (end date in notice)\nBuye
 URL:https://ted.europa.eu/en/notice/-/detail/774110-2024
 END:VEVENT
 BEGIN:VEVENT
+UID:872930-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270701
+DTEND;VALUE=DATE:20270702
+SUMMARY:Watch for re-tender: Désignation d’un intermédiaire pour la ges
+ tion\, la maintenance et le renouvellement des licences et abonnements SAP
+DESCRIPTION:Contract ends (estimate): 2027-12-31 (end date in notice)\nBuye
+ r: Université de Liège\, Liège\nIncumbent: SOA PEOPLE sa\nAwarded value
+ : EUR 122 k\nAward notice: https://ted.europa.eu/en/notice/-/detail/872930
+ -2026
+URL:https://ted.europa.eu/en/notice/-/detail/872930-2026
+END:VEVENT
+BEGIN:VEVENT
 UID:108471-2024@retender-radar
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270701
@@ -2292,5 +2267,31 @@ DESCRIPTION:Contract ends (estimate): 2028-06-11 (start + duration)\nBuyer:
  d value: EUR 4.0 M\nFramework agreement\nAward notice: https://ted.europa.
  eu/en/notice/-/detail/498010-2026
 URL:https://ted.europa.eu/en/notice/-/detail/498010-2026
+END:VEVENT
+BEGIN:VEVENT
+UID:374241-2024@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20271217
+DTEND;VALUE=DATE:20271218
+SUMMARY:Watch for re-tender: Services de spécialistes IT
+DESCRIPTION:Contract ends (estimate): 2028-06-17 (end date in notice)\nBuye
+ r: Entreprise des Technologies nouvelles de l'information et de la communi
+ cation de la communauté française\, Schaerbeek\nIncumbent: NETWORK RESEA
+ RCH BELGIUM\, Westpole Belgium\nFramework agreement\nAward notice: https:/
+ /ted.europa.eu/en/notice/-/detail/374241-2024
+URL:https://ted.europa.eu/en/notice/-/detail/374241-2024
+END:VEVENT
+BEGIN:VEVENT
+UID:431957-2024@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20271218
+DTEND;VALUE=DATE:20271219
+SUMMARY:Watch for re-tender: Overheidsopdrachten voor diensten: Onderhoud\,
+  ondersteuning en softwareaanpassingen van het Asign softwaresysteem
+DESCRIPTION:Contract ends (estimate): 2028-06-18 (start + duration (unit gu
+ essed))\nBuyer: Mobiliteit en Parkeren Antwerpen AG\, Antwerpen\nIncumbent
+ : Made by Rombit\nAward notice: https://ted.europa.eu/en/notice/-/detail/4
+ 31957-2024
+URL:https://ted.europa.eu/en/notice/-/detail/431957-2024
 END:VEVENT
 END:VCALENDAR

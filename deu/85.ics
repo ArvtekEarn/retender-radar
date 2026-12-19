@@ -4,20 +4,6 @@ PRODID:-//ArvtekEarn//Re-tender Radar//EN
 CALSCALE:GREGORIAN
 X-WR-CALNAME:Re-tender Radar: Health and social work services (Germany)
 BEGIN:VEVENT
-UID:840337-2025@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260615
-DTEND;VALUE=DATE:20260616
-SUMMARY:Watch for re-tender: labormedizinischer Untersuchungen (einschließ
- lich Drogen-Analytik) ab 01.01.2026
-DESCRIPTION:Contract ends (estimate): 2026-12-15 (start + duration)\nBuyer:
-  JVA Castrop-Rauxel Zentralstelle für das Beschaffungswesen im Justizvoll
- zug\, Castrop-Rauxel\nIncumbent: Labor Krone (Bietergemeinschaft mit Labor
-  Dr. Quade)\nAwarded value: EUR 3.6 M\nAward notice: https://ted.europa.eu
- /en/notice/-/detail/840337-2025
-URL:https://ted.europa.eu/en/notice/-/detail/840337-2025
-END:VEVENT
-BEGIN:VEVENT
 UID:643376-2026@retender-radar
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20260626
@@ -4123,6 +4109,18 @@ DESCRIPTION:Contract ends (estimate): 2028-01-31 (end date in notice)\nBuye
 URL:https://ted.europa.eu/en/notice/-/detail/850780-2026
 END:VEVENT
 BEGIN:VEVENT
+UID:870949-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270731
+DTEND;VALUE=DATE:20270801
+SUMMARY:Watch for re-tender: Betreuungsdienstleistungen Staffel 10.3
+DESCRIPTION:Contract ends (estimate): 2028-01-31 (end date in notice)\nBuye
+ r: Bezirksregierung Arnsberg -ZVS-\, Arnsberg\nIncumbent: European Homecar
+ e GmbH\, DRK Kreisverband Euskirchen e.V.\nAward notice: https://ted.europ
+ a.eu/en/notice/-/detail/870949-2026
+URL:https://ted.europa.eu/en/notice/-/detail/870949-2026
+END:VEVENT
+BEGIN:VEVENT
 UID:860663-2025@retender-radar
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270801
@@ -4724,5 +4722,17 @@ DESCRIPTION:Contract ends (estimate): 2028-06-03 (start + duration)\nBuyer:
   ANregiomed gkU AöR\, Ansbach\nIncumbent: Marien-Apotheke\nAward notice: 
  https://ted.europa.eu/en/notice/-/detail/370289-2025
 URL:https://ted.europa.eu/en/notice/-/detail/370289-2025
+END:VEVENT
+BEGIN:VEVENT
+UID:147058-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20271216
+DTEND;VALUE=DATE:20271217
+SUMMARY:Watch for re-tender: REZ SW DIAAM AA Kaiserslautern-Pirmasens
+DESCRIPTION:Contract ends (estimate): 2028-06-16 (end date in notice)\nBuye
+ r: Bundesagentur für Arbeit\, Regionales Einkaufszentrum Südwest\, Frank
+ furt/Main\nIncumbent: Heinrich Kimmle Stiftung\nAward notice: https://ted.
+ europa.eu/en/notice/-/detail/147058-2026
+URL:https://ted.europa.eu/en/notice/-/detail/147058-2026
 END:VEVENT
 END:VCALENDAR

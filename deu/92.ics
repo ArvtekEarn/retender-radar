@@ -5,18 +5,6 @@ CALSCALE:GREGORIAN
 X-WR-CALNAME:Re-tender Radar: Recreational\, cultural and sporting services
   (Germany)
 BEGIN:VEVENT
-UID:172325-2026@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260615
-DTEND;VALUE=DATE:20260616
-SUMMARY:Watch for re-tender: Entkusselung im Heidekreis - Los 10 Vehmsmoor
-DESCRIPTION:Contract ends (estimate): 2026-12-15 (end date in notice)\nBuye
- r: Landkreis Heidekreis\, Der Landrat\, Soltau\nIncumbent: Looschen Garten
- - und Landschaftsbau\nAwarded value: EUR 74 k\nAward notice: https://ted.e
- uropa.eu/en/notice/-/detail/172325-2026
-URL:https://ted.europa.eu/en/notice/-/detail/172325-2026
-END:VEVENT
-BEGIN:VEVENT
 UID:641129-2025@retender-radar
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20260624
@@ -1119,6 +1107,20 @@ DESCRIPTION:Contract ends (estimate): 2028-04-30 (end date in notice)\nBuye
 URL:https://ted.europa.eu/en/notice/-/detail/819906-2025
 END:VEVENT
 BEGIN:VEVENT
+UID:871554-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20271030
+DTEND;VALUE=DATE:20271031
+SUMMARY:Watch for re-tender: Konzeption\, Werkplanung und Realisierung eine
+ r interaktiven\, nachhaltigen Wanderausstellung zum Thema Meeresnaturschut
+ z
+DESCRIPTION:Contract ends (estimate): 2028-04-30 (end date in notice)\nBuye
+ r: DBU Zentrum für Umweltkommunikation\, Osnabrück\nIncumbent: filamente
+  GmbH\nAwarded value: EUR 318 k\nAward notice: https://ted.europa.eu/en/no
+ tice/-/detail/871554-2026
+URL:https://ted.europa.eu/en/notice/-/detail/871554-2026
+END:VEVENT
+BEGIN:VEVENT
 UID:395137-2026@retender-radar
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20271104
@@ -1197,5 +1199,19 @@ DESCRIPTION:Contract ends (estimate): 2028-06-11 (start + duration)\nBuyer:
  r Papierrestaurierung\nFramework agreement\nAward notice: https://ted.euro
  pa.eu/en/notice/-/detail/393689-2025
 URL:https://ted.europa.eu/en/notice/-/detail/393689-2025
+END:VEVENT
+BEGIN:VEVENT
+UID:780638-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20271216
+DTEND;VALUE=DATE:20271217
+SUMMARY:Watch for re-tender: Erweiterung und energetische Sanierung der Lud
+ wig-Reinhard-Schule mit Neubau einer 2-fach Schulsporthalle in 87600 Kaufb
+ euren
+DESCRIPTION:Contract ends (estimate): 2028-06-16 (end date in notice)\nBuye
+ r: Stadt Kaufbeuren\, Kaufbeuren\nIncumbent: International Security GmbH\n
+ Awarded value: EUR 25 k\nAward notice: https://ted.europa.eu/en/notice/-/d
+ etail/780638-2026
+URL:https://ted.europa.eu/en/notice/-/detail/780638-2026
 END:VEVENT
 END:VCALENDAR

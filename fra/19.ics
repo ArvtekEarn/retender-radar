@@ -5,33 +5,6 @@ CALSCALE:GREGORIAN
 X-WR-CALNAME:Re-tender Radar: Leather\, textiles\, plastic and rubber (Fran
  ce)
 BEGIN:VEVENT
-UID:837870-2025@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260616
-DTEND;VALUE=DATE:20260617
-SUMMARY:Watch for re-tender: GROUPEMENT DE COMMANDE POUR L’ACHAT DE SACS 
- DE COLLECTE SELECTIVE EN PORTE A PORTE - commande 2025 livraison 2026 - re
- lance
-DESCRIPTION:Contract ends (estimate): 2026-12-16 (start + duration)\nBuyer:
-  SMITOM DU SANTERRE\, Rosières en Santerre\nIncumbent: PTL\nAwarded value
- : EUR 172 k\nAward notice: https://ted.europa.eu/en/notice/-/detail/837870
- -2025
-URL:https://ted.europa.eu/en/notice/-/detail/837870-2025
-END:VEVENT
-BEGIN:VEVENT
-UID:867321-2025@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260617
-DTEND;VALUE=DATE:20260618
-SUMMARY:Watch for re-tender: Fourniture de sacs poubelles plastiques transp
- arents destinés à la collecte biodéchets.
-DESCRIPTION:Contract ends (estimate): 2026-12-17 (end date in notice)\nBuye
- r: Communauté d'Agglomération du Bassin d'Arcachon Nord\, Andernos les B
- ains\nIncumbent: PTL\nAwarded value: EUR 80 k\nFramework agreement\nAward 
- notice: https://ted.europa.eu/en/notice/-/detail/867321-2025
-URL:https://ted.europa.eu/en/notice/-/detail/867321-2025
-END:VEVENT
-BEGIN:VEVENT
 UID:818046-2025@retender-radar
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20260701

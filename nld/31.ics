@@ -5,19 +5,6 @@ CALSCALE:GREGORIAN
 X-WR-CALNAME:Re-tender Radar: Electrical machinery and lighting (Netherland
  s)
 BEGIN:VEVENT
-UID:501770-2026@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260614
-DTEND;VALUE=DATE:20260615
-SUMMARY:Watch for re-tender: Verledden van de gebiedsontsluitingswegen geme
- ente Den Helder 2026
-DESCRIPTION:Contract ends (estimate): 2026-12-14 (end date in notice)\nBuye
- r: Gemeente Den Helder\, Den Helder\nIncumbent: Klaver Infratechniek B.V.\
- nAwarded value: EUR 330 k\nAward notice: https://ted.europa.eu/en/notice/-
- /detail/501770-2026
-URL:https://ted.europa.eu/en/notice/-/detail/501770-2026
-END:VEVENT
-BEGIN:VEVENT
 UID:168983-2026@retender-radar
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20260701

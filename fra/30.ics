@@ -4,19 +4,6 @@ PRODID:-//ArvtekEarn//Re-tender Radar//EN
 CALSCALE:GREGORIAN
 X-WR-CALNAME:Re-tender Radar: Office and computing machinery (France)
 BEGIN:VEVENT
-UID:9540-2026@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260617
-DTEND;VALUE=DATE:20260618
-SUMMARY:Watch for re-tender: CRÉATION\, HÉBERGEMENT ET MAINTENANCE D’UN
- E PLATEFORME DE GESTION DES DONNÉES AU PROFIT DE L’ONaCVG
-DESCRIPTION:Contract ends (estimate): 2026-12-17 (start + duration)\nBuyer:
-  ONaCVG\, Paris\nIncumbent: ACTIMAGE CONSULTING\nAwarded value: EUR 300 k\
- nFramework agreement\nAward notice: https://ted.europa.eu/en/notice/-/deta
- il/9540-2026
-URL:https://ted.europa.eu/en/notice/-/detail/9540-2026
-END:VEVENT
-BEGIN:VEVENT
 UID:20732-2025@retender-radar
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20260620
@@ -3180,6 +3167,19 @@ DESCRIPTION:Contract ends (estimate): 2028-02-29 (start + duration (unit gu
 URL:https://ted.europa.eu/en/notice/-/detail/131066-2024
 END:VEVENT
 BEGIN:VEVENT
+UID:874982-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270901
+DTEND;VALUE=DATE:20270902
+SUMMARY:Watch for re-tender: FOURNITURE ET MISE EN OEUVRE DE TITRES-RESTAUR
+ ANT
+DESCRIPTION:Contract ends (estimate): 2028-03-01 (start + duration)\nBuyer:
+  ROANNAIS AGGLOMERATION\, Roanne\nIncumbent: SWILE\nAwarded value: EUR 1.6
+  M\nFramework agreement\nAward notice: https://ted.europa.eu/en/notice/-/d
+ etail/874982-2026
+URL:https://ted.europa.eu/en/notice/-/detail/874982-2026
+END:VEVENT
+BEGIN:VEVENT
 UID:319354-2026@retender-radar
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270902
@@ -3610,5 +3610,33 @@ DESCRIPTION:Contract ends (estimate): 2028-06-10 (start + duration)\nBuyer:
  coh\nAwarded value: EUR 71 k\nFramework agreement\nAward notice: https://t
  ed.europa.eu/en/notice/-/detail/403675-2024
 URL:https://ted.europa.eu/en/notice/-/detail/403675-2024
+END:VEVENT
+BEGIN:VEVENT
+UID:389020-2025@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20271215
+DTEND;VALUE=DATE:20271216
+SUMMARY:Watch for re-tender: Fourniture et livraison de titres restaurant
+DESCRIPTION:Contract ends (estimate): 2028-06-15 (start + duration)\nBuyer:
+  Entente pour la Forêt Méditerranéenne\, Gardanne\nIncumbent: EDENRED F
+ RANCE\nAwarded value: EUR 320 k\nAward notice: https://ted.europa.eu/en/no
+ tice/-/detail/389020-2025
+URL:https://ted.europa.eu/en/notice/-/detail/389020-2025
+END:VEVENT
+BEGIN:VEVENT
+UID:308288-2024@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20271217
+DTEND;VALUE=DATE:20271218
+SUMMARY:Watch for re-tender: EMISSION\, GESTION ET LIVRAISON DE TITRES REST
+ AURANT DESTINES AUX AGENTS DEPARTEMENTAUX
+DESCRIPTION:Contract ends (estimate): 2028-06-17 (start + duration)\nBuyer:
+  Préfecture de la région Ile-de-France Préfecture de Paris Comité cons
+ ultatif interrégional de règlement amiable des différends / Tribunal Ad
+ ministratif de Melun / Conseil Départemental de Seine-et-Marne\, PARIS Ce
+ dex 15 / MELUN Cedex / Melun\nIncumbent: SWILE\nAwarded value: EUR 17 M\nF
+ ramework agreement\nAward notice: https://ted.europa.eu/en/notice/-/detail
+ /308288-2024
+URL:https://ted.europa.eu/en/notice/-/detail/308288-2024
 END:VEVENT
 END:VCALENDAR

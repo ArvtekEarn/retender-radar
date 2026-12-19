@@ -5,84 +5,6 @@ CALSCALE:GREGORIAN
 X-WR-CALNAME:Re-tender Radar: Agricultural\, forestry\, horticultural servi
  ces (Germany)
 BEGIN:VEVENT
-UID:532367-2026@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260614
-DTEND;VALUE=DATE:20260615
-SUMMARY:Watch for re-tender: Landkreis Offenbach - Rahmenvertrag über droh
- nengestützte Fallwildsuche\, Kadaverbergung und Entnahme von Schwarzwild 
- in der Sperrzone II im Rahmen der Bekämpfung der Afrikanischen
-DESCRIPTION:Contract ends (estimate): 2026-12-14 (start + duration)\nBuyer:
-  Kreisausschuss des Landkreises Offenbach\, Dietzenbach\nIncumbent: Pro Sc
- hutz GmbH\nAwarded value: EUR 1\nFramework agreement\nAward notice: https:
- //ted.europa.eu/en/notice/-/detail/532367-2026
-URL:https://ted.europa.eu/en/notice/-/detail/532367-2026
-END:VEVENT
-BEGIN:VEVENT
-UID:157048-2025@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260615
-DTEND;VALUE=DATE:20260616
-SUMMARY:Watch for re-tender: Pflege- und Unterhaltsarbeiten Botanischer Gar
- ten
-DESCRIPTION:Contract ends (estimate): 2026-12-15 (end date in notice)\nBuye
- r: Freie Universität Berlin\, Berlin\nIncumbent: WISAG Garten- und Landsc
- haftspflege Berlin-Brandenburg GmbH & Co. KG\nAwarded value: EUR 555 k\nFr
- amework agreement\nAward notice: https://ted.europa.eu/en/notice/-/detail/
- 157048-2025
-URL:https://ted.europa.eu/en/notice/-/detail/157048-2025
-END:VEVENT
-BEGIN:VEVENT
-UID:290940-2026@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260615
-DTEND;VALUE=DATE:20260616
-SUMMARY:Watch for re-tender: Forstliche Dienstleistungen FoB Alt Ruppin
-DESCRIPTION:Contract ends (estimate): 2026-12-15 (end date in notice)\nBuye
- r: Landesbetrieb Forst Brandenburg - Vergabemanagement Standort Templin\, 
- Templin\nIncumbent: Lausitzer Grün GmbH\nAward notice: https://ted.europa
- .eu/en/notice/-/detail/290940-2026
-URL:https://ted.europa.eu/en/notice/-/detail/290940-2026
-END:VEVENT
-BEGIN:VEVENT
-UID:686588-2026@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260615
-DTEND;VALUE=DATE:20260616
-SUMMARY:Watch for re-tender: Herbstaufforstung 2026 im Forstamt Neubrandenb
- urg
-DESCRIPTION:Contract ends (estimate): 2026-12-15 (end date in notice)\nBuye
- r: Landesforstanstalt Mecklenburg-Vorpommern\, Malchin\nIncumbent: Wald-un
- d Landschaftsbau GmbH\, Erwin Vogt Forstbaumschulen GmbH\nAward notice: ht
- tps://ted.europa.eu/en/notice/-/detail/686588-2026
-URL:https://ted.europa.eu/en/notice/-/detail/686588-2026
-END:VEVENT
-BEGIN:VEVENT
-UID:780720-2026@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260615
-DTEND;VALUE=DATE:20260616
-SUMMARY:Watch for re-tender: Verkehrssicherungsarbeiten
-DESCRIPTION:Contract ends (estimate): 2026-12-15 (end date in notice)\nBuye
- r: Landesbetrieb Forst Brandenburg - Vergabemanagement Standort Eberswalde
- \, Eberswalde\nIncumbent: Donner GmbH\nAwarded value: EUR 10 k\nAward noti
- ce: https://ted.europa.eu/en/notice/-/detail/780720-2026
-URL:https://ted.europa.eu/en/notice/-/detail/780720-2026
-END:VEVENT
-BEGIN:VEVENT
-UID:614584-2026@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260618
-DTEND;VALUE=DATE:20260619
-SUMMARY:Watch for re-tender: Forstl. Dienstleistungen - Moorpflege und Feuc
- htbiotope FoB Peitz
-DESCRIPTION:Contract ends (estimate): 2026-12-18 (end date in notice)\nBuye
- r: Landesbetrieb Forst Brandenburg - Vergabemanagement Standort Eberswalde
- \, Eberswalde\nIncumbent: Lausitzer Grün GmbH\nAward notice: https://ted.
- europa.eu/en/notice/-/detail/614584-2026
-URL:https://ted.europa.eu/en/notice/-/detail/614584-2026
-END:VEVENT
-BEGIN:VEVENT
 UID:237594-2025@retender-radar
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20260620
@@ -2012,6 +1934,20 @@ DESCRIPTION:Contract ends (estimate): 2026-12-31 (end date in notice)\nBuye
 URL:https://ted.europa.eu/en/notice/-/detail/87458-2026
 END:VEVENT
 BEGIN:VEVENT
+UID:875774-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20260701
+DTEND;VALUE=DATE:20260702
+SUMMARY:Watch for re-tender: Waldbau Herbst 2026 Finkenkrug
+DESCRIPTION:Contract ends (estimate): 2026-12-31 (end date in notice)\nBuye
+ r: Landesbetrieb Forst Brandenburg - Vergabemanagement Standort Eberswalde
+ \, Eberswalde\nIncumbent: Lausitzer Grün GmbH\, Forstbetrieb Manuel Kieso
+ w\, Forstbetrieb Roßlau Gmbh\, F.-O. Lürssen Baumschulen GmbH & Co.KG\nA
+ warded value: EUR 250 k\nAward notice: https://ted.europa.eu/en/notice/-/d
+ etail/875774-2026
+URL:https://ted.europa.eu/en/notice/-/detail/875774-2026
+END:VEVENT
+BEGIN:VEVENT
 UID:94428-2025@retender-radar
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20260701
@@ -2087,6 +2023,19 @@ DESCRIPTION:Contract ends (estimate): 2027-01-15 (end date in notice)\nBuye
   am Main\nIncumbent: ISB UrbanForestry GmbH\nAwarded value: EUR 79 k\nAwar
  d notice: https://ted.europa.eu/en/notice/-/detail/725741-2026
 URL:https://ted.europa.eu/en/notice/-/detail/725741-2026
+END:VEVENT
+BEGIN:VEVENT
+UID:871506-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20260715
+DTEND;VALUE=DATE:20260716
+SUMMARY:Watch for re-tender: Rootbuchen-Saat
+DESCRIPTION:Contract ends (estimate): 2027-01-15 (end date in notice)\nBuye
+ r: Landesbetrieb Forst Brandenburg - Vergabemanagement Standort Eberswalde
+ \, Eberswalde\nIncumbent: Waldform GmbH "Forstbetrieb Mark Brandenburg"\, 
+ Umwelt engineering GmbH\nAwarded value: EUR 55 k\nAward notice: https://te
+ d.europa.eu/en/notice/-/detail/871506-2026
+URL:https://ted.europa.eu/en/notice/-/detail/871506-2026
 END:VEVENT
 BEGIN:VEVENT
 UID:575273-2026@retender-radar
@@ -3122,6 +3071,31 @@ DESCRIPTION:Contract ends (estimate): 2027-03-31 (end date in notice)\nBuye
  ncumbent: not published\nAward notice: https://ted.europa.eu/en/notice/-/d
  etail/824580-2026
 URL:https://ted.europa.eu/en/notice/-/detail/824580-2026
+END:VEVENT
+BEGIN:VEVENT
+UID:870701-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20261001
+DTEND;VALUE=DATE:20261002
+SUMMARY:Watch for re-tender: Auszeichnungsleistungen_Forstbetrieb Hammer
+DESCRIPTION:Contract ends (estimate): 2027-03-31 (end date in notice)\nBuye
+ r: Landesbetrieb Forst Brandenburg - Vergabemanagement Standort Eberswalde
+ \, Eberswalde\nIncumbent: LiForst\, Baum & Waldpflege lober\nAwarded value
+ : EUR 17 k\nAward notice: https://ted.europa.eu/en/notice/-/detail/870701-
+ 2026
+URL:https://ted.europa.eu/en/notice/-/detail/870701-2026
+END:VEVENT
+BEGIN:VEVENT
+UID:871572-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20261001
+DTEND;VALUE=DATE:20261002
+SUMMARY:Watch for re-tender: Baumschnittarbeiten\, Flachschnitt 2027-2028
+DESCRIPTION:Contract ends (estimate): 2027-03-31 (end date in notice)\nBuye
+ r: Stadt Frankfurt am Main\, Grünflächenamt\, Frankfurt am Main\nIncumbe
+ nt: Immo Herbst GmbH\, Baumpflege Max Höhn\, Baumpflege Rahmann GmbH & Co
+ . KG\nAward notice: https://ted.europa.eu/en/notice/-/detail/871572-2026
+URL:https://ted.europa.eu/en/notice/-/detail/871572-2026
 END:VEVENT
 BEGIN:VEVENT
 UID:98371-2024@retender-radar
@@ -4531,6 +4505,18 @@ DESCRIPTION:Contract ends (estimate): 2027-06-30 (end date in notice)\nBuye
  ramework agreement\nAward notice: https://ted.europa.eu/en/notice/-/detail
  /832698-2026
 URL:https://ted.europa.eu/en/notice/-/detail/832698-2026
+END:VEVENT
+BEGIN:VEVENT
+UID:883222-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20261230
+DTEND;VALUE=DATE:20261231
+SUMMARY:Watch for re-tender: Abbau von Einzelschutz
+DESCRIPTION:Contract ends (estimate): 2027-06-30 (end date in notice)\nBuye
+ r: Bayerische Staatsforsten AöR\, Regensburg\nIncumbent: Hengler Forstser
+ vice\nAwarded value: EUR 21 k\nAward notice: https://ted.europa.eu/en/noti
+ ce/-/detail/883222-2026
+URL:https://ted.europa.eu/en/notice/-/detail/883222-2026
 END:VEVENT
 BEGIN:VEVENT
 UID:464447-2026@retender-radar
@@ -6184,6 +6170,20 @@ DESCRIPTION:Contract ends (estimate): 2027-12-22 (start + duration)\nBuyer:
 URL:https://ted.europa.eu/en/notice/-/detail/574251-2025
 END:VEVENT
 BEGIN:VEVENT
+UID:869749-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270623
+DTEND;VALUE=DATE:20270624
+SUMMARY:Watch for re-tender: Vergabe von Leistungen der Holzernte 2027 im F
+ orstamt Sandhof
+DESCRIPTION:Contract ends (estimate): 2027-12-23 (end date in notice)\nBuye
+ r: Landesforstanstalt Mecklenburg-Vorpommern\, Malchin\nIncumbent: Forstbe
+ trieb Gebr. Arndt GbR\, Forstunternehmen M. Schröder\, Hartmut Kraatz\nAw
+ arded value: EUR 6\nFramework agreement\nAward notice: https://ted.europa.
+ eu/en/notice/-/detail/869749-2026
+URL:https://ted.europa.eu/en/notice/-/detail/869749-2026
+END:VEVENT
+BEGIN:VEVENT
 UID:668100-2026@retender-radar
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270628
@@ -6290,8 +6290,10 @@ DTEND;VALUE=DATE:20270701
 SUMMARY:Watch for re-tender: Vergabe von Leistungen der Holzernte 2027 im F
  orstamt Lüttenhagen
 DESCRIPTION:Contract ends (estimate): 2027-12-30 (end date in notice)\nBuye
- r: Landesforstanstalt Mecklenburg-Vorpommern\, Malchin\nIncumbent: not pub
- lished\nFramework agreement\nAward notice: https://ted.europa.eu/en/notice
+ r: Landesforstanstalt Mecklenburg-Vorpommern\, Malchin\nIncumbent: Zakład
+  Usług Leśnych GAJ Krzysztof Szober\, Holzeinschlags-und Rückeunternehm
+ en Dietmar Hass\, Trede Walddienst\, Holzrückeunternehmen\nAwarded value:
+  EUR 5\nFramework agreement\nAward notice: https://ted.europa.eu/en/notice
  /-/detail/821522-2026
 URL:https://ted.europa.eu/en/notice/-/detail/821522-2026
 END:VEVENT
@@ -7444,6 +7446,62 @@ DESCRIPTION:Contract ends (estimate): 2027-12-31 (end date in notice)\nBuye
 URL:https://ted.europa.eu/en/notice/-/detail/855410-2026
 END:VEVENT
 BEGIN:VEVENT
+UID:871973-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270701
+DTEND;VALUE=DATE:20270702
+SUMMARY:Watch for re-tender: Holzernte 2027 im Forstbezirk Taura
+DESCRIPTION:Contract ends (estimate): 2027-12-31 (end date in notice)\nBuye
+ r: Staatsbetrieb Sachsenforst - Forstbezirk Taura\, Belgern-Schildau\nIncu
+ mbent: Donner GmbH\, TIMBERCUT\, Wald Jacob GmbH & Co. KG\, Mike Opitz\nAw
+ ard notice: https://ted.europa.eu/en/notice/-/detail/871973-2026
+URL:https://ted.europa.eu/en/notice/-/detail/871973-2026
+END:VEVENT
+BEGIN:VEVENT
+UID:879817-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270701
+DTEND;VALUE=DATE:20270702
+SUMMARY:Watch for re-tender: Vergabe von Leistungen der Holzrückung nach m
+ otormanuellem Holzeinschlag im Forstamt Bad Doberan
+DESCRIPTION:Contract ends (estimate): 2027-12-31 (end date in notice)\nBuye
+ r: Landesforstanstalt Mecklenburg-Vorpommern\, Malchin\nIncumbent: Holzrü
+ ckeunternehmen Fritz Kröger Inhaber Steffen Kröger\nAwarded value: EUR 2
+ \nFramework agreement\nAward notice: https://ted.europa.eu/en/notice/-/det
+ ail/879817-2026
+URL:https://ted.europa.eu/en/notice/-/detail/879817-2026
+END:VEVENT
+BEGIN:VEVENT
+UID:884065-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270701
+DTEND;VALUE=DATE:20270702
+SUMMARY:Watch for re-tender: Rahmenvereinbarung über die Durchführung von
+  hoch- und teilmechanisierter Holzernte im Forstbetriebsbezirk Habichtswal
+ d des Regionalforstamtes Münsterland
+DESCRIPTION:Contract ends (estimate): 2027-12-31 (end date in notice)\nBuye
+ r: Wald und Holz NRW\, Münster\nIncumbent: Johannes Martin\nAwarded value
+ : EUR 1\nFramework agreement\nAward notice: https://ted.europa.eu/en/notic
+ e/-/detail/884065-2026
+URL:https://ted.europa.eu/en/notice/-/detail/884065-2026
+END:VEVENT
+BEGIN:VEVENT
+UID:884222-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270701
+DTEND;VALUE=DATE:20270702
+SUMMARY:Watch for re-tender: Rahmenvereinbarung über die Durchführung von
+  Mulcharbeiten von Wegebanketten im Reichswald bei Kleve und in den umlieg
+ enden Waldgebieten in den Forstbetriebsbezirken Asperden\, Kra
+DESCRIPTION:Contract ends (estimate): 2027-12-31 (end date in notice)\nBuye
+ r: Wald und Holz NRW\, Bad Driburg\nIncumbent: Heiner-Plein Kosmann\, Gart
+ en -und Landschaftspflege Rohde\, Langenfurth Baugesellschaft mbH\, Roodbe
+ en BV\, MJ GbR\, Thomas Greis garten u. Landschaftsbau\, Natur Team GbR\, 
+ Stefan Holtwick\, Die Starke Truppe\nAwarded value: EUR 3\nFramework agree
+ ment\nAward notice: https://ted.europa.eu/en/notice/-/detail/884222-2026
+URL:https://ted.europa.eu/en/notice/-/detail/884222-2026
+END:VEVENT
+BEGIN:VEVENT
 UID:95227-2026@retender-radar
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270701
@@ -7841,6 +7899,18 @@ DESCRIPTION:Contract ends (estimate): 2028-02-29 (end date in notice)\nBuye
  land GmbH\nAwarded value: EUR 57 k\nAward notice: https://ted.europa.eu/en
  /notice/-/detail/834751-2025
 URL:https://ted.europa.eu/en/notice/-/detail/834751-2025
+END:VEVENT
+BEGIN:VEVENT
+UID:872573-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270829
+DTEND;VALUE=DATE:20270830
+SUMMARY:Watch for re-tender: Pflege von Außenanlagen und Grauflächen
+DESCRIPTION:Contract ends (estimate): 2028-02-29 (end date in notice)\nBuye
+ r: GEOMAR Helmholtz-Zentrum für Ozeanforschung Kiel\, Kiel\nIncumbent: Gr
+ ünwert Kiel Landschaftspflege GmbH & Co.KG\nAward notice: https://ted.eur
+ opa.eu/en/notice/-/detail/872573-2026
+URL:https://ted.europa.eu/en/notice/-/detail/872573-2026
 END:VEVENT
 BEGIN:VEVENT
 UID:95568-2024@retender-radar

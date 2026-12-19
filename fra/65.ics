@@ -4,19 +4,6 @@ PRODID:-//ArvtekEarn//Re-tender Radar//EN
 CALSCALE:GREGORIAN
 X-WR-CALNAME:Re-tender Radar: Public utilities (France)
 BEGIN:VEVENT
-UID:138074-2025@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260618
-DTEND;VALUE=DATE:20260619
-SUMMARY:Watch for re-tender: Appel d'offres ouvert (articles L. 2124-2 et R
- . 2124-2 1° du Code de la Commande Publique)
-DESCRIPTION:Contract ends (estimate): 2026-12-18 (start + duration)\nBuyer:
-  OPH de la Métropole du Grand Nancy\, Nancy\nIncumbent: ENGIE\nAwarded va
- lue: EUR 695 k\nAward notice: https://ted.europa.eu/en/notice/-/detail/138
- 074-2025
-URL:https://ted.europa.eu/en/notice/-/detail/138074-2025
-END:VEVENT
-BEGIN:VEVENT
 UID:413075-2026@retender-radar
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20260701

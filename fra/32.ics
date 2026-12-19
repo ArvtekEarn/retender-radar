@@ -652,6 +652,20 @@ DESCRIPTION:Contract ends (estimate): 2027-08-01 (start + duration)\nBuyer:
 URL:https://ted.europa.eu/en/notice/-/detail/736143-2026
 END:VEVENT
 BEGIN:VEVENT
+UID:876616-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270202
+SUMMARY:Watch for re-tender: Prestations d'impression pour les services de 
+ la Ville de Saint-Lô pour la période 2026 - 2029
+DESCRIPTION:Contract ends (estimate): 2027-08-01 (start + duration)\nBuyer:
+  Ville de Saint-Lô\, Saint-Lô\nIncumbent: imprimerie caen repro\, imprim
+ erie Lereverend\, IMPRIMERIE MODERNE DE BAYEUX\, DUPLIGRAFIC\, WOW & Co\nA
+ warded value: EUR 630 k\nFramework agreement\nAward notice: https://ted.eu
+ ropa.eu/en/notice/-/detail/876616-2026
+URL:https://ted.europa.eu/en/notice/-/detail/876616-2026
+END:VEVENT
+BEGIN:VEVENT
 UID:455828-2024@retender-radar
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270219
@@ -1254,6 +1268,19 @@ DESCRIPTION:Contract ends (estimate): 2028-03-01 (start + duration)\nBuyer:
 URL:https://ted.europa.eu/en/notice/-/detail/230030-2024
 END:VEVENT
 BEGIN:VEVENT
+UID:883916-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270904
+DTEND;VALUE=DATE:20270905
+SUMMARY:Watch for re-tender: EXTENSION DU SYSTEME DE VIDEOPROTECTION DE LA 
+ VILLE
+DESCRIPTION:Contract ends (estimate): 2028-03-04 (start + duration)\nBuyer:
+  Mairie de BEZIERS\, Beziers\nIncumbent: INEO INFRACOM\nAwarded value: EUR
+  1.0 M\nFramework agreement\nAward notice: https://ted.europa.eu/en/notice
+ /-/detail/883916-2026
+URL:https://ted.europa.eu/en/notice/-/detail/883916-2026
+END:VEVENT
+BEGIN:VEVENT
 UID:367951-2026@retender-radar
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270905
@@ -1425,5 +1452,31 @@ DESCRIPTION:Contract ends (estimate): 2028-06-01 (start + duration (unit gu
  ent: ALP'COM\nAwarded value: EUR 600 k\nFramework agreement\nAward notice:
   https://ted.europa.eu/en/notice/-/detail/392415-2024
 URL:https://ted.europa.eu/en/notice/-/detail/392415-2024
+END:VEVENT
+BEGIN:VEVENT
+UID:421145-2024@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20271218
+DTEND;VALUE=DATE:20271219
+SUMMARY:Watch for re-tender: FOURNITURE DE VIDEOGRAMMES POUR LA MEDIATHEQUE
+DESCRIPTION:Contract ends (estimate): 2028-06-18 (start + duration)\nBuyer:
+  CD des A-M - Direction de la Culture\, NICE CEDEX 3\nIncumbent: ATEL DIFF
+ USION AUDIOVISUELLE (ADAV)\nAwarded value: EUR 200 k\nFramework agreement\
+ nAward notice: https://ted.europa.eu/en/notice/-/detail/421145-2024
+URL:https://ted.europa.eu/en/notice/-/detail/421145-2024
+END:VEVENT
+BEGIN:VEVENT
+UID:605025-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20271218
+DTEND;VALUE=DATE:20271219
+SUMMARY:Watch for re-tender: Acquisition et maintenance de matériels rése
+ aux et d?autocommutateurs téléphoniques en réseau et prestations associ
+ ées
+DESCRIPTION:Contract ends (estimate): 2028-06-18 (start + duration)\nBuyer:
+  Nantes Métropole\, NANTES\nIncumbent: NXO France\nAwarded value: EUR 12 
+ M\nFramework agreement\nAward notice: https://ted.europa.eu/en/notice/-/de
+ tail/605025-2026
+URL:https://ted.europa.eu/en/notice/-/detail/605025-2026
 END:VEVENT
 END:VCALENDAR

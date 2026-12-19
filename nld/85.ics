@@ -4,22 +4,6 @@ PRODID:-//ArvtekEarn//Re-tender Radar//EN
 CALSCALE:GREGORIAN
 X-WR-CALNAME:Re-tender Radar: Health and social work services (Netherlands)
 BEGIN:VEVENT
-UID:65381-2026@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260618
-DTEND;VALUE=DATE:20260619
-SUMMARY:Watch for re-tender: WMO-hulpverlening
-DESCRIPTION:Contract ends (estimate): 2026-12-18 (start + duration)\nBuyer:
-  Gemeente Waalwijk\, Waalwijk\nIncumbent: Van Heugten Hulpverlening\, Tim 
- Sparidans\, Stichting Ruud's Rugzak\, zorgt dat jij mee kunt doen!\, Katja
-  Koreman\, Coöperatie DichtbijZorg UA\, Thebe Zorg Thuis B.V.\, Leermaker
- s Zorggroep B.V.\, Stichting Mijzo\, MZ Maatwerk in Zorg B.V.\, SamenMaatj
- es.nl\, Stichting "Schuilplaats"\, Prospects at Work Tilburg\nAwarded valu
- e: EUR 1\nFramework agreement\nAward notice: https://ted.europa.eu/en/noti
- ce/-/detail/65381-2026
-URL:https://ted.europa.eu/en/notice/-/detail/65381-2026
-END:VEVENT
-BEGIN:VEVENT
 UID:796748-2024@retender-radar
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20260620
@@ -1952,6 +1936,18 @@ DESCRIPTION:Contract ends (estimate): 2027-12-31 (end date in notice)\nBuye
 URL:https://ted.europa.eu/en/notice/-/detail/870259-2025
 END:VEVENT
 BEGIN:VEVENT
+UID:881375-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270701
+DTEND;VALUE=DATE:20270702
+SUMMARY:Watch for re-tender: JeugdzorgPlus
+DESCRIPTION:Contract ends (estimate): 2027-12-31 (end date in notice)\nBuye
+ r: Zorg Informatie & Inkoop Team\, Roosendaal\nIncumbent: Stichting Almata
+ \nAwarded value: EUR 16 M\nAward notice: https://ted.europa.eu/en/notice/-
+ /detail/881375-2026
+URL:https://ted.europa.eu/en/notice/-/detail/881375-2026
+END:VEVENT
+BEGIN:VEVENT
 UID:105164-2026@retender-radar
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270701
@@ -2386,5 +2382,17 @@ DESCRIPTION:Contract ends (estimate): 2028-06-12 (start + duration)\nBuyer:
  lue: EUR 1.0 M\nAward notice: https://ted.europa.eu/en/notice/-/detail/425
  191-2026
 URL:https://ted.europa.eu/en/notice/-/detail/425191-2026
+END:VEVENT
+BEGIN:VEVENT
+UID:430581-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20271217
+DTEND;VALUE=DATE:20271218
+SUMMARY:Watch for re-tender: Huurteam Tilburg
+DESCRIPTION:Contract ends (estimate): 2028-06-17 (start + duration)\nBuyer:
+  Gemeente Tilburg\, Tilburg\nIncumbent: Housing Aid B.V.\nAwarded value: E
+ UR 1.0 M\nFramework agreement\nAward notice: https://ted.europa.eu/en/noti
+ ce/-/detail/430581-2026
+URL:https://ted.europa.eu/en/notice/-/detail/430581-2026
 END:VEVENT
 END:VCALENDAR

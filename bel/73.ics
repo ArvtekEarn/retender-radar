@@ -4,20 +4,6 @@ PRODID:-//ArvtekEarn//Re-tender Radar//EN
 CALSCALE:GREGORIAN
 X-WR-CALNAME:Re-tender Radar: Research and development services (Belgium)
 BEGIN:VEVENT
-UID:37543-2026@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260615
-DTEND;VALUE=DATE:20260616
-SUMMARY:Watch for re-tender: Recognised schemes (Article 30) in the Critica
- l Raw Materials Act
-DESCRIPTION:Contract ends (estimate): 2026-12-15 (start + duration)\nBuyer:
-  European Commission\, DG GROW - Internal Market\, Industry\, Entrepreneur
- ship and SMEs\, Brussels\nIncumbent: KUMI CONSULTING LTD\nAwarded value: E
- UR 374 k\nAward notice: https://ted.europa.eu/en/notice/-/detail/37543-202
- 6
-URL:https://ted.europa.eu/en/notice/-/detail/37543-2026
-END:VEVENT
-BEGIN:VEVENT
 UID:864579-2025@retender-radar
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20260711
@@ -406,6 +392,18 @@ DESCRIPTION:Contract ends (estimate): 2027-12-08 (start + duration)\nBuyer:
 URL:https://ted.europa.eu/en/notice/-/detail/70510-2026
 END:VEVENT
 BEGIN:VEVENT
+UID:868445-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270611
+DTEND;VALUE=DATE:20270612
+SUMMARY:Watch for re-tender: Public procedure for the evaluation of the Bel
+ gian contribution to the Multilateral Development Banks
+DESCRIPTION:Contract ends (estimate): 2027-12-11 (start + duration)\nBuyer:
+  SPF Affaires Etrangères\, Brussel\nIncumbent: INOMER\nAwarded value: EUR
+  265 k\nAward notice: https://ted.europa.eu/en/notice/-/detail/868445-2026
+URL:https://ted.europa.eu/en/notice/-/detail/868445-2026
+END:VEVENT
+BEGIN:VEVENT
 UID:36382-2026@retender-radar
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270616
@@ -617,5 +615,24 @@ DESCRIPTION:Contract ends (estimate): 2028-05-20 (start + duration)\nBuyer:
   AND POLICY CONSULTING BV\nAwarded value: EUR 284 k\nAward notice: https:/
  /ted.europa.eu/en/notice/-/detail/535185-2024
 URL:https://ted.europa.eu/en/notice/-/detail/535185-2024
+END:VEVENT
+BEGIN:VEVENT
+UID:6507-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20271216
+DTEND;VALUE=DATE:20271217
+SUMMARY:Watch for re-tender: Enhancing coordination and synergies in the fi
+ eld of ocean observation in the EU
+DESCRIPTION:Contract ends (estimate): 2028-06-16 (start + duration)\nBuyer:
+  European Climate\, Infrastructure and Environment Executive Agency (CINEA
+ )\, CINEA - European Climate\, Infrastructure and Environment Executive Ag
+ ency\, Brussels\nIncumbent: L4M Consulting OÜ\, TALLINNA TEHNIKAÜLIKOOL\
+ , HELMHOLTZ-ZENTRUM FUR OZEANFORSCHUNG KIEL (GEOMAR)\, MARINE INSTITUTE\, 
+ AGENCIA ESTATAL CONSEJO SUPERIOR DE INVESTIGACIONES CIENTIFICAS\, HELLENIC
+  CENTRE FOR MARINE RESEARCH\, CONSIGLIO NAZIONALE DELLE RICERCHE\, INSTITU
+ TUL NATIONAL DE CERCETARE-DEZVOLTARE PENTRU GEOLOGIE SI GEOECOLOGIE MARINA
+ -GEOECOMAR\nAwarded value: EUR 427 k\nAward notice: https://ted.europa.eu/
+ en/notice/-/detail/6507-2026
+URL:https://ted.europa.eu/en/notice/-/detail/6507-2026
 END:VEVENT
 END:VCALENDAR

@@ -5,71 +5,6 @@ CALSCALE:GREGORIAN
 X-WR-CALNAME:Re-tender Radar: Construction structures and materials (German
  y)
 BEGIN:VEVENT
-UID:488990-2026@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260614
-DTEND;VALUE=DATE:20260615
-SUMMARY:Watch for re-tender: Lieferung und Aufstellung einer Containeranlag
- e
-DESCRIPTION:Contract ends (estimate): 2026-12-14 (start + duration)\nBuyer:
-  Entsorgungs- und Wirtschaftsbetrieb (EWL)\, Landau in der Pfalz\nIncumben
- t: SABTEC GmbH Modulare Raumsysteme\nAward notice: https://ted.europa.eu/e
- n/notice/-/detail/488990-2026
-URL:https://ted.europa.eu/en/notice/-/detail/488990-2026
-END:VEVENT
-BEGIN:VEVENT
-UID:611228-2026@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260615
-DTEND;VALUE=DATE:20260616
-SUMMARY:Watch for re-tender: Ersatzneubau der Staatlichen Berufsschule in R
- egen mit FOS: Allgemeine Berufsschulspezifische Ausstattung
-DESCRIPTION:Contract ends (estimate): 2026-12-15 (end date in notice)\nBuye
- r: Landkreis Regen\, Regen\nIncumbent: Hoffmann GmbH Qualitätswerkzeuge\n
- Award notice: https://ted.europa.eu/en/notice/-/detail/611228-2026
-URL:https://ted.europa.eu/en/notice/-/detail/611228-2026
-END:VEVENT
-BEGIN:VEVENT
-UID:554290-2025@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260616
-DTEND;VALUE=DATE:20260617
-SUMMARY:Watch for re-tender: VE_300-050a Beschaffung mobile Abschirmungen a
- ls Betonfertigteile
-DESCRIPTION:Contract ends (estimate): 2026-12-16 (start + duration)\nBuyer:
-  Facility for Antiproton and Ion Research in Europe GmbH (FAIR GmbH)\, Dar
- mstadt\nIncumbent: Elementbau Osthessen GmbH & Co.\, ELO KG\nAwarded value
- : EUR 1.9 M\nAward notice: https://ted.europa.eu/en/notice/-/detail/554290
- -2025
-URL:https://ted.europa.eu/en/notice/-/detail/554290-2025
-END:VEVENT
-BEGIN:VEVENT
-UID:541943-2026@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260618
-DTEND;VALUE=DATE:20260619
-SUMMARY:Watch for re-tender: BvA_KJF Regensburg\, VE13 Containeranlage\, Er
- satzneubau Cabrini-Schule
-DESCRIPTION:Contract ends (estimate): 2026-12-18 (end date in notice)\nBuye
- r: Katholische Jugendfürsorge der Diözese Regensburg e.V.\, Regensburg\n
- Incumbent: Haubner GmbH\nAwarded value: EUR 269 k\nAward notice: https://t
- ed.europa.eu/en/notice/-/detail/541943-2026
-URL:https://ted.europa.eu/en/notice/-/detail/541943-2026
-END:VEVENT
-BEGIN:VEVENT
-UID:738245-2024@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260618
-DTEND;VALUE=DATE:20260619
-SUMMARY:Watch for re-tender: Baustelleneinrichtung\, Bahrenfelder Straße 2
- 60
-DESCRIPTION:Contract ends (estimate): 2026-12-18 (start + duration)\nBuyer:
-  SBH | Schulbau Hamburg\, Hamburg\nIncumbent: Ed. Züblin AG\nAwarded valu
- e: EUR 937 k\nAward notice: https://ted.europa.eu/en/notice/-/detail/73824
- 5-2024
-URL:https://ted.europa.eu/en/notice/-/detail/738245-2024
-END:VEVENT
-BEGIN:VEVENT
 UID:469606-2026@retender-radar
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20260622
@@ -480,6 +415,18 @@ DESCRIPTION:Contract ends (estimate): 2027-01-15 (start + duration (unit gu
  \nFramework agreement\nAward notice: https://ted.europa.eu/en/notice/-/det
  ail/50559-2024
 URL:https://ted.europa.eu/en/notice/-/detail/50559-2024
+END:VEVENT
+BEGIN:VEVENT
+UID:877654-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20260729
+DTEND;VALUE=DATE:20260730
+SUMMARY:Watch for re-tender: 6003170403 Tankcontainer QUADRIGA 2027
+DESCRIPTION:Contract ends (estimate): 2027-01-29 (end date in notice)\nBuye
+ r: Bundeswehr-Dienstleistungszentrum Münster\, Münster\nIncumbent: MPP S
+ verige AB\nAwarded value: EUR 760 k\nAward notice: https://ted.europa.eu/e
+ n/notice/-/detail/877654-2026
+URL:https://ted.europa.eu/en/notice/-/detail/877654-2026
 END:VEVENT
 BEGIN:VEVENT
 UID:266125-2025@retender-radar
@@ -1006,6 +953,18 @@ DESCRIPTION:Contract ends (estimate): 2027-04-05 (end date in notice)\nBuye
 URL:https://ted.europa.eu/en/notice/-/detail/563753-2026
 END:VEVENT
 BEGIN:VEVENT
+UID:872727-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20261009
+DTEND;VALUE=DATE:20261010
+SUMMARY:Watch for re-tender: LN2 Supply System (IAF-01.2) - PR1226973-2050-
+ P
+DESCRIPTION:Contract ends (estimate): 2027-04-09 (end date in notice)\nBuye
+ r: Fraunhofer-Gesellschaft - Einkauf B12\, München\nIncumbent: VBS\nAward
+  notice: https://ted.europa.eu/en/notice/-/detail/872727-2026
+URL:https://ted.europa.eu/en/notice/-/detail/872727-2026
+END:VEVENT
+BEGIN:VEVENT
 UID:27178-2026@retender-radar
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20261014
@@ -1029,6 +988,19 @@ DESCRIPTION:Contract ends (estimate): 2027-04-15 (end date in notice)\nBuye
  arded value: EUR 3\nFramework agreement\nAward notice: https://ted.europa.
  eu/en/notice/-/detail/362958-2026
 URL:https://ted.europa.eu/en/notice/-/detail/362958-2026
+END:VEVENT
+BEGIN:VEVENT
+UID:868804-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20261016
+DTEND;VALUE=DATE:20261017
+SUMMARY:Watch for re-tender: Brainergy Park Energie GmbH wg. Lieferung von 
+ Wärme- und Kältespeichern
+DESCRIPTION:Contract ends (estimate): 2027-04-16 (end date in notice)\nBuye
+ r: Brainergy Park Energie GmbH\, Jülich\nIncumbent: pbe energietechnik gm
+ bh\nAwarded value: EUR 1\nAward notice: https://ted.europa.eu/en/notice/-/
+ detail/868804-2026
+URL:https://ted.europa.eu/en/notice/-/detail/868804-2026
 END:VEVENT
 BEGIN:VEVENT
 UID:313463-2025@retender-radar
@@ -1431,6 +1403,19 @@ DESCRIPTION:Contract ends (estimate): 2027-06-30 (end date in notice)\nBuye
 URL:https://ted.europa.eu/en/notice/-/detail/789335-2025
 END:VEVENT
 BEGIN:VEVENT
+UID:880953-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20261230
+DTEND;VALUE=DATE:20261231
+SUMMARY:Watch for re-tender: Lieferung der feuerwehrtechnischen Beladung f
+ ür Rüstwagen
+DESCRIPTION:Contract ends (estimate): 2027-06-30 (end date in notice)\nBuye
+ r: Stadt Leinfelden-Echterdingen\, Amt für Hochbau\, Leinfelden-Echterdin
+ gen\nIncumbent: Wilhelm Barth GmbH u. Co. KG\nAward notice: https://ted.eu
+ ropa.eu/en/notice/-/detail/880953-2026
+URL:https://ted.europa.eu/en/notice/-/detail/880953-2026
+END:VEVENT
+BEGIN:VEVENT
 UID:496777-2025@retender-radar
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270101
@@ -1734,6 +1719,18 @@ DESCRIPTION:Contract ends (estimate): 2027-08-31 (end date in notice)\nBuye
  r: WärmeWerk Wörth GmbH\, Wörth am Rhein\nIncumbent: not published\nAwa
  rd notice: https://ted.europa.eu/en/notice/-/detail/861657-2026
 URL:https://ted.europa.eu/en/notice/-/detail/861657-2026
+END:VEVENT
+BEGIN:VEVENT
+UID:870887-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270303
+DTEND;VALUE=DATE:20270304
+SUMMARY:Watch for re-tender: Rahmenvereinbarung Baustoffe Betriebshöfe
+DESCRIPTION:Contract ends (estimate): 2027-08-31 (end date in notice)\nBuye
+ r: Stadt Wuppertal\, Wuppertal\nIncumbent: Bauen+Leben team baucenter GmbH
+ &Co.KG\nAwarded value: EUR 92 k\nAward notice: https://ted.europa.eu/en/no
+ tice/-/detail/870887-2026
+URL:https://ted.europa.eu/en/notice/-/detail/870887-2026
 END:VEVENT
 BEGIN:VEVENT
 UID:690800-2025@retender-radar
@@ -2928,6 +2925,20 @@ DESCRIPTION:Contract ends (estimate): 2028-04-30 (end date in notice)\nBuye
  n Vertriebsgesellschaft mbH\nAwarded value: EUR 2\nFramework agreement\nAw
  ard notice: https://ted.europa.eu/en/notice/-/detail/590740-2026
 URL:https://ted.europa.eu/en/notice/-/detail/590740-2026
+END:VEVENT
+BEGIN:VEVENT
+UID:874673-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20271030
+DTEND;VALUE=DATE:20271031
+SUMMARY:Watch for re-tender: Städtebauliche Entwicklung in 06886 Luthersta
+ dt Wittenberg\, Kuhlache (Uferpark und Parkpromenade)\; Teilbereiche 01 - 
+ 06
+DESCRIPTION:Contract ends (estimate): 2028-04-30 (end date in notice)\nBuye
+ r: Lutherstadt Wittenberg - Der Oberbürgermeister\, Lutherstadt Wittenber
+ g\nIncumbent: Gödde-Beton GmbH\nAwarded value: EUR 226 k\nAward notice: h
+ ttps://ted.europa.eu/en/notice/-/detail/874673-2026
+URL:https://ted.europa.eu/en/notice/-/detail/874673-2026
 END:VEVENT
 BEGIN:VEVENT
 UID:145600-2026@retender-radar

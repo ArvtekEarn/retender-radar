@@ -5,70 +5,6 @@ CALSCALE:GREGORIAN
 X-WR-CALNAME:Re-tender Radar: Medical equipment and pharmaceuticals (German
  y)
 BEGIN:VEVENT
-UID:785814-2024@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260614
-DTEND;VALUE=DATE:20260615
-SUMMARY:Watch for re-tender: Arzneimittelrabattvereinbarung gemäß § 130c
-  Abs. 1 SGB V zur Wirkstofffixkombination Elbasvir und Grazoprevir
-DESCRIPTION:Contract ends (estimate): 2026-12-14 (end date in notice)\nBuye
- r: AOK Baden-Württemberg\, Stuttgart\nIncumbent: MSD SHARP & Dohme GmbH\n
- Awarded value: EUR 221 k\nFramework agreement\nAward notice: https://ted.e
- uropa.eu/en/notice/-/detail/785814-2024
-URL:https://ted.europa.eu/en/notice/-/detail/785814-2024
-END:VEVENT
-BEGIN:VEVENT
-UID:453730-2026@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260615
-DTEND;VALUE=DATE:20260616
-SUMMARY:Watch for re-tender: SPECT-CT
-DESCRIPTION:Contract ends (estimate): 2026-12-15 (end date in notice)\nBuye
- r: Vivantes - Netzwerk für Gesundheit GmbH\, Berlin\nIncumbent: not publi
- shed\nAward notice: https://ted.europa.eu/en/notice/-/detail/453730-2026
-URL:https://ted.europa.eu/en/notice/-/detail/453730-2026
-END:VEVENT
-BEGIN:VEVENT
-UID:53684-2025@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260617
-DTEND;VALUE=DATE:20260618
-SUMMARY:Watch for re-tender: Vertragsabschluss zum Arzneimittelwirkstoff Bl
- utzuckerteststreifen \, Verkaufsname: Accu-Chek Instant\, Unternehmen: Roc
- he Diabetes Care Deutschland GmbH
-DESCRIPTION:Contract ends (estimate): 2026-12-17 (start + duration)\nBuyer:
-  AOK Rheinland/Hamburg - Die Gesundheitskasse\, Düsseldorf\nIncumbent: Ro
- che Diabetes Care Deutschland GmbH\nFramework agreement\nAward notice: htt
- ps://ted.europa.eu/en/notice/-/detail/53684-2025
-URL:https://ted.europa.eu/en/notice/-/detail/53684-2025
-END:VEVENT
-BEGIN:VEVENT
-UID:780370-2024@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260618
-DTEND;VALUE=DATE:20260619
-SUMMARY:Watch for re-tender: Rahmenvertrag Röntgenschutzkleidung RKH und K
- KR
-DESCRIPTION:Contract ends (estimate): 2026-12-18 (start + duration)\nBuyer:
-  RKH Regionale Kliniken Holding und Services GmbH / Kreiskliniken Reutling
- en gGmbH\, Ludwigsburg / Reutlingen\nIncumbent: Dr. Goos Suprema GmbH\nFra
- mework agreement\nAward notice: https://ted.europa.eu/en/notice/-/detail/7
- 80370-2024
-URL:https://ted.europa.eu/en/notice/-/detail/780370-2024
-END:VEVENT
-BEGIN:VEVENT
-UID:835588-2026@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260618
-DTEND;VALUE=DATE:20260619
-SUMMARY:Watch for re-tender: ALAMAR_Neuro Inflammation Panel
-DESCRIPTION:Contract ends (estimate): 2026-12-18 (end date in notice)\nBuye
- r: Deutsches Zentrum für Neurodegenerative Erkrankungen e.V.\, Bonn\nIncu
- mbent: Alamar Biosciences Europe Srl\nAward notice: https://ted.europa.eu/
- en/notice/-/detail/835588-2026
-URL:https://ted.europa.eu/en/notice/-/detail/835588-2026
-END:VEVENT
-BEGIN:VEVENT
 UID:52610-2026@retender-radar
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20260623
@@ -1643,6 +1579,19 @@ DESCRIPTION:Contract ends (estimate): 2027-03-07 (start + duration (unit gu
  chen Rechts\, Göttingen\nIncumbent: Intuitive Surgical Deutschland GmbH\n
  Award notice: https://ted.europa.eu/en/notice/-/detail/152298-2024
 URL:https://ted.europa.eu/en/notice/-/detail/152298-2024
+END:VEVENT
+BEGIN:VEVENT
+UID:877161-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20260908
+DTEND;VALUE=DATE:20260909
+SUMMARY:Watch for re-tender: Medical Equipment Turkey
+DESCRIPTION:Contract ends (estimate): 2027-03-08 (start + duration)\nBuyer:
+  Deutsche Gesellschaft für Internationale Zusammenarbeit (GIZ) GmbH\, Esc
+ hborn\nIncumbent: Seha Mühendislik\, Müavirlik\, Ticaret ve Makina Sanay
+ i Anonim Sirketi\nAward notice: https://ted.europa.eu/en/notice/-/detail/8
+ 77161-2026
+URL:https://ted.europa.eu/en/notice/-/detail/877161-2026
 END:VEVENT
 BEGIN:VEVENT
 UID:206699-2025@retender-radar
@@ -5690,6 +5639,19 @@ DESCRIPTION:Contract ends (estimate): 2027-12-31 (end date in notice)\nBuye
  wehr\, Koblenz\nIncumbent: Abbott GmbH\nFramework agreement\nAward notice:
   https://ted.europa.eu/en/notice/-/detail/86883-2024
 URL:https://ted.europa.eu/en/notice/-/detail/86883-2024
+END:VEVENT
+BEGIN:VEVENT
+UID:869485-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270701
+DTEND;VALUE=DATE:20270702
+SUMMARY:Watch for re-tender: Lieferung von Schienen und Schwellen 2027
+DESCRIPTION:Contract ends (estimate): 2027-12-31 (end date in notice)\nBuye
+ r: Stadtwerke Verkehrsgesellschaft Frankfurt am Main mbH (VGF)\, Frankfurt
+  am Main\nIncumbent: voestalpine Rail Technology GmbH\, Holz-Fehlings Glei
+ stechnik und Entsorgung GmbH\nAwarded value: EUR 1.2 M\nAward notice: http
+ s://ted.europa.eu/en/notice/-/detail/869485-2026
+URL:https://ted.europa.eu/en/notice/-/detail/869485-2026
 END:VEVENT
 BEGIN:VEVENT
 UID:96085-2026@retender-radar

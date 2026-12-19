@@ -4,114 +4,6 @@ PRODID:-//ArvtekEarn//Re-tender Radar//EN
 CALSCALE:GREGORIAN
 X-WR-CALNAME:Re-tender Radar: Repair and maintenance services (France)
 BEGIN:VEVENT
-UID:11611-2026@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260615
-DTEND;VALUE=DATE:20260616
-SUMMARY:Watch for re-tender: ENTRETIEN ET MAINTENANCE DES SYSTEMES DE SECUR
- ITE INCENDIE (SSI) DES BATIMENTS DE LA VILLE DE ROUEN
-DESCRIPTION:Contract ends (estimate): 2026-12-15 (start + duration)\nBuyer:
-  Ville de Rouen\, Rouen Cedex\nIncumbent: D G S\nAwarded value: EUR 2.0 M\
- nFramework agreement\nAward notice: https://ted.europa.eu/en/notice/-/deta
- il/11611-2026
-URL:https://ted.europa.eu/en/notice/-/detail/11611-2026
-END:VEVENT
-BEGIN:VEVENT
-UID:40150-2026@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260615
-DTEND;VALUE=DATE:20260616
-SUMMARY:Watch for re-tender: Maintenance préventive et curative des groupe
- s électrogènes du SDIS 34
-DESCRIPTION:Contract ends (estimate): 2026-12-15 (start + duration)\nBuyer:
-  SDIS 34\, Vailhauques\nIncumbent: NEOLER\nAwarded value: EUR 500 k\nFrame
- work agreement\nAward notice: https://ted.europa.eu/en/notice/-/detail/401
- 50-2026
-URL:https://ted.europa.eu/en/notice/-/detail/40150-2026
-END:VEVENT
-BEGIN:VEVENT
-UID:820330-2025@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260615
-DTEND;VALUE=DATE:20260616
-SUMMARY:Watch for re-tender: Maintenance des installations de vidéoprotect
- ion (Groupement de commandes entre la ville de Montpellier et Montpellier 
- Méditerranée Métropole)
-DESCRIPTION:Contract ends (estimate): 2026-12-15 (start + duration)\nBuyer:
-  Ville De Montpellier / Ville de Montpellier / Montpellier Méditerranée 
- Métropole\, Montpellier / Montpellier / Montpellier\nIncumbent: INEO INFR
- ACOM\nAwarded value: EUR 1.4 M\nFramework agreement\nAward notice: https:/
- /ted.europa.eu/en/notice/-/detail/820330-2025
-URL:https://ted.europa.eu/en/notice/-/detail/820330-2025
-END:VEVENT
-BEGIN:VEVENT
-UID:840773-2025@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260615
-DTEND;VALUE=DATE:20260616
-SUMMARY:Watch for re-tender: BDD d'Istres\, Orange\, Salon de Provence et D
- GA Essais en vol d'Istres Maintenance préventive et corrective des instal
- lations de sécurité incendie sur les sites d'Istres\, de la DGA
-DESCRIPTION:Contract ends (estimate): 2026-12-15 (start + duration)\nBuyer:
-  Service d'Infrastructure de la Défense Sud-Est\, LYON\nIncumbent: SNEF\,
-  ELECTRICITE INDUSTRIELLE J.P. FAUCHE\nAwarded value: EUR 3.5 M\nAward not
- ice: https://ted.europa.eu/en/notice/-/detail/840773-2025
-URL:https://ted.europa.eu/en/notice/-/detail/840773-2025
-END:VEVENT
-BEGIN:VEVENT
-UID:217607-2026@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260617
-DTEND;VALUE=DATE:20260618
-SUMMARY:Watch for re-tender: Maintenance des systèmes de sécurité incend
- ie des bâtiments du Conseil Départemental de la Haute-Marne-.
-DESCRIPTION:Contract ends (estimate): 2026-12-17 (start + duration)\nBuyer:
-  Département de la Haute-Marne\, CHAUMONT Cedex\nIncumbent: SIEMENS S.A.S
- \nAwarded value: EUR 1.6 M\nFramework agreement\nAward notice: https://ted
- .europa.eu/en/notice/-/detail/217607-2026
-URL:https://ted.europa.eu/en/notice/-/detail/217607-2026
-END:VEVENT
-BEGIN:VEVENT
-UID:27300-2026@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260617
-DTEND;VALUE=DATE:20260618
-SUMMARY:Watch for re-tender: MAINTENANCE DES SYSTÈMES DE SÉCURITÉ INCEND
- IE (CATÉGORIES A ET B) DES BÂTIMENTS DE CLERMONT AUVERGNE MÉTROPOLE
-DESCRIPTION:Contract ends (estimate): 2026-12-17 (start + duration)\nBuyer:
-  Clermont Auvergne Métropole\, Clermont-ferrand\nIncumbent: CEGELEC LOIRE
-  AUVERGNE\nAwarded value: EUR 258 k\nFramework agreement\nAward notice: ht
- tps://ted.europa.eu/en/notice/-/detail/27300-2026
-URL:https://ted.europa.eu/en/notice/-/detail/27300-2026
-END:VEVENT
-BEGIN:VEVENT
-UID:568730-2024@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260618
-DTEND;VALUE=DATE:20260619
-SUMMARY:Watch for re-tender: Vérifications périodiques règlementaires an
- nuelles et triennales des systèmes de détection incendie et asservisseme
- nts
-DESCRIPTION:Contract ends (estimate): 2026-12-18 (start + duration)\nBuyer:
-  Ville de la Seyne sur Mer\, La Seyne sur Mer\nIncumbent: BUREAU ALPES CON
- TRÔLES\nAwarded value: EUR 254 k\nFramework agreement\nAward notice: http
- s://ted.europa.eu/en/notice/-/detail/568730-2024
-URL:https://ted.europa.eu/en/notice/-/detail/568730-2024
-END:VEVENT
-BEGIN:VEVENT
-UID:863092-2025@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260618
-DTEND;VALUE=DATE:20260619
-SUMMARY:Watch for re-tender: Maintenance des installations et des équipeme
- nts de climatisations\, rafraichissement et traitement d'air.
-DESCRIPTION:Contract ends (estimate): 2026-12-18 (start + duration)\nBuyer:
-  Ville de La Roche sur Yon (85)\, La Roche sur Yon\nIncumbent: Eiffage Ene
- rgie Systèmes - Clévia Ouest\nAwarded value: EUR 600 k\nFramework agreem
- ent\nAward notice: https://ted.europa.eu/en/notice/-/detail/863092-2025
-URL:https://ted.europa.eu/en/notice/-/detail/863092-2025
-END:VEVENT
-BEGIN:VEVENT
 UID:868641-2025@retender-radar
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20260619
@@ -1983,6 +1875,20 @@ DESCRIPTION:Contract ends (estimate): 2027-01-13 (start + duration)\nBuyer:
  agnie Générale des Eaux\nAwarded value: EUR 176 k\nFramework agreement\n
  Award notice: https://ted.europa.eu/en/notice/-/detail/62895-2026
 URL:https://ted.europa.eu/en/notice/-/detail/62895-2026
+END:VEVENT
+BEGIN:VEVENT
+UID:879030-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20260714
+DTEND;VALUE=DATE:20260715
+SUMMARY:Watch for re-tender: Vérification et maintenance des systèmes de 
+ sécurité incendie sur le patrimoine de Limoges Métropole
+DESCRIPTION:Contract ends (estimate): 2027-01-14 (start + duration)\nBuyer:
+  LIMOGES METROPOLE - Communauté urbaine\, LIMOGES CEDEX\nIncumbent: ELECT
+ RICITE INDUSTRIELLE J. P. FAUCHE\, INEO CENTRE\, CHUBB FRANCE\nAwarded val
+ ue: EUR 480 k\nFramework agreement\nAward notice: https://ted.europa.eu/en
+ /notice/-/detail/879030-2026
+URL:https://ted.europa.eu/en/notice/-/detail/879030-2026
 END:VEVENT
 BEGIN:VEVENT
 UID:824388-2025@retender-radar
@@ -4769,6 +4675,19 @@ DESCRIPTION:Contract ends (estimate): 2027-06-10 (end date in notice)\nBuye
  UR 600 k\nFramework agreement\nAward notice: https://ted.europa.eu/en/noti
  ce/-/detail/557680-2026
 URL:https://ted.europa.eu/en/notice/-/detail/557680-2026
+END:VEVENT
+BEGIN:VEVENT
+UID:876384-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20261210
+DTEND;VALUE=DATE:20261211
+SUMMARY:Watch for re-tender: Maintenance curative des conteneurs enterrés\
+ , semi-enterrés et aériens
+DESCRIPTION:Contract ends (estimate): 2027-06-10 (end date in notice)\nBuye
+ r: COEUR ESSONNE AGGLOMERATION\, Sainte Geneviève des Bois cedex\nIncumbe
+ nt: SULO FRANCE\nAwarded value: EUR 1.5 M\nFramework agreement\nAward noti
+ ce: https://ted.europa.eu/en/notice/-/detail/876384-2026
+URL:https://ted.europa.eu/en/notice/-/detail/876384-2026
 END:VEVENT
 BEGIN:VEVENT
 UID:431866-2025@retender-radar
@@ -7864,6 +7783,19 @@ DESCRIPTION:Contract ends (estimate): 2027-11-01 (start + duration)\nBuyer:
 URL:https://ted.europa.eu/en/notice/-/detail/748750-2025
 END:VEVENT
 BEGIN:VEVENT
+UID:882997-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270501
+DTEND;VALUE=DATE:20270502
+SUMMARY:Watch for re-tender: Réparation et remplacement de vitrage des vé
+ hicules métropolitains et prestations annexes éventuelles
+DESCRIPTION:Contract ends (estimate): 2027-11-01 (start + duration)\nBuyer:
+  Metropole Rouen Normandie\, Rouen\nIncumbent: STARGLASS NORMANDIE\nAwarde
+ d value: EUR 320 k\nFramework agreement\nAward notice: https://ted.europa.
+ eu/en/notice/-/detail/882997-2026
+URL:https://ted.europa.eu/en/notice/-/detail/882997-2026
+END:VEVENT
+BEGIN:VEVENT
 UID:6137-2026@retender-radar
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270502
@@ -8175,6 +8107,21 @@ DESCRIPTION:Contract ends (estimate): 2027-11-23 (start + duration)\nBuyer:
 URL:https://ted.europa.eu/en/notice/-/detail/840711-2026
 END:VEVENT
 BEGIN:VEVENT
+UID:879993-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270523
+DTEND;VALUE=DATE:20270524
+SUMMARY:Watch for re-tender: Extension et maintenance du dispositif de vid
+ éoprotection et du réseau fibres optiques sur le territoire de la Commun
+ auté d'Agglomération de Grand Paris Sud
+DESCRIPTION:Contract ends (estimate): 2027-11-23 (start + duration)\nBuyer:
+  CA GRAND PARIS SUD SEINE ESSONNE SENART\, Evry-Courcouronnes Cedex\nIncum
+ bent: Groupement ENTRA / S.T.P.E.E\nAwarded value: EUR 8.0 M\nFramework ag
+ reement\nAward notice: https://ted.europa.eu/en/notice/-/detail/879993-202
+ 6
+URL:https://ted.europa.eu/en/notice/-/detail/879993-2026
+END:VEVENT
+BEGIN:VEVENT
 UID:819502-2026@retender-radar
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270524
@@ -8235,6 +8182,20 @@ DESCRIPTION:Contract ends (estimate): 2027-11-25 (start + duration)\nBuyer:
  EUR 7.8 M\nFramework agreement\nAward notice: https://ted.europa.eu/en/not
  ice/-/detail/861693-2026
 URL:https://ted.europa.eu/en/notice/-/detail/861693-2026
+END:VEVENT
+BEGIN:VEVENT
+UID:873251-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270526
+DTEND;VALUE=DATE:20270527
+SUMMARY:Watch for re-tender: Accord cadre pour l'entretien et la réparatio
+ n du matériel thermique et électrique\, ainsi que pour la fourniture de 
+ petit matériel de jardinage et d'horticulture
+DESCRIPTION:Contract ends (estimate): 2027-11-26 (start + duration)\nBuyer:
+  Communauté d' Agglomération de Lens Lievin\, Lens cedex\nIncumbent: JL 
+ - MAPP ORCHIES\, SEE GUILLEBERT\nAwarded value: EUR 224 k\nFramework agree
+ ment\nAward notice: https://ted.europa.eu/en/notice/-/detail/873251-2026
+URL:https://ted.europa.eu/en/notice/-/detail/873251-2026
 END:VEVENT
 BEGIN:VEVENT
 UID:728403-2024@retender-radar
@@ -8345,6 +8306,19 @@ DESCRIPTION:Contract ends (estimate): 2027-12-01 (start + duration)\nBuyer:
 URL:https://ted.europa.eu/en/notice/-/detail/863966-2025
 END:VEVENT
 BEGIN:VEVENT
+UID:881250-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270601
+DTEND;VALUE=DATE:20270602
+SUMMARY:Watch for re-tender: Maintenance et supervision des systèmes de vi
+ déosurveillance de LOGIREP
+DESCRIPTION:Contract ends (estimate): 2027-12-01 (start + duration)\nBuyer:
+  Logirep\, Suresnes\nIncumbent: SYDERAL\, H2O CONSULTING\nAwarded value: E
+ UR 6.5 M\nFramework agreement\nAward notice: https://ted.europa.eu/en/noti
+ ce/-/detail/881250-2026
+URL:https://ted.europa.eu/en/notice/-/detail/881250-2026
+END:VEVENT
+BEGIN:VEVENT
 UID:771005-2024@retender-radar
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270602
@@ -8426,6 +8400,20 @@ DESCRIPTION:Contract ends (estimate): 2027-12-05 (start + duration)\nBuyer:
 URL:https://ted.europa.eu/en/notice/-/detail/710156-2026
 END:VEVENT
 BEGIN:VEVENT
+UID:876344-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270607
+DTEND;VALUE=DATE:20270608
+SUMMARY:Watch for re-tender: Entretien et maintenance des ascenseurs et mon
+ te charge des bâtiments de la Métropole\, du Syndicat Mixte de Gestion d
+ e l'Aéroport Rouen Vallée de Seine\, de l'office du tourisme\, d
+DESCRIPTION:Contract ends (estimate): 2027-12-07 (start + duration)\nBuyer:
+  Metropole Rouen Normandie\, Rouen\nIncumbent: OTIS\nAwarded value: EUR 45
+ 8 k\nFramework agreement\nAward notice: https://ted.europa.eu/en/notice/-/
+ detail/876344-2026
+URL:https://ted.europa.eu/en/notice/-/detail/876344-2026
+END:VEVENT
+BEGIN:VEVENT
 UID:818449-2025@retender-radar
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270608
@@ -8478,6 +8466,19 @@ DESCRIPTION:Contract ends (estimate): 2027-12-10 (start + duration)\nBuyer:
 URL:https://ted.europa.eu/en/notice/-/detail/866975-2026
 END:VEVENT
 BEGIN:VEVENT
+UID:883471-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270611
+DTEND;VALUE=DATE:20270612
+SUMMARY:Watch for re-tender: Prestations de maintenance préventive et cura
+ tive des portes de garage\, portails et barrières automatiques
+DESCRIPTION:Contract ends (estimate): 2027-12-11 (start + duration)\nBuyer:
+  SIS du Bas-Rhin\, STRASBOURG CEDEX 2\nIncumbent: AMD SAS\nAwarded value: 
+ EUR 1.8 M\nFramework agreement\nAward notice: https://ted.europa.eu/en/not
+ ice/-/detail/883471-2026
+URL:https://ted.europa.eu/en/notice/-/detail/883471-2026
+END:VEVENT
+BEGIN:VEVENT
 UID:22923-2025@retender-radar
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270613
@@ -8503,6 +8504,47 @@ DESCRIPTION:Contract ends (estimate): 2027-12-13 (start + duration)\nBuyer:
  ed value: EUR 154 k\nAward notice: https://ted.europa.eu/en/notice/-/detai
  l/279-2025
 URL:https://ted.europa.eu/en/notice/-/detail/279-2025
+END:VEVENT
+BEGIN:VEVENT
+UID:873041-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270614
+DTEND;VALUE=DATE:20270615
+SUMMARY:Watch for re-tender: Maintenance des Système de Sécurité Incendi
+ e (SSI)\, du désenfumage et des éclairages de sécurité (BAES / BAEH)
+DESCRIPTION:Contract ends (estimate): 2027-12-14 (start + duration)\nBuyer:
+  Crous de Lille\, Lille Cedex\nIncumbent: EIFFAGE ENERGIE SYSTEMES NORD\nA
+ warded value: EUR 295 k\nAward notice: https://ted.europa.eu/en/notice/-/d
+ etail/873041-2026
+URL:https://ted.europa.eu/en/notice/-/detail/873041-2026
+END:VEVENT
+BEGIN:VEVENT
+UID:875256-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270614
+DTEND;VALUE=DATE:20270615
+SUMMARY:Watch for re-tender: BdD Orléans-Bricy (45\, 28\, 89) — Maintena
+ nce multi techniques des installations infrastructure de l'ensemble de la 
+ base de défense
+DESCRIPTION:Contract ends (estimate): 2027-12-14 (start + duration)\nBuyer:
+  SID Nord Ouest\, Rennes cedex 9\nIncumbent: Eiffage Energie Systèmes - C
+ entre Loire\nAwarded value: EUR 58 M\nFramework agreement\nAward notice: h
+ ttps://ted.europa.eu/en/notice/-/detail/875256-2026
+URL:https://ted.europa.eu/en/notice/-/detail/875256-2026
+END:VEVENT
+BEGIN:VEVENT
+UID:879698-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270614
+DTEND;VALUE=DATE:20270615
+SUMMARY:Watch for re-tender: Prestations d'entretien\, de réparation et de
+  remplacement des extincteurs\, des postes robinets d'incendie armés (RIA
+ )\, des colonnes sèches\, du grand secours et des autres équipeme
+DESCRIPTION:Contract ends (estimate): 2027-12-14 (start + duration)\nBuyer:
+  Mairie d'Asnières sur Seine\, Asnières sur seine\nIncumbent: EUROFEU SE
+ RVICES\nAwarded value: EUR 156 k\nFramework agreement\nAward notice: https
+ ://ted.europa.eu/en/notice/-/detail/879698-2026
+URL:https://ted.europa.eu/en/notice/-/detail/879698-2026
 END:VEVENT
 BEGIN:VEVENT
 UID:412086-2024@retender-radar
@@ -9277,6 +9319,33 @@ DESCRIPTION:Contract ends (estimate): 2027-12-31 (end date in notice)\nBuye
 URL:https://ted.europa.eu/en/notice/-/detail/862734-2025
 END:VEVENT
 BEGIN:VEVENT
+UID:879645-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270701
+DTEND;VALUE=DATE:20270702
+SUMMARY:Watch for re-tender: Accord-cadre avec émission de bons de command
+ e pour la maintenance des dispositifs de sécurité incendie des résidenc
+ es de Vendée Habitat - années 2027 à 2030
+DESCRIPTION:Contract ends (estimate): 2027-12-31 (end date in notice)\nBuye
+ r: Vendée Habitat\, La Roche sur Yon\nIncumbent: ASI\nAwarded value: EUR 
+ 720 k\nFramework agreement\nAward notice: https://ted.europa.eu/en/notice/
+ -/detail/879645-2026
+URL:https://ted.europa.eu/en/notice/-/detail/879645-2026
+END:VEVENT
+BEGIN:VEVENT
+UID:880612-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270701
+DTEND;VALUE=DATE:20270702
+SUMMARY:Watch for re-tender: Accord-cadre pour l'entretien de la robinetter
+ ie du patrimoine d'assemblia
+DESCRIPTION:Contract ends (estimate): 2027-12-31 (end date in notice)\nBuye
+ r: assemblia\, Clermont-Ferrand\nIncumbent: COMPAGNIE GENERALE DE MAINTENA
+ NCE IMMOBILIERE\nAwarded value: EUR 310 k\nFramework agreement\nAward noti
+ ce: https://ted.europa.eu/en/notice/-/detail/880612-2026
+URL:https://ted.europa.eu/en/notice/-/detail/880612-2026
+END:VEVENT
+BEGIN:VEVENT
 UID:91676-2024@retender-radar
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270701
@@ -9726,6 +9795,19 @@ DESCRIPTION:Contract ends (estimate): 2028-01-01 (start + duration)\nBuyer:
   ALCEANE\, Le Havre Cedex\nIncumbent: ISERBA\nAwarded value: EUR 4.6 M\nAw
  ard notice: https://ted.europa.eu/en/notice/-/detail/850251-2025
 URL:https://ted.europa.eu/en/notice/-/detail/850251-2025
+END:VEVENT
+BEGIN:VEVENT
+UID:879658-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270701
+DTEND;VALUE=DATE:20270702
+SUMMARY:Watch for re-tender: MAINTENANCE DES SYSTEMES D'ALARME ANTI-INTRUSI
+ ON ET DE LEURS PERIPHERIQUES SUR LE PATRIMOINE DE LA VILLE DE LA ROCHELLE
+DESCRIPTION:Contract ends (estimate): 2028-01-01 (start + duration)\nBuyer:
+  Ville de La Rochelle\, La Rochelle\nIncumbent: EIFFAGE ENERGIE SYSTEMES -
+  POITOU CHARENTES\nAwarded value: EUR 800 k\nFramework agreement\nAward no
+ tice: https://ted.europa.eu/en/notice/-/detail/879658-2026
+URL:https://ted.europa.eu/en/notice/-/detail/879658-2026
 END:VEVENT
 BEGIN:VEVENT
 UID:651510-2026@retender-radar
@@ -12130,5 +12212,88 @@ DESCRIPTION:Contract ends (estimate): 2028-06-14 (end date in notice)\nBuye
  value: EUR 21 M\nAward notice: https://ted.europa.eu/en/notice/-/detail/73
  3654-2024
 URL:https://ted.europa.eu/en/notice/-/detail/733654-2024
+END:VEVENT
+BEGIN:VEVENT
+UID:253891-2025@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20271215
+DTEND;VALUE=DATE:20271216
+SUMMARY:Watch for re-tender: Expertise et réparation de rechanges nomencla
+ turés OTAN de type RP2 (rechange de prévoyance de 2° catégorie) et RGP
+  (rechange de grande prévoyance) - rechanges du domaine Mécaniqu
+DESCRIPTION:Contract ends (estimate): 2028-06-15 (start + duration)\nBuyer:
+  MARINE/DCSSF/DSSF/TOULON\, Toulon\nIncumbent: Naval Group\nAwarded value:
+  EUR 7.4 M\nFramework agreement\nAward notice: https://ted.europa.eu/en/no
+ tice/-/detail/253891-2025
+URL:https://ted.europa.eu/en/notice/-/detail/253891-2025
+END:VEVENT
+BEGIN:VEVENT
+UID:438683-2025@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20271215
+DTEND;VALUE=DATE:20271216
+SUMMARY:Watch for re-tender: Réfection des longerons pour bogies moteurs a
+ rpège des tramways Citadis 1 de la CTS
+DESCRIPTION:Contract ends (estimate): 2028-06-15 (start + duration)\nBuyer:
+  Compagnie des Transports Strasbourgeois\, Strabourg\nIncumbent: CBM RAIL\
+ nAwarded value: EUR 560 k\nFramework agreement\nAward notice: https://ted.
+ europa.eu/en/notice/-/detail/438683-2025
+URL:https://ted.europa.eu/en/notice/-/detail/438683-2025
+END:VEVENT
+BEGIN:VEVENT
+UID:173956-2025@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20271216
+DTEND;VALUE=DATE:20271217
+SUMMARY:Watch for re-tender: Prestations de services et d'entretien dans le
+ s forêts départementales de la Loire. Lot n°2 : Services d'entretien et
+  de réparation d'équipements touristiques - RELANCE
+DESCRIPTION:Contract ends (estimate): 2028-06-16 (end date in notice)\nBuye
+ r: Département de la Loire\, Saint-Etienne\nIncumbent: Chambon Paysage TP
+ \nFramework agreement\nAward notice: https://ted.europa.eu/en/notice/-/det
+ ail/173956-2025
+URL:https://ted.europa.eu/en/notice/-/detail/173956-2025
+END:VEVENT
+BEGIN:VEVENT
+UID:396103-2024@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20271217
+DTEND;VALUE=DATE:20271218
+SUMMARY:Watch for re-tender: Reprise et évolution du centre de service ré
+ seau de VNF
+DESCRIPTION:Contract ends (estimate): 2028-06-17 (end date in notice)\nBuye
+ r: VOIES NAVIGABLES DE FRANCE\, BETHUNE CEDEX\nIncumbent: SETEC IS\, ARAMY
+ S\nAwarded value: EUR 4.2 M\nFramework agreement\nAward notice: https://te
+ d.europa.eu/en/notice/-/detail/396103-2024
+URL:https://ted.europa.eu/en/notice/-/detail/396103-2024
+END:VEVENT
+BEGIN:VEVENT
+UID:431038-2025@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20271217
+DTEND;VALUE=DATE:20271218
+SUMMARY:Watch for re-tender: FOURNITURE DE LIENS TELECOMS\, SERVICES ET PRE
+ STATIONS ASSOCIES POUR LE TRANSPORT VOIX/DATA: ACCES INTERNET
+DESCRIPTION:Contract ends (estimate): 2028-06-17 (start + duration)\nBuyer:
+  CDC INFORMATIQUE\, BAGNEUX\nIncumbent: BOUYGUES TELECOM\, ORANGE\, LINKT\
+ , COLT TECHNOLOGY SERVICES\, SFR Business\nAwarded value: EUR 2.0 M\nFrame
+ work agreement\nAward notice: https://ted.europa.eu/en/notice/-/detail/431
+ 038-2025
+URL:https://ted.europa.eu/en/notice/-/detail/431038-2025
+END:VEVENT
+BEGIN:VEVENT
+UID:364471-2024@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20271218
+DTEND;VALUE=DATE:20271219
+SUMMARY:Watch for re-tender: Maintenance des équipements techniques : auto
+ matismes d'ouverture\, systèmes de sécurité incendie\, alarme intrusion
+  / contrôles d'accès / vidéosurveillance-.
+DESCRIPTION:Contract ends (estimate): 2028-06-18 (start + duration (unit gu
+ essed))\nBuyer: Département de l'Aube\, TROYES\nIncumbent: A 2A ALTERNATI
+ VE ASCENSEUR\, NORD PICARDIE MAINTENANCE SERVICE\nAwarded value: EUR 2.4 M
+ \nFramework agreement\nAward notice: https://ted.europa.eu/en/notice/-/det
+ ail/364471-2024
+URL:https://ted.europa.eu/en/notice/-/detail/364471-2024
 END:VEVENT
 END:VCALENDAR

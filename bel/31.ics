@@ -4,32 +4,6 @@ PRODID:-//ArvtekEarn//Re-tender Radar//EN
 CALSCALE:GREGORIAN
 X-WR-CALNAME:Re-tender Radar: Electrical machinery and lighting (Belgium)
 BEGIN:VEVENT
-UID:695303-2025@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260614
-DTEND;VALUE=DATE:20260615
-SUMMARY:Watch for re-tender: Huren\, plaatsen\, verwijderen en stockeren va
- n kerstverlichting voor de periode 2025 - 2029
-DESCRIPTION:Contract ends (estimate): 2026-12-14 (end date in notice)\nBuye
- r: Gemeentebestuur De Haan\, De Haan\nIncumbent: Algemene Electrische Onde
- rnemingen Kamiel Verstraete en Zoon\nAwarded value: EUR 248 k\nAward notic
- e: https://ted.europa.eu/en/notice/-/detail/695303-2025
-URL:https://ted.europa.eu/en/notice/-/detail/695303-2025
-END:VEVENT
-BEGIN:VEVENT
-UID:33994-2025@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260616
-DTEND;VALUE=DATE:20260617
-SUMMARY:Watch for re-tender: Spaarpakketten
-DESCRIPTION:Contract ends (estimate): 2026-12-16 (start + duration)\nBuyer:
-  Fluvius System Operator cv (Speciale Sectoren)\, Merelbeke-Melle\nIncumbe
- nt: SIGNIFY BELGIUM\, Electro Cirkel\, BEDICOM\nAwarded value: EUR 3.2 M\n
- Framework agreement\nAward notice: https://ted.europa.eu/en/notice/-/detai
- l/33994-2025
-URL:https://ted.europa.eu/en/notice/-/detail/33994-2025
-END:VEVENT
-BEGIN:VEVENT
 UID:582314-2026@retender-radar
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20260701
@@ -551,5 +525,18 @@ DESCRIPTION:Contract ends (estimate): 2028-06-01 (start + duration)\nBuyer:
  Power Shop\nAwarded value: EUR 158 k\nAward notice: https://ted.europa.eu/
  en/notice/-/detail/572055-2026
 URL:https://ted.europa.eu/en/notice/-/detail/572055-2026
+END:VEVENT
+BEGIN:VEVENT
+UID:495011-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20271217
+DTEND;VALUE=DATE:20271218
+SUMMARY:Watch for re-tender: Matériel de manœuvre moyenne tension sans SF
+ 6
+DESCRIPTION:Contract ends (estimate): 2028-06-17 (start + duration)\nBuyer:
+  Infrabel sa\, Sint-Gillis\nIncumbent: Schneider Electric nv\nAwarded valu
+ e: EUR 318 k\nFramework agreement\nAward notice: https://ted.europa.eu/en/
+ notice/-/detail/495011-2026
+URL:https://ted.europa.eu/en/notice/-/detail/495011-2026
 END:VEVENT
 END:VCALENDAR

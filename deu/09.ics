@@ -4531,6 +4531,19 @@ DESCRIPTION:Contract ends (estimate): 2027-02-28 (end date in notice)\nBuye
 URL:https://ted.europa.eu/en/notice/-/detail/126825-2025
 END:VEVENT
 BEGIN:VEVENT
+UID:879006-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20260916
+DTEND;VALUE=DATE:20260917
+SUMMARY:Watch for re-tender: Kraftstoffbezug 2027 (Ausschreibung 1. Quartal
+ smenge Q1/2027)
+DESCRIPTION:Contract ends (estimate): 2027-03-16 (start + duration)\nBuyer:
+  Wolfsburger Verkehrs - GmbH\, Wolfsburg\nIncumbent: team energie GmbH & C
+ o. KG\nAwarded value: EUR 822 k\nFramework agreement\nAward notice: https:
+ //ted.europa.eu/en/notice/-/detail/879006-2026
+URL:https://ted.europa.eu/en/notice/-/detail/879006-2026
+END:VEVENT
+BEGIN:VEVENT
 UID:106410-2026@retender-radar
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20261001
@@ -10956,6 +10969,81 @@ DESCRIPTION:Contract ends (estimate): 2027-12-31 (end date in notice)\nBuye
 URL:https://ted.europa.eu/en/notice/-/detail/860505-2025
 END:VEVENT
 BEGIN:VEVENT
+UID:869335-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270701
+DTEND;VALUE=DATE:20270702
+SUMMARY:Watch for re-tender: Stromausschreibung Klinikum Wilhelmshaven gGmb
+ H
+DESCRIPTION:Contract ends (estimate): 2027-12-31 (end date in notice)\nBuye
+ r: Klinikum Wilhelmshaven gGmbH\, Wilhelmshaven\nIncumbent: Neckermann Str
+ om GmbH\nAwarded value: EUR 225 k\nAward notice: https://ted.europa.eu/en/
+ notice/-/detail/869335-2026
+URL:https://ted.europa.eu/en/notice/-/detail/869335-2026
+END:VEVENT
+BEGIN:VEVENT
+UID:870360-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270701
+DTEND;VALUE=DATE:20270702
+SUMMARY:Watch for re-tender: Rahmenvertrag Lieferung Diesel und AdBlue 2027
+DESCRIPTION:Contract ends (estimate): 2027-12-31 (end date in notice)\nBuye
+ r: Eisenbahnen und Verkehrsbetriebe Elbe-Weser GmbH\, Bremervörde\nIncumb
+ ent: Wilhelm Hoyer B.V. & Co. KG\nAwarded value: EUR 56 k\nAward notice: h
+ ttps://ted.europa.eu/en/notice/-/detail/870360-2026
+URL:https://ted.europa.eu/en/notice/-/detail/870360-2026
+END:VEVENT
+BEGIN:VEVENT
+UID:873484-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270701
+DTEND;VALUE=DATE:20270702
+SUMMARY:Watch for re-tender: Stromausschreibung Henneberg-Kliniken Manageme
+ nt Gesellschaft mbH für das Jahr 2027
+DESCRIPTION:Contract ends (estimate): 2027-12-31 (end date in notice)\nBuye
+ r: Henneberg-Kliniken Management Gesellschaft mbH\, Hildburghausen\nIncumb
+ ent: Walter Fritz Deutsche Gesellschaft für Energieversorgung mbH\nAwarde
+ d value: EUR 659 k\nAward notice: https://ted.europa.eu/en/notice/-/detail
+ /873484-2026
+URL:https://ted.europa.eu/en/notice/-/detail/873484-2026
+END:VEVENT
+BEGIN:VEVENT
+UID:875453-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270701
+DTEND;VALUE=DATE:20270702
+SUMMARY:Watch for re-tender: Ökostromlieferung an die Stadt Obertshausen
+DESCRIPTION:Contract ends (estimate): 2027-12-31 (end date in notice)\nBuye
+ r: Stadt Obertshausen\, Obertshausen\nIncumbent: Walter Fritz Deutsche Ges
+ ellschaft für Energieversorgung mbH\nAward notice: https://ted.europa.eu/
+ en/notice/-/detail/875453-2026
+URL:https://ted.europa.eu/en/notice/-/detail/875453-2026
+END:VEVENT
+BEGIN:VEVENT
+UID:877219-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270701
+DTEND;VALUE=DATE:20270702
+SUMMARY:Watch for re-tender: Ökogaslieferung an die Stadt Obertshausen
+DESCRIPTION:Contract ends (estimate): 2027-12-31 (end date in notice)\nBuye
+ r: Stadt Obertshausen\, Obertshausen\nIncumbent: MAINGAU GmbH\nAward notic
+ e: https://ted.europa.eu/en/notice/-/detail/877219-2026
+URL:https://ted.europa.eu/en/notice/-/detail/877219-2026
+END:VEVENT
+BEGIN:VEVENT
+UID:880620-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270701
+DTEND;VALUE=DATE:20270702
+SUMMARY:Watch for re-tender: Versorgung aller Gas-Abnahmestellen der Stadtv
+ erwaltung Marl vom 01.01.2027 bis 31.12.2027
+DESCRIPTION:Contract ends (estimate): 2027-12-31 (end date in notice)\nBuye
+ r: Stadt Marl - Amt für Klimaschutz und Nachhaltigkeit - Zentrale Vergabe
+ stelle\, Marl\nIncumbent: Stadtwerke Haltern am See GmbH\nAward notice: ht
+ tps://ted.europa.eu/en/notice/-/detail/880620-2026
+URL:https://ted.europa.eu/en/notice/-/detail/880620-2026
+END:VEVENT
+BEGIN:VEVENT
 UID:89324-2026@retender-radar
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270701
@@ -12835,6 +12923,18 @@ DESCRIPTION:Contract ends (estimate): 2028-01-01 (end date in notice)\nBuye
 URL:https://ted.europa.eu/en/notice/-/detail/857447-2025
 END:VEVENT
 BEGIN:VEVENT
+UID:868405-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270701
+DTEND;VALUE=DATE:20270702
+SUMMARY:Watch for re-tender: Gasausschreibung Klinikum Wilhelmshaven gGmbH
+DESCRIPTION:Contract ends (estimate): 2028-01-01 (end date in notice)\nBuye
+ r: Klinikum Wilhelmshaven gGmbH\, Wilhelmshaven\nIncumbent: GEW Wilhelmsha
+ ven GmbH\nAwarded value: EUR 1.9 M\nAward notice: https://ted.europa.eu/en
+ /notice/-/detail/868405-2026
+URL:https://ted.europa.eu/en/notice/-/detail/868405-2026
+END:VEVENT
+BEGIN:VEVENT
 UID:869749-2025@retender-radar
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270701
@@ -13014,5 +13114,18 @@ DESCRIPTION:Contract ends (estimate): 2028-06-08 (start + duration)\nBuyer:
  G\nAwarded value: EUR 4.0 M\nFramework agreement\nAward notice: https://te
  d.europa.eu/en/notice/-/detail/493862-2026
 URL:https://ted.europa.eu/en/notice/-/detail/493862-2026
+END:VEVENT
+BEGIN:VEVENT
+UID:484317-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20271216
+DTEND;VALUE=DATE:20271217
+SUMMARY:Watch for re-tender: Stromlieferung 2028+2029 mit einjähriger Verl
+ ängerungsoption für die Universität Siegen
+DESCRIPTION:Contract ends (estimate): 2028-06-16 (start + duration)\nBuyer:
+  Strombezug für die Universität Siegen ab 2028\, Siegen\nIncumbent: Sach
+ senEnergie AG\nAwarded value: EUR 2.6 M\nAward notice: https://ted.europa.
+ eu/en/notice/-/detail/484317-2026
+URL:https://ted.europa.eu/en/notice/-/detail/484317-2026
 END:VEVENT
 END:VCALENDAR

@@ -4,20 +4,6 @@ PRODID:-//ArvtekEarn//Re-tender Radar//EN
 CALSCALE:GREGORIAN
 X-WR-CALNAME:Re-tender Radar: Chemical products (France)
 BEGIN:VEVENT
-UID:179-2026@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260616
-DTEND;VALUE=DATE:20260617
-SUMMARY:Watch for re-tender: FOURNITURE ET MISE EN OEUVRE DE REACTIFS DE TR
- AITEMENT DE L’EAU POUR LE SERVICE DE DISTRIBUTION D’EAU POTABLE
-DESCRIPTION:Contract ends (estimate): 2026-12-16 (start + duration)\nBuyer:
-  CA2BM - Communauté d'Agglomération des deux Baies en Montreuillois\, Mo
- ntreuil\nIncumbent: VEOLIA EAU - COMPAGNIE GENERALE DES EAUX\nAwarded valu
- e: EUR 4.0 M\nFramework agreement\nAward notice: https://ted.europa.eu/en/
- notice/-/detail/179-2026
-URL:https://ted.europa.eu/en/notice/-/detail/179-2026
-END:VEVENT
-BEGIN:VEVENT
 UID:40447-2026@retender-radar
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20260619
@@ -471,6 +457,20 @@ DESCRIPTION:Contract ends (estimate): 2027-12-31 (end date in notice)\nBuye
  ue: EUR 678 k\nFramework agreement\nAward notice: https://ted.europa.eu/en
  /notice/-/detail/765907-2024
 URL:https://ted.europa.eu/en/notice/-/detail/765907-2024
+END:VEVENT
+BEGIN:VEVENT
+UID:879688-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270701
+DTEND;VALUE=DATE:20270702
+SUMMARY:Watch for re-tender: Fourniture et livraison de produits chimiques 
+ à la station d'épuration de la Ribeyre\, située sur le territoire de la
+  ville de Cournon-d'Auvergne
+DESCRIPTION:Contract ends (estimate): 2028-01-01 (start + duration)\nBuyer:
+  Syndicat Intercommunal d'Assainissement de la Vallée de l'Auzon\, Courno
+ n d'Auvergne\nIncumbent: FERACID\, ECL\, SNF SAS\nAwarded value: EUR 600 k
+ \nAward notice: https://ted.europa.eu/en/notice/-/detail/879688-2026
+URL:https://ted.europa.eu/en/notice/-/detail/879688-2026
 END:VEVENT
 BEGIN:VEVENT
 UID:269887-2025@retender-radar

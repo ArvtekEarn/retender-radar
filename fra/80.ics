@@ -1010,6 +1010,20 @@ DESCRIPTION:Contract ends (estimate): 2027-12-09 (start + duration)\nBuyer:
 URL:https://ted.europa.eu/en/notice/-/detail/852298-2025
 END:VEVENT
 BEGIN:VEVENT
+UID:881043-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270614
+DTEND;VALUE=DATE:20270615
+SUMMARY:Watch for re-tender: Sensibilisation à la sécurité routière et 
+ accompagnement à la formation au code de la route à destination des jeun
+ es de 16 à 30 ans en vue d’une présentation à l’examen du code de
+DESCRIPTION:Contract ends (estimate): 2027-12-14 (start + duration)\nBuyer:
+  Ville de Marseille\, Marseille cedex 20\nIncumbent: A.S.T.R FORMATION\nAw
+ arded value: EUR 114 k\nFramework agreement\nAward notice: https://ted.eur
+ opa.eu/en/notice/-/detail/881043-2026
+URL:https://ted.europa.eu/en/notice/-/detail/881043-2026
+END:VEVENT
+BEGIN:VEVENT
 UID:181959-2026@retender-radar
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270625
@@ -1470,6 +1484,21 @@ DESCRIPTION:Contract ends (estimate): 2028-05-22 (start + duration)\nBuyer:
 URL:https://ted.europa.eu/en/notice/-/detail/315112-2024
 END:VEVENT
 BEGIN:VEVENT
+UID:877916-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20271201
+DTEND;VALUE=DATE:20271202
+SUMMARY:Watch for re-tender: Marché de prestation d'accompagnement à la m
+ obilité géographique dans le cadre du projet "ERASMUS+" au bénéfice de
+ s personnes à la recherche d'un emploi de la Région Corse
+DESCRIPTION:Contract ends (estimate): 2028-05-31 (end date in notice)\nBuye
+ r: FRANCE TRAVAIL - CORSE\, AJACCIO\nIncumbent: ALBA INTERNATIONAL\, CAP U
+ LYSSE\, LA LIGUE DE L'ENSEIGNEMENT NOUVELLE AQUITAINE\nAwarded value: EUR 
+ 62 k\nFramework agreement\nAward notice: https://ted.europa.eu/en/notice/-
+ /detail/877916-2026
+URL:https://ted.europa.eu/en/notice/-/detail/877916-2026
+END:VEVENT
+BEGIN:VEVENT
 UID:365912-2024@retender-radar
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20271201
@@ -1512,5 +1541,19 @@ DESCRIPTION:Contract ends (estimate): 2028-06-10 (start + duration)\nBuyer:
  dex 3\nIncumbent: HETIS\nAwarded value: EUR 600 k\nFramework agreement\nAw
  ard notice: https://ted.europa.eu/en/notice/-/detail/364202-2024
 URL:https://ted.europa.eu/en/notice/-/detail/364202-2024
+END:VEVENT
+BEGIN:VEVENT
+UID:490616-2024@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20271217
+DTEND;VALUE=DATE:20271218
+SUMMARY:Watch for re-tender: Prévention et lutte contre les violences en d
+ étention : Mise en place d'un dispositif de personnes détenues "pairs ac
+ compagnants"
+DESCRIPTION:Contract ends (estimate): 2028-06-17 (start + duration)\nBuyer:
+  Direction de l'administration pénitentiaire\, Paris\nIncumbent: Nicolas 
+ SCHMITT Events\nAwarded value: EUR 1.7 M\nAward notice: https://ted.europa
+ .eu/en/notice/-/detail/490616-2024
+URL:https://ted.europa.eu/en/notice/-/detail/490616-2024
 END:VEVENT
 END:VCALENDAR

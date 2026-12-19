@@ -5,49 +5,6 @@ CALSCALE:GREGORIAN
 X-WR-CALNAME:Re-tender Radar: Laboratory\, optical and precision equipment 
  (France)
 BEGIN:VEVENT
-UID:499510-2026@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260616
-DTEND;VALUE=DATE:20260617
-SUMMARY:Watch for re-tender: ETUDE\, CONCEPTION ET REALISATION D’UN OUTIL
-  PILOTE D'EXTRACTION LIQUIDE LIQUIDE
-DESCRIPTION:Contract ends (estimate): 2026-12-16 (end date in notice)\nBuye
- r: IFPEN\, 1-4 Av. du Bois Préau\nIncumbent: PIGNAT SAS\nAwarded value: E
- UR 1.0 M\nAward notice: https://ted.europa.eu/en/notice/-/detail/499510-20
- 26
-URL:https://ted.europa.eu/en/notice/-/detail/499510-2026
-END:VEVENT
-BEGIN:VEVENT
-UID:326827-2026@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260617
-DTEND;VALUE=DATE:20260618
-SUMMARY:Watch for re-tender: Marché public sans publicité ni mise en conc
- urrence portant sur l’acquisition d’une caméra sur microscope électr
- onique en transmission
-DESCRIPTION:Contract ends (estimate): 2026-12-17 (start + duration)\nBuyer:
-  Centre national de la recherche scientifique (CNRS) - Délégation Côte 
- d'Azur\, Valbonne Sophia-Antipolis\nIncumbent: AMETEK SAS\nAwarded value: 
- EUR 200 k\nAward notice: https://ted.europa.eu/en/notice/-/detail/326827-2
- 026
-URL:https://ted.europa.eu/en/notice/-/detail/326827-2026
-END:VEVENT
-BEGIN:VEVENT
-UID:141472-2025@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260618
-DTEND;VALUE=DATE:20260619
-SUMMARY:Watch for re-tender: Achat d'un système d'analyses par spectromét
- ries par torche à plasma (ICP) avec introduction par voie liquide et abla
- tion laser (LA).
-DESCRIPTION:Contract ends (estimate): 2026-12-18 (end date in notice)\nBuye
- r: UNIVERSITÉ BORDEAUX MONTAIGNE\, PESSAC\nIncumbent: PerkinElmer Scienti
- fic (France) SAS\, Elemental Scientific Instruments France\nAwarded value:
-  EUR 576 k\nAward notice: https://ted.europa.eu/en/notice/-/detail/141472-
- 2025
-URL:https://ted.europa.eu/en/notice/-/detail/141472-2025
-END:VEVENT
-BEGIN:VEVENT
 UID:522608-2026@retender-radar
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20260622
@@ -539,6 +496,19 @@ DESCRIPTION:Contract ends (estimate): 2027-02-13 (start + duration)\nBuyer:
  \nAwarded value: EUR 179 k\nAward notice: https://ted.europa.eu/en/notice/
  -/detail/604127-2024
 URL:https://ted.europa.eu/en/notice/-/detail/604127-2024
+END:VEVENT
+BEGIN:VEVENT
+UID:880892-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20260815
+DTEND;VALUE=DATE:20260816
+SUMMARY:Watch for re-tender: Acquisition d’un système de mini-bioréacte
+ urs parallèles de paillasse
+DESCRIPTION:Contract ends (estimate): 2027-02-15 (start + duration)\nBuyer:
+  UNIVERSITE DE CAEN NORMANDIE\, CAEN\nIncumbent: EPPENDORF\nAwarded value:
+  EUR 158 k\nAward notice: https://ted.europa.eu/en/notice/-/detail/880892-
+ 2026
+URL:https://ted.europa.eu/en/notice/-/detail/880892-2026
 END:VEVENT
 BEGIN:VEVENT
 UID:708458-2026@retender-radar
@@ -1179,6 +1149,19 @@ DESCRIPTION:Contract ends (estimate): 2027-05-28 (start + duration)\nBuyer:
 URL:https://ted.europa.eu/en/notice/-/detail/397509-2026
 END:VEVENT
 BEGIN:VEVENT
+UID:870634-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20261201
+DTEND;VALUE=DATE:20261202
+SUMMARY:Watch for re-tender: Acquisition d'un diffractomètre de rayons X p
+ our l'IUT de Blois
+DESCRIPTION:Contract ends (estimate): 2027-06-01 (end date in notice)\nBuye
+ r: Université de Tours\, Tours Cedex 1\nIncumbent: MALVERN PANALYTICAL\nA
+ warded value: EUR 300 k\nAward notice: https://ted.europa.eu/en/notice/-/d
+ etail/870634-2026
+URL:https://ted.europa.eu/en/notice/-/detail/870634-2026
+END:VEVENT
+BEGIN:VEVENT
 UID:205346-2024@retender-radar
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20261203
@@ -1634,6 +1617,18 @@ DESCRIPTION:Contract ends (estimate): 2027-08-13 (end date in notice)\nBuye
 URL:https://ted.europa.eu/en/notice/-/detail/570235-2026
 END:VEVENT
 BEGIN:VEVENT
+UID:879837-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270214
+DTEND;VALUE=DATE:20270215
+SUMMARY:Watch for re-tender: Microscope électronique à transmission
+DESCRIPTION:Contract ends (estimate): 2027-08-14 (start + duration)\nBuyer:
+  Université Claude Bernard Lyon 1\, Villeurbanne\nIncumbent: JEOL Europe 
+ SAS\nAwarded value: EUR 541 k\nAward notice: https://ted.europa.eu/en/noti
+ ce/-/detail/879837-2026
+URL:https://ted.europa.eu/en/notice/-/detail/879837-2026
+END:VEVENT
+BEGIN:VEVENT
 UID:733971-2026@retender-radar
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270221
@@ -2036,6 +2031,20 @@ DESCRIPTION:Contract ends (estimate): 2027-10-28 (start + duration)\nBuyer:
 URL:https://ted.europa.eu/en/notice/-/detail/696902-2024
 END:VEVENT
 BEGIN:VEVENT
+UID:875431-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270501
+DTEND;VALUE=DATE:20270502
+SUMMARY:Watch for re-tender: SOLUTIONS DE BIOLOGIE MOLECULAIRE ET DE SEQUEN
+ CAGE NGS _ Marché de complément (automates\, réactifs et prestations as
+ sociées)
+DESCRIPTION:Contract ends (estimate): 2027-11-01 (end date in notice)\nBuye
+ r: GIP RESAH\, PARIS\nIncumbent: GRIFOLS France\, CALIBRESCIENTIFIC France
+ \, ROCHE DIAGNOSTICS FRANCE\nAwarded value: EUR 19 M\nFramework agreement\
+ nAward notice: https://ted.europa.eu/en/notice/-/detail/875431-2026
+URL:https://ted.europa.eu/en/notice/-/detail/875431-2026
+END:VEVENT
+BEGIN:VEVENT
 UID:798432-2026@retender-radar
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270510
@@ -2205,6 +2214,19 @@ DESCRIPTION:Contract ends (estimate): 2027-12-11 (start + duration)\nBuyer:
  on France\, Succursale de Nikon Europe B.V.\nAwarded value: EUR 738 k\nAwa
  rd notice: https://ted.europa.eu/en/notice/-/detail/846630-2025
 URL:https://ted.europa.eu/en/notice/-/detail/846630-2025
+END:VEVENT
+BEGIN:VEVENT
+UID:883711-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270614
+DTEND;VALUE=DATE:20270615
+SUMMARY:Watch for re-tender: ACQUISITION\, INSTALLATION ET MISE EN SERVICE 
+ D’UN ROBOT DE PREPARATION ET MINIATURISATION DE LIBRAIRIES NGS
+DESCRIPTION:Contract ends (estimate): 2027-12-14 (start + duration)\nBuyer:
+  INRAE centre Clermont ARA\, SAINT GENES CHAMPANELLE\nIncumbent: BECKMAN C
+ OULTER\nAwarded value: EUR 300 k\nAward notice: https://ted.europa.eu/en/n
+ otice/-/detail/883711-2026
+URL:https://ted.europa.eu/en/notice/-/detail/883711-2026
 END:VEVENT
 BEGIN:VEVENT
 UID:845636-2025@retender-radar
@@ -2949,5 +2971,18 @@ DESCRIPTION:Contract ends (estimate): 2028-06-09 (start + duration)\nBuyer:
   EUR 328 k\nAward notice: https://ted.europa.eu/en/notice/-/detail/404063-
  2026
 URL:https://ted.europa.eu/en/notice/-/detail/404063-2026
+END:VEVENT
+BEGIN:VEVENT
+UID:350159-2024@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20271215
+DTEND;VALUE=DATE:20271216
+SUMMARY:Watch for re-tender: Fourniture\, installation et maintenance de ma
+ tériel de vidéo-projection et autres équipements connexes
+DESCRIPTION:Contract ends (estimate): 2028-06-15 (start + duration)\nBuyer:
+  Communauté d'Agglomération du Niortais\, Niort cedex\nIncumbent: TEDELE
+ C\nFramework agreement\nAward notice: https://ted.europa.eu/en/notice/-/de
+ tail/350159-2024
+URL:https://ted.europa.eu/en/notice/-/detail/350159-2024
 END:VEVENT
 END:VCALENDAR

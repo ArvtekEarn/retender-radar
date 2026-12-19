@@ -136,6 +136,18 @@ DESCRIPTION:Contract ends (estimate): 2027-01-29 (end date in notice)\nBuye
 URL:https://ted.europa.eu/en/notice/-/detail/836145-2026
 END:VEVENT
 BEGIN:VEVENT
+UID:872012-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20260825
+DTEND;VALUE=DATE:20260826
+SUMMARY:Watch for re-tender: Aankoop\, levering\, installatie\, indienstste
+ lling en onderhoud van twee HPLC-systemen voor biomoleculaire analyse
+DESCRIPTION:Contract ends (estimate): 2027-02-25 (start + duration)\nBuyer:
+  VIB vzw\, Gent\nIncumbent: WATERS\nAwarded value: EUR 326 k\nAward notice
+ : https://ted.europa.eu/en/notice/-/detail/872012-2026
+URL:https://ted.europa.eu/en/notice/-/detail/872012-2026
+END:VEVENT
+BEGIN:VEVENT
 UID:837054-2026@retender-radar
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20260924

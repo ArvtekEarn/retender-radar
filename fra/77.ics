@@ -5,127 +5,6 @@ CALSCALE:GREGORIAN
 X-WR-CALNAME:Re-tender Radar: Agricultural\, forestry\, horticultural servi
  ces (France)
 BEGIN:VEVENT
-UID:179803-2026@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260615
-DTEND;VALUE=DATE:20260616
-SUMMARY:Watch for re-tender: Elagage\, taille et abattage d'arbres situés 
- sur le domaine communal de Vallauris Golfe-Juan
-DESCRIPTION:Contract ends (estimate): 2026-12-15 (end date in notice)\nBuye
- r: Ville de Vallauris Golfe-Juan\, Vallauris\nIncumbent: ELAG PASSION\nAwa
- rded value: EUR 1.0 M\nFramework agreement\nAward notice: https://ted.euro
- pa.eu/en/notice/-/detail/179803-2026
-URL:https://ted.europa.eu/en/notice/-/detail/179803-2026
-END:VEVENT
-BEGIN:VEVENT
-UID:230-2026@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260615
-DTEND;VALUE=DATE:20260616
-SUMMARY:Watch for re-tender: Entretien des espaces verts de la CCI Hauts-de
- -France et de ses structures associées - Relance du lot n°13 relatif aux
-  espaces verts des Ports de Lille
-DESCRIPTION:Contract ends (estimate): 2026-12-15 (start + duration)\nBuyer:
-  CHAMBRE DE COMMERCE ET D'INDUSTRIE DE REGION HAUTS-DE-FRANCE\, Lille\nInc
- umbent: URBAN'S SERVICES\, SARL CHAVIGNY\nAwarded value: EUR 75 k\nFramewo
- rk agreement\nAward notice: https://ted.europa.eu/en/notice/-/detail/230-2
- 026
-URL:https://ted.europa.eu/en/notice/-/detail/230-2026
-END:VEVENT
-BEGIN:VEVENT
-UID:30552-2026@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260615
-DTEND;VALUE=DATE:20260616
-SUMMARY:Watch for re-tender: Entretien des espaces verts - Lot n°2 : Patri
- moine (bâti et non bâti)
-DESCRIPTION:Contract ends (estimate): 2026-12-15 (start + duration)\nBuyer:
-  Communauté de Communes du Pays de L'Arbresle\, L'Arbresle\nIncumbent: JA
- CQUARD ESPACES VERTS\nAwarded value: EUR 376 k\nFramework agreement\nAward
-  notice: https://ted.europa.eu/en/notice/-/detail/30552-2026
-URL:https://ted.europa.eu/en/notice/-/detail/30552-2026
-END:VEVENT
-BEGIN:VEVENT
-UID:91224-2026@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260615
-DTEND;VALUE=DATE:20260616
-SUMMARY:Watch for re-tender: PRESTATION DE FAUCARDAGE SUR LES COMMUNES DE L
- 'AGGLOMERATION DU PAYS DE L‘OR
-DESCRIPTION:Contract ends (estimate): 2026-12-15 (start + duration)\nBuyer:
-  COMMUNAUTE d'AGGLOMERATION DU PAYS DE L'OR\, Mauguio\nIncumbent: M.L ENVI
- RONNEMENT\nAwarded value: EUR 100 k\nFramework agreement\nAward notice: ht
- tps://ted.europa.eu/en/notice/-/detail/91224-2026
-URL:https://ted.europa.eu/en/notice/-/detail/91224-2026
-END:VEVENT
-BEGIN:VEVENT
-UID:728632-2026@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260616
-DTEND;VALUE=DATE:20260617
-SUMMARY:Watch for re-tender: ENTRETIEN PARTIEL DU GOLF MUNICIPAL DE BOURG E
- N BRESSE
-DESCRIPTION:Contract ends (estimate): 2026-12-16 (start + duration)\nBuyer:
-  VILLE DE BOURG EN BRESSE\, Bourg en Bresse cedex\nIncumbent: TECHNIGAZON\
- nAwarded value: EUR 720 k\nFramework agreement\nAward notice: https://ted.
- europa.eu/en/notice/-/detail/728632-2026
-URL:https://ted.europa.eu/en/notice/-/detail/728632-2026
-END:VEVENT
-BEGIN:VEVENT
-UID:128008-2026@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260617
-DTEND;VALUE=DATE:20260618
-SUMMARY:Watch for re-tender: TRAVAUX D'ENTRETIEN DES TERRAINS SYNTHÉTIQUES
-  ET ENGAZONNES
-DESCRIPTION:Contract ends (estimate): 2026-12-17 (start + duration)\nBuyer:
-  Communauté d'Agglomération Grand Paris Sud Seine-Essonne-Senart\, Evry-
- courcouronnes cedex\nIncumbent: SANDMASTER FRANCE\, FIELDSERVICES\, BOTANI
- CA JARDINS SERVICES / PROGREEN\, SOTREN\nAwarded value: EUR 1.8 M\nFramewo
- rk agreement\nAward notice: https://ted.europa.eu/en/notice/-/detail/12800
- 8-2026
-URL:https://ted.europa.eu/en/notice/-/detail/128008-2026
-END:VEVENT
-BEGIN:VEVENT
-UID:5734-2026@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260617
-DTEND;VALUE=DATE:20260618
-SUMMARY:Watch for re-tender: Débroussaillage\, dessouchage\, enlèvement d
- ’arbres et entretien
-DESCRIPTION:Contract ends (estimate): 2026-12-17 (start + duration)\nBuyer:
-  DREALPACA\, MARSEILLE\nIncumbent: PHILIP FRERES\nAwarded value: EUR 480 k
- \nFramework agreement\nAward notice: https://ted.europa.eu/en/notice/-/det
- ail/5734-2026
-URL:https://ted.europa.eu/en/notice/-/detail/5734-2026
-END:VEVENT
-BEGIN:VEVENT
-UID:868740-2025@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260617
-DTEND;VALUE=DATE:20260618
-SUMMARY:Watch for re-tender: Entretien différencié et nettoyage des espac
- es verts du Parc des industries Artois-Flandres
-DESCRIPTION:Contract ends (estimate): 2026-12-17 (start + duration)\nBuyer:
-  Syndicat Mixte SIZIAF\, Douvrin\nIncumbent: IDVERDE\, TERIDEAL HAUTS DE F
- RANCE\, PERILHON ELAGAGE\, VERT AZUR\, LE RELAIS VERMELLOIS\nFramework agr
- eement\nAward notice: https://ted.europa.eu/en/notice/-/detail/868740-2025
-URL:https://ted.europa.eu/en/notice/-/detail/868740-2025
-END:VEVENT
-BEGIN:VEVENT
-UID:2160-2026@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260618
-DTEND;VALUE=DATE:20260619
-SUMMARY:Watch for re-tender: Prestations d'entretien et de renouvellement d
- es espaces verts de la résidence des Trois Hameaux à Ploemeur
-DESCRIPTION:Contract ends (estimate): 2026-12-18 (start + duration)\nBuyer:
-  Ville de Puteaux\, PUTEAUX\nIncumbent: ROPERT FRERES\nAwarded value: EUR 
- 300 k\nFramework agreement\nAward notice: https://ted.europa.eu/en/notice/
- -/detail/2160-2026
-URL:https://ted.europa.eu/en/notice/-/detail/2160-2026
-END:VEVENT
-BEGIN:VEVENT
 UID:113819-2026@retender-radar
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20260624
@@ -3005,6 +2884,18 @@ DESCRIPTION:Contract ends (estimate): 2027-09-15 (start + duration)\nBuyer:
 URL:https://ted.europa.eu/en/notice/-/detail/540044-2026
 END:VEVENT
 BEGIN:VEVENT
+UID:881741-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270320
+DTEND;VALUE=DATE:20270321
+SUMMARY:Watch for re-tender: Entretien et gestion du patrimoine arboré
+DESCRIPTION:Contract ends (estimate): 2027-09-20 (start + duration)\nBuyer:
+  Ville de Fontenay-aux-Roses\, Fontenay aux Roses\nIncumbent: SMDA\nAwarde
+ d value: EUR 240 k\nFramework agreement\nAward notice: https://ted.europa.
+ eu/en/notice/-/detail/881741-2026
+URL:https://ted.europa.eu/en/notice/-/detail/881741-2026
+END:VEVENT
+BEGIN:VEVENT
 UID:638513-2024@retender-radar
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270323
@@ -3526,6 +3417,20 @@ DESCRIPTION:Contract ends (estimate): 2027-12-02 (start + duration)\nBuyer:
  AGISTE\, BOTANICA JARDINS SERVICES\nAwarded value: EUR 172 k\nAward notice
  : https://ted.europa.eu/en/notice/-/detail/843193-2026
 URL:https://ted.europa.eu/en/notice/-/detail/843193-2026
+END:VEVENT
+BEGIN:VEVENT
+UID:871731-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270614
+DTEND;VALUE=DATE:20270615
+SUMMARY:Watch for re-tender: Elagage\, essouchage\, plantation et entretien
+  écologique des arbres et de l'ensemble des végétaux de la Ville de Vin
+ cennes - 2lots
+DESCRIPTION:Contract ends (estimate): 2027-12-14 (start + duration)\nBuyer:
+  Mairie de Vincennes\, Vincennes\nIncumbent: SOINS MODERNES DES ARBRES\nAw
+ arded value: EUR 1.4 M\nFramework agreement\nAward notice: https://ted.eur
+ opa.eu/en/notice/-/detail/871731-2026
+URL:https://ted.europa.eu/en/notice/-/detail/871731-2026
 END:VEVENT
 BEGIN:VEVENT
 UID:52770-2025@retender-radar
@@ -4881,5 +4786,45 @@ DESCRIPTION:Contract ends (estimate): 2028-06-14 (start + duration)\nBuyer:
  LHIAC\nAwarded value: EUR 498 k\nAward notice: https://ted.europa.eu/en/no
  tice/-/detail/694222-2024
 URL:https://ted.europa.eu/en/notice/-/detail/694222-2024
+END:VEVENT
+BEGIN:VEVENT
+UID:432173-2024@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20271215
+DTEND;VALUE=DATE:20271216
+SUMMARY:Watch for re-tender: ELAGAGE ET ABATTAGE DES ARBRES DE LA COMMUNE D
+ E SAINT-PIERRE-DU-PERRAY
+DESCRIPTION:Contract ends (estimate): 2028-06-15 (start + duration)\nBuyer:
+  MAIRIE DE SAINT-PIERRE-DU-PERRAY\, SAINT-PIERRE-DU-PERRAY\nIncumbent: HAT
+ RA\nAwarded value: EUR 800 k\nFramework agreement\nAward notice: https://t
+ ed.europa.eu/en/notice/-/detail/432173-2024
+URL:https://ted.europa.eu/en/notice/-/detail/432173-2024
+END:VEVENT
+BEGIN:VEVENT
+UID:486323-2024@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20271215
+DTEND;VALUE=DATE:20271216
+SUMMARY:Watch for re-tender: Accord-cadre à bons de commande d’entretien
+  des espaces verts à Witry-lès-Reims-.
+DESCRIPTION:Contract ends (estimate): 2028-06-15 (start + duration (unit gu
+ essed))\nBuyer: Commune de Witry-lès-Reims\, WITRY-LES-REIMS\nIncumbent: 
+ IDVERDE - 56 A 58\nAwarded value: EUR 1.0 M\nFramework agreement\nAward no
+ tice: https://ted.europa.eu/en/notice/-/detail/486323-2024
+URL:https://ted.europa.eu/en/notice/-/detail/486323-2024
+END:VEVENT
+BEGIN:VEVENT
+UID:517325-2025@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20271218
+DTEND;VALUE=DATE:20271219
+SUMMARY:Watch for re-tender: ENTRETIEN ET NETTOYAGE DES ESPACES PHARES DE L
+ A VILLE DE SAINT-DENIS PRESTATIONS D'ELAGAGE ET ENTRETIEN DU PATRIMOINE AR
+ BORE - RELANCE LOT 02 - BARACHOIS ZONE 1
+DESCRIPTION:Contract ends (estimate): 2028-06-18 (end date in notice)\nBuye
+ r: Commune de Saint-Denis\, Saint-Denis\nIncumbent: RUN PROPRETE\nAwarded 
+ value: EUR 593 k\nAward notice: https://ted.europa.eu/en/notice/-/detail/5
+ 17325-2025
+URL:https://ted.europa.eu/en/notice/-/detail/517325-2025
 END:VEVENT
 END:VCALENDAR

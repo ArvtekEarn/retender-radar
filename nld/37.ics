@@ -5,19 +5,6 @@ CALSCALE:GREGORIAN
 X-WR-CALNAME:Re-tender Radar: Musical instruments\, sport goods\, games (Ne
  therlands)
 BEGIN:VEVENT
-UID:776162-2024@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260617
-DTEND;VALUE=DATE:20260618
-SUMMARY:Watch for re-tender: Aanschaf\, onderhoud en inspectie sportinventa
- ris
-DESCRIPTION:Contract ends (estimate): 2026-12-17 (start + duration)\nBuyer:
-  Gemeente Eindhoven\, Eindhoven\nIncumbent: Janssen-Fritsen B.V.\nAwarded 
- value: EUR 0\nFramework agreement\nAward notice: https://ted.europa.eu/en/
- notice/-/detail/776162-2024
-URL:https://ted.europa.eu/en/notice/-/detail/776162-2024
-END:VEVENT
-BEGIN:VEVENT
 UID:165283-2024@retender-radar
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20260701
@@ -377,5 +364,17 @@ DESCRIPTION:Contract ends (estimate): 2028-06-08 (start + duration)\nBuyer:
  .\nAwarded value: EUR 1\nFramework agreement\nAward notice: https://ted.eu
  ropa.eu/en/notice/-/detail/398059-2026
 URL:https://ted.europa.eu/en/notice/-/detail/398059-2026
+END:VEVENT
+BEGIN:VEVENT
+UID:378704-2024@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20271218
+DTEND;VALUE=DATE:20271219
+SUMMARY:Watch for re-tender: Levering klein sport- en spelartikelen
+DESCRIPTION:Contract ends (estimate): 2028-06-18 (end date in notice)\nBuye
+ r: Ministerie van Defensie\, 's-Gravenhage\nIncumbent: De Ridder B.V.\nAwa
+ rded value: EUR 3.3 M\nFramework agreement\nAward notice: https://ted.euro
+ pa.eu/en/notice/-/detail/378704-2024
+URL:https://ted.europa.eu/en/notice/-/detail/378704-2024
 END:VEVENT
 END:VCALENDAR

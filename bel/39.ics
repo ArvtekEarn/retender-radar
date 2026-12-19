@@ -59,6 +59,18 @@ DESCRIPTION:Contract ends (estimate): 2027-01-15 (start + duration (unit gu
 URL:https://ted.europa.eu/en/notice/-/detail/129566-2024
 END:VEVENT
 BEGIN:VEVENT
+UID:880833-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20260719
+DTEND;VALUE=DATE:20260720
+SUMMARY:Watch for re-tender: Leveren en plaatsen los meubilair NAC
+DESCRIPTION:Contract ends (estimate): 2027-01-19 (start + duration)\nBuyer:
+  Stad Herk-de-Stad\, Herk-De-Stad\nIncumbent: PUUR OFFICE\nAwarded value: 
+ EUR 77 k\nAward notice: https://ted.europa.eu/en/notice/-/detail/880833-20
+ 26
+URL:https://ted.europa.eu/en/notice/-/detail/880833-2026
+END:VEVENT
+BEGIN:VEVENT
 UID:192689-2026@retender-radar
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20260824
@@ -678,5 +690,18 @@ DESCRIPTION:Contract ends (estimate): 2028-06-03 (start + duration)\nBuyer:
   value: EUR 6.4 M\nAward notice: https://ted.europa.eu/en/notice/-/detail/
  771195-2024
 URL:https://ted.europa.eu/en/notice/-/detail/771195-2024
+END:VEVENT
+BEGIN:VEVENT
+UID:431485-2024@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20271217
+DTEND;VALUE=DATE:20271218
+SUMMARY:Watch for re-tender: Appel à demandes de participation - Étude de
+  l'ameublement du nouveau centre administratif intégré (CAI) à Fleurus 
+ et fourniture du nouveau mobilier
+DESCRIPTION:Contract ends (estimate): 2028-06-17 (start + duration (unit gu
+ essed))\nBuyer: Fleurus\, Fleurus\nIncumbent: Buro Light\nFramework agreem
+ ent\nAward notice: https://ted.europa.eu/en/notice/-/detail/431485-2024
+URL:https://ted.europa.eu/en/notice/-/detail/431485-2024
 END:VEVENT
 END:VCALENDAR

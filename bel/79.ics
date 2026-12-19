@@ -5,54 +5,6 @@ CALSCALE:GREGORIAN
 X-WR-CALNAME:Re-tender Radar: Business services: law\, marketing\, consulti
  ng\, recruitment\, printing\, security (Belgium)
 BEGIN:VEVENT
-UID:654083-2025@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260615
-DTEND;VALUE=DATE:20260616
-SUMMARY:Watch for re-tender: Marché public de services portant sur l’év
- aluation de dispositifs visant à améliorer la gratuité en Fédération 
- Wallonie-Bruxelles
-DESCRIPTION:Contract ends (estimate): 2026-12-15 (end date in notice)\nBuye
- r: Ministère de la Communauté française\, Bruxelles\nIncumbent: not pub
- lished\nAward notice: https://ted.europa.eu/en/notice/-/detail/654083-2025
-URL:https://ted.europa.eu/en/notice/-/detail/654083-2025
-END:VEVENT
-BEGIN:VEVENT
-UID:10473-2026@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260616
-DTEND;VALUE=DATE:20260617
-SUMMARY:Watch for re-tender: Organisatie Internationaal Technologiefestival
-DESCRIPTION:Contract ends (estimate): 2026-12-16 (start + duration)\nBuyer:
-  Vlaamse Overheid\, Schaarbeek\nIncumbent: Scale-Ups.eu\nAwarded value: EU
- R 1.1 M\nAward notice: https://ted.europa.eu/en/notice/-/detail/10473-2026
-URL:https://ted.europa.eu/en/notice/-/detail/10473-2026
-END:VEVENT
-BEGIN:VEVENT
-UID:774764-2024@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260616
-DTEND;VALUE=DATE:20260617
-SUMMARY:Watch for re-tender: Luchtthermografie
-DESCRIPTION:Contract ends (estimate): 2026-12-16 (start + duration)\nBuyer:
-  Fluvius System Operator cv (Speciale Sectoren)\, Melle\nIncumbent: Mirama
- p Aerial Surveys B.V.\nAwarded value: EUR 230 k\nAward notice: https://ted
- .europa.eu/en/notice/-/detail/774764-2024
-URL:https://ted.europa.eu/en/notice/-/detail/774764-2024
-END:VEVENT
-BEGIN:VEVENT
-UID:5987-2026@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260617
-DTEND;VALUE=DATE:20260618
-SUMMARY:Watch for re-tender: Organisatie Nationaal Technologiefestival
-DESCRIPTION:Contract ends (estimate): 2026-12-17 (start + duration)\nBuyer:
-  Vlaamse Overheid\, Schaarbeek\nIncumbent: OVAL Belgium BV\nAwarded value:
-  EUR 2.7 M\nAward notice: https://ted.europa.eu/en/notice/-/detail/5987-20
- 26
-URL:https://ted.europa.eu/en/notice/-/detail/5987-2026
-END:VEVENT
-BEGIN:VEVENT
 UID:45613-2025@retender-radar
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20260620
@@ -795,6 +747,19 @@ DESCRIPTION:Contract ends (estimate): 2027-05-14 (start + duration)\nBuyer:
   Meemoo VZW\, Gent\nIncumbent: Nolwenn Coray\nAwarded value: EUR 260 k\nAw
  ard notice: https://ted.europa.eu/en/notice/-/detail/357067-2025
 URL:https://ted.europa.eu/en/notice/-/detail/357067-2025
+END:VEVENT
+BEGIN:VEVENT
+UID:880231-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20261115
+DTEND;VALUE=DATE:20261116
+SUMMARY:Watch for re-tender: Study into Flanders’ reputation as a confere
+ nce destination
+DESCRIPTION:Contract ends (estimate): 2027-05-15 (start + duration)\nBuyer:
+  VisitFlanders\, Brussel\nIncumbent: International Center for Evidence-bas
+ ed and Neuroscientific Education BV\nAwarded value: EUR 43 k\nAward notice
+ : https://ted.europa.eu/en/notice/-/detail/880231-2026
+URL:https://ted.europa.eu/en/notice/-/detail/880231-2026
 END:VEVENT
 BEGIN:VEVENT
 UID:423480-2026@retender-radar
@@ -1618,6 +1583,20 @@ DESCRIPTION:Contract ends (estimate): 2027-12-02 (start + duration)\nBuyer:
  ix\nAwarded value: EUR 286 k\nAward notice: https://ted.europa.eu/en/notic
  e/-/detail/436594-2025
 URL:https://ted.europa.eu/en/notice/-/detail/436594-2025
+END:VEVENT
+BEGIN:VEVENT
+UID:878751-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270602
+DTEND;VALUE=DATE:20270603
+SUMMARY:Watch for re-tender: Capacity-building for the Implementation of In
+ terreg and Cohesion Policy (BiH-MNE)
+DESCRIPTION:Contract ends (estimate): 2027-12-02 (start + duration)\nBuyer:
+  European Commission\, DG REGIO - Regional and Urban Policy\, Brussels\nIn
+ cumbent: PARTICIP GMBH\, Széchenyi Programiroda Nonprofit Kft.\nAwarded v
+ alue: EUR 184 k\nAward notice: https://ted.europa.eu/en/notice/-/detail/87
+ 8751-2026
+URL:https://ted.europa.eu/en/notice/-/detail/878751-2026
 END:VEVENT
 BEGIN:VEVENT
 UID:817414-2025@retender-radar
@@ -3365,6 +3344,20 @@ DESCRIPTION:Contract ends (estimate): 2028-06-07 (start + duration)\nBuyer:
 URL:https://ted.europa.eu/en/notice/-/detail/731346-2024
 END:VEVENT
 BEGIN:VEVENT
+UID:877458-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20271207
+DTEND;VALUE=DATE:20271208
+SUMMARY:Watch for re-tender: Administrative Capacity Building for Future Co
+ hesion Policy: tackling errors\, implementation challenges and emerging ca
+ pacity needs - 2025CE16BAT142
+DESCRIPTION:Contract ends (estimate): 2028-06-07 (start + duration)\nBuyer:
+  European Commission\, DG REGIO - Regional and Urban Policy\, Brussels\nIn
+ cumbent: VIEGAND MAAGOE AS\, CSIL SCRL\nAwarded value: EUR 315 k\nAward no
+ tice: https://ted.europa.eu/en/notice/-/detail/877458-2026
+URL:https://ted.europa.eu/en/notice/-/detail/877458-2026
+END:VEVENT
+BEGIN:VEVENT
 UID:349430-2024@retender-radar
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20271210
@@ -3414,5 +3407,18 @@ DESCRIPTION:Contract ends (estimate): 2028-06-14 (end date in notice)\nBuye
  t: Care Talents NV\, Konvert Interim Vlaanderen NV\nFramework agreement\nA
  ward notice: https://ted.europa.eu/en/notice/-/detail/357032-2024
 URL:https://ted.europa.eu/en/notice/-/detail/357032-2024
+END:VEVENT
+BEGIN:VEVENT
+UID:83650-2024@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20271217
+DTEND;VALUE=DATE:20271218
+SUMMARY:Watch for re-tender: Marché de services d'auteur de projet pour la
+  rénovation énergétique de 100 logements
+DESCRIPTION:Contract ends (estimate): 2028-06-17 (start + duration (unit gu
+ essed))\nBuyer: Habitations Sociales du Roman Païs / Habitations sociales
+  du Roman Pais\, Nivelles / Monstreux\nIncumbent: not published\nAward not
+ ice: https://ted.europa.eu/en/notice/-/detail/83650-2024
+URL:https://ted.europa.eu/en/notice/-/detail/83650-2024
 END:VEVENT
 END:VCALENDAR

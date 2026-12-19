@@ -4,19 +4,6 @@ PRODID:-//ArvtekEarn//Re-tender Radar//EN
 CALSCALE:GREGORIAN
 X-WR-CALNAME:Re-tender Radar: Printed matter (Germany)
 BEGIN:VEVENT
-UID:7200-2025@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260618
-DTEND;VALUE=DATE:20260619
-SUMMARY:Watch for re-tender: Medienerwerb für Schulbibliotheken und Leser
- äume
-DESCRIPTION:Contract ends (estimate): 2026-12-18 (end date in notice)\nBuye
- r: Stadt Leipzig\, Leipzig\nIncumbent: Buchhandlung Grümmer e.K.\nFramewo
- rk agreement\nAward notice: https://ted.europa.eu/en/notice/-/detail/7200-
- 2025
-URL:https://ted.europa.eu/en/notice/-/detail/7200-2025
-END:VEVENT
-BEGIN:VEVENT
 UID:134515-2025@retender-radar
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20260701
@@ -907,6 +894,17 @@ DESCRIPTION:Contract ends (estimate): 2027-12-31 (end date in notice)\nBuye
  ue: EUR 2.0 M\nFramework agreement\nAward notice: https://ted.europa.eu/en
  /notice/-/detail/792362-2023
 URL:https://ted.europa.eu/en/notice/-/detail/792362-2023
+END:VEVENT
+BEGIN:VEVENT
+UID:873972-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270701
+DTEND;VALUE=DATE:20270702
+SUMMARY:Watch for re-tender: ZDF Druckleistung Honorarabrechnung
+DESCRIPTION:Contract ends (estimate): 2027-12-31 (end date in notice)\nBuye
+ r: Zweites Deutsches Fernsehen\, Mainz\nIncumbent: not published\nAward no
+ tice: https://ted.europa.eu/en/notice/-/detail/873972-2026
+URL:https://ted.europa.eu/en/notice/-/detail/873972-2026
 END:VEVENT
 BEGIN:VEVENT
 UID:93936-2025@retender-radar

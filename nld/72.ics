@@ -4,18 +4,6 @@ PRODID:-//ArvtekEarn//Re-tender Radar//EN
 CALSCALE:GREGORIAN
 X-WR-CALNAME:Re-tender Radar: IT services (Netherlands)
 BEGIN:VEVENT
-UID:38596-2025@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260615
-DTEND;VALUE=DATE:20260616
-SUMMARY:Watch for re-tender: Netwerken
-DESCRIPTION:Contract ends (estimate): 2026-12-15 (end date in notice)\nBuye
- r: Gemeente Hilversum\, Hilversum\nIncumbent: Telindus-ISIT B.V.\, Avit Gr
- oup B.V.\nAwarded value: EUR 4.0 M\nAward notice: https://ted.europa.eu/en
- /notice/-/detail/38596-2025
-URL:https://ted.europa.eu/en/notice/-/detail/38596-2025
-END:VEVENT
-BEGIN:VEVENT
 UID:17336-2024@retender-radar
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20260620
@@ -1861,6 +1849,18 @@ DESCRIPTION:Contract ends (estimate): 2027-11-01 (start + duration)\nBuyer:
  \nAwarded value: EUR 1\nAward notice: https://ted.europa.eu/en/notice/-/de
  tail/675989-2024
 URL:https://ted.europa.eu/en/notice/-/detail/675989-2024
+END:VEVENT
+BEGIN:VEVENT
+UID:871327-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270505
+DTEND;VALUE=DATE:20270506
+SUMMARY:Watch for re-tender: EMSWe Functioneel Specialist Plateau 1
+DESCRIPTION:Contract ends (estimate): 2027-11-05 (start + duration)\nBuyer:
+  Stichting Connekt\, DELFT\nIncumbent: AGrund.informatiespecialist\nAwarde
+ d value: EUR 240 k\nAward notice: https://ted.europa.eu/en/notice/-/detail
+ /871327-2026
+URL:https://ted.europa.eu/en/notice/-/detail/871327-2026
 END:VEVENT
 BEGIN:VEVENT
 UID:737349-2025@retender-radar
@@ -3820,5 +3820,18 @@ DESCRIPTION:Contract ends (estimate): 2028-06-13 (start + duration)\nBuyer:
   voor het Kadaster en de openbare registers\nAwarded value: EUR 500 k\nAwa
  rd notice: https://ted.europa.eu/en/notice/-/detail/760182-2024
 URL:https://ted.europa.eu/en/notice/-/detail/760182-2024
+END:VEVENT
+BEGIN:VEVENT
+UID:465664-2024@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20271218
+DTEND;VALUE=DATE:20271219
+SUMMARY:Watch for re-tender: Landelijk - Raamovereenkomst SAP Dienstverleni
+ ng (RoSaD)
+DESCRIPTION:Contract ends (estimate): 2028-06-18 (start + duration)\nBuyer:
+  ProRail B.V.\, Utrecht\nIncumbent: Capgemini Nederland B.V.\nAwarded valu
+ e: EUR 91 M\nFramework agreement\nAward notice: https://ted.europa.eu/en/n
+ otice/-/detail/465664-2024
+URL:https://ted.europa.eu/en/notice/-/detail/465664-2024
 END:VEVENT
 END:VCALENDAR

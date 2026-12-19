@@ -5,131 +5,6 @@ CALSCALE:GREGORIAN
 X-WR-CALNAME:Re-tender Radar: Furniture and furnishings\, cleaning products
   (Germany)
 BEGIN:VEVENT
-UID:293005-2026@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260614
-DTEND;VALUE=DATE:20260615
-SUMMARY:Watch for re-tender: Lieferung von Möbeln und Digitalen Tafeln fü
- r den Einsatz in einem SBBZ in zwei Losen
-DESCRIPTION:Contract ends (estimate): 2026-12-14 (end date in notice)\nBuye
- r: Landratsamt Göppingen\, Göppingen\nIncumbent: VS - Vereinigte Spezial
- möbelfabriken GmbH & Co. KG\nAward notice: https://ted.europa.eu/en/notic
- e/-/detail/293005-2026
-URL:https://ted.europa.eu/en/notice/-/detail/293005-2026
-END:VEVENT
-BEGIN:VEVENT
-UID:722606-2026@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260614
-DTEND;VALUE=DATE:20260615
-SUMMARY:Watch for re-tender: Notleitstelle Kafkastraße\, U-Bahn Nürnberg:
-  Vergabepaket 53a - Leitstelle Möblierung
-DESCRIPTION:Contract ends (estimate): 2026-12-14 (end date in notice)\nBuye
- r: Stadt Nürnberg\, U-Bahnbauamt\, Nürnberg\nIncumbent: Knürr GmbH\nAwa
- rded value: EUR 170 k\nAward notice: https://ted.europa.eu/en/notice/-/det
- ail/722606-2026
-URL:https://ted.europa.eu/en/notice/-/detail/722606-2026
-END:VEVENT
-BEGIN:VEVENT
-UID:661740-2026@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260615
-DTEND;VALUE=DATE:20260616
-SUMMARY:Watch for re-tender: Ersatzneubau der Staatlichen Berufsschule in R
- egen mit FOS: Schwerlastregale Lagerräume Holz/Bau
-DESCRIPTION:Contract ends (estimate): 2026-12-15 (end date in notice)\nBuye
- r: Landkreis Regen\, Regen\nIncumbent: OHRA Regalanlagen GmbH\nAward notic
- e: https://ted.europa.eu/en/notice/-/detail/661740-2026
-URL:https://ted.europa.eu/en/notice/-/detail/661740-2026
-END:VEVENT
-BEGIN:VEVENT
-UID:519277-2026@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260618
-DTEND;VALUE=DATE:20260619
-SUMMARY:Watch for re-tender: Konrad-Adenauer-Gymnasium\, Stahlmöbel
-DESCRIPTION:Contract ends (estimate): 2026-12-18 (end date in notice)\nBuye
- r: Stadt Kleve\, Kleve\nIncumbent: Heinrich & Schleyer GmbH\, Eurobox KG\n
- Awarded value: EUR 86 k\nAward notice: https://ted.europa.eu/en/notice/-/d
- etail/519277-2026
-URL:https://ted.europa.eu/en/notice/-/detail/519277-2026
-END:VEVENT
-BEGIN:VEVENT
-UID:521574-2026@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260618
-DTEND;VALUE=DATE:20260619
-SUMMARY:Watch for re-tender: Konrad-Adenauer-Gymnasium\, Büromöbel
-DESCRIPTION:Contract ends (estimate): 2026-12-18 (end date in notice)\nBuye
- r: Stadt Kleve\, Kleve\nIncumbent: Büro Optimal - Pöhlmann GmbH\, SCHNEE
- WEISS interior GmbH\nAwarded value: EUR 498 k\nAward notice: https://ted.e
- uropa.eu/en/notice/-/detail/521574-2026
-URL:https://ted.europa.eu/en/notice/-/detail/521574-2026
-END:VEVENT
-BEGIN:VEVENT
-UID:522168-2026@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260618
-DTEND;VALUE=DATE:20260619
-SUMMARY:Watch for re-tender: Konrad-Adenauer-Gymnasium\, Schulmöbel
-DESCRIPTION:Contract ends (estimate): 2026-12-18 (end date in notice)\nBuye
- r: Stadt Kleve\, Kleve\nIncumbent: VS Vereinigte Spezialmöbelfabriken Gmb
- H & Co. KG\nAwarded value: EUR 283 k\nAward notice: https://ted.europa.eu/
- en/notice/-/detail/522168-2026
-URL:https://ted.europa.eu/en/notice/-/detail/522168-2026
-END:VEVENT
-BEGIN:VEVENT
-UID:574264-2026@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260618
-DTEND;VALUE=DATE:20260619
-SUMMARY:Watch for re-tender: Modernisierung Stadthalle Magdeburg\, Heinrich
- -Heine-Platz 1\, 39114 Magdeburg - Los 611 Bestuhlung (30-ZV-0002/26)
-DESCRIPTION:Contract ends (estimate): 2026-12-18 (end date in notice)\nBuye
- r: Landeshauptstadt Magdeburg\, Die Oberbürgermeisterin\, Magdeburg\nIncu
- mbent: NOLD\nAwarded value: EUR 573 k\nAward notice: https://ted.europa.eu
- /en/notice/-/detail/574264-2026
-URL:https://ted.europa.eu/en/notice/-/detail/574264-2026
-END:VEVENT
-BEGIN:VEVENT
-UID:761377-2026@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260618
-DTEND;VALUE=DATE:20260619
-SUMMARY:Watch for re-tender: Kitas Ostpark - Möbel und pädagogische Rauma
- usstattung
-DESCRIPTION:Contract ends (estimate): 2026-12-18 (end date in notice)\nBuye
- r: Stadtverwaltung Frankenthal (Pfalz)\, Frankenthal (Pfalz)\nIncumbent: B
- üromöbel Vertriebs GmbH\nAward notice: https://ted.europa.eu/en/notice/-
- /detail/761377-2026
-URL:https://ted.europa.eu/en/notice/-/detail/761377-2026
-END:VEVENT
-BEGIN:VEVENT
-UID:765842-2026@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260618
-DTEND;VALUE=DATE:20260619
-SUMMARY:Watch for re-tender: Kitas Ostpark - Küchen- und Verpflegungsausst
- attung
-DESCRIPTION:Contract ends (estimate): 2026-12-18 (end date in notice)\nBuye
- r: Stadtverwaltung Frankenthal (Pfalz)\, Frankenthal (Pfalz)\nIncumbent: E
- smeyer GmbH % Co. KG\nAward notice: https://ted.europa.eu/en/notice/-/deta
- il/765842-2026
-URL:https://ted.europa.eu/en/notice/-/detail/765842-2026
-END:VEVENT
-BEGIN:VEVENT
-UID:93798-2026@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260618
-DTEND;VALUE=DATE:20260619
-SUMMARY:Watch for re-tender: Küchentechnik
-DESCRIPTION:Contract ends (estimate): 2026-12-18 (end date in notice)\nBuye
- r: Stadt Amberg\, Amberg\nIncumbent: Emmerich GmbH Thüringen\nAwarded val
- ue: EUR 117 k\nAward notice: https://ted.europa.eu/en/notice/-/detail/9379
- 8-2026
-URL:https://ted.europa.eu/en/notice/-/detail/93798-2026
-END:VEVENT
-BEGIN:VEVENT
 UID:605121-2026@retender-radar
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20260620
@@ -1302,6 +1177,19 @@ DESCRIPTION:Contract ends (estimate): 2027-02-14 (end date in notice)\nBuye
 URL:https://ted.europa.eu/en/notice/-/detail/126028-2026
 END:VEVENT
 BEGIN:VEVENT
+UID:870971-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20260814
+DTEND;VALUE=DATE:20260815
+SUMMARY:Watch for re-tender: Sanierung / Neubau Gesamtschule Emsland in Lin
+ gen\, Neubau Fachraumtrakt: Ausstattung Fachräume Musik und Kunst
+DESCRIPTION:Contract ends (estimate): 2027-02-14 (start + duration)\nBuyer:
+  Landkreis Emsland\, Meppen\nIncumbent: ASS-Einrichtungssysteme GmbH\nAwar
+ ded value: EUR 94 k\nAward notice: https://ted.europa.eu/en/notice/-/detai
+ l/870971-2026
+URL:https://ted.europa.eu/en/notice/-/detail/870971-2026
+END:VEVENT
+BEGIN:VEVENT
 UID:118201-2024@retender-radar
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20260815
@@ -1908,6 +1796,18 @@ DESCRIPTION:Contract ends (estimate): 2027-04-22 (start + duration)\nBuyer:
 URL:https://ted.europa.eu/en/notice/-/detail/342948-2025
 END:VEVENT
 BEGIN:VEVENT
+UID:871461-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20261022
+DTEND;VALUE=DATE:20261023
+SUMMARY:Watch for re-tender: Lose Möbel
+DESCRIPTION:Contract ends (estimate): 2027-04-22 (end date in notice)\nBuye
+ r: Museum für Gegenwartskunst gGmbH\, Siegen\nIncumbent: TON Gesellschaft
+  für Objekteinrichtungen mbH\nAwarded value: EUR 93 k\nAward notice: http
+ s://ted.europa.eu/en/notice/-/detail/871461-2026
+URL:https://ted.europa.eu/en/notice/-/detail/871461-2026
+END:VEVENT
+BEGIN:VEVENT
 UID:293249-2026@retender-radar
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20261027
@@ -2020,6 +1920,19 @@ DESCRIPTION:Contract ends (estimate): 2027-05-07 (start + duration)\nBuyer:
  nnover\nIncumbent: Keerl GmbH\nAwarded value: EUR 1.2 M\nFramework agreeme
  nt\nAward notice: https://ted.europa.eu/en/notice/-/detail/295686-2025
 URL:https://ted.europa.eu/en/notice/-/detail/295686-2025
+END:VEVENT
+BEGIN:VEVENT
+UID:880797-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20261107
+DTEND;VALUE=DATE:20261108
+SUMMARY:Watch for re-tender: Neubau Michael-Ende-Grundschule - Lose Möblie
+ rung
+DESCRIPTION:Contract ends (estimate): 2027-05-07 (end date in notice)\nBuye
+ r: Stadt Unterschleißheim\, Unterschleißheim\nIncumbent: JASSE GmbH\nAwa
+ rded value: EUR 670 k\nAward notice: https://ted.europa.eu/en/notice/-/det
+ ail/880797-2026
+URL:https://ted.europa.eu/en/notice/-/detail/880797-2026
 END:VEVENT
 BEGIN:VEVENT
 UID:371259-2026@retender-radar
@@ -3147,6 +3060,18 @@ DESCRIPTION:Contract ends (estimate): 2027-08-31 (end date in notice)\nBuye
 URL:https://ted.europa.eu/en/notice/-/detail/80222-2026
 END:VEVENT
 BEGIN:VEVENT
+UID:872663-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270303
+DTEND;VALUE=DATE:20270304
+SUMMARY:Watch for re-tender: Neubau Bildungszentrum Geradstetten - Lose Mö
+ blierung 3 - Hotelmöbel
+DESCRIPTION:Contract ends (estimate): 2027-08-31 (end date in notice)\nBuye
+ r: Bauwirtschaft Baden-Württemberg e.V.\, Stuttgart\nIncumbent: not publi
+ shed\nAward notice: https://ted.europa.eu/en/notice/-/detail/872663-2026
+URL:https://ted.europa.eu/en/notice/-/detail/872663-2026
+END:VEVENT
+BEGIN:VEVENT
 UID:859762-2026@retender-radar
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270302
@@ -3806,6 +3731,18 @@ DESCRIPTION:Contract ends (estimate): 2027-12-01 (start + duration)\nBuyer:
 URL:https://ted.europa.eu/en/notice/-/detail/822287-2025
 END:VEVENT
 BEGIN:VEVENT
+UID:873200-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270603
+DTEND;VALUE=DATE:20270604
+SUMMARY:Watch for re-tender: Heilbronner Schulen
+DESCRIPTION:Contract ends (estimate): 2027-12-03 (start + duration)\nBuyer:
+  Stadt Heilbronn Rechtsamt - Zentrales Vergabemanagement -\, Heilbronn\nIn
+ cumbent: indasys IT Systemhaus AG\, Bechtle AG\nAwarded value: EUR 1.1 M\n
+ Award notice: https://ted.europa.eu/en/notice/-/detail/873200-2026
+URL:https://ted.europa.eu/en/notice/-/detail/873200-2026
+END:VEVENT
+BEGIN:VEVENT
 UID:825722-2026@retender-radar
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270612
@@ -4389,6 +4326,33 @@ DESCRIPTION:Contract ends (estimate): 2027-12-31 (end date in notice)\nBuye
  work agreement\nAward notice: https://ted.europa.eu/en/notice/-/detail/860
  691-2025
 URL:https://ted.europa.eu/en/notice/-/detail/860691-2025
+END:VEVENT
+BEGIN:VEVENT
+UID:868681-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270701
+DTEND;VALUE=DATE:20270702
+SUMMARY:Watch for re-tender: Rahmenvereinbarung Kauf\, Lieferung und De-/Mo
+ ntage von Haushaltsgeräten (Weißware) für Energiesparmaßnahmen
+DESCRIPTION:Contract ends (estimate): 2027-12-31 (end date in notice)\nBuye
+ r: Landeshauptstadt München\, Direktorium\, Vergabestelle 1\, SG 3\, Mün
+ chen\nIncumbent: expert TechnoMarkt Schongau\nAwarded value: EUR 2\nFramew
+ ork agreement\nAward notice: https://ted.europa.eu/en/notice/-/detail/8686
+ 81-2026
+URL:https://ted.europa.eu/en/notice/-/detail/868681-2026
+END:VEVENT
+BEGIN:VEVENT
+UID:882309-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270701
+DTEND;VALUE=DATE:20270702
+SUMMARY:Watch for re-tender: Rahmenvertrag Dienstzimmerausstattung
+DESCRIPTION:Contract ends (estimate): 2027-12-31 (end date in notice)\nBuye
+ r: Martin-Luther-Universität Halle-Wittenberg\, Abteilung 2 - Finanzen\, 
+ Zentrale Auftragsvergabe\, Halle (Saale)\nIncumbent: bzh büroausstattung 
+ gmbh halle\, Bürotec GmbH\nFramework agreement\nAward notice: https://ted
+ .europa.eu/en/notice/-/detail/882309-2026
+URL:https://ted.europa.eu/en/notice/-/detail/882309-2026
 END:VEVENT
 BEGIN:VEVENT
 UID:5722-2024@retender-radar

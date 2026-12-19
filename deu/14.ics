@@ -4,21 +4,6 @@ PRODID:-//ArvtekEarn//Re-tender Radar//EN
 CALSCALE:GREGORIAN
 X-WR-CALNAME:Re-tender Radar: Mining and basic metals (Germany)
 BEGIN:VEVENT
-UID:254115-2026@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260615
-DTEND;VALUE=DATE:20260616
-SUMMARY:Watch for re-tender: Leistungen für Lieferung und Abkippen von Weg
- ebaumaterial sowie Wegeinstandsetzung im Bundesforstbetrieb Havel Oder Spr
- ee\, 4 Lose (Vergabenummer VOEK 582-25)
-DESCRIPTION:Contract ends (estimate): 2026-12-15 (end date in notice)\nBuye
- r: Bundesanstalt für Immobilienaufgaben\, Bonn\nIncumbent: TEW Transport 
- und Erden GmbH Wellmitz\, B&B Baugesellschaft mbH\, Dachs Bau GmbH\nAwarde
- d value: EUR 803 k\nAward notice: https://ted.europa.eu/en/notice/-/detail
- /254115-2026
-URL:https://ted.europa.eu/en/notice/-/detail/254115-2026
-END:VEVENT
-BEGIN:VEVENT
 UID:121287-2026@retender-radar
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20260701

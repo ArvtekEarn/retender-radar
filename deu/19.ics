@@ -5,19 +5,6 @@ CALSCALE:GREGORIAN
 X-WR-CALNAME:Re-tender Radar: Leather\, textiles\, plastic and rubber (Germ
  any)
 BEGIN:VEVENT
-UID:703327-2024@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260618
-DTEND;VALUE=DATE:20260619
-SUMMARY:Watch for re-tender: Imprägnier- und Konsolidieranlage zur Herstel
- lung endlosfaserverstärkter thermoplastischer Halbzeuge
-DESCRIPTION:Contract ends (estimate): 2026-12-18 (end date in notice)\nBuye
- r: Technische Universität Chemnitz\, Chemnitz\nIncumbent: ERMAFA Sonderma
- schinen- und Anlagenbau GmbH\nAward notice: https://ted.europa.eu/en/notic
- e/-/detail/703327-2024
-URL:https://ted.europa.eu/en/notice/-/detail/703327-2024
-END:VEVENT
-BEGIN:VEVENT
 UID:275283-2025@retender-radar
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20261011
@@ -156,5 +143,18 @@ DESCRIPTION:Contract ends (estimate): 2027-12-31 (end date in notice)\nBuye
  EUR 10\nFramework agreement\nAward notice: https://ted.europa.eu/en/notice
  /-/detail/654562-2026
 URL:https://ted.europa.eu/en/notice/-/detail/654562-2026
+END:VEVENT
+BEGIN:VEVENT
+UID:433468-2024@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20271218
+DTEND;VALUE=DATE:20271219
+SUMMARY:Watch for re-tender: Namensbänder mit Klett THW
+DESCRIPTION:Contract ends (estimate): 2028-06-18 (start + duration (unit gu
+ essed))\nBuyer: Bundesrepublik Deutschland\, vertreten durch das Bundesmin
+ isterium des Innern und für Heimat\, vertreten durch das Beschaffungsamt 
+ des BMI\, Bonn\nIncumbent: Albrecht Bender\nFramework agreement\nAward not
+ ice: https://ted.europa.eu/en/notice/-/detail/433468-2024
+URL:https://ted.europa.eu/en/notice/-/detail/433468-2024
 END:VEVENT
 END:VCALENDAR

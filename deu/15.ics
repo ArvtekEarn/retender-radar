@@ -4,31 +4,6 @@ PRODID:-//ArvtekEarn//Re-tender Radar//EN
 CALSCALE:GREGORIAN
 X-WR-CALNAME:Re-tender Radar: Food\, beverages and tobacco (Germany)
 BEGIN:VEVENT
-UID:761122-2025@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260615
-DTEND;VALUE=DATE:20260616
-SUMMARY:Watch for re-tender: Brühen\, Suppen und Saucen
-DESCRIPTION:Contract ends (estimate): 2026-12-15 (end date in notice)\nBuye
- r: Landschaftsverband Westfalen-Lippe\, Münster\nIncumbent: Hügli Nahrun
- gsmittel GmbH\nAwarded value: EUR 1\nFramework agreement\nAward notice: ht
- tps://ted.europa.eu/en/notice/-/detail/761122-2025
-URL:https://ted.europa.eu/en/notice/-/detail/761122-2025
-END:VEVENT
-BEGIN:VEVENT
-UID:786131-2024@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260618
-DTEND;VALUE=DATE:20260619
-SUMMARY:Watch for re-tender: Mittagsverpflegung Gemeinde Eggenstein-Leopold
- shafen
-DESCRIPTION:Contract ends (estimate): 2026-12-18 (start + duration)\nBuyer:
-  Gemeinde Eggenstein-Leopoldshafen\, Eggenstein-Leopoldshafen\nIncumbent: 
- ES-catering Inhaber: Philip Denk\, apetito AG\nFramework agreement\nAward 
- notice: https://ted.europa.eu/en/notice/-/detail/786131-2024
-URL:https://ted.europa.eu/en/notice/-/detail/786131-2024
-END:VEVENT
-BEGIN:VEVENT
 UID:16283-2025@retender-radar
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20260701

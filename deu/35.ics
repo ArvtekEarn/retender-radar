@@ -5,69 +5,6 @@ CALSCALE:GREGORIAN
 X-WR-CALNAME:Re-tender Radar: Security\, fire-fighting\, police and defence
   equipment (Germany)
 BEGIN:VEVENT
-UID:133997-2026@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260616
-DTEND;VALUE=DATE:20260617
-SUMMARY:Watch for re-tender: 6002896407-BAAINBw E2.2B
-DESCRIPTION:Contract ends (estimate): 2026-12-16 (end date in notice)\nBuye
- r: Bundesamt für Ausrüstung\, Informationstechnik und Nutzung der Bundes
- wehr\, Koblenz\nIncumbent: Rheinmetall Waffe Munition\nAwarded value: EUR 
- 6.6 M\nAward notice: https://ted.europa.eu/en/notice/-/detail/133997-2026
-URL:https://ted.europa.eu/en/notice/-/detail/133997-2026
-END:VEVENT
-BEGIN:VEVENT
-UID:75154-2026@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260616
-DTEND;VALUE=DATE:20260617
-SUMMARY:Watch for re-tender: 6002947556-BAAINBw E2.2B
-DESCRIPTION:Contract ends (estimate): 2026-12-16 (end date in notice)\nBuye
- r: Bundesamt für Ausrüstung\, Informationstechnik und Nutzung der Bundes
- wehr\, Koblenz\nIncumbent: Hensoldt Optronics GmbH\nAwarded value: EUR 2.0
-  M\nAward notice: https://ted.europa.eu/en/notice/-/detail/75154-2026
-URL:https://ted.europa.eu/en/notice/-/detail/75154-2026
-END:VEVENT
-BEGIN:VEVENT
-UID:311637-2026@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260618
-DTEND;VALUE=DATE:20260619
-SUMMARY:Watch for re-tender: 6002962802-BAAINBw E2.5F Getriebe\, Wechsellen
- k-\, Waffensystem Leopard 2
-DESCRIPTION:Contract ends (estimate): 2026-12-18 (end date in notice)\nBuye
- r: Bundesamt für Ausrüstung\, Informationstechnik und Nutzung der Bundes
- wehr\, Koblenz\nIncumbent: Global Logistics Support GmbH\nAward notice: ht
- tps://ted.europa.eu/en/notice/-/detail/311637-2026
-URL:https://ted.europa.eu/en/notice/-/detail/311637-2026
-END:VEVENT
-BEGIN:VEVENT
-UID:381384-2026@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260618
-DTEND;VALUE=DATE:20260619
-SUMMARY:Watch for re-tender: Kauf funktionaler Rettungsdienstschutzkleidung
-DESCRIPTION:Contract ends (estimate): 2026-12-18 (end date in notice)\nBuye
- r: Landeshauptstadt Dresden\, GB Wirtschaft\, Digitales\, Personal und Sic
- herheit\, Brand- und Katastrophenschutzamt\, Dresden\nIncumbent: Geilenkot
- hen Fabrik für Schutzkleidung GmbH\nAward notice: https://ted.europa.eu/e
- n/notice/-/detail/381384-2026
-URL:https://ted.europa.eu/en/notice/-/detail/381384-2026
-END:VEVENT
-BEGIN:VEVENT
-UID:830370-2026@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260618
-DTEND;VALUE=DATE:20260619
-SUMMARY:Watch for re-tender: Atemschutzgeräte für die Feuerwehren des Lan
- dkreises Forchheim
-DESCRIPTION:Contract ends (estimate): 2026-12-18 (end date in notice)\nBuye
- r: Landkreis Forchheim\, Forchheim\nIncumbent: MSA Deutschland GmbH\nAward
- ed value: EUR 968 k\nAward notice: https://ted.europa.eu/en/notice/-/detai
- l/830370-2026
-URL:https://ted.europa.eu/en/notice/-/detail/830370-2026
-END:VEVENT
-BEGIN:VEVENT
 UID:710181-2026@retender-radar
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20260623
@@ -657,6 +594,18 @@ DESCRIPTION:Contract ends (estimate): 2027-01-19 (start + duration)\nBuyer:
 URL:https://ted.europa.eu/en/notice/-/detail/727817-2026
 END:VEVENT
 BEGIN:VEVENT
+UID:876867-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20260720
+DTEND;VALUE=DATE:20260721
+SUMMARY:Watch for re-tender: 6003089906-BAAINBw E2.3Y_E23Y003292
+DESCRIPTION:Contract ends (estimate): 2027-01-20 (end date in notice)\nBuye
+ r: Bundesamt für Ausrüstung\, Informationstechnik und Nutzung der Bundes
+ wehr\, Koblenz\nIncumbent: Rheinmetall MAN Military Vehicles GmbH\nAward n
+ otice: https://ted.europa.eu/en/notice/-/detail/876867-2026
+URL:https://ted.europa.eu/en/notice/-/detail/876867-2026
+END:VEVENT
+BEGIN:VEVENT
 UID:52721-2025@retender-radar
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20260722
@@ -1210,6 +1159,19 @@ DESCRIPTION:Contract ends (estimate): 2027-03-31 (end date in notice)\nBuye
  GaA\nAwarded value: EUR 218 k\nAward notice: https://ted.europa.eu/en/noti
  ce/-/detail/724917-2026
 URL:https://ted.europa.eu/en/notice/-/detail/724917-2026
+END:VEVENT
+BEGIN:VEVENT
+UID:884553-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20261001
+DTEND;VALUE=DATE:20261002
+SUMMARY:Watch for re-tender: Lieferung von Atemschutzgeräten und zusätzli
+ chen Lungenautomaten für die Freiwillige Feuerwehr Attendorn
+DESCRIPTION:Contract ends (estimate): 2027-03-31 (end date in notice)\nBuye
+ r: Hansestadt Attendorn\, Attendorn\nIncumbent: Peter Schmitt GmbH\nAwarde
+ d value: EUR 283 k\nAward notice: https://ted.europa.eu/en/notice/-/detail
+ /884553-2026
+URL:https://ted.europa.eu/en/notice/-/detail/884553-2026
 END:VEVENT
 BEGIN:VEVENT
 UID:357448-2025@retender-radar
@@ -1915,6 +1877,18 @@ DESCRIPTION:Contract ends (estimate): 2027-08-04 (start + duration)\nBuyer:
  nt: Rescue Trade OHG\nAwarded value: EUR 273 k\nFramework agreement\nAward
   notice: https://ted.europa.eu/en/notice/-/detail/512421-2025
 URL:https://ted.europa.eu/en/notice/-/detail/512421-2025
+END:VEVENT
+BEGIN:VEVENT
+UID:871802-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270204
+DTEND;VALUE=DATE:20270205
+SUMMARY:Watch for re-tender: 6003111593-BAAINBw E2.3Y
+DESCRIPTION:Contract ends (estimate): 2027-08-04 (end date in notice)\nBuye
+ r: Bundesamt für Ausrüstung\, Informationstechnik und Nutzung der Bundes
+ wehr\, Koblenz\nIncumbent: ISS GMBH\nAwarded value: EUR 3.2 M\nAward notic
+ e: https://ted.europa.eu/en/notice/-/detail/871802-2026
+URL:https://ted.europa.eu/en/notice/-/detail/871802-2026
 END:VEVENT
 BEGIN:VEVENT
 UID:813970-2026@retender-radar
@@ -3768,5 +3742,30 @@ DESCRIPTION:Contract ends (estimate): 2028-06-04 (end date in notice)\nBuye
  wehr\, Koblenz\nIncumbent: Rheinmetall MAN Military Vehicles GmbH\nAward n
  otice: https://ted.europa.eu/en/notice/-/detail/754718-2025
 URL:https://ted.europa.eu/en/notice/-/detail/754718-2025
+END:VEVENT
+BEGIN:VEVENT
+UID:390770-2025@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20271216
+DTEND;VALUE=DATE:20271217
+SUMMARY:Watch for re-tender: Ersatzteile MSA
+DESCRIPTION:Contract ends (estimate): 2028-06-16 (start + duration)\nBuyer:
+  Berliner Feuerwehr\, Berlin\nIncumbent: PCH Technischer Handel GmbH\nAwar
+ ded value: EUR 2.3 M\nFramework agreement\nAward notice: https://ted.europ
+ a.eu/en/notice/-/detail/390770-2025
+URL:https://ted.europa.eu/en/notice/-/detail/390770-2025
+END:VEVENT
+BEGIN:VEVENT
+UID:430544-2024@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20271218
+DTEND;VALUE=DATE:20271219
+SUMMARY:Watch for re-tender: Rahmenvereinbarung über die Herstellung und L
+ ieferung von Kunststoffsicherheitsplomben
+DESCRIPTION:Contract ends (estimate): 2028-06-18 (start + duration)\nBuyer:
+  Deutsche Bundesbank\, Zentralbereich Beschaffungen\, Frankfurt am Main\nI
+ ncumbent: Unisto GmbH\nFramework agreement\nAward notice: https://ted.euro
+ pa.eu/en/notice/-/detail/430544-2024
+URL:https://ted.europa.eu/en/notice/-/detail/430544-2024
 END:VEVENT
 END:VCALENDAR

@@ -5,68 +5,6 @@ CALSCALE:GREGORIAN
 X-WR-CALNAME:Re-tender Radar: Business services: law\, marketing\, consulti
  ng\, recruitment\, printing\, security (Netherlands)
 BEGIN:VEVENT
-UID:767467-2024@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260616
-DTEND;VALUE=DATE:20260617
-SUMMARY:Watch for re-tender: Facilitaire voorzieningen grootschalige evenem
- enten
-DESCRIPTION:Contract ends (estimate): 2026-12-16 (end date in notice)\nBuye
- r: Gemeente Breda\, Breda\nIncumbent: not published\nFramework agreement\n
- Award notice: https://ted.europa.eu/en/notice/-/detail/767467-2024
-URL:https://ted.europa.eu/en/notice/-/detail/767467-2024
-END:VEVENT
-BEGIN:VEVENT
-UID:698746-2026@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260617
-DTEND;VALUE=DATE:20260618
-SUMMARY:Watch for re-tender: Meerinzicht Informatiemanager documentaire inf
- ormatievoorziening
-DESCRIPTION:Contract ends (estimate): 2026-12-17 (end date in notice)\nBuye
- r: Inkoopsamenwerking Noord Veluwe (ISNV)\, Ermelo\nIncumbent: Kenonz Over
- heid B.V.\nAwarded value: EUR 137 k\nAward notice: https://ted.europa.eu/e
- n/notice/-/detail/698746-2026
-URL:https://ted.europa.eu/en/notice/-/detail/698746-2026
-END:VEVENT
-BEGIN:VEVENT
-UID:285047-2025@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260618
-DTEND;VALUE=DATE:20260619
-SUMMARY:Watch for re-tender: Specialistisch beleidsadviseur milieu met focu
- s op geluid
-DESCRIPTION:Contract ends (estimate): 2026-12-18 (start + duration)\nBuyer:
-  Gemeente Leidschendam-Voorburg\, Leidschendam\nIncumbent: HaskoningDHV Ne
- derland B.V.\nAwarded value: EUR 160\nAward notice: https://ted.europa.eu/
- en/notice/-/detail/285047-2025
-URL:https://ted.europa.eu/en/notice/-/detail/285047-2025
-END:VEVENT
-BEGIN:VEVENT
-UID:286086-2025@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260618
-DTEND;VALUE=DATE:20260619
-SUMMARY:Watch for re-tender: Planeconoom
-DESCRIPTION:Contract ends (estimate): 2026-12-18 (start + duration)\nBuyer:
-  Gemeente Leidschendam-Voorburg\, Leidschendam\nIncumbent: De Essentie B.V
- .\nAwarded value: EUR 116\nAward notice: https://ted.europa.eu/en/notice/-
- /detail/286086-2025
-URL:https://ted.europa.eu/en/notice/-/detail/286086-2025
-END:VEVENT
-BEGIN:VEVENT
-UID:779725-2024@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260618
-DTEND;VALUE=DATE:20260619
-SUMMARY:Watch for re-tender: Secretariële- en projectondersteuning
-DESCRIPTION:Contract ends (estimate): 2026-12-18 (start + duration)\nBuyer:
-  Vereniging van Nederlandse Gemeenten\, 'S-GRAVENHAGE\nIncumbent: TenMonks
-  B.V.\nAwarded value: EUR 900 k\nFramework agreement\nAward notice: https:
- //ted.europa.eu/en/notice/-/detail/779725-2024
-URL:https://ted.europa.eu/en/notice/-/detail/779725-2024
-END:VEVENT
-BEGIN:VEVENT
 UID:6879-2025@retender-radar
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20260619
@@ -7241,6 +7179,32 @@ DESCRIPTION:Contract ends (estimate): 2027-12-31 (end date in notice)\nBuye
 URL:https://ted.europa.eu/en/notice/-/detail/865891-2025
 END:VEVENT
 BEGIN:VEVENT
+UID:871741-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270701
+DTEND;VALUE=DATE:20270702
+SUMMARY:Watch for re-tender: Tolkdiensten
+DESCRIPTION:Contract ends (estimate): 2027-12-31 (end date in notice)\nBuye
+ r: Ministerie van Infrastructuur en Waterstaat\, Den Haag\nIncumbent: AVB 
+ Language Group B.V.\nAwarded value: EUR 416 k\nAward notice: https://ted.e
+ uropa.eu/en/notice/-/detail/871741-2026
+URL:https://ted.europa.eu/en/notice/-/detail/871741-2026
+END:VEVENT
+BEGIN:VEVENT
+UID:877276-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270701
+DTEND;VALUE=DATE:20270702
+SUMMARY:Watch for re-tender: Journalistieke - en redactionele werkzaamheden
+  en contentbeheer van de website agroberichtenbuitenland.nl en de sociale 
+ mediakanalen van het LVVN Attaché Netwerk
+DESCRIPTION:Contract ends (estimate): 2027-12-31 (end date in notice)\nBuye
+ r: Ministerie van Economische Zaken\, Rijksdienst voor Ondernemend Nederla
+ nd (RVO)\, Den Haag\nIncumbent: Indicia B.V.\nAwarded value: EUR 360 k\nAw
+ ard notice: https://ted.europa.eu/en/notice/-/detail/877276-2026
+URL:https://ted.europa.eu/en/notice/-/detail/877276-2026
+END:VEVENT
+BEGIN:VEVENT
 UID:93309-2024@retender-radar
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270701
@@ -10029,6 +9993,22 @@ DESCRIPTION:Contract ends (estimate): 2028-06-01 (end date in notice)\nBuye
 URL:https://ted.europa.eu/en/notice/-/detail/823972-2026
 END:VEVENT
 BEGIN:VEVENT
+UID:883938-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20271201
+DTEND;VALUE=DATE:20271202
+SUMMARY:Watch for re-tender: Raamovereenkomst Inhuur Specialistische inzet 
+ DSO
+DESCRIPTION:Contract ends (estimate): 2028-06-01 (end date in notice)\nBuye
+ r: Gemeente Den Haag\, 's-Gravenhage\nIncumbent: BMC Implementatie\, Certu
+ s Groep\, Sweco Nederland B.V.\, Goudappel B.V.\, Partners in Project- en 
+ Procesmanagement B.V.\, Balance Advies + Projecten + Interim\, Wyzer Inter
+ im B.V.\, Maandag Interim Professionals B.V.\, Avineon B.V.\, GeoExperts B
+ .V.\, APPM Group B.V.\nAwarded value: EUR 64 M\nFramework agreement\nAward
+  notice: https://ted.europa.eu/en/notice/-/detail/883938-2026
+URL:https://ted.europa.eu/en/notice/-/detail/883938-2026
+END:VEVENT
+BEGIN:VEVENT
 UID:328385-2024@retender-radar
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20271202
@@ -10093,5 +10073,66 @@ DESCRIPTION:Contract ends (estimate): 2028-06-14 (start + duration)\nBuyer:
  warded value: EUR 220 k\nFramework agreement\nAward notice: https://ted.eu
  ropa.eu/en/notice/-/detail/418617-2024
 URL:https://ted.europa.eu/en/notice/-/detail/418617-2024
+END:VEVENT
+BEGIN:VEVENT
+UID:415747-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20271215
+DTEND;VALUE=DATE:20271216
+SUMMARY:Watch for re-tender: Accountantsdiensten
+DESCRIPTION:Contract ends (estimate): 2028-06-15 (start + duration)\nBuyer:
+  Avri\, Geldermalsen\nIncumbent: Crowe Foederer Audit & Assurance B.V.\nAw
+ arded value: EUR 435 k\nAward notice: https://ted.europa.eu/en/notice/-/de
+ tail/415747-2026
+URL:https://ted.europa.eu/en/notice/-/detail/415747-2026
+END:VEVENT
+BEGIN:VEVENT
+UID:399721-2024@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20271217
+DTEND;VALUE=DATE:20271218
+SUMMARY:Watch for re-tender: Grafische vormgeving 2024 - 2028
+DESCRIPTION:Contract ends (estimate): 2028-06-17 (start + duration (unit gu
+ essed))\nBuyer: Gemeente Zeist\, Zeist\nIncumbent: DDK\nAwarded value: EUR
+  1\nFramework agreement\nAward notice: https://ted.europa.eu/en/notice/-/d
+ etail/399721-2024
+URL:https://ted.europa.eu/en/notice/-/detail/399721-2024
+END:VEVENT
+BEGIN:VEVENT
+UID:396447-2025@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20271218
+DTEND;VALUE=DATE:20271219
+SUMMARY:Watch for re-tender: Surveillance diensten
+DESCRIPTION:Contract ends (estimate): 2028-06-18 (start + duration)\nBuyer:
+  Stichting Regionaal Opleidingen Centrum Aventus\, Apeldoorn\nIncumbent: T
+ iming Uitzendteam B.V.\nAwarded value: EUR 700 k\nFramework agreement\nAwa
+ rd notice: https://ted.europa.eu/en/notice/-/detail/396447-2025
+URL:https://ted.europa.eu/en/notice/-/detail/396447-2025
+END:VEVENT
+BEGIN:VEVENT
+UID:534721-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20271218
+DTEND;VALUE=DATE:20271219
+SUMMARY:Watch for re-tender: Concepten
+DESCRIPTION:Contract ends (estimate): 2028-06-18 (start + duration)\nBuyer:
+  CAK\, Den Haag\nIncumbent: HVR PA/PR\nAwarded value: EUR 400 k\nFramework
+  agreement\nAward notice: https://ted.europa.eu/en/notice/-/detail/534721-
+ 2026
+URL:https://ted.europa.eu/en/notice/-/detail/534721-2026
+END:VEVENT
+BEGIN:VEVENT
+UID:385997-2024@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20271219
+DTEND;VALUE=DATE:20271220
+SUMMARY:Watch for re-tender: EA Vormgeving en DTP
+DESCRIPTION:Contract ends (estimate): 2028-06-19 (start + duration (unit gu
+ essed))\nBuyer: Landstede Groep\, ZWOLLE\nIncumbent: Home of Happy Brands 
+ B.V.\, IDD concept-communicatie-creatie B.V.\, Factor 12\, DDK\nAwarded va
+ lue: EUR 1\nFramework agreement\nAward notice: https://ted.europa.eu/en/no
+ tice/-/detail/385997-2024
+URL:https://ted.europa.eu/en/notice/-/detail/385997-2024
 END:VEVENT
 END:VCALENDAR

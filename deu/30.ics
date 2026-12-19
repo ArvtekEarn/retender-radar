@@ -4,70 +4,6 @@ PRODID:-//ArvtekEarn//Re-tender Radar//EN
 CALSCALE:GREGORIAN
 X-WR-CALNAME:Re-tender Radar: Office and computing machinery (Germany)
 BEGIN:VEVENT
-UID:762894-2026@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260614
-DTEND;VALUE=DATE:20260615
-SUMMARY:Watch for re-tender: Erweiterung der ML Cloud Tübingen am HLRS
-DESCRIPTION:Contract ends (estimate): 2026-12-14 (start + duration)\nBuyer:
-  Eberhard Karls Universität Tübingen\, Tübingen\nIncumbent: NEC Deutsch
- land GmbH\nAward notice: https://ted.europa.eu/en/notice/-/detail/762894-2
- 026
-URL:https://ted.europa.eu/en/notice/-/detail/762894-2026
-END:VEVENT
-BEGIN:VEVENT
-UID:837366-2025@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260615
-DTEND;VALUE=DATE:20260616
-SUMMARY:Watch for re-tender: Lieferung und Installation informationstechnis
- cher Gerichtssaalausstattung 2026
-DESCRIPTION:Contract ends (estimate): 2026-12-15 (end date in notice)\nBuye
- r: Thüringer Ministerium für Justiz\, Migration und Verbraucherschutz\, 
- Erfurt\nIncumbent: VST Vertriebsgesellschaft für Video-System- und Kommun
- ikationstechnik mbH\nAwarded value: EUR 995 k\nAward notice: https://ted.e
- uropa.eu/en/notice/-/detail/837366-2025
-URL:https://ted.europa.eu/en/notice/-/detail/837366-2025
-END:VEVENT
-BEGIN:VEVENT
-UID:791584-2026@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260618
-DTEND;VALUE=DATE:20260619
-SUMMARY:Watch for re-tender: VGA Digitizer
-DESCRIPTION:Contract ends (estimate): 2026-12-18 (end date in notice)\nBuye
- r: FAIR - Facility for Antiproton and Ion Research in Europe GmbH\, Darmst
- adt\nIncumbent: CAEN GmbH\nAwarded value: EUR 62 k\nAward notice: https://
- ted.europa.eu/en/notice/-/detail/791584-2026
-URL:https://ted.europa.eu/en/notice/-/detail/791584-2026
-END:VEVENT
-BEGIN:VEVENT
-UID:809452-2025@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260618
-DTEND;VALUE=DATE:20260619
-SUMMARY:Watch for re-tender: Ausleihsystem RFID-Technik für die Bibliothek
-  Campus Inselplatz TO 2
-DESCRIPTION:Contract ends (estimate): 2026-12-18 (end date in notice)\nBuye
- r: Friedrich-Schiller Universität\, Jena\nIncumbent: EasyCheck GmbH & Co.
-  KG\nAwarded value: EUR 104 k\nAward notice: https://ted.europa.eu/en/noti
- ce/-/detail/809452-2025
-URL:https://ted.europa.eu/en/notice/-/detail/809452-2025
-END:VEVENT
-BEGIN:VEVENT
-UID:836964-2025@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260618
-DTEND;VALUE=DATE:20260619
-SUMMARY:Watch for re-tender: Fully automated 300mm sputter PVD cluster (IZM
- -141 - PR1092430-3460-P
-DESCRIPTION:Contract ends (estimate): 2026-12-18 (end date in notice)\nBuye
- r: Fraunhofer-Gesellschaft - Einkauf B12\, München\nIncumbent: Evatec Eur
- ope GmbH\nAward notice: https://ted.europa.eu/en/notice/-/detail/836964-20
- 25
-URL:https://ted.europa.eu/en/notice/-/detail/836964-2025
-END:VEVENT
-BEGIN:VEVENT
 UID:33147-2026@retender-radar
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20260622
@@ -666,6 +602,19 @@ DESCRIPTION:Contract ends (estimate): 2027-01-06 (start + duration)\nBuyer:
 URL:https://ted.europa.eu/en/notice/-/detail/53493-2026
 END:VEVENT
 BEGIN:VEVENT
+UID:880467-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20260711
+DTEND;VALUE=DATE:20260712
+SUMMARY:Watch for re-tender: Schulungsfahrzeuge für das Bildungszentrum So
+ est der HWK Dortmund
+DESCRIPTION:Contract ends (estimate): 2027-01-11 (end date in notice)\nBuye
+ r: Handwerkskammer Dortmund\, Dortmund\nIncumbent: Dr. Paul Christiani Gmb
+ H & Co. KG\nAward notice: https://ted.europa.eu/en/notice/-/detail/880467-
+ 2026
+URL:https://ted.europa.eu/en/notice/-/detail/880467-2026
+END:VEVENT
+BEGIN:VEVENT
 UID:705057-2026@retender-radar
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20260712
@@ -843,6 +792,17 @@ DESCRIPTION:Contract ends (estimate): 2027-02-14 (start + duration (unit gu
  -Analytik & Messtechnik GmbH\nAward notice: https://ted.europa.eu/en/notic
  e/-/detail/164546-2024
 URL:https://ted.europa.eu/en/notice/-/detail/164546-2024
+END:VEVENT
+BEGIN:VEVENT
+UID:874877-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20260815
+DTEND;VALUE=DATE:20260816
+SUMMARY:Watch for re-tender: Beschaffung von 4 Dell PowerEdge R670 Servern
+DESCRIPTION:Contract ends (estimate): 2027-02-15 (end date in notice)\nBuye
+ r: Kreis Euskirchen\, Euskirchen\nIncumbent: Concat GmbH\nAward notice: ht
+ tps://ted.europa.eu/en/notice/-/detail/874877-2026
+URL:https://ted.europa.eu/en/notice/-/detail/874877-2026
 END:VEVENT
 BEGIN:VEVENT
 UID:111451-2025@retender-radar
@@ -1037,6 +997,18 @@ DESCRIPTION:Contract ends (estimate): 2027-03-07 (end date in notice)\nBuye
  amework agreement\nAward notice: https://ted.europa.eu/en/notice/-/detail/
  118378-2024
 URL:https://ted.europa.eu/en/notice/-/detail/118378-2024
+END:VEVENT
+BEGIN:VEVENT
+UID:881321-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20260909
+DTEND;VALUE=DATE:20260910
+SUMMARY:Watch for re-tender: 2026 - Beschaffung von iPads inkl. Zubehör un
+ d Dienstleistung für Schulen
+DESCRIPTION:Contract ends (estimate): 2027-03-09 (start + duration)\nBuyer:
+  Märkischer Kreis - Der Landrat\, Lüdenscheid\nIncumbent: ACS Group GmbH
+ \nAward notice: https://ted.europa.eu/en/notice/-/detail/881321-2026
+URL:https://ted.europa.eu/en/notice/-/detail/881321-2026
 END:VEVENT
 BEGIN:VEVENT
 UID:175809-2025@retender-radar
@@ -1305,6 +1277,18 @@ DESCRIPTION:Contract ends (estimate): 2027-04-14 (start + duration)\nBuyer:
  mbH\nAwarded value: EUR 151 k\nAward notice: https://ted.europa.eu/en/noti
  ce/-/detail/326045-2025
 URL:https://ted.europa.eu/en/notice/-/detail/326045-2025
+END:VEVENT
+BEGIN:VEVENT
+UID:877629-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20261014
+DTEND;VALUE=DATE:20261015
+SUMMARY:Watch for re-tender: 10039765 - DCIT Container (Data Center)
+DESCRIPTION:Contract ends (estimate): 2027-04-14 (start + duration)\nBuyer:
+  Vergabekammern des Bundes\, Bonn\nIncumbent: DC-Datacenter-Group GmbH\nAw
+ arded value: EUR 450 k\nAward notice: https://ted.europa.eu/en/notice/-/de
+ tail/877629-2026
+URL:https://ted.europa.eu/en/notice/-/detail/877629-2026
 END:VEVENT
 BEGIN:VEVENT
 UID:817724-2026@retender-radar
@@ -3287,6 +3271,18 @@ DESCRIPTION:Contract ends (estimate): 2027-11-23 (start + duration)\nBuyer:
  gmbh\nAwarded value: EUR 351 k\nAward notice: https://ted.europa.eu/en/not
  ice/-/detail/840069-2026
 URL:https://ted.europa.eu/en/notice/-/detail/840069-2026
+END:VEVENT
+BEGIN:VEVENT
+UID:868295-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270524
+DTEND;VALUE=DATE:20270525
+SUMMARY:Watch for re-tender: Notebooks und Zubehör
+DESCRIPTION:Contract ends (estimate): 2027-11-24 (start + duration)\nBuyer:
+  Landkreis Ludwigsburg\, Ludwigsburg\nIncumbent: Bechtle IT-Systemhaus Nec
+ karsulm\, ACP\nAwarded value: EUR 0\nFramework agreement\nAward notice: ht
+ tps://ted.europa.eu/en/notice/-/detail/868295-2026
+URL:https://ted.europa.eu/en/notice/-/detail/868295-2026
 END:VEVENT
 BEGIN:VEVENT
 UID:797325-2025@retender-radar
@@ -5356,5 +5352,43 @@ DESCRIPTION:Contract ends (estimate): 2028-06-13 (end date in notice)\nBuye
  k agreement\nAward notice: https://ted.europa.eu/en/notice/-/detail/326329
  -2026
 URL:https://ted.europa.eu/en/notice/-/detail/326329-2026
+END:VEVENT
+BEGIN:VEVENT
+UID:414335-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20271215
+DTEND;VALUE=DATE:20271216
+SUMMARY:Watch for re-tender: Technik PC
+DESCRIPTION:Contract ends (estimate): 2028-06-15 (end date in notice)\nBuye
+ r: LVR-InfoKom\, Köln\nIncumbent: H&G Hansen & Gieraths IT Solutions GmbH
+ \nAwarded value: EUR 550 k\nAward notice: https://ted.europa.eu/en/notice/
+ -/detail/414335-2026
+URL:https://ted.europa.eu/en/notice/-/detail/414335-2026
+END:VEVENT
+BEGIN:VEVENT
+UID:424495-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20271216
+DTEND;VALUE=DATE:20271217
+SUMMARY:Watch for re-tender: Drucker RV Bund - Mobile Tintenstrahldrucker z
+ um Kauf
+DESCRIPTION:Contract ends (estimate): 2028-06-16 (start + duration)\nBuyer:
+  Bundesrepublik Deutschland\, vertreten durch das Bundesministerium des In
+ nern\, vertreten durch das Beschaffungsamt des BMI\, Bonn\nIncumbent: druc
+ kerfachmann.de GmbH & CO. KG\nAwarded value: EUR 1\nFramework agreement\nA
+ ward notice: https://ted.europa.eu/en/notice/-/detail/424495-2026
+URL:https://ted.europa.eu/en/notice/-/detail/424495-2026
+END:VEVENT
+BEGIN:VEVENT
+UID:429673-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20271217
+DTEND;VALUE=DATE:20271218
+SUMMARY:Watch for re-tender: Rahmenvereinbarung Browser in the Box
+DESCRIPTION:Contract ends (estimate): 2028-06-17 (start + duration)\nBuyer:
+  Land Baden-Württemberg vertreten durch die IT Baden-Württemberg\, Stutt
+ gart\nIncumbent: LANCOM Systems\nAwarded value: EUR 1\nFramework agreement
+ \nAward notice: https://ted.europa.eu/en/notice/-/detail/429673-2026
+URL:https://ted.europa.eu/en/notice/-/detail/429673-2026
 END:VEVENT
 END:VCALENDAR

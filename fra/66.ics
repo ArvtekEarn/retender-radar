@@ -4,111 +4,6 @@ PRODID:-//ArvtekEarn//Re-tender Radar//EN
 CALSCALE:GREGORIAN
 X-WR-CALNAME:Re-tender Radar: Financial and insurance services (France)
 BEGIN:VEVENT
-UID:53166-2026@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260614
-DTEND;VALUE=DATE:20260615
-SUMMARY:Watch for re-tender: Marché de service relatif à la prestation d'
- assurance pour les besoins du groupement ville et ccas de Tulle
-DESCRIPTION:Contract ends (estimate): 2026-12-14 (end date in notice)\nBuye
- r: VILLE DE TULLE\, TULLE\nIncumbent: SMACL\, YVELIN SAS\, SARRE ET MOSELL
- E\, ACL COURTAGE\nAwarded value: EUR 1.2 M\nAward notice: https://ted.euro
- pa.eu/en/notice/-/detail/53166-2026
-URL:https://ted.europa.eu/en/notice/-/detail/53166-2026
-END:VEVENT
-BEGIN:VEVENT
-UID:104398-2024@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260615
-DTEND;VALUE=DATE:20260616
-SUMMARY:Watch for re-tender: Marché assurances pour le risque automobile
-DESCRIPTION:Contract ends (estimate): 2026-12-15 (start + duration)\nBuyer:
-  trigone : Syndicat Mixte Départemental de Traitement des Ordures Ménag
- ères et Assimilées du Gers (32)\, Auch Cedex 9\nIncumbent: AGENCE TGB AX
- A\nAwarded value: EUR 27 k\nAward notice: https://ted.europa.eu/en/notice/
- -/detail/104398-2024
-URL:https://ted.europa.eu/en/notice/-/detail/104398-2024
-END:VEVENT
-BEGIN:VEVENT
-UID:155823-2026@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260616
-DTEND;VALUE=DATE:20260617
-SUMMARY:Watch for re-tender: Marché relatif à des prestations de services
-  d'encaissement pour le Conseil national de l'ordre des masseurs-kinésith
- érapeutes (CNOMK) (traitement des TIP SEPA\, chèques bancaires 
-DESCRIPTION:Contract ends (estimate): 2026-12-16 (start + duration)\nBuyer:
-  CNOMK\, PARIS\nIncumbent: intersa\nAwarded value: EUR 60 k\nAward notice:
-  https://ted.europa.eu/en/notice/-/detail/155823-2026
-URL:https://ted.europa.eu/en/notice/-/detail/155823-2026
-END:VEVENT
-BEGIN:VEVENT
-UID:849196-2025@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260616
-DTEND;VALUE=DATE:20260617
-SUMMARY:Watch for re-tender: Assurance flotte automobile
-DESCRIPTION:Contract ends (estimate): 2026-12-16 (end date in notice)\nBuye
- r: Ville de Pontoise\, Pontoise\nIncumbent: assurances securité courtier\
- nAward notice: https://ted.europa.eu/en/notice/-/detail/849196-2025
-URL:https://ted.europa.eu/en/notice/-/detail/849196-2025
-END:VEVENT
-BEGIN:VEVENT
-UID:262392-2026@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260617
-DTEND;VALUE=DATE:20260618
-SUMMARY:Watch for re-tender: Assistance à maîtrise d’ouvrage portant su
- r des prestations de conseil financier et d’ordonnancement en lien avec 
- le suivi et le renouvellement des concessions des aéroports\, les 
-DESCRIPTION:Contract ends (estimate): 2026-12-17 (start + duration)\nBuyer:
-  Ministère chargé des transports - DGAC\, Paris cedex 15\nIncumbent: KPM
- G Corporate Finance\, ALGOE\nAwarded value: EUR 5.4 M\nFramework agreement
- \nAward notice: https://ted.europa.eu/en/notice/-/detail/262392-2026
-URL:https://ted.europa.eu/en/notice/-/detail/262392-2026
-END:VEVENT
-BEGIN:VEVENT
-UID:55281-2025@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260617
-DTEND;VALUE=DATE:20260618
-SUMMARY:Watch for re-tender: Marché n°24 AOO S 05 - Souscription des cont
- rats "assurances automobiles et risques annexes'' pour les besoins de l'EP
- FLO
-DESCRIPTION:Contract ends (estimate): 2026-12-17 (start + duration)\nBuyer:
-  EPFL des Territoires Oise et Aisne\, Beauvais\nIncumbent: MMA IARD\nAward
- ed value: EUR 22 k\nAward notice: https://ted.europa.eu/en/notice/-/detail
- /55281-2025
-URL:https://ted.europa.eu/en/notice/-/detail/55281-2025
-END:VEVENT
-BEGIN:VEVENT
-UID:78960-2026@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260617
-DTEND;VALUE=DATE:20260618
-SUMMARY:Watch for re-tender: Assistance à maîtrise d’ouvrage portant su
- r des prestations de conseil financier et d’ordonnancement en lien avec 
- le suivi et le renouvellement des concessions des aéroports\, les 
-DESCRIPTION:Contract ends (estimate): 2026-12-17 (start + duration)\nBuyer:
-  Ministère chargé des transports - DGAC\, Paris cedex 15\nIncumbent: ALG
- OE\nAwarded value: EUR 3.4 M\nFramework agreement\nAward notice: https://t
- ed.europa.eu/en/notice/-/detail/78960-2026
-URL:https://ted.europa.eu/en/notice/-/detail/78960-2026
-END:VEVENT
-BEGIN:VEVENT
-UID:784943-2024@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260618
-DTEND;VALUE=DATE:20260619
-SUMMARY:Watch for re-tender: 2024PF01 Assurance des prestations statutaires
-  de la Communauté de communes du Pays rethélois-.
-DESCRIPTION:Contract ends (estimate): 2026-12-18 (start + duration (unit gu
- essed))\nBuyer: Communauté de communes du Pays rethélois\, SAULT-LÈS-RE
- THEL\nIncumbent: YVELIN SAS\nAwarded value: EUR 161 k\nFramework agreement
- \nAward notice: https://ted.europa.eu/en/notice/-/detail/784943-2024
-URL:https://ted.europa.eu/en/notice/-/detail/784943-2024
-END:VEVENT
-BEGIN:VEVENT
 UID:790314-2024@retender-radar
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20260619
@@ -2525,6 +2420,22 @@ DESCRIPTION:Contract ends (estimate): 2027-12-07 (start + duration)\nBuyer:
 URL:https://ted.europa.eu/en/notice/-/detail/858064-2026
 END:VEVENT
 BEGIN:VEVENT
+UID:868655-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270608
+DTEND;VALUE=DATE:20270609
+SUMMARY:Watch for re-tender: Accord-cadre d'assurance d'oeuvres d'art prêt
+ ées à l'EPMO-VGE pour des expositions\, manifestations et présentations
+  temporaires aux musées d'Orsay et de l'Orangerie\, ou transporté
+DESCRIPTION:Contract ends (estimate): 2027-12-08 (start + duration)\nBuyer:
+  Ets public Musées Orsay et Orangerie\, Paris\nIncumbent: WILLIS TOWERS W
+ ATSON\, XL INSURANCE COMPANY SE\, HELVETIA ASSURANCES SA\, HISCOX SA\, QBE
+ \, UNIQA Österreich Versicherungen AG\, CSR\nAwarded value: EUR 4.0 M\nFr
+ amework agreement\nAward notice: https://ted.europa.eu/en/notice/-/detail/
+ 868655-2026
+URL:https://ted.europa.eu/en/notice/-/detail/868655-2026
+END:VEVENT
+BEGIN:VEVENT
 UID:1090-2025@retender-radar
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270610
@@ -4188,6 +4099,43 @@ DESCRIPTION:Contract ends (estimate): 2028-01-01 (start + duration)\nBuyer:
  ework agreement\nAward notice: https://ted.europa.eu/en/notice/-/detail/86
  8408-2025
 URL:https://ted.europa.eu/en/notice/-/detail/868408-2025
+END:VEVENT
+BEGIN:VEVENT
+UID:874940-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270701
+DTEND;VALUE=DATE:20270702
+SUMMARY:Watch for re-tender: ASSURANCE RESPONSABILITE CIVILE SFTRF
+DESCRIPTION:Contract ends (estimate): 2028-01-01 (start + duration)\nBuyer:
+  SFTRF\, Modane\nIncumbent: BOURILLE ASSURANCES COURTAGE\nAwarded value: E
+ UR 40 k\nAward notice: https://ted.europa.eu/en/notice/-/detail/874940-202
+ 6
+URL:https://ted.europa.eu/en/notice/-/detail/874940-2026
+END:VEVENT
+BEGIN:VEVENT
+UID:878006-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270701
+DTEND;VALUE=DATE:20270702
+SUMMARY:Watch for re-tender: Assurance dommages aux biens du tunnel du Fré
+ jus
+DESCRIPTION:Contract ends (estimate): 2028-01-01 (start + duration)\nBuyer:
+  GEIE GEF\, Modane\nIncumbent: BOURILLE ASSURANCES\nAwarded value: EUR 1.7
+  M\nAward notice: https://ted.europa.eu/en/notice/-/detail/878006-2026
+URL:https://ted.europa.eu/en/notice/-/detail/878006-2026
+END:VEVENT
+BEGIN:VEVENT
+UID:879246-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270701
+DTEND;VALUE=DATE:20270702
+SUMMARY:Watch for re-tender: Assurance Flotte automobile et Bris de machine
+ s Autoroute de la Maurienne A43 Tunnel du Fréjus
+DESCRIPTION:Contract ends (estimate): 2028-01-01 (start + duration)\nBuyer:
+  SFTRF\, Modane\nIncumbent: BOURILLE ASSURANCES COURTAGE\nAwarded value: E
+ UR 163 k\nAward notice: https://ted.europa.eu/en/notice/-/detail/879246-20
+ 26
+URL:https://ted.europa.eu/en/notice/-/detail/879246-2026
 END:VEVENT
 BEGIN:VEVENT
 UID:95389-2024@retender-radar

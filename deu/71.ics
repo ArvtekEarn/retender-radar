@@ -5,1146 +5,6 @@ CALSCALE:GREGORIAN
 X-WR-CALNAME:Re-tender Radar: Architectural\, engineering\, construction an
  d inspection services (Germany)
 BEGIN:VEVENT
-UID:147907-2024@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260614
-DTEND;VALUE=DATE:20260615
-SUMMARY:Watch for re-tender: A- Ausschreibung Baulogistik
-DESCRIPTION:Contract ends (estimate): 2026-12-14 (end date in notice)\nBuye
- r: DB Netz AG (Bukr 16)\, Frankfurt Main\nIncumbent: Drees & Sommer SE\nAw
- ard notice: https://ted.europa.eu/en/notice/-/detail/147907-2024
-URL:https://ted.europa.eu/en/notice/-/detail/147907-2024
-END:VEVENT
-BEGIN:VEVENT
-UID:182456-2025@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260614
-DTEND;VALUE=DATE:20260615
-SUMMARY:Watch for re-tender: KA Hassum und KA Kessel: Überleitung der Abw
- ässer zur KA Goch - Tragwerksplanung
-DESCRIPTION:Contract ends (estimate): 2026-12-14 (end date in notice)\nBuye
- r: Niersverband Viersen\, Viersen\nIncumbent: Kirschbaum und Dielen GmbH\n
- Award notice: https://ted.europa.eu/en/notice/-/detail/182456-2025
-URL:https://ted.europa.eu/en/notice/-/detail/182456-2025
-END:VEVENT
-BEGIN:VEVENT
-UID:18661-2024@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260614
-DTEND;VALUE=DATE:20260615
-SUMMARY:Watch for re-tender: Stadtverwaltung Bad Berka\, Ilmwiesen in Bad B
- erka | Freizeit und Naherholung am Wasser\, Freianlagenplanung mit Objektp
- lanung
-DESCRIPTION:Contract ends (estimate): 2026-12-14 (start + duration (unit gu
- essed))\nBuyer: Stadtverwaltung Bad Berka\, Bad Berka\nIncumbent: not publ
- ished\nAwarded value: EUR 187 k\nAward notice: https://ted.europa.eu/en/no
- tice/-/detail/18661-2024
-URL:https://ted.europa.eu/en/notice/-/detail/18661-2024
-END:VEVENT
-BEGIN:VEVENT
-UID:630487-2024@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260614
-DTEND;VALUE=DATE:20260615
-SUMMARY:Watch for re-tender: Gebäudeplanung - Innenräume für die Stadtte
- ilbibliothek Am Stern in Potsdam
-DESCRIPTION:Contract ends (estimate): 2026-12-14 (end date in notice)\nBuye
- r: Kommunaler Immobilien Service Eigenbetrieb der Landeshauptstadt Potsdam
- \, Potsdam\nIncumbent: KASEL Planungsbüro Innenarchitektur + Design\nAwar
- ded value: EUR 75 k\nAward notice: https://ted.europa.eu/en/notice/-/detai
- l/630487-2024
-URL:https://ted.europa.eu/en/notice/-/detail/630487-2024
-END:VEVENT
-BEGIN:VEVENT
-UID:130378-2025@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260615
-DTEND;VALUE=DATE:20260616
-SUMMARY:Watch for re-tender: Umbau und Erweiterung der Kindertagesstätte V
- ogelnest in der Ortsgemeinde Bell - LOS 1 Planungs- und Bauüberwachungsle
- istungen der Objektplanung für das Gebäude sowie Freianlagen
-DESCRIPTION:Contract ends (estimate): 2026-12-15 (end date in notice)\nBuye
- r: Verbandsgemeindeverwaltung Kastellaun\, Kastellaun\nIncumbent: not publ
- ished\nAward notice: https://ted.europa.eu/en/notice/-/detail/130378-2025
-URL:https://ted.europa.eu/en/notice/-/detail/130378-2025
-END:VEVENT
-BEGIN:VEVENT
-UID:130669-2025@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260615
-DTEND;VALUE=DATE:20260616
-SUMMARY:Watch for re-tender: Umbau und Erweiterung der Kindertagesstätte V
- ogelnest in der Ortsgemeinde Bell - Los 3 Planungs- und Bauüberwachungsle
- istungen der technischen Gebäudeausrüstung Elektro
-DESCRIPTION:Contract ends (estimate): 2026-12-15 (end date in notice)\nBuye
- r: Verbandsgemeindeverwaltung Kastellaun\, Kastellaun\nIncumbent: not publ
- ished\nAward notice: https://ted.europa.eu/en/notice/-/detail/130669-2025
-URL:https://ted.europa.eu/en/notice/-/detail/130669-2025
-END:VEVENT
-BEGIN:VEVENT
-UID:131906-2025@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260615
-DTEND;VALUE=DATE:20260616
-SUMMARY:Watch for re-tender: Umbau und Erweiterung der Kindertagesstätte V
- ogelnest in der Ortsgemeinde Bell - Los 2 Planungs- und Bauüberwachungsle
- istungen der technischen Gebäudeausrüstung Heizung\, Lüftung\, 
-DESCRIPTION:Contract ends (estimate): 2026-12-15 (end date in notice)\nBuye
- r: Verbandsgemeindeverwaltung Kastellaun\, Kastellaun\nIncumbent: not publ
- ished\nAward notice: https://ted.europa.eu/en/notice/-/detail/131906-2025
-URL:https://ted.europa.eu/en/notice/-/detail/131906-2025
-END:VEVENT
-BEGIN:VEVENT
-UID:132664-2025@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260615
-DTEND;VALUE=DATE:20260616
-SUMMARY:Watch for re-tender: Umbau und Erweiterung der Kindertagesstätte V
- ogelnest in der Ortsgemeinde Bell - Los 4 Fachplanungsleistung der Tragwer
- ksplanung
-DESCRIPTION:Contract ends (estimate): 2026-12-15 (end date in notice)\nBuye
- r: Verbandsgemeindeverwaltung Kastellaun\, Kastellaun\nIncumbent: not publ
- ished\nAward notice: https://ted.europa.eu/en/notice/-/detail/132664-2025
-URL:https://ted.europa.eu/en/notice/-/detail/132664-2025
-END:VEVENT
-BEGIN:VEVENT
-UID:156680-2024@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260615
-DTEND;VALUE=DATE:20260616
-SUMMARY:Watch for re-tender: 24D Naturschutzfachliche Unterlagen
-DESCRIPTION:Contract ends (estimate): 2026-12-15 (end date in notice)\nBuye
- r: Staatliches Bauamt Bayreuth\, Bayreuth\nIncumbent: not published\nAward
-  notice: https://ted.europa.eu/en/notice/-/detail/156680-2024
-URL:https://ted.europa.eu/en/notice/-/detail/156680-2024
-END:VEVENT
-BEGIN:VEVENT
-UID:216350-2025@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260615
-DTEND;VALUE=DATE:20260616
-SUMMARY:Watch for re-tender: Planung Anschluss mobiler Netzersatzanlagen (N
- EA) in Tunnelanlagen
-DESCRIPTION:Contract ends (estimate): 2026-12-15 (end date in notice)\nBuye
- r: Die Autobahn GmbH des Bundes - NL Südbayern\, München\nIncumbent: cry
- pta.sec conceptum GmbH\nAward notice: https://ted.europa.eu/en/notice/-/de
- tail/216350-2025
-URL:https://ted.europa.eu/en/notice/-/detail/216350-2025
-END:VEVENT
-BEGIN:VEVENT
-UID:3310-2026@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260615
-DTEND;VALUE=DATE:20260616
-SUMMARY:Watch for re-tender: A44\, VKE D061\, Ratingen - Velbert im Abschni
- tt A 3 - L 156 - Objekt- und Tragwerksplanung VZB\, FRS\, WBA
-DESCRIPTION:Contract ends (estimate): 2026-12-15 (start + duration)\nBuyer:
-  DEGES Deutsche Einheit Fernstraßenplanungs- und -bau GmbH\, Berlin\nIncu
- mbent: Prof. Dr.-Ing. H. Bechert + Partner Ingenieurbüro für Bauwesen\nA
- ward notice: https://ted.europa.eu/en/notice/-/detail/3310-2026
-URL:https://ted.europa.eu/en/notice/-/detail/3310-2026
-END:VEVENT
-BEGIN:VEVENT
-UID:386942-2025@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260615
-DTEND;VALUE=DATE:20260616
-SUMMARY:Watch for re-tender: Fortführung der Erstellung einer Starkregenge
- fahrenanalyse und Starkregenrisikoanalyse für den Ennepe-Ruhr-Kreis
-DESCRIPTION:Contract ends (estimate): 2026-12-15 (end date in notice)\nBuye
- r: Ennepe-Ruhr-Kreis\, Schwelm\nIncumbent: Weber-Ingenieure GmbH\nAwarded 
- value: EUR 111 k\nAward notice: https://ted.europa.eu/en/notice/-/detail/3
- 86942-2025
-URL:https://ted.europa.eu/en/notice/-/detail/386942-2025
-END:VEVENT
-BEGIN:VEVENT
-UID:455674-2026@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260615
-DTEND;VALUE=DATE:20260616
-SUMMARY:Watch for re-tender: Planung 3 Lose KTB- HWK- Elektrifizierung der 
- Eifelstrecke 2631 (P2\,P3\,P5)
-DESCRIPTION:Contract ends (estimate): 2026-12-15 (end date in notice)\nBuye
- r: DB InfraGO AG – Geschäftsbereich Fahrweg (Bukr 16)\, Frankfurt Main\
- nIncumbent: Ramboll Deutschland GmbH\nAward notice: https://ted.europa.eu/
- en/notice/-/detail/455674-2026
-URL:https://ted.europa.eu/en/notice/-/detail/455674-2026
-END:VEVENT
-BEGIN:VEVENT
-UID:465991-2025@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260615
-DTEND;VALUE=DATE:20260616
-SUMMARY:Watch for re-tender: BIM-Planung Wendegleis/Puffergleis ABS Gemünd
- en-Würzburg-Nürnberg Lph 1-2\, Optional Lph 3-4 und 6-7
-DESCRIPTION:Contract ends (estimate): 2026-12-15 (end date in notice)\nBuye
- r: DB InfraGO AG – Geschäftsbereich Fahrweg (Bukr 16)\, Frankfurt Main\
- nIncumbent: Emch + Berger GmbH - Ingenieure und Planer Nürnberg\, Schüß
- ler-Plan Ingenieurgesellschaft\nAward notice: https://ted.europa.eu/en/not
- ice/-/detail/465991-2025
-URL:https://ted.europa.eu/en/notice/-/detail/465991-2025
-END:VEVENT
-BEGIN:VEVENT
-UID:485834-2026@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260615
-DTEND;VALUE=DATE:20260616
-SUMMARY:Watch for re-tender: Statische Begutachtung mit Schadenskartierung 
- des Rathauses der Stadt Füssen.
-DESCRIPTION:Contract ends (estimate): 2026-12-15 (end date in notice)\nBuye
- r: Stadt Füssen\, Füssen\nIncumbent: Kayser + Böttges Ingenieure und Ar
- chitekten GmbH\nAwarded value: EUR 69 k\nAward notice: https://ted.europa.
- eu/en/notice/-/detail/485834-2026
-URL:https://ted.europa.eu/en/notice/-/detail/485834-2026
-END:VEVENT
-BEGIN:VEVENT
-UID:5479-2026@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260615
-DTEND;VALUE=DATE:20260616
-SUMMARY:Watch for re-tender: Neubau Aeropark Aachen Merzbrück
-DESCRIPTION:Contract ends (estimate): 2026-12-15 (start + duration)\nBuyer:
-  Fachhochschule Aachen\, Aachen\nIncumbent: Banz + Riecks Architekten BDA\
- nAwarded value: EUR 1.7 M\nAward notice: https://ted.europa.eu/en/notice/-
- /detail/5479-2026
-URL:https://ted.europa.eu/en/notice/-/detail/5479-2026
-END:VEVENT
-BEGIN:VEVENT
-UID:637724-2026@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260615
-DTEND;VALUE=DATE:20260616
-SUMMARY:Watch for re-tender: Anbindung des Hochbehälters Thiels Hütte an 
- die Trinkwasserversorgung der VG Wirges - Tragwerksplanung
-DESCRIPTION:Contract ends (estimate): 2026-12-15 (start + duration)\nBuyer:
-  Verbandsgemeindeverwaltung Wirges\, Wirges\nIncumbent: SOCOTEC Ingenieure
-  AG\nAward notice: https://ted.europa.eu/en/notice/-/detail/637724-2026
-URL:https://ted.europa.eu/en/notice/-/detail/637724-2026
-END:VEVENT
-BEGIN:VEVENT
-UID:637793-2026@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260615
-DTEND;VALUE=DATE:20260616
-SUMMARY:Watch for re-tender: Karl-Liebknecht-Str. 2.BA/Dircksenstr.\, Lph. 
- 8+9
-DESCRIPTION:Contract ends (estimate): 2026-12-15 (start + duration)\nBuyer:
-  Berliner Verkehrsbetriebe\, Bereich Einkauf/ Materialwirtschaft\, Berlin\
- nIncumbent: Best Civil Engineering e.K.\nAwarded value: EUR 38 k\nAward no
- tice: https://ted.europa.eu/en/notice/-/detail/637793-2026
-URL:https://ted.europa.eu/en/notice/-/detail/637793-2026
-END:VEVENT
-BEGIN:VEVENT
-UID:64755-2024@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260615
-DTEND;VALUE=DATE:20260616
-SUMMARY:Watch for re-tender: Planung Ingenieurbauwerke OP IB\, FP TP\, BIM 
- - Planungspaket 1-8 (PP1-8)
-DESCRIPTION:Contract ends (estimate): 2026-12-15 (end date in notice)\nBuye
- r: DEGES Deutsche Einheit Fernstraßenplanungs- und -bau GmbH\, Berlin\nIn
- cumbent: Leonhardt\, Andrä und Partner Beratende Ingenieure VBI AG\nAward
-  notice: https://ted.europa.eu/en/notice/-/detail/64755-2024
-URL:https://ted.europa.eu/en/notice/-/detail/64755-2024
-END:VEVENT
-BEGIN:VEVENT
-UID:699994-2026@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260615
-DTEND;VALUE=DATE:20260616
-SUMMARY:Watch for re-tender: Angebotswettbewerb: Stadt Herne: EU-weites Ver
- gabeverfahren "Geologische Untersuchungs- und Beratungsleistungen"
-DESCRIPTION:Contract ends (estimate): 2026-12-15 (start + duration)\nBuyer:
-  Stadt Herne\, Herne\nIncumbent: Baugeologisches Büro Bauer GmbH\nAwarded
-  value: EUR 1\nAward notice: https://ted.europa.eu/en/notice/-/detail/6999
- 94-2026
-URL:https://ted.europa.eu/en/notice/-/detail/699994-2026
-END:VEVENT
-BEGIN:VEVENT
-UID:762598-2024@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260615
-DTEND;VALUE=DATE:20260616
-SUMMARY:Watch for re-tender: Ing. Rahmenvereinbarung Nachtrags- und Schluss
- rechnungsprüfung
-DESCRIPTION:Contract ends (estimate): 2026-12-15 (end date in notice)\nBuye
- r: Berliner Wasserbetriebe\, Berlin\nIncumbent: KREBS+KIEFER Ingenieure Gm
- bH\, Vössing Ingenieurgesellschaft mbH\, IGS INGENIEURE GmbH & Co. KG\, D
- AR GmbH Berlin\, ZETCON Ingenieure GmbH\nFramework agreement\nAward notice
- : https://ted.europa.eu/en/notice/-/detail/762598-2024
-URL:https://ted.europa.eu/en/notice/-/detail/762598-2024
-END:VEVENT
-BEGIN:VEVENT
-UID:417308-2026@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260616
-DTEND;VALUE=DATE:20260617
-SUMMARY:Watch for re-tender: 2026-17_Planungsbegleitende_Vermessung_mehrere
- _Bauwerke_ex-post Bekanntmachung
-DESCRIPTION:Contract ends (estimate): 2026-12-16 (start + duration)\nBuyer:
-  Niedersächsische Landesbehörde für Straßenbau und Verkehr - Geschäft
- sbereich Hameln\, Hameln\nIncumbent: GIS-Gruppe-Nord GmbH\nAwarded value: 
- EUR 138 k\nAward notice: https://ted.europa.eu/en/notice/-/detail/417308-2
- 026
-URL:https://ted.europa.eu/en/notice/-/detail/417308-2026
-END:VEVENT
-BEGIN:VEVENT
-UID:524340-2026@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260616
-DTEND;VALUE=DATE:20260617
-SUMMARY:Watch for re-tender: Erneuerung OLA Augsburg Hbf - BIM-Planungsleis
- tungen Lph 1-2 und optional Lph 3-4\, 6-7
-DESCRIPTION:Contract ends (estimate): 2026-12-16 (end date in notice)\nBuye
- r: DB InfraGO AG – Geschäftsbereich Fahrweg (Bukr 16)\, Frankfurt Main\
- nIncumbent: BPR Dr. Schäpertöns Consult GmbH &\nAward notice: https://te
- d.europa.eu/en/notice/-/detail/524340-2026
-URL:https://ted.europa.eu/en/notice/-/detail/524340-2026
-END:VEVENT
-BEGIN:VEVENT
-UID:57892-2025@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260616
-DTEND;VALUE=DATE:20260617
-SUMMARY:Watch for re-tender: Umbau und Modernisierung des Bestandsgebäudes
-  bbz\; Vergabe von Leistungen der Technische Ausrüstung gem. §§ 53\, 55
-  HOAI
-DESCRIPTION:Contract ends (estimate): 2026-12-16 (start + duration)\nBuyer:
-  bbz Chemie\, Bildungswerk Nordostchemie e.V.\, Berlin\nIncumbent: pi Pass
- au Ingenieure GmbH\nAwarded value: EUR 811 k\nAward notice: https://ted.eu
- ropa.eu/en/notice/-/detail/57892-2025
-URL:https://ted.europa.eu/en/notice/-/detail/57892-2025
-END:VEVENT
-BEGIN:VEVENT
-UID:703379-2024@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260616
-DTEND;VALUE=DATE:20260617
-SUMMARY:Watch for re-tender: Vergabe der Ingenieurleistungen zur Tragwerksp
- lanung (TWP) für die Erweiterung und den Umbau der Ahr-Grundschule Blanke
- nheim
-DESCRIPTION:Contract ends (estimate): 2026-12-16 (start + duration)\nBuyer:
-  Gemeinde Blankenheim - Die Bürgermeisterin\, Blankenheim\nIncumbent: Thi
- elen & Mahlberg Ingenieure PartG mbB\nAwarded value: EUR 50 k\nAward notic
- e: https://ted.europa.eu/en/notice/-/detail/703379-2024
-URL:https://ted.europa.eu/en/notice/-/detail/703379-2024
-END:VEVENT
-BEGIN:VEVENT
-UID:791653-2024@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260616
-DTEND;VALUE=DATE:20260617
-SUMMARY:Watch for re-tender: Errichtung eines Bauhofes der Stadt Billerbeck
-  / Zusammengefasste Planungsleistungen (Generalplanung): Objektplanung\, T
- ragwerksplanung\, Technische Ausrüstung sowie Besondere Leist
-DESCRIPTION:Contract ends (estimate): 2026-12-16 (end date in notice)\nBuye
- r: Stadt Billerbeck\, Billerbeck\nIncumbent: not published\nAward notice: 
- https://ted.europa.eu/en/notice/-/detail/791653-2024
-URL:https://ted.europa.eu/en/notice/-/detail/791653-2024
-END:VEVENT
-BEGIN:VEVENT
-UID:140336-2025@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260617
-DTEND;VALUE=DATE:20260618
-SUMMARY:Watch for re-tender: Rahmenvereinbarung für Beratungs- und Objektp
- lanungsleistungen von Bauvorhaben
-DESCRIPTION:Contract ends (estimate): 2026-12-17 (start + duration (unit gu
- essed))\nBuyer: Landesbetrieb Forst Brandenburg - Vergabemanagement\, Eber
- swalde\nIncumbent: Krebs\, Matthias\, BAP. Architekten & Ingenieure GmbH\,
-  Ingenieurbüro Wolff\, Architekturbüro Krüger\, Projektbüro Dörner & 
- Partner GmbH\nFramework agreement\nAward notice: https://ted.europa.eu/en/
- notice/-/detail/140336-2025
-URL:https://ted.europa.eu/en/notice/-/detail/140336-2025
-END:VEVENT
-BEGIN:VEVENT
-UID:162561-2025@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260617
-DTEND;VALUE=DATE:20260618
-SUMMARY:Watch for re-tender: A 07-25 Neckarsulm Bau- und Sicherungsüberwac
- hung
-DESCRIPTION:Contract ends (estimate): 2026-12-17 (end date in notice)\nBuye
- r: Albtal-Verkehrs-Gesellschaft mbH\, Karlsruhe\nIncumbent: DB Engineering
-  & Consulting GmbH / Region Deutschland Südwest\nAward notice: https://te
- d.europa.eu/en/notice/-/detail/162561-2025
-URL:https://ted.europa.eu/en/notice/-/detail/162561-2025
-END:VEVENT
-BEGIN:VEVENT
-UID:191431-2025@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260617
-DTEND;VALUE=DATE:20260618
-SUMMARY:Watch for re-tender: Neuaufstellung des Flächennutzungsplans der V
- erbandsgemeinde Gau-Algesheim\; Los 2: Landschaftsplan
-DESCRIPTION:Contract ends (estimate): 2026-12-17 (start + duration)\nBuyer:
-  VG-Verwaltung Sprendlingen-Gensingen im Auftrag der VG Gau-Algesheim\, Sp
- rendlingen\nIncumbent: WSW & Partner GmbH\nAwarded value: EUR 113 k\nAward
-  notice: https://ted.europa.eu/en/notice/-/detail/191431-2025
-URL:https://ted.europa.eu/en/notice/-/detail/191431-2025
-END:VEVENT
-BEGIN:VEVENT
-UID:25452-2025@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260617
-DTEND;VALUE=DATE:20260618
-SUMMARY:Watch for re-tender: Bauoberleitung\, Bauüberwachung\, SiGeKo
-DESCRIPTION:Contract ends (estimate): 2026-12-17 (start + duration)\nBuyer:
-  Land Berlin\, Senatsverwaltung für Mobilität\, Verkehr\, Klimaschutz un
- d Umwelt\, Berlin\nIncumbent: Zachriat Ingenieur-Dienstleistungen GmbH\nAw
- arded value: EUR 303 k\nAward notice: https://ted.europa.eu/en/notice/-/de
- tail/25452-2025
-URL:https://ted.europa.eu/en/notice/-/detail/25452-2025
-END:VEVENT
-BEGIN:VEVENT
-UID:289998-2025@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260617
-DTEND;VALUE=DATE:20260618
-SUMMARY:Watch for re-tender: Planungsleistungen Neubau FWGH Oberes Siegtal 
- Netphen
-DESCRIPTION:Contract ends (estimate): 2026-12-17 (start + duration)\nBuyer:
-  Stadt Netphen\, Netphen\nIncumbent: Bautec Bauplanung und Beratung GmbH\,
-  MZP-Ingenieure\nAwarded value: EUR 461 k\nAward notice: https://ted.europ
- a.eu/en/notice/-/detail/289998-2025
-URL:https://ted.europa.eu/en/notice/-/detail/289998-2025
-END:VEVENT
-BEGIN:VEVENT
-UID:45066-2026@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260617
-DTEND;VALUE=DATE:20260618
-SUMMARY:Watch for re-tender: 23251-2025-Bildflüge 2026 Bildflugprogramm 20
- 26-Vergabebekanntmachung
-DESCRIPTION:Contract ends (estimate): 2026-12-17 (start + duration)\nBuyer:
-  Landesamt für Geoinformation und Landesvermessung Niedersachsen (LGLN) -
-  Landesvermessung und Geobasisinformation - Landesbetrieb -\, Hannover\nIn
- cumbent: Hansa Luftbild AG\, GeoFly GmbH\, Primis spol. s r. o.\, AVT Airb
- orne Sensing GmbH\, BSF Swissphoto GmbH\nAwarded value: EUR 434 k\nAward n
- otice: https://ted.europa.eu/en/notice/-/detail/45066-2026
-URL:https://ted.europa.eu/en/notice/-/detail/45066-2026
-END:VEVENT
-BEGIN:VEVENT
-UID:574998-2026@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260617
-DTEND;VALUE=DATE:20260618
-SUMMARY:Watch for re-tender: Erkelenz\, Fünf Dörfer\, Machbarkeitsstudie 
- sakrale Bauten
-DESCRIPTION:Contract ends (estimate): 2026-12-17 (start + duration)\nBuyer:
-  Starke Projekte GmbH\, Düsseldorf\nIncumbent: Urban Catalyst GmbH\nAward
- ed value: EUR 117 k\nAward notice: https://ted.europa.eu/en/notice/-/detai
- l/574998-2026
-URL:https://ted.europa.eu/en/notice/-/detail/574998-2026
-END:VEVENT
-BEGIN:VEVENT
-UID:659081-2024@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260617
-DTEND;VALUE=DATE:20260618
-SUMMARY:Watch for re-tender: Fachplanung HLS-Technik zum Ersatzeubau für B
- etreuungsräume an der Grundschule Aßlar
-DESCRIPTION:Contract ends (estimate): 2026-12-17 (start + duration (unit gu
- essed))\nBuyer: Der Kreisausschuss des Lahn-Dill-Kreises\, Wetzlar\nIncumb
- ent: Planungsbüro beraten und planen wagner GmbH & Co KG\nAward notice: h
- ttps://ted.europa.eu/en/notice/-/detail/659081-2024
-URL:https://ted.europa.eu/en/notice/-/detail/659081-2024
-END:VEVENT
-BEGIN:VEVENT
-UID:661183-2024@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260617
-DTEND;VALUE=DATE:20260618
-SUMMARY:Watch for re-tender: Fachplanung Elektrotechnik zum Ersatzeubau fü
- r Betreuungsräume an der Grundschule Aßlar
-DESCRIPTION:Contract ends (estimate): 2026-12-17 (start + duration (unit gu
- essed))\nBuyer: Der Kreisausschuss des Lahn-Dill-Kreises\, Wetzlar\nIncumb
- ent: Ingenieurbüro elektroplan-schneider GmbH\nAward notice: https://ted.
- europa.eu/en/notice/-/detail/661183-2024
-URL:https://ted.europa.eu/en/notice/-/detail/661183-2024
-END:VEVENT
-BEGIN:VEVENT
-UID:82136-2024@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260617
-DTEND;VALUE=DATE:20260618
-SUMMARY:Watch for re-tender: ASG/18/302 Analytikleistungen 2023 - 2026/27
-DESCRIPTION:Contract ends (estimate): 2026-12-17 (end date in notice)\nBuye
- r: HIM GmbH\, Bereich Altlastensanierung - HIM-ASG -\, Biebesheim\nIncumbe
- nt: Eurofins Umwelt Ost GmbH\nAward notice: https://ted.europa.eu/en/notic
- e/-/detail/82136-2024
-URL:https://ted.europa.eu/en/notice/-/detail/82136-2024
-END:VEVENT
-BEGIN:VEVENT
-UID:105204-2025@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260618
-DTEND;VALUE=DATE:20260619
-SUMMARY:Watch for re-tender: ESTW Stadtallendorf Planungsleistung 50 HZ
-DESCRIPTION:Contract ends (estimate): 2026-12-18 (end date in notice)\nBuye
- r: DB InfraGO AG – Geschäftsbereich Fahrweg (Bukr 16)\, Frankfurt Main\
- nIncumbent: BPR Dr. Schäpertöns Consult GmbH &\nAward notice: https://te
- d.europa.eu/en/notice/-/detail/105204-2025
-URL:https://ted.europa.eu/en/notice/-/detail/105204-2025
-END:VEVENT
-BEGIN:VEVENT
-UID:109978-2024@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260618
-DTEND;VALUE=DATE:20260619
-SUMMARY:Watch for re-tender: 23 E 042 Planungsleistungen für Objekt- und F
- reianlagenplanung
-DESCRIPTION:Contract ends (estimate): 2026-12-18 (end date in notice)\nBuye
- r: Stadt Regensburg\, Regensburg\nIncumbent: Diezinger Architekten\nAwarde
- d value: EUR 3.7 M\nAward notice: https://ted.europa.eu/en/notice/-/detail
- /109978-2024
-URL:https://ted.europa.eu/en/notice/-/detail/109978-2024
-END:VEVENT
-BEGIN:VEVENT
-UID:151874-2025@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260618
-DTEND;VALUE=DATE:20260619
-SUMMARY:Watch for re-tender: Deponie Breitscheid II - Objektplanung Ingenie
- urbauwerke
-DESCRIPTION:Contract ends (estimate): 2026-12-18 (start + duration (unit gu
- essed))\nBuyer: NRW.URBAN\, Düsseldorf\nIncumbent: Lindschulte Ingenieurg
- esellschaft mbH\nAwarded value: EUR 40 k\nAward notice: https://ted.europa
- .eu/en/notice/-/detail/151874-2025
-URL:https://ted.europa.eu/en/notice/-/detail/151874-2025
-END:VEVENT
-BEGIN:VEVENT
-UID:154031-2025@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260618
-DTEND;VALUE=DATE:20260619
-SUMMARY:Watch for re-tender: Tragwerksplanung Grundschule Hohenebra
-DESCRIPTION:Contract ends (estimate): 2026-12-18 (end date in notice)\nBuye
- r: Landratsamt Kyffhäuserkreis\, Sondershausen\nIncumbent: IGS INGENIEURE
-  GmbH & Co. KG\nAward notice: https://ted.europa.eu/en/notice/-/detail/154
- 031-2025
-URL:https://ted.europa.eu/en/notice/-/detail/154031-2025
-END:VEVENT
-BEGIN:VEVENT
-UID:217128-2025@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260618
-DTEND;VALUE=DATE:20260619
-SUMMARY:Watch for re-tender: SV-LRU-250211-001 - Fernkälte Süd - 2. Bauab
- schnitt - Fachplanung Verfahrenstechnik und HKL (AP01-AP05)
-DESCRIPTION:Contract ends (estimate): 2026-12-18 (end date in notice)\nBuye
- r: SWM Services GmbH\, München\nIncumbent: not published\nAward notice: h
- ttps://ted.europa.eu/en/notice/-/detail/217128-2025
-URL:https://ted.europa.eu/en/notice/-/detail/217128-2025
-END:VEVENT
-BEGIN:VEVENT
-UID:23459-2025@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260618
-DTEND;VALUE=DATE:20260619
-SUMMARY:Watch for re-tender: BÜW Neubau Hausbahnsteig + 3 Mittelbahnsteige
-  zzgl. Gleisbau Gemünden
-DESCRIPTION:Contract ends (estimate): 2026-12-18 (end date in notice)\nBuye
- r: DB Station&Service AG (Bukr 11)\, Berlin\nIncumbent: RAILING. GmbH\nAwa
- rd notice: https://ted.europa.eu/en/notice/-/detail/23459-2025
-URL:https://ted.europa.eu/en/notice/-/detail/23459-2025
-END:VEVENT
-BEGIN:VEVENT
-UID:240556-2026@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260618
-DTEND;VALUE=DATE:20260619
-SUMMARY:Watch for re-tender: SV-JWA-260210-001 - Fernwärmeerschließung Fe
- ldmoching\, Tragwerksplanung
-DESCRIPTION:Contract ends (estimate): 2026-12-18 (end date in notice)\nBuye
- r: SWM Infrastruktur GmbH & Co. KG\, München\nIncumbent: Khoch3 GmbH\nAwa
- rd notice: https://ted.europa.eu/en/notice/-/detail/240556-2026
-URL:https://ted.europa.eu/en/notice/-/detail/240556-2026
-END:VEVENT
-BEGIN:VEVENT
-UID:242901-2026@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260618
-DTEND;VALUE=DATE:20260619
-SUMMARY:Watch for re-tender: Planungsleistungen zu BE-Flächen und Zuwegung
- en
-DESCRIPTION:Contract ends (estimate): 2026-12-18 (end date in notice)\nBuye
- r: DB InfraGO AG – Geschäftsbereich Fahrweg (Bukr 16)\, Frankfurt Main\
- nIncumbent: DB Engineering & Consulting GmbH\nAward notice: https://ted.eu
- ropa.eu/en/notice/-/detail/242901-2026
-URL:https://ted.europa.eu/en/notice/-/detail/242901-2026
-END:VEVENT
-BEGIN:VEVENT
-UID:283450-2024@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260618
-DTEND;VALUE=DATE:20260619
-SUMMARY:Watch for re-tender: Strecke 5503 München - Augsburg - Überleitst
- elle Olching - Planung Lph. 1-4 (Option 6+7)
-DESCRIPTION:Contract ends (estimate): 2026-12-18 (end date in notice)\nBuye
- r: DB InfraGO AG – Geschäftsbereich Fahrweg (Bukr 16)\, Frankfurt Main\
- nIncumbent: Schüßler-Plan infratec GmbH\, WSP Infrastructure Engineering
-  GmbH\nAward notice: https://ted.europa.eu/en/notice/-/detail/283450-2024
-URL:https://ted.europa.eu/en/notice/-/detail/283450-2024
-END:VEVENT
-BEGIN:VEVENT
-UID:299368-2025@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260618
-DTEND;VALUE=DATE:20260619
-SUMMARY:Watch for re-tender: Hessing Kliniken Augsburg Neubau OP-Zentrum - 
- Leistungen der Generalplanung // LPH 4 vollumfänglich\, LPH 3+5-8 als Tei
- lleistung
-DESCRIPTION:Contract ends (estimate): 2026-12-18 (end date in notice)\nBuye
- r: Hessing Stiftung\, Augsburg\nIncumbent: Eckl Architektur + Klinikplanun
- g\nAward notice: https://ted.europa.eu/en/notice/-/detail/299368-2025
-URL:https://ted.europa.eu/en/notice/-/detail/299368-2025
-END:VEVENT
-BEGIN:VEVENT
-UID:309117-2024@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260618
-DTEND;VALUE=DATE:20260619
-SUMMARY:Watch for re-tender: 2023-00401_B 45 - UF Mümling bei Bad König /
-  Ökologische Baubegleitung (ÖBB)
-DESCRIPTION:Contract ends (estimate): 2026-12-18 (end date in notice)\nBuye
- r: Hessen Mobil\, Straßen- und Verkehrsmanagement\, Zentrale\, Wiesbaden\
- nIncumbent: bhm Planungsgesellschaft mbH\nAward notice: https://ted.europa
- .eu/en/notice/-/detail/309117-2024
-URL:https://ted.europa.eu/en/notice/-/detail/309117-2024
-END:VEVENT
-BEGIN:VEVENT
-UID:314717-2025@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260618
-DTEND;VALUE=DATE:20260619
-SUMMARY:Watch for re-tender: Fachplaner Technische Gebäudeausrüstung
-DESCRIPTION:Contract ends (estimate): 2026-12-18 (end date in notice)\nBuye
- r: Deutsche Rentenversicherung Westfalen - Baureferat -\, Münster\nIncumb
- ent: AUPERS INGENIEURE GmbH\nAwarded value: EUR 140 k\nAward notice: https
- ://ted.europa.eu/en/notice/-/detail/314717-2025
-URL:https://ted.europa.eu/en/notice/-/detail/314717-2025
-END:VEVENT
-BEGIN:VEVENT
-UID:32542-2026@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260618
-DTEND;VALUE=DATE:20260619
-SUMMARY:Watch for re-tender: Objekt- und Tragwerksplanung
-DESCRIPTION:Contract ends (estimate): 2026-12-18 (end date in notice)\nBuye
- r: Landeshauptstadt München\, Baureferat\, München\nIncumbent: Bergmeist
- er Ingenieure\nAwarded value: EUR 0\nAward notice: https://ted.europa.eu/e
- n/notice/-/detail/32542-2026
-URL:https://ted.europa.eu/en/notice/-/detail/32542-2026
-END:VEVENT
-BEGIN:VEVENT
-UID:332656-2024@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260618
-DTEND;VALUE=DATE:20260619
-SUMMARY:Watch for re-tender: ELT-Planung gemäß Paragraph 53ff HOAI\, Lph.
-  2 - 9\, geb
-DESCRIPTION:Contract ends (estimate): 2026-12-18 (end date in notice)\nBuye
- r: Münchner Wohnen GmbH\, München\nIncumbent: W-Plan Ingenieurbüro\nAwa
- rded value: EUR 0\nAward notice: https://ted.europa.eu/en/notice/-/detail/
- 332656-2024
-URL:https://ted.europa.eu/en/notice/-/detail/332656-2024
-END:VEVENT
-BEGIN:VEVENT
-UID:339698-2024@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260618
-DTEND;VALUE=DATE:20260619
-SUMMARY:Watch for re-tender: Neubau Dienstsitz Stolpe-Fachplanung Elektro\,
-  Anl-Gr. 4-6
-DESCRIPTION:Contract ends (estimate): 2026-12-18 (end date in notice)\nBuye
- r: Die Autobahn GmbH des Bundes - NL Nordost\, Hohen Neuendorf OT Stolpe\n
- Incumbent: Raible + Partner GmbH & Co. KG\nAward notice: https://ted.europ
- a.eu/en/notice/-/detail/339698-2024
-URL:https://ted.europa.eu/en/notice/-/detail/339698-2024
-END:VEVENT
-BEGIN:VEVENT
-UID:367209-2024@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260618
-DTEND;VALUE=DATE:20260619
-SUMMARY:Watch for re-tender: Objektplanung gemäß Paragraph 33ff HOAI\, Lp
- h. 1 - 9\, geb
-DESCRIPTION:Contract ends (estimate): 2026-12-18 (end date in notice)\nBuye
- r: Münchner Wohnen GmbH\, München\nIncumbent: Robert Rechenauer Architek
- ten\nAwarded value: EUR 0\nAward notice: https://ted.europa.eu/en/notice/-
- /detail/367209-2024
-URL:https://ted.europa.eu/en/notice/-/detail/367209-2024
-END:VEVENT
-BEGIN:VEVENT
-UID:379341-2025@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260618
-DTEND;VALUE=DATE:20260619
-SUMMARY:Watch for re-tender: Bauschutt-Verfüllstation für Konrad-Containe
- r
-DESCRIPTION:Contract ends (estimate): 2026-12-18 (end date in notice)\nBuye
- r: EWN Entsorgungswerk für Nuklearanlagen GmbH\, Rubenow\nIncumbent: Siem
- pelkamp NIS Ingenieurgesellschaft mbH\nAwarded value: EUR 1.4 M\nAward not
- ice: https://ted.europa.eu/en/notice/-/detail/379341-2025
-URL:https://ted.europa.eu/en/notice/-/detail/379341-2025
-END:VEVENT
-BEGIN:VEVENT
-UID:380509-2025@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260618
-DTEND;VALUE=DATE:20260619
-SUMMARY:Watch for re-tender: Betonbruchanlage für Bauschutt
-DESCRIPTION:Contract ends (estimate): 2026-12-18 (end date in notice)\nBuye
- r: EWN Entsorgungswerk für Nuklearanlagen GmbH\, Rubenow\nIncumbent: Bilf
- inger Nuclear & Energy Transition GmbH\nAwarded value: EUR 1.4 M\nAward no
- tice: https://ted.europa.eu/en/notice/-/detail/380509-2025
-URL:https://ted.europa.eu/en/notice/-/detail/380509-2025
-END:VEVENT
-BEGIN:VEVENT
-UID:381987-2026@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260618
-DTEND;VALUE=DATE:20260619
-SUMMARY:Watch for re-tender: U6\, GI Nord - Erstellung Bauwerksbücher von 
- 8x Brücken
-DESCRIPTION:Contract ends (estimate): 2026-12-18 (start + duration)\nBuyer:
-  Berliner Verkehrsbetriebe\, Bereich Einkauf/ Materialwirtschaft\, Berlin\
- nIncumbent: ZRS Ingenieure GmbH\nAward notice: https://ted.europa.eu/en/no
- tice/-/detail/381987-2026
-URL:https://ted.europa.eu/en/notice/-/detail/381987-2026
-END:VEVENT
-BEGIN:VEVENT
-UID:392634-2024@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260618
-DTEND;VALUE=DATE:20260619
-SUMMARY:Watch for re-tender: Tragwerksplanung gemäß Paragraph 51ff HOAI\,
-  Lph. 2 - 6\, geb
-DESCRIPTION:Contract ends (estimate): 2026-12-18 (end date in notice)\nBuye
- r: Münchner Wohnen GmbH\, München\nIncumbent: BBI INGENIEURE GMBH\nAward
- ed value: EUR 0\nAward notice: https://ted.europa.eu/en/notice/-/detail/39
- 2634-2024
-URL:https://ted.europa.eu/en/notice/-/detail/392634-2024
-END:VEVENT
-BEGIN:VEVENT
-UID:396262-2025@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260618
-DTEND;VALUE=DATE:20260619
-SUMMARY:Watch for re-tender: Rhein-Ruhr-Express (RRX) Düsseldorf PFA 2.1/8
- .1 vorgezogene Bauphase 1 - Planung VA
-DESCRIPTION:Contract ends (estimate): 2026-12-18 (end date in notice)\nBuye
- r: DB InfraGO AG – Geschäftsbereich Fahrweg (Bukr 16)\, Frankfurt Main\
- nIncumbent: GTU Mobility GmbH & Co. KG\nAward notice: https://ted.europa.e
- u/en/notice/-/detail/396262-2025
-URL:https://ted.europa.eu/en/notice/-/detail/396262-2025
-END:VEVENT
-BEGIN:VEVENT
-UID:415652-2025@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260618
-DTEND;VALUE=DATE:20260619
-SUMMARY:Watch for re-tender: Planungsleistung Bahnsteigdächer Neuss HBF
-DESCRIPTION:Contract ends (estimate): 2026-12-18 (end date in notice)\nBuye
- r: DB InfraGO AG – Geschäftsbereich Personenbahnhöfe (Bukr 11)\, Berli
- n\nIncumbent: Vössing Ingenieurgesellschaft mbH\nAward notice: https://te
- d.europa.eu/en/notice/-/detail/415652-2025
-URL:https://ted.europa.eu/en/notice/-/detail/415652-2025
-END:VEVENT
-BEGIN:VEVENT
-UID:436382-2026@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260618
-DTEND;VALUE=DATE:20260619
-SUMMARY:Watch for re-tender: Frankfurt Hbf. Reisendeninformation_Planung TK
-  Lph. 1-3 & 5-6\, 50 Hz Lph. 1-6\, Statik\, Lph. 2-3 & 5
-DESCRIPTION:Contract ends (estimate): 2026-12-18 (end date in notice)\nBuye
- r: DB InfraGO AG – Geschäftsbereich Personenbahnhöfe (Bukr 11)\, Berli
- n\nIncumbent: not published\nAward notice: https://ted.europa.eu/en/notice
- /-/detail/436382-2026
-URL:https://ted.europa.eu/en/notice/-/detail/436382-2026
-END:VEVENT
-BEGIN:VEVENT
-UID:436594-2026@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260618
-DTEND;VALUE=DATE:20260619
-SUMMARY:Watch for re-tender: Baugrund Elsa-Brändström-Straße
-DESCRIPTION:Contract ends (estimate): 2026-12-18 (start + duration)\nBuyer:
-  Entwässerung Essen GmbH\, Essen\nIncumbent: Dr. Spang Ingenieurgesellsch
- aft für Bauwesen\, Geologie und Umwelttechnik mbH\nAward notice: https://
- ted.europa.eu/en/notice/-/detail/436594-2026
-URL:https://ted.europa.eu/en/notice/-/detail/436594-2026
-END:VEVENT
-BEGIN:VEVENT
-UID:462858-2025@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260618
-DTEND;VALUE=DATE:20260619
-SUMMARY:Watch for re-tender: Rhein-Ruhr-Express (RRX) Düsseldorf PFA 2.1/8
- .1 vorgezogene Bauphase 1 - Planung TA
-DESCRIPTION:Contract ends (estimate): 2026-12-18 (end date in notice)\nBuye
- r: DB InfraGO AG – Geschäftsbereich Fahrweg (Bukr 16)\, Frankfurt Main\
- nIncumbent: BPR Dr. Schäpertöns Consult GmbH &\, DB Engineering & Consul
- ting GmbH\nAward notice: https://ted.europa.eu/en/notice/-/detail/462858-2
- 025
-URL:https://ted.europa.eu/en/notice/-/detail/462858-2025
-END:VEVENT
-BEGIN:VEVENT
-UID:49598-2024@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260618
-DTEND;VALUE=DATE:20260619
-SUMMARY:Watch for re-tender: Strecke 5503 München-Augsburg-Überleitstelle
-  Kissing / Haspelmoor/ Malching/ Olching
-DESCRIPTION:Contract ends (estimate): 2026-12-18 (end date in notice)\nBuye
- r: DB Netz AG (Bukr 16)\, Frankfurt Main\nIncumbent: INROS LACKNER SE\nAwa
- rded value: EUR 446 k\nAward notice: https://ted.europa.eu/en/notice/-/det
- ail/49598-2024
-URL:https://ted.europa.eu/en/notice/-/detail/49598-2024
-END:VEVENT
-BEGIN:VEVENT
-UID:496920-2024@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260618
-DTEND;VALUE=DATE:20260619
-SUMMARY:Watch for re-tender: Stadt Hollfeld - Ingenieuerbauwerke (Kanalsani
- erung)
-DESCRIPTION:Contract ends (estimate): 2026-12-18 (end date in notice)\nBuye
- r: Stadt Hollfeld\, Hollfeld\nIncumbent: WEYRAUTHER Ingenieurgesellschaft 
- mbH\nAward notice: https://ted.europa.eu/en/notice/-/detail/496920-2024
-URL:https://ted.europa.eu/en/notice/-/detail/496920-2024
-END:VEVENT
-BEGIN:VEVENT
-UID:571289-2024@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260618
-DTEND;VALUE=DATE:20260619
-SUMMARY:Watch for re-tender: Sanierung und Erweiterung Marien-Kindergarten
-DESCRIPTION:Contract ends (estimate): 2026-12-18 (end date in notice)\nBuye
- r: Gemeinde Haibach\, Haibach\nIncumbent: Ingenieurbüro Wohlfromm\nAwarde
- d value: EUR 250 k\nAward notice: https://ted.europa.eu/en/notice/-/detail
- /571289-2024
-URL:https://ted.europa.eu/en/notice/-/detail/571289-2024
-END:VEVENT
-BEGIN:VEVENT
-UID:584475-2024@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260618
-DTEND;VALUE=DATE:20260619
-SUMMARY:Watch for re-tender: HWSB Ferchland-Klietznick km 30\,58 - 34\,25 F
- remdüberwachung Baugrund
-DESCRIPTION:Contract ends (estimate): 2026-12-18 (end date in notice)\nBuye
- r: Landesbetrieb für Hochwasserschutz und Wasserwirtschaft Sachsen-Anhalt
- \, Magdeburg\nIncumbent: IHU - Geologie und Analytik Gesellschaft für Ing
- enieur-\, Hydrto- und Umweltgeologie mbH\nAwarded value: EUR 90 k\nAward n
- otice: https://ted.europa.eu/en/notice/-/detail/584475-2024
-URL:https://ted.europa.eu/en/notice/-/detail/584475-2024
-END:VEVENT
-BEGIN:VEVENT
-UID:585891-2024@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260618
-DTEND;VALUE=DATE:20260619
-SUMMARY:Watch for re-tender: HWSB Ferchland-Klietznick km 30\,58 - 34\,25 F
- Ü Vermessung
-DESCRIPTION:Contract ends (estimate): 2026-12-18 (end date in notice)\nBuye
- r: Landesbetrieb für Hochwasserschutz und Wasserwirtschaft Sachsen-Anhalt
- \, Magdeburg\nIncumbent: GEO-METRIK Ingenieurgesellschaft mbH Stendal\nAwa
- rded value: EUR 35 k\nAward notice: https://ted.europa.eu/en/notice/-/deta
- il/585891-2024
-URL:https://ted.europa.eu/en/notice/-/detail/585891-2024
-END:VEVENT
-BEGIN:VEVENT
-UID:586422-2024@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260618
-DTEND;VALUE=DATE:20260619
-SUMMARY:Watch for re-tender: HWSB Ferchland-Klietznick km 30\,58 - 34\,25 
- Örtliche Bauüberwachung (ÖBÜ)
-DESCRIPTION:Contract ends (estimate): 2026-12-18 (end date in notice)\nBuye
- r: Landesbetrieb für Hochwasserschutz und Wasserwirtschaft Sachsen-Anhalt
- \, Magdeburg\nIncumbent: Planungsgesellschaft für Wasserbau & Wasserwirts
- chaft mbH PROWA Neuruppin\nAwarded value: EUR 88 k\nAward notice: https://
- ted.europa.eu/en/notice/-/detail/586422-2024
-URL:https://ted.europa.eu/en/notice/-/detail/586422-2024
-END:VEVENT
-BEGIN:VEVENT
-UID:587589-2024@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260618
-DTEND;VALUE=DATE:20260619
-SUMMARY:Watch for re-tender: HWSB Ferchland-Klietznick km 30\,58 - 34\,25 S
- icherheits- und Gesundheitsschutzkoordination (SiGeKo)
-DESCRIPTION:Contract ends (estimate): 2026-12-18 (end date in notice)\nBuye
- r: Landesbetrieb für Hochwasserschutz und Wasserwirtschaft Sachsen-Anhalt
- \, Magdeburg\nIncumbent: Ingenieurbüro für Arbeits- und Brandschutz Beat
- rix Timm\nAwarded value: EUR 25 k\nAward notice: https://ted.europa.eu/en/
- notice/-/detail/587589-2024
-URL:https://ted.europa.eu/en/notice/-/detail/587589-2024
-END:VEVENT
-BEGIN:VEVENT
-UID:59271-2026@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260618
-DTEND;VALUE=DATE:20260619
-SUMMARY:Watch for re-tender: Externe Bauüberwachung und Fertigungsüberwac
- hung
-DESCRIPTION:Contract ends (estimate): 2026-12-18 (end date in notice)\nBuye
- r: Die Autobahn GmbH des Bundes\, NL Westfalen\, AS Bochum\, Bochum\nIncum
- bent: ZETCON Ingenieure GmbH\nAward notice: https://ted.europa.eu/en/notic
- e/-/detail/59271-2026
-URL:https://ted.europa.eu/en/notice/-/detail/59271-2026
-END:VEVENT
-BEGIN:VEVENT
-UID:602228-2025@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260618
-DTEND;VALUE=DATE:20260619
-SUMMARY:Watch for re-tender: B 103 FS + RW Gantikow-Vehlow: Bauoberleitung\
- , Bauüberwachung
-DESCRIPTION:Contract ends (estimate): 2026-12-18 (end date in notice)\nBuye
- r: Landesbetrieb Straßenwesen Brandenburg\, DS Potsdam I\, Hoppegarten\nI
- ncumbent: STEINBRECHER u. PARTNER Ingenieurgesellschaft mbH\nAward notice:
-  https://ted.europa.eu/en/notice/-/detail/602228-2025
-URL:https://ted.europa.eu/en/notice/-/detail/602228-2025
-END:VEVENT
-BEGIN:VEVENT
-UID:623824-2025@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260618
-DTEND;VALUE=DATE:20260619
-SUMMARY:Watch for re-tender: Machbarkeitsstudie und NKU Straßenbahn von Gr
- iesheim nach Riedstadt
-DESCRIPTION:Contract ends (estimate): 2026-12-18 (end date in notice)\nBuye
- r: HEAG mobilo GmbH\, Darmstadt\nIncumbent: ZIV GmbH\nAward notice: https:
- //ted.europa.eu/en/notice/-/detail/623824-2025
-URL:https://ted.europa.eu/en/notice/-/detail/623824-2025
-END:VEVENT
-BEGIN:VEVENT
-UID:638629-2025@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260618
-DTEND;VALUE=DATE:20260619
-SUMMARY:Watch for re-tender: Stadt Lübz - Architektenleistungen Sanierung 
- Sporthalle Schützenstraße\, 19386 Lübz gemäß HOAI 2021 Teil 3 Objektp
- lanung\, Abschnitt 1 Gebäude und Innenräume\, Leistungsphasen 5-9\, L
-DESCRIPTION:Contract ends (estimate): 2026-12-18 (end date in notice)\nBuye
- r: Stadt Lübz über Amt Eldenburg -Lübz - Der Amtsvorsteher\, Lübz\nInc
- umbent: Architekturbüro Lemke-Uphaus GmbH\nAward notice: https://ted.euro
- pa.eu/en/notice/-/detail/638629-2025
-URL:https://ted.europa.eu/en/notice/-/detail/638629-2025
-END:VEVENT
-BEGIN:VEVENT
-UID:640453-2025@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260618
-DTEND;VALUE=DATE:20260619
-SUMMARY:Watch for re-tender: Stadt Lübz - Ingenieurleistungen Sanierung Sp
- orthalle Schützenstraße\, 19386 Lübz gemäß HOAI 2021 Teil 4 Fachplanu
- ng\, Abschnitt 2 Technische Ausrüstung\, Anlagengruppen 4\,5\, Leistun
-DESCRIPTION:Contract ends (estimate): 2026-12-18 (end date in notice)\nBuye
- r: Stadt Lübz über Amt Eldenburg -Lübz - Der Amtsvorsteher\, Lübz\nInc
- umbent: BBB Ingenieurbüro GmbH\nAward notice: https://ted.europa.eu/en/no
- tice/-/detail/640453-2025
-URL:https://ted.europa.eu/en/notice/-/detail/640453-2025
-END:VEVENT
-BEGIN:VEVENT
-UID:641126-2025@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260618
-DTEND;VALUE=DATE:20260619
-SUMMARY:Watch for re-tender: Stadt Lübz - Ingenieurleistungen Sanierung Sp
- orthalle Schützenstraße\, 19386 Lübz gemäß HOAI 2021 Teil 4 Fachplanu
- ng\, Abschnitt 2 Technische Ausrüstung\, Anlagengruppen 1-3\, Leistun
-DESCRIPTION:Contract ends (estimate): 2026-12-18 (end date in notice)\nBuye
- r: Stadt Lübz über Amt Eldenburg -Lübz - Der Amtsvorsteher\, Lübz\nInc
- umbent: BBB Ingenieurbüro GmbH\nAward notice: https://ted.europa.eu/en/no
- tice/-/detail/641126-2025
-URL:https://ted.europa.eu/en/notice/-/detail/641126-2025
-END:VEVENT
-BEGIN:VEVENT
-UID:641719-2025@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260618
-DTEND;VALUE=DATE:20260619
-SUMMARY:Watch for re-tender: Stadt Lübz - Ingenieurleistungen Sanierung Sp
- orthalle Schützenstraße\, 19386 Lübz gemäß HOAI 2021 Teil 3 Objektpla
- nung\, Abschnitt 2 Freianlagen\, Leistungsphasen 3-9\, Los 2
-DESCRIPTION:Contract ends (estimate): 2026-12-18 (end date in notice)\nBuye
- r: Stadt Lübz über Amt Eldenburg -Lübz - Der Amtsvorsteher\, Lübz\nInc
- umbent: VAUWERK GmbH\nAward notice: https://ted.europa.eu/en/notice/-/deta
- il/641719-2025
-URL:https://ted.europa.eu/en/notice/-/detail/641719-2025
-END:VEVENT
-BEGIN:VEVENT
-UID:643109-2025@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260618
-DTEND;VALUE=DATE:20260619
-SUMMARY:Watch for re-tender: Stadt Lübz - Sanierung Sporthalle Schützenst
- raße\, 19386 Lübz\, Sicherheit- und Gesundheitsschutz-Koordination\, Pla
- nungs- und Ausführungsphase\, Besondere Leistungen\, Los 6
-DESCRIPTION:Contract ends (estimate): 2026-12-18 (end date in notice)\nBuye
- r: Stadt Lübz über Amt Eldenburg -Lübz - Der Amtsvorsteher\, Lübz\nInc
- umbent: Ingenieurbüro Möller\nAward notice: https://ted.europa.eu/en/not
- ice/-/detail/643109-2025
-URL:https://ted.europa.eu/en/notice/-/detail/643109-2025
-END:VEVENT
-BEGIN:VEVENT
-UID:655893-2024@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260618
-DTEND;VALUE=DATE:20260619
-SUMMARY:Watch for re-tender: Raumverträglichkeitsprüfung NBS Hamburg - Ha
- nnover\, HHBH
-DESCRIPTION:Contract ends (estimate): 2026-12-18 (end date in notice)\nBuye
- r: DB InfraGO AG – Geschäftsbereich Fahrweg (Bukr 16)\, Frankfurt Main\
- nIncumbent: Trüper\, Gondesen und Partner mbB/ - TGP Landschaftsarchitekt
- en BDLA\nAward notice: https://ted.europa.eu/en/notice/-/detail/655893-202
- 4
-URL:https://ted.europa.eu/en/notice/-/detail/655893-2024
-END:VEVENT
-BEGIN:VEVENT
-UID:720311-2024@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260618
-DTEND;VALUE=DATE:20260619
-SUMMARY:Watch for re-tender: Neubau eines Feuerwehrhauses in Langenaltheim
-DESCRIPTION:Contract ends (estimate): 2026-12-18 (end date in notice)\nBuye
- r: Gemeinde Langenaltheim\, Langenaltheim\nIncumbent: WUM Ingenieure GmbH\
- nAward notice: https://ted.europa.eu/en/notice/-/detail/720311-2024
-URL:https://ted.europa.eu/en/notice/-/detail/720311-2024
-END:VEVENT
-BEGIN:VEVENT
-UID:729349-2024@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260618
-DTEND;VALUE=DATE:20260619
-SUMMARY:Watch for re-tender: Elbe\, Deich Kaditz\, Planungleistung
-DESCRIPTION:Contract ends (estimate): 2026-12-18 (end date in notice)\nBuye
- r: Landestalsperrenverwaltung des Freistaates Sachsen\, Betrieb Oberes Elb
- tal\, Dresden\nIncumbent: Basler & Hofmann Deutschland GmbH\nAward notice:
-  https://ted.europa.eu/en/notice/-/detail/729349-2024
-URL:https://ted.europa.eu/en/notice/-/detail/729349-2024
-END:VEVENT
-BEGIN:VEVENT
-UID:765880-2024@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260618
-DTEND;VALUE=DATE:20260619
-SUMMARY:Watch for re-tender: 2024-00281. Einsatz eines automatisierten Daue
- rmonitorings am Überbau an der Brücke UF Kreisbahn und Solz bei Malkomes
- .
-DESCRIPTION:Contract ends (estimate): 2026-12-18 (end date in notice)\nBuye
- r: Hessen Mobil\, Straßen- und Verkehrsmanagement\, Zentrale\, Wiesbaden\
- nIncumbent: Schömig-Plan Ingenieurgesellschaft mbH\nAward notice: https:/
- /ted.europa.eu/en/notice/-/detail/765880-2024
-URL:https://ted.europa.eu/en/notice/-/detail/765880-2024
-END:VEVENT
-BEGIN:VEVENT
-UID:771237-2024@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260618
-DTEND;VALUE=DATE:20260619
-SUMMARY:Watch for re-tender: Sicherung Nordufer Küstenkanal von km 5\,190 
- bis 8\,090 - Prüffähige Ausführungsplanung
-DESCRIPTION:Contract ends (estimate): 2026-12-18 (end date in notice)\nBuye
- r: Wasserstraßen- und Schifffahrtsamt Weser - Jade - Nordsee\, Bremen\nIn
- cumbent: not published\nAwarded value: EUR 0\nAward notice: https://ted.eu
- ropa.eu/en/notice/-/detail/771237-2024
-URL:https://ted.europa.eu/en/notice/-/detail/771237-2024
-END:VEVENT
-BEGIN:VEVENT
-UID:777288-2025@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260618
-DTEND;VALUE=DATE:20260619
-SUMMARY:Watch for re-tender: Fachplanung HLS KITA
-DESCRIPTION:Contract ends (estimate): 2026-12-18 (end date in notice)\nBuye
- r: Landratsamt Kyffhäuserkreis\, Sondershausen\nIncumbent: Ing. Büro J.S
- rocke\nAward notice: https://ted.europa.eu/en/notice/-/detail/777288-2025
-URL:https://ted.europa.eu/en/notice/-/detail/777288-2025
-END:VEVENT
-BEGIN:VEVENT
-UID:777736-2025@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260618
-DTEND;VALUE=DATE:20260619
-SUMMARY:Watch for re-tender: Fachplanung ELT KITA
-DESCRIPTION:Contract ends (estimate): 2026-12-18 (end date in notice)\nBuye
- r: Landratsamt Kyffhäuserkreis\, Sondershausen\nIncumbent: S+E Ingenieurb
- eratung\nAward notice: https://ted.europa.eu/en/notice/-/detail/777736-202
- 5
-URL:https://ted.europa.eu/en/notice/-/detail/777736-2025
-END:VEVENT
-BEGIN:VEVENT
-UID:779284-2025@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260618
-DTEND;VALUE=DATE:20260619
-SUMMARY:Watch for re-tender: Tragwerksplanung KITA
-DESCRIPTION:Contract ends (estimate): 2026-12-18 (end date in notice)\nBuye
- r: Landratsamt Kyffhäuserkreis\, Sondershausen\nIncumbent: Schmidt & Laab
- s Ingenieurgesellschaft mbH\nAward notice: https://ted.europa.eu/en/notice
- /-/detail/779284-2025
-URL:https://ted.europa.eu/en/notice/-/detail/779284-2025
-END:VEVENT
-BEGIN:VEVENT
-UID:846601-2025@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260618
-DTEND;VALUE=DATE:20260619
-SUMMARY:Watch for re-tender: Orientierende Schadstoff- und Materialuntersuc
- hungen\, Ertüchtigung 1 A-BW
-DESCRIPTION:Contract ends (estimate): 2026-12-18 (start + duration)\nBuyer:
-  Die Autobahn GmbH des Bundes - NL Nord\, Hamburg\nIncumbent: LPI Ingenieu
- rgesellschaft mbH\nAward notice: https://ted.europa.eu/en/notice/-/detail/
- 846601-2025
-URL:https://ted.europa.eu/en/notice/-/detail/846601-2025
-END:VEVENT
-BEGIN:VEVENT
-UID:94622-2026@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260618
-DTEND;VALUE=DATE:20260619
-SUMMARY:Watch for re-tender: Los 3 Fachingenieur Elektro - Objektplanungsle
- istungen Dachsanierung der Mosaikschule und des Kinderzentrums Ludwigshafe
- n
-DESCRIPTION:Contract ends (estimate): 2026-12-18 (start + duration)\nBuyer:
-  Zweckverbände Kinderzentrum und Mosaikschule Ludwigshafen\, Ludwigshafen
- \nIncumbent: Inetec GmbH\nAwarded value: EUR 235 k\nAward notice: https://
- ted.europa.eu/en/notice/-/detail/94622-2026
-URL:https://ted.europa.eu/en/notice/-/detail/94622-2026
-END:VEVENT
-BEGIN:VEVENT
-UID:95174-2026@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260618
-DTEND;VALUE=DATE:20260619
-SUMMARY:Watch for re-tender: Los 2 Fachingenieur HLS - Objektplanungsleistu
- ngen Dachsanierung der Mosaikschule und des Kinderzentrums Ludwigshafen
-DESCRIPTION:Contract ends (estimate): 2026-12-18 (start + duration)\nBuyer:
-  Zweckverbände Kinderzentrum und Mosaikschule Ludwigshafen\, Ludwigshafen
- \nIncumbent: Enacon GmbH\nAwarded value: EUR 91 k\nAward notice: https://t
- ed.europa.eu/en/notice/-/detail/95174-2026
-URL:https://ted.europa.eu/en/notice/-/detail/95174-2026
-END:VEVENT
-BEGIN:VEVENT
-UID:95385-2025@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260618
-DTEND;VALUE=DATE:20260619
-SUMMARY:Watch for re-tender: Planungsleistungen Bahnhof Langen EG (Hessen) 
- (HLN)
-DESCRIPTION:Contract ends (estimate): 2026-12-18 (end date in notice)\nBuye
- r: DB InfraGO AG – Geschäftsbereich Personenbahnhöfe (Bukr 11)\, Berli
- n\nIncumbent: DB Engineering & Consulting GmbH\nAward notice: https://ted.
- europa.eu/en/notice/-/detail/95385-2025
-URL:https://ted.europa.eu/en/notice/-/detail/95385-2025
-END:VEVENT
-BEGIN:VEVENT
 UID:107839-2024@retender-radar
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20260619
@@ -18793,6 +17653,18 @@ DESCRIPTION:Contract ends (estimate): 2027-02-28 (end date in notice)\nBuye
 URL:https://ted.europa.eu/en/notice/-/detail/849186-2025
 END:VEVENT
 BEGIN:VEVENT
+UID:876145-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20260828
+DTEND;VALUE=DATE:20260829
+SUMMARY:Watch for re-tender: Planungsleistungen\, Technische Ausrüstung
+DESCRIPTION:Contract ends (estimate): 2027-02-28 (end date in notice)\nBuye
+ r: Landeshauptstadt München\, Baureferat\, München\nIncumbent: Ingenieur
+ büro Ernst Schaller\nAwarded value: EUR 0\nAward notice: https://ted.euro
+ pa.eu/en/notice/-/detail/876145-2026
+URL:https://ted.europa.eu/en/notice/-/detail/876145-2026
+END:VEVENT
+BEGIN:VEVENT
 UID:94365-2024@retender-radar
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20260828
@@ -19305,6 +18177,19 @@ DESCRIPTION:Contract ends (estimate): 2027-03-01 (end date in notice)\nBuye
 URL:https://ted.europa.eu/en/notice/-/detail/857516-2026
 END:VEVENT
 BEGIN:VEVENT
+UID:880130-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20260901
+DTEND;VALUE=DATE:20260902
+SUMMARY:Watch for re-tender: Objektplanung gem. Par. 34 HOAI\, Leistungspha
+ sen 2-9
+DESCRIPTION:Contract ends (estimate): 2027-03-01 (end date in notice)\nBuye
+ r: Landeshauptstadt München\, Baureferat\, München\nIncumbent: f64 Archi
+ tekten und Stadtplaner GmbH\nAwarded value: EUR 0\nAward notice: https://t
+ ed.europa.eu/en/notice/-/detail/880130-2026
+URL:https://ted.europa.eu/en/notice/-/detail/880130-2026
+END:VEVENT
+BEGIN:VEVENT
 UID:175916-2026@retender-radar
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20260902
@@ -19792,6 +18677,19 @@ DESCRIPTION:Contract ends (estimate): 2027-03-14 (end date in notice)\nBuye
  llschaft mbH\nAwarded value: EUR 0\nAward notice: https://ted.europa.eu/en
  /notice/-/detail/814810-2025
 URL:https://ted.europa.eu/en/notice/-/detail/814810-2025
+END:VEVENT
+BEGIN:VEVENT
+UID:872724-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20260914
+DTEND;VALUE=DATE:20260915
+SUMMARY:Watch for re-tender: VKE C371\; Umbau Wiesbadener Kreuz - Ergänzen
+ de planungsbegleitende Vermessung
+DESCRIPTION:Contract ends (estimate): 2027-03-14 (start + duration)\nBuyer:
+  DEGES Deutsche Einheit Fernstraßenplanungs- und -bau GmbH\, Berlin\nIncu
+ mbent: Entwurfs- und Ingenieurbüro Straßenwesen GmbH\nAward notice: http
+ s://ted.europa.eu/en/notice/-/detail/872724-2026
+URL:https://ted.europa.eu/en/notice/-/detail/872724-2026
 END:VEVENT
 BEGIN:VEVENT
 UID:171247-2026@retender-radar
@@ -22843,6 +21741,18 @@ DESCRIPTION:Contract ends (estimate): 2027-03-31 (end date in notice)\nBuye
  t: Dipl.-Ing. Moritz Dringenberg\nAward notice: https://ted.europa.eu/en/n
  otice/-/detail/865334-2026
 URL:https://ted.europa.eu/en/notice/-/detail/865334-2026
+END:VEVENT
+BEGIN:VEVENT
+UID:879042-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20261001
+DTEND;VALUE=DATE:20261002
+SUMMARY:Watch for re-tender: Sanierung Mehrzweckhalle und Feuerwehr Krumbac
+ h Freiflächenplanung
+DESCRIPTION:Contract ends (estimate): 2027-03-31 (end date in notice)\nBuye
+ r: Gemeinde Biebertal\, Biebertal\nIncumbent: grün³\nAward notice: https
+ ://ted.europa.eu/en/notice/-/detail/879042-2026
+URL:https://ted.europa.eu/en/notice/-/detail/879042-2026
 END:VEVENT
 BEGIN:VEVENT
 UID:98209-2024@retender-radar
@@ -26001,6 +24911,18 @@ DESCRIPTION:Contract ends (estimate): 2027-05-15 (end date in notice)\nBuye
 URL:https://ted.europa.eu/en/notice/-/detail/726856-2023
 END:VEVENT
 BEGIN:VEVENT
+UID:884845-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20261115
+DTEND;VALUE=DATE:20261116
+SUMMARY:Watch for re-tender: Vergabebekanntmachung - TGA-Planungsleistungen
+  (ohne Anlagengruppen 5+6)\, LP 1-5 (Projekt "Ahto")\, ECA-2026-043
+DESCRIPTION:Contract ends (estimate): 2027-05-15 (start + duration)\nBuyer:
+  Bundesdruckerei GmbH\, Berlin\nIncumbent: ITGB\nAwarded value: EUR 822 k\
+ nAward notice: https://ted.europa.eu/en/notice/-/detail/884845-2026
+URL:https://ted.europa.eu/en/notice/-/detail/884845-2026
+END:VEVENT
+BEGIN:VEVENT
 UID:37255-2026@retender-radar
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20261116
@@ -28748,6 +27670,19 @@ DESCRIPTION:Contract ends (estimate): 2027-06-15 (start + duration)\nBuyer:
 URL:https://ted.europa.eu/en/notice/-/detail/415847-2026
 END:VEVENT
 BEGIN:VEVENT
+UID:870736-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20261215
+DTEND;VALUE=DATE:20261216
+SUMMARY:Watch for re-tender: DSTW Kassel-Wilhelmshöhe: Technische Vorunter
+ suchung LST
+DESCRIPTION:Contract ends (estimate): 2027-06-15 (end date in notice)\nBuye
+ r: DB InfraGO AG – Geschäftsbereich Fahrweg (Bukr 16)\, Frankfurt Main\
+ nIncumbent: Siemens Mobility GmbH\nAward notice: https://ted.europa.eu/en/
+ notice/-/detail/870736-2026
+URL:https://ted.europa.eu/en/notice/-/detail/870736-2026
+END:VEVENT
+BEGIN:VEVENT
 UID:471469-2025@retender-radar
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20261216
@@ -28878,6 +27813,20 @@ DESCRIPTION:Contract ends (estimate): 2027-06-17 (start + duration)\nBuyer:
  Projektmanagement Hartl GmbH\nAward notice: https://ted.europa.eu/en/notic
  e/-/detail/420785-2025
 URL:https://ted.europa.eu/en/notice/-/detail/420785-2025
+END:VEVENT
+BEGIN:VEVENT
+UID:869173-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20261217
+DTEND;VALUE=DATE:20261218
+SUMMARY:Watch for re-tender: 0189db_B 252 / 62 neu Ortsumgehung Wetter\, M
+ ünchhausen und Lahntal\, Höhe Station: Lahn- und Wetschaftsaue südlich 
+ von Göttingen\, Hessen-ID 02254
+DESCRIPTION:Contract ends (estimate): 2027-06-17 (start + duration)\nBuyer:
+  Hessen Mobil\, Straßen- und Verkehrsmanagement\, Zentrale\, Wiesbaden\nI
+ ncumbent: Weber-Ingenieure GmbH\nAwarded value: EUR 45 k\nAward notice: ht
+ tps://ted.europa.eu/en/notice/-/detail/869173-2026
+URL:https://ted.europa.eu/en/notice/-/detail/869173-2026
 END:VEVENT
 BEGIN:VEVENT
 UID:393392-2026@retender-radar
@@ -37561,6 +36510,20 @@ DESCRIPTION:Contract ends (estimate): 2027-08-07 (start + duration)\nBuyer:
 URL:https://ted.europa.eu/en/notice/-/detail/333916-2025
 END:VEVENT
 BEGIN:VEVENT
+UID:869836-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270207
+DTEND;VALUE=DATE:20270208
+SUMMARY:Watch for re-tender: 2026-69_E233_PA_8_Bauablaufkonzept_ex-post Bek
+ anntmachung
+DESCRIPTION:Contract ends (estimate): 2027-08-07 (start + duration)\nBuyer:
+  Niedersächsische Landesbehörde für Straßenbau und Verkehr - Geschäft
+ sbereich Osnabrück\, Osnabrück\nIncumbent: IPP Ingenieurgesellschaft Pos
+ sel u. Partner GmbH\nAwarded value: EUR 84 k\nAward notice: https://ted.eu
+ ropa.eu/en/notice/-/detail/869836-2026
+URL:https://ted.europa.eu/en/notice/-/detail/869836-2026
+END:VEVENT
+BEGIN:VEVENT
 UID:395975-2026@retender-radar
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270208
@@ -37612,6 +36575,20 @@ DESCRIPTION:Contract ends (estimate): 2027-08-08 (start + duration)\nBuyer:
  remen\nIncumbent: WKC Hamburg GmbH\nAwarded value: EUR 189 k\nAward notice
  : https://ted.europa.eu/en/notice/-/detail/667037-2025
 URL:https://ted.europa.eu/en/notice/-/detail/667037-2025
+END:VEVENT
+BEGIN:VEVENT
+UID:870880-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270208
+DTEND;VALUE=DATE:20270209
+SUMMARY:Watch for re-tender: Stadt Schwalbach - Losweise Vergabe von Fachpl
+ anungsleistungen für den Neubau des Feuerwehrgebäudes mit Bauhof
+DESCRIPTION:Contract ends (estimate): 2027-08-08 (start + duration)\nBuyer:
+  Magistrat der Stadt Schwalbach am Taunus\, Schwalbach am Taunus\nIncumben
+ t: Bröckling Vullhorst Ingenieure GmbH\, Planungsteam Bock & Partner GmbH
+ \, Ingenieurbüro Törner\nAward notice: https://ted.europa.eu/en/notice/-
+ /detail/870880-2026
+URL:https://ted.europa.eu/en/notice/-/detail/870880-2026
 END:VEVENT
 BEGIN:VEVENT
 UID:229070-2024@retender-radar
@@ -43637,6 +42614,19 @@ DESCRIPTION:Contract ends (estimate): 2027-09-30 (end date in notice)\nBuye
  warded value: EUR 280 k\nAward notice: https://ted.europa.eu/en/notice/-/d
  etail/848220-2025
 URL:https://ted.europa.eu/en/notice/-/detail/848220-2025
+END:VEVENT
+BEGIN:VEVENT
+UID:879469-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270330
+DTEND;VALUE=DATE:20270331
+SUMMARY:Watch for re-tender: Planungsleistungen Umbau und Sanierung Gastron
+ omiegebäude LGS-Kinzigpark
+DESCRIPTION:Contract ends (estimate): 2027-09-30 (end date in notice)\nBuye
+ r: Stadt Offenburg\, Fachbereich Bauservice\, Zentrale Vergabestelle\, Off
+ enburg\nIncumbent: Eichhorn + Engler GmbH & Co. KG\nAward notice: https://
+ ted.europa.eu/en/notice/-/detail/879469-2026
+URL:https://ted.europa.eu/en/notice/-/detail/879469-2026
 END:VEVENT
 BEGIN:VEVENT
 UID:97365-2025@retender-radar
@@ -54355,6 +53345,30 @@ DESCRIPTION:Contract ends (estimate): 2027-12-30 (end date in notice)\nBuye
  nIncumbent: Fichtner Water & Transportation GmbH\nAwarded value: EUR 545 k
  \nAward notice: https://ted.europa.eu/en/notice/-/detail/867742-2025
 URL:https://ted.europa.eu/en/notice/-/detail/867742-2025
+END:VEVENT
+BEGIN:VEVENT
+UID:875213-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270630
+DTEND;VALUE=DATE:20270701
+SUMMARY:Watch for re-tender: 3. BA Bliesterrassen im Bereich Lübbener Plat
+ z Neunkirchen - Objektplanung
+DESCRIPTION:Contract ends (estimate): 2027-12-30 (end date in notice)\nBuye
+ r: Kreisstadt Neunkirchen\, Neunkirchen\nIncumbent: studio Mesh Architektu
+ r\nAward notice: https://ted.europa.eu/en/notice/-/detail/875213-2026
+URL:https://ted.europa.eu/en/notice/-/detail/875213-2026
+END:VEVENT
+BEGIN:VEVENT
+UID:878732-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270630
+DTEND;VALUE=DATE:20270701
+SUMMARY:Watch for re-tender: Erstellung standortbezogener Brandschutzkonzep
+ te für alle Badstandorte der BBB
+DESCRIPTION:Contract ends (estimate): 2027-12-30 (end date in notice)\nBuye
+ r: Berliner Bäder-Betriebe AöR\, Berlin\nIncumbent: not published\nAward
+  notice: https://ted.europa.eu/en/notice/-/detail/878732-2026
+URL:https://ted.europa.eu/en/notice/-/detail/878732-2026
 END:VEVENT
 BEGIN:VEVENT
 UID:92824-2024@retender-radar
@@ -68641,6 +67655,19 @@ DESCRIPTION:Contract ends (estimate): 2027-12-31 (end date in notice)\nBuye
 URL:https://ted.europa.eu/en/notice/-/detail/868400-2025
 END:VEVENT
 BEGIN:VEVENT
+UID:869356-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270701
+DTEND;VALUE=DATE:20270702
+SUMMARY:Watch for re-tender: Leistungen in der Verkehrskoordination (Kooper
+ ationsprojekt Wellingsbüttler Weg)
+DESCRIPTION:Contract ends (estimate): 2027-12-31 (end date in notice)\nBuye
+ r: Vergabemanagement\, Hamburg\nIncumbent: stracon Partnerschaft mbB Berat
+ ende Ingenieure\nAward notice: https://ted.europa.eu/en/notice/-/detail/86
+ 9356-2026
+URL:https://ted.europa.eu/en/notice/-/detail/869356-2026
+END:VEVENT
+BEGIN:VEVENT
 UID:870442-2025@retender-radar
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270701
@@ -68666,6 +67693,57 @@ DESCRIPTION:Contract ends (estimate): 2027-12-31 (end date in notice)\nBuye
 URL:https://ted.europa.eu/en/notice/-/detail/870798-2025
 END:VEVENT
 BEGIN:VEVENT
+UID:872346-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270701
+DTEND;VALUE=DATE:20270702
+SUMMARY:Watch for re-tender: Los Heizung\, Lüftung Sanitär (HLS) gemäß 
+ § 53 bis § 56 HOAI\, Anlage 15\, Anlagegruppen 1-3 n. 15.2 HOAI Erweiter
+ ungsbau BZS Grimma
+DESCRIPTION:Contract ends (estimate): 2027-12-31 (end date in notice)\nBuye
+ r: Landratsamt Landkreis Leipzig\, Borna\nIncumbent: GW PLAN Ingenieurgese
+ llschaft Gebäudetechnik\nAward notice: https://ted.europa.eu/en/notice/-/
+ detail/872346-2026
+URL:https://ted.europa.eu/en/notice/-/detail/872346-2026
+END:VEVENT
+BEGIN:VEVENT
+UID:872456-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270701
+DTEND;VALUE=DATE:20270702
+SUMMARY:Watch for re-tender: Monitoring Lausitzer Neiße - Deutsche Seite
+DESCRIPTION:Contract ends (estimate): 2027-12-31 (end date in notice)\nBuye
+ r: Lausitzer und Mitteldeutsche Bergbau-Verwaltungsgesellschaft mbH - Eink
+ auf Lausitz\, Senftenberg\nIncumbent: DGFZ e.V.\nAwarded value: EUR 349 k\
+ nAward notice: https://ted.europa.eu/en/notice/-/detail/872456-2026
+URL:https://ted.europa.eu/en/notice/-/detail/872456-2026
+END:VEVENT
+BEGIN:VEVENT
+UID:873294-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270701
+DTEND;VALUE=DATE:20270702
+SUMMARY:Watch for re-tender: Los Tragwerksplanung gemäß § 50 HOAI und An
+ lage 14.1 HOAI des Erweiterungsbaus BSZ Grimma
+DESCRIPTION:Contract ends (estimate): 2027-12-31 (end date in notice)\nBuye
+ r: Landratsamt Landkreis Leipzig\, Borna\nIncumbent: Statikbüro Lochas-Fo
+ rner GmbH\nAward notice: https://ted.europa.eu/en/notice/-/detail/873294-2
+ 026
+URL:https://ted.europa.eu/en/notice/-/detail/873294-2026
+END:VEVENT
+BEGIN:VEVENT
+UID:878063-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270701
+DTEND;VALUE=DATE:20270702
+SUMMARY:Watch for re-tender: Gesamtplanung Kläranlage Ohlstadt
+DESCRIPTION:Contract ends (estimate): 2027-12-31 (end date in notice)\nBuye
+ r: Gemeinde Ohlstadt\, Ohlstadt\nIncumbent: Steinbacher-Consult Ingenieurg
+ esellschaft mbH & Co. KG.\nAward notice: https://ted.europa.eu/en/notice/-
+ /detail/878063-2026
+URL:https://ted.europa.eu/en/notice/-/detail/878063-2026
+END:VEVENT
+BEGIN:VEVENT
 UID:87918-2026@retender-radar
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270701
@@ -68677,6 +67755,47 @@ DESCRIPTION:Contract ends (estimate): 2027-12-31 (end date in notice)\nBuye
  nIncumbent: Spettmann + Kahr Rodzinski . Grunwa - Lagemann GmbH & Co. KG\n
  Award notice: https://ted.europa.eu/en/notice/-/detail/87918-2026
 URL:https://ted.europa.eu/en/notice/-/detail/87918-2026
+END:VEVENT
+BEGIN:VEVENT
+UID:881047-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270701
+DTEND;VALUE=DATE:20270702
+SUMMARY:Watch for re-tender: 2026-0441 Modellvorhaben Stark im Norden - TP1
+ 3 - Tragwerksplanung\, Neubau Jugendzentrum Bahnstr. / Harnackstr. 47166\,
+  Duisburg
+DESCRIPTION:Contract ends (estimate): 2027-12-31 (end date in notice)\nBuye
+ r: Stadt Duisburg\, Sondervermögen-Immobilien Duisburg (SVI)\, vertreten 
+ durch die Wirtschaftsbetriebe Duisburg AöR\, Duisburg\nIncumbent: hum bau
+ ingenieure GmbH\nAward notice: https://ted.europa.eu/en/notice/-/detail/88
+ 1047-2026
+URL:https://ted.europa.eu/en/notice/-/detail/881047-2026
+END:VEVENT
+BEGIN:VEVENT
+UID:884171-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270701
+DTEND;VALUE=DATE:20270702
+SUMMARY:Watch for re-tender: Neubau Bauhof mit Dorfgemeinschaftshaus in Sti
+ efenhofen\, Fachplanung HLS
+DESCRIPTION:Contract ends (estimate): 2027-12-31 (end date in notice)\nBuye
+ r: Gemeinde Stiefenhofen\, Stiefenhofen\nIncumbent: mlw Haustechnik Archit
+ ekten Partnerschaft mbB Morent Lutz Winterkorn\nAwarded value: EUR 0\nAwar
+ d notice: https://ted.europa.eu/en/notice/-/detail/884171-2026
+URL:https://ted.europa.eu/en/notice/-/detail/884171-2026
+END:VEVENT
+BEGIN:VEVENT
+UID:884295-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270701
+DTEND;VALUE=DATE:20270702
+SUMMARY:Watch for re-tender: Neubau Bauhof mit Dorfgemeinschaftshaus in Sti
+ efenhofen\, Tragwerksplanung
+DESCRIPTION:Contract ends (estimate): 2027-12-31 (end date in notice)\nBuye
+ r: Gemeinde Stiefenhofen\, Stiefenhofen\nIncumbent: Konstruktionsgruppe Ba
+ uen AG\nAwarded value: EUR 0\nAward notice: https://ted.europa.eu/en/notic
+ e/-/detail/884295-2026
+URL:https://ted.europa.eu/en/notice/-/detail/884295-2026
 END:VEVENT
 BEGIN:VEVENT
 UID:90985-2025@retender-radar
@@ -70238,6 +69357,19 @@ DESCRIPTION:Contract ends (estimate): 2028-01-15 (end date in notice)\nBuye
  Architekten GmbH & Co. KG\nAwarded value: EUR 0\nAward notice: https://ted
  .europa.eu/en/notice/-/detail/86458-2025
 URL:https://ted.europa.eu/en/notice/-/detail/86458-2025
+END:VEVENT
+BEGIN:VEVENT
+UID:870461-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270715
+DTEND;VALUE=DATE:20270716
+SUMMARY:Watch for re-tender: Neubau OGS Grundschule Brektehegel\, Technisch
+ e Ausrüstung
+DESCRIPTION:Contract ends (estimate): 2028-01-15 (end date in notice)\nBuye
+ r: Stadt Bargteheide\, Bargteheide\nIncumbent: Boll+Hauser\nAwarded value:
+  EUR 87 k\nAward notice: https://ted.europa.eu/en/notice/-/detail/870461-2
+ 026
+URL:https://ted.europa.eu/en/notice/-/detail/870461-2026
 END:VEVENT
 BEGIN:VEVENT
 UID:313563-2024@retender-radar
@@ -71995,6 +71127,21 @@ DESCRIPTION:Contract ends (estimate): 2028-01-31 (end date in notice)\nBuye
  : EUR 70 k\nFramework agreement\nAward notice: https://ted.europa.eu/en/no
  tice/-/detail/86693-2024
 URL:https://ted.europa.eu/en/notice/-/detail/86693-2024
+END:VEVENT
+BEGIN:VEVENT
+UID:881164-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270731
+DTEND;VALUE=DATE:20270801
+SUMMARY:Watch for re-tender: 2026-0461 Modellvorhaben Stark im Norden - TP0
+ 3 - Tragwerksplanung\, Neubau Jugendzentrum Marienstr. 16a\, 47169 Duisbur
+ g
+DESCRIPTION:Contract ends (estimate): 2028-01-31 (end date in notice)\nBuye
+ r: Stadt Duisburg\, Sondervermögen-Immobilien Duisburg (SVI)\, vertreten 
+ durch die Wirtschaftsbetriebe Duisburg AöR\, Duisburg\nIncumbent: FINCK B
+ ILLEN Ing.ges. GmbH&Co.KG\nAward notice: https://ted.europa.eu/en/notice/-
+ /detail/881164-2026
+URL:https://ted.europa.eu/en/notice/-/detail/881164-2026
 END:VEVENT
 BEGIN:VEVENT
 UID:210925-2026@retender-radar
@@ -74382,6 +73529,34 @@ DESCRIPTION:Contract ends (estimate): 2028-02-29 (end date in notice)\nBuye
 URL:https://ted.europa.eu/en/notice/-/detail/84936-2025
 END:VEVENT
 BEGIN:VEVENT
+UID:873417-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270829
+DTEND;VALUE=DATE:20270830
+SUMMARY:Watch for re-tender: GLV für FBÜ OB inkl. FaSt - Netz Augsburg - 
+ alle Netzbezirke (in 3 Losen)
+DESCRIPTION:Contract ends (estimate): 2028-02-29 (end date in notice)\nBuye
+ r: DB InfraGO AG – Geschäftsbereich Fahrweg (Bukr 16)\, Frankfurt Main\
+ nIncumbent: not published\nFramework agreement\nAward notice: https://ted.
+ europa.eu/en/notice/-/detail/873417-2026
+URL:https://ted.europa.eu/en/notice/-/detail/873417-2026
+END:VEVENT
+BEGIN:VEVENT
+UID:874264-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270829
+DTEND;VALUE=DATE:20270830
+SUMMARY:Watch for re-tender: Erfassung von Brutvogelarten in ausgewählten 
+ Europäischen Vogelschutzgebieten / Teilgebieten von EU-Vogelschutzgebiete
+ n des Landes Mecklenburg-Vorpommern (Vorpommern)
+DESCRIPTION:Contract ends (estimate): 2028-02-29 (end date in notice)\nBuye
+ r: Staatliches Amt für Landwirtschaft und Umwelt Vorpommern\, Stralsund\n
+ Incumbent: Feldornithologe Dr. Michael Heiß\, Elisabeth Haseloff\, Umwelt
+ Plan GmbH Stralsund\, Myotis - Burkhard Lehmann\nAward notice: https://ted
+ .europa.eu/en/notice/-/detail/874264-2026
+URL:https://ted.europa.eu/en/notice/-/detail/874264-2026
+END:VEVENT
+BEGIN:VEVENT
 UID:94710-2026@retender-radar
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270829
@@ -75135,6 +74310,18 @@ DESCRIPTION:Contract ends (estimate): 2028-03-12 (start + duration)\nBuyer:
 URL:https://ted.europa.eu/en/notice/-/detail/835203-2025
 END:VEVENT
 BEGIN:VEVENT
+UID:870525-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270912
+DTEND;VALUE=DATE:20270913
+SUMMARY:Watch for re-tender: Umbau Lagerlogistik
+DESCRIPTION:Contract ends (estimate): 2028-03-12 (start + duration)\nBuyer:
+  Medizinische Universität Lausitz - Carl Thiem KdöR\, Cottbus\nIncumbent
+ : iproplan Planungsgesellschaft mbH\nAwarded value: EUR 566 k\nAward notic
+ e: https://ted.europa.eu/en/notice/-/detail/870525-2026
+URL:https://ted.europa.eu/en/notice/-/detail/870525-2026
+END:VEVENT
+BEGIN:VEVENT
 UID:238989-2026@retender-radar
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270913
@@ -75276,6 +74463,22 @@ DESCRIPTION:Contract ends (estimate): 2028-03-15 (start + duration)\nBuyer:
  anlagen planung gmbh\nAwarded value: EUR 365 k\nAward notice: https://ted.
  europa.eu/en/notice/-/detail/357523-2026
 URL:https://ted.europa.eu/en/notice/-/detail/357523-2026
+END:VEVENT
+BEGIN:VEVENT
+UID:869354-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270915
+DTEND;VALUE=DATE:20270916
+SUMMARY:Watch for re-tender: ÖFS Biotoptypenkartierung 2027
+DESCRIPTION:Contract ends (estimate): 2028-03-15 (end date in notice)\nBuye
+ r: Landesamt für Natur\, Umwelt und Klima NRW\, Recklinghausen\nIncumbent
+ : Weluga Umweltplanung Partnerschaftsgesellschaft\, Myotis - Büro für La
+ ndschaftsökologie\, Büro NLU Dr. Wolf Patrick\, Marion van den Boom\, Je
+ ns Elmer\, Josef Knoblauch\, Bioplan Marburg GmbH\, Büro für Vegetations
+ kunde\, Faunistik und Umweltplanung Jürgen Wissmann\, Biologische Gutacht
+ en - Fuchs\, Bioplan Höxter PartG\, Vollmer\, Immo\nAwarded value: EUR 18
+ 1 k\nAward notice: https://ted.europa.eu/en/notice/-/detail/869354-2026
+URL:https://ted.europa.eu/en/notice/-/detail/869354-2026
 END:VEVENT
 BEGIN:VEVENT
 UID:416966-2026@retender-radar
@@ -78740,6 +77943,20 @@ DESCRIPTION:Contract ends (estimate): 2028-03-31 (end date in notice)\nBuye
 URL:https://ted.europa.eu/en/notice/-/detail/8683-2025
 END:VEVENT
 BEGIN:VEVENT
+UID:881084-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20271001
+DTEND;VALUE=DATE:20271002
+SUMMARY:Watch for re-tender: Bauüberwachungsleistung_VVBAU_ STE\, SiGeKo_U
+ mwelt_A19_Köln-Siegen
+DESCRIPTION:Contract ends (estimate): 2028-03-31 (end date in notice)\nBuye
+ r: DB InfraGO AG – Geschäftsbereich Fahrweg (Bukr 16)\, Frankfurt Main\
+ nIncumbent: BIEGE A19 Köln-Siegen c/o G&B Rail GmbH\, ZETCON Ingenieure G
+ mbH\, Schütte & Tanaskovic Engineering Gm\nAward notice: https://ted.euro
+ pa.eu/en/notice/-/detail/881084-2026
+URL:https://ted.europa.eu/en/notice/-/detail/881084-2026
+END:VEVENT
+BEGIN:VEVENT
 UID:9071-2025@retender-radar
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20271001
@@ -79245,6 +78462,19 @@ DESCRIPTION:Contract ends (estimate): 2028-04-07 (start + duration)\nBuyer:
   Stadtwerke Lübeck Energie GmbH\, Lübeck\nIncumbent: BLS Energieplan Gmb
  H\nAward notice: https://ted.europa.eu/en/notice/-/detail/299238-2026
 URL:https://ted.europa.eu/en/notice/-/detail/299238-2026
+END:VEVENT
+BEGIN:VEVENT
+UID:869581-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20271007
+DTEND;VALUE=DATE:20271008
+SUMMARY:Watch for re-tender: Ingenieurleistungen nach Teil 4 Abschnitt 2 HO
+ AI (Technische Ausrüstung)
+DESCRIPTION:Contract ends (estimate): 2028-04-07 (end date in notice)\nBuye
+ r: Vermögen und Bau Baden-Württemberg\, Amt Ludwigsburg\, Ludwigsburg\nI
+ ncumbent: ZB ZIMMERMANN und BECKER GmbH\nAwarded value: EUR 334 k\nAward n
+ otice: https://ted.europa.eu/en/notice/-/detail/869581-2026
+URL:https://ted.europa.eu/en/notice/-/detail/869581-2026
 END:VEVENT
 BEGIN:VEVENT
 UID:246154-2025@retender-radar
@@ -82459,6 +81689,18 @@ DESCRIPTION:Contract ends (estimate): 2028-05-12 (end date in notice)\nBuye
 URL:https://ted.europa.eu/en/notice/-/detail/4692-2024
 END:VEVENT
 BEGIN:VEVENT
+UID:878829-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20271112
+DTEND;VALUE=DATE:20271113
+SUMMARY:Watch for re-tender: Objektplanung Ingenieurbauwerke
+DESCRIPTION:Contract ends (estimate): 2028-05-12 (end date in notice)\nBuye
+ r: Landeshauptstadt München\, Baureferat\, München\nIncumbent: WipflerPL
+ AN Planungsgesellschaft mbH\nAwarded value: EUR 0\nAward notice: https://t
+ ed.europa.eu/en/notice/-/detail/878829-2026
+URL:https://ted.europa.eu/en/notice/-/detail/878829-2026
+END:VEVENT
+BEGIN:VEVENT
 UID:310401-2025@retender-radar
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20271113
@@ -85158,5 +84400,271 @@ DESCRIPTION:Contract ends (estimate): 2028-06-14 (end date in notice)\nBuye
  eurbüro EVTI GmbH\, SIGNON Deutschland GmbH\nAwarded value: EUR 397 k\nAw
  ard notice: https://ted.europa.eu/en/notice/-/detail/804718-2025
 URL:https://ted.europa.eu/en/notice/-/detail/804718-2025
+END:VEVENT
+BEGIN:VEVENT
+UID:412275-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20271215
+DTEND;VALUE=DATE:20271216
+SUMMARY:Watch for re-tender: Rahmenvereinbarung Wartung der Ladeinfrastrukt
+ ur - PR1020355-V2-9744-R
+DESCRIPTION:Contract ends (estimate): 2028-06-15 (start + duration)\nBuyer:
+  Fraunhofer-Gesellschaft - Einkauf B12\, München\nIncumbent: Lpr Energy G
+ mbh\nAwarded value: EUR 1\nFramework agreement\nAward notice: https://ted.
+ europa.eu/en/notice/-/detail/412275-2026
+URL:https://ted.europa.eu/en/notice/-/detail/412275-2026
+END:VEVENT
+BEGIN:VEVENT
+UID:426199-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20271215
+DTEND;VALUE=DATE:20271216
+SUMMARY:Watch for re-tender: Rahmenvertrag zur Prüfung ortsveränderlicher
+  elektrischer Betriebsmittel
+DESCRIPTION:Contract ends (estimate): 2028-06-15 (start + duration)\nBuyer:
+  Technische Universität Chemnitz\, Chemnitz\nIncumbent: HS Service GmbH\n
+ Awarded value: EUR 235 k\nFramework agreement\nAward notice: https://ted.e
+ uropa.eu/en/notice/-/detail/426199-2026
+URL:https://ted.europa.eu/en/notice/-/detail/426199-2026
+END:VEVENT
+BEGIN:VEVENT
+UID:514977-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20271215
+DTEND;VALUE=DATE:20271216
+SUMMARY:Watch for re-tender: Städtebauliche Entwicklung Lutherstadt Witten
+ berg \; 3 Teilbereiche\; 1. Kuhlache\, 2. Kleingartenpark und 3. Arthur-La
+ mbert-Stadion
+DESCRIPTION:Contract ends (estimate): 2028-06-15 (end date in notice)\nBuye
+ r: Lutherstadt Wittenberg - Der Oberbürgermeister -\, Lutherstadt Wittenb
+ erg\nIncumbent: not published\nAward notice: https://ted.europa.eu/en/noti
+ ce/-/detail/514977-2026
+URL:https://ted.europa.eu/en/notice/-/detail/514977-2026
+END:VEVENT
+BEGIN:VEVENT
+UID:565941-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20271215
+DTEND;VALUE=DATE:20271216
+SUMMARY:Watch for re-tender: B 5\, Ortsumgehung - Objektplanung\, Tragwerks
+ planung\, SiGeKo
+DESCRIPTION:Contract ends (estimate): 2028-06-15 (end date in notice)\nBuye
+ r: Landesbetrieb Straßenbau und Verkehr Schleswig-Holstein\, Standort Lü
+ beck\, Lübeck\nIncumbent: Vössing Ingenieurgesellschaft mbH\nAwarded val
+ ue: EUR 37 k\nAward notice: https://ted.europa.eu/en/notice/-/detail/56594
+ 1-2026
+URL:https://ted.europa.eu/en/notice/-/detail/565941-2026
+END:VEVENT
+BEGIN:VEVENT
+UID:426431-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20271216
+DTEND;VALUE=DATE:20271217
+SUMMARY:Watch for re-tender: Betreuungsleistungen einer Fachkraft für Arbe
+ itssicher-heit für die Kreisverwaltung des Oberbergischen Kreises
+DESCRIPTION:Contract ends (estimate): 2028-06-16 (start + duration)\nBuyer:
+  Oberbergischer Kreis - Der Landrat - Amt 10 Hauptamt\, Gummersbach\nIncum
+ bent: Fürst & Jungnitsch GmbH & Co. KG\nAwarded value: EUR 149 k\nAward n
+ otice: https://ted.europa.eu/en/notice/-/detail/426431-2026
+URL:https://ted.europa.eu/en/notice/-/detail/426431-2026
+END:VEVENT
+BEGIN:VEVENT
+UID:684516-2023@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20271216
+DTEND;VALUE=DATE:20271217
+SUMMARY:Watch for re-tender: Augustenstr. 30\, B1\, Generalsanierung Werkha
+ llen und Werkstätten\, Architektenleistung
+DESCRIPTION:Contract ends (estimate): 2028-06-16 (end date in notice)\nBuye
+ r: Stadt Nürnberg Hochbauamt\, Nürnberg\nIncumbent: not published\nAward
+ ed value: EUR 1.8 M\nAward notice: https://ted.europa.eu/en/notice/-/detai
+ l/684516-2023
+URL:https://ted.europa.eu/en/notice/-/detail/684516-2023
+END:VEVENT
+BEGIN:VEVENT
+UID:710692-2023@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20271216
+DTEND;VALUE=DATE:20271217
+SUMMARY:Watch for re-tender: Augustenstr. 30\, B1\, Generalsanierung Werkst
+ ätten und Werkhallen\; VgV Ingenieurleistungen TGA (AWG\, WVA\, LTA\, Nut
+ zungsspezifische Anlagen in Form von Feuerlöschanlagen\, Medienvers
+DESCRIPTION:Contract ends (estimate): 2028-06-16 (end date in notice)\nBuye
+ r: Stadt Nürnberg Hochbauamt\, Nürnberg\nIncumbent: Ingenieurgemeinschaf
+ t Dess+Falk GmbH\nAwarded value: EUR 768 k\nAward notice: https://ted.euro
+ pa.eu/en/notice/-/detail/710692-2023
+URL:https://ted.europa.eu/en/notice/-/detail/710692-2023
+END:VEVENT
+BEGIN:VEVENT
+UID:415266-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20271217
+DTEND;VALUE=DATE:20271218
+SUMMARY:Watch for re-tender: GanztagInvest Staatliche Grund- und Regelschul
+ e Tilman Riemenschneider Heiligenstadt - Fachplanung Technische Ausrüstun
+ g
+DESCRIPTION:Contract ends (estimate): 2028-06-17 (start + duration)\nBuyer:
+  Landkreis Eichsfeld - Zentrale Vergabestelle\, Heilbad Heiligenstadt\nInc
+ umbent: Haustechnische Anlagen Planungsgesellschaft mbH\nAward notice: htt
+ ps://ted.europa.eu/en/notice/-/detail/415266-2026
+URL:https://ted.europa.eu/en/notice/-/detail/415266-2026
+END:VEVENT
+BEGIN:VEVENT
+UID:518536-2024@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20271217
+DTEND;VALUE=DATE:20271218
+SUMMARY:Watch for re-tender: Rekonstruktion einer Königshalle auf der Pfal
+ z Tilleda - Planungsleitungen nach § 34 HOAI und § 51 HOAI
+DESCRIPTION:Contract ends (estimate): 2028-06-17 (start + duration)\nBuyer:
+  Stadt Kelbra (Kyffhäuser)\, Kelbra\nIncumbent: Planungsring Architekten 
+ + Ingenieure GmbH\nAwarded value: EUR 368 k\nAward notice: https://ted.eur
+ opa.eu/en/notice/-/detail/518536-2024
+URL:https://ted.europa.eu/en/notice/-/detail/518536-2024
+END:VEVENT
+BEGIN:VEVENT
+UID:608376-2024@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20271217
+DTEND;VALUE=DATE:20271218
+SUMMARY:Watch for re-tender: Wärmewende WAF - Planung Fernwärmetrassen
+DESCRIPTION:Contract ends (estimate): 2028-06-17 (end date in notice)\nBuye
+ r: WEV Warendorfer Energieversorgung GmbH\, Warendorf\nIncumbent: Energiea
+ gentur Lippe GmbH\, ISW Ingenieur GmbH Schmidt & Willmes\nAwarded value: E
+ UR 1.3 M\nAward notice: https://ted.europa.eu/en/notice/-/detail/608376-20
+ 24
+URL:https://ted.europa.eu/en/notice/-/detail/608376-2024
+END:VEVENT
+BEGIN:VEVENT
+UID:119268-2025@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20271218
+DTEND;VALUE=DATE:20271219
+SUMMARY:Watch for re-tender: BLB NRW Köln / Bund / Hardthöhe Bonn\, Rück
+ bauplanung Gebäude
+DESCRIPTION:Contract ends (estimate): 2028-06-18 (start + duration (unit gu
+ essed))\nBuyer: Bau- und Liegenschaftsbetrieb NRW Köln\, Köln\nIncumbent
+ : LPI-Ingenieurgesellschaft mbH\nAwarded value: EUR 153 k\nAward notice: h
+ ttps://ted.europa.eu/en/notice/-/detail/119268-2025
+URL:https://ted.europa.eu/en/notice/-/detail/119268-2025
+END:VEVENT
+BEGIN:VEVENT
+UID:376319-2024@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20271218
+DTEND;VALUE=DATE:20271219
+SUMMARY:Watch for re-tender: Baumkataster Flussbereich Halberstadt: Ersterf
+ assung und Regelkontrollen_untere Bode - Thale bis Nienburg
+DESCRIPTION:Contract ends (estimate): 2028-06-18 (end date in notice)\nBuye
+ r: Landesbetrieb für Hochwasserschutz und Wasserwirtschaft Sachsen-Anhalt
+ \, Magdeburg\nIncumbent: Forstingenieurbüro Espig\nAwarded value: EUR 36 
+ k\nAward notice: https://ted.europa.eu/en/notice/-/detail/376319-2024
+URL:https://ted.europa.eu/en/notice/-/detail/376319-2024
+END:VEVENT
+BEGIN:VEVENT
+UID:380308-2024@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20271218
+DTEND;VALUE=DATE:20271219
+SUMMARY:Watch for re-tender: Baumkataster Flussbereich Halberstadt: Ersterf
+ assung und Regelkontrollen_Ilse - Ilsenburg bis Hoppenstedt
+DESCRIPTION:Contract ends (estimate): 2028-06-18 (end date in notice)\nBuye
+ r: Landesbetrieb für Hochwasserschutz und Wasserwirtschaft Sachsen-Anhalt
+ \, Magdeburg\nIncumbent: Forstingenieurbüro Espig\nAwarded value: EUR 14 
+ k\nAward notice: https://ted.europa.eu/en/notice/-/detail/380308-2024
+URL:https://ted.europa.eu/en/notice/-/detail/380308-2024
+END:VEVENT
+BEGIN:VEVENT
+UID:558898-2025@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20271218
+DTEND;VALUE=DATE:20271219
+SUMMARY:Watch for re-tender: 13864 Sporthalle Gettorf - FPL inkl. Verkehrsa
+ nlagen
+DESCRIPTION:Contract ends (estimate): 2028-06-18 (start + duration)\nBuyer:
+  Schulverband Gettorf und Umgegend c/o Amt Dänischer Wohld\, Gettorf\nInc
+ umbent: Siller Landschaftsarchitekten\nAward notice: https://ted.europa.eu
+ /en/notice/-/detail/558898-2025
+URL:https://ted.europa.eu/en/notice/-/detail/558898-2025
+END:VEVENT
+BEGIN:VEVENT
+UID:584800-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20271218
+DTEND;VALUE=DATE:20271219
+SUMMARY:Watch for re-tender: Planungsleistungen "Upgrade Boulevard"
+DESCRIPTION:Contract ends (estimate): 2028-06-18 (start + duration)\nBuyer:
+  Stadtverwaltung Bochum\, Referat Zentrale Vergabestelle\, Bochum\nIncumbe
+ nt: Bruun & Möllers GmbH & Co. KG\nAward notice: https://ted.europa.eu/en
+ /notice/-/detail/584800-2026
+URL:https://ted.europa.eu/en/notice/-/detail/584800-2026
+END:VEVENT
+BEGIN:VEVENT
+UID:717914-2025@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20271218
+DTEND;VALUE=DATE:20271219
+SUMMARY:Watch for re-tender: Heizungs-\, Lüftungs- und Sanitärplanungslei
+ stungen\, Umbau Mühlmattenschule
+DESCRIPTION:Contract ends (estimate): 2028-06-18 (start + duration)\nBuyer:
+  Stadt Freiburg i. Br. - Vergabemanagement\, Freiburg im Breisgau\nIncumbe
+ nt: econzept Energieplanung GmbH\nAward notice: https://ted.europa.eu/en/n
+ otice/-/detail/717914-2025
+URL:https://ted.europa.eu/en/notice/-/detail/717914-2025
+END:VEVENT
+BEGIN:VEVENT
+UID:718359-2025@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20271218
+DTEND;VALUE=DATE:20271219
+SUMMARY:Watch for re-tender: Elektroplanungsleistungen\, Umbau Mühlmattens
+ chule
+DESCRIPTION:Contract ends (estimate): 2028-06-18 (start + duration)\nBuyer:
+  Stadt Freiburg i. Br. - Vergabemanagement\, Freiburg im Breisgau\nIncumbe
+ nt: plus-energie GmbH Ingenieur- - gesellschaft für Gebäudetechnik\nAwar
+ d notice: https://ted.europa.eu/en/notice/-/detail/718359-2025
+URL:https://ted.europa.eu/en/notice/-/detail/718359-2025
+END:VEVENT
+BEGIN:VEVENT
+UID:274641-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20271219
+DTEND;VALUE=DATE:20271220
+SUMMARY:Watch for re-tender: Zu- und Ersatzbau Grundschule Lemsahl-Mellings
+ tedt\, Abbruch von 11 Gebäuden sowie Sanierung/Herstellung Außenanlagen 
+ und Siele am Standort Redderbarg 46-48 in Hamburg – Projektman
+DESCRIPTION:Contract ends (estimate): 2028-06-19 (start + duration)\nBuyer:
+  SBH | Schulbau Hamburg\, Hamburg\nIncumbent: Schmitz.Reichard GmbH\nAward
+ ed value: EUR 493 k\nAward notice: https://ted.europa.eu/en/notice/-/detai
+ l/274641-2026
+URL:https://ted.europa.eu/en/notice/-/detail/274641-2026
+END:VEVENT
+BEGIN:VEVENT
+UID:398423-2025@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20271219
+DTEND;VALUE=DATE:20271220
+SUMMARY:Watch for re-tender: Planung Technische Ausrüstung - BOS-Funk (AGR
+  4+5)\, LPH 2-9 für GNUE Land Sachsen-Anhalt - Polizeiinspektion Magdebur
+ g\, Neubau und Sanierung der Liegenschaft mit 8 Häuser
+DESCRIPTION:Contract ends (estimate): 2028-06-19 (end date in notice)\nBuye
+ r: Landesbetrieb Bau- und Liegenschaftsmanagement Sachsen-Anhalt (BLSA)\, 
+ Magdeburg\nIncumbent: TCS BPS Mimikri Systems GmbH & Co.KG\nAwarded value:
+  EUR 456 k\nAward notice: https://ted.europa.eu/en/notice/-/detail/398423-
+ 2025
+URL:https://ted.europa.eu/en/notice/-/detail/398423-2025
+END:VEVENT
+BEGIN:VEVENT
+UID:630361-2025@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20271219
+DTEND;VALUE=DATE:20271220
+SUMMARY:Watch for re-tender: Modernisierung Bildungszentrum Gartenbau Müns
+ ter-Wolbeck - Objektplanung Gebäude
+DESCRIPTION:Contract ends (estimate): 2028-06-19 (start + duration)\nBuyer:
+  Landwirtschaftskammer Nordrhein-Westfalen\, Münster\nIncumbent: BKS Arch
+ itekten GmbH\nAwarded value: EUR 874 k\nAward notice: https://ted.europa.e
+ u/en/notice/-/detail/630361-2025
+URL:https://ted.europa.eu/en/notice/-/detail/630361-2025
 END:VEVENT
 END:VCALENDAR

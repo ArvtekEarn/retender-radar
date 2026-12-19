@@ -1463,4 +1463,31 @@ DESCRIPTION:Contract ends (estimate): 2028-06-12 (start + duration (unit gu
  \nAward notice: https://ted.europa.eu/en/notice/-/detail/398470-2024
 URL:https://ted.europa.eu/en/notice/-/detail/398470-2024
 END:VEVENT
+BEGIN:VEVENT
+UID:364442-2024@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20271217
+DTEND;VALUE=DATE:20271218
+SUMMARY:Watch for re-tender: Europese aanbesteding voor de levering van kan
+ toorartikelen en papier namens het inkoopcollectief kantoorartikelen en pa
+ pier Pro Mereor B.V.
+DESCRIPTION:Contract ends (estimate): 2028-06-17 (start + duration (unit gu
+ essed))\nBuyer: Gooise Scholen Federatie\, Laren\nIncumbent: Lyreco Nederl
+ and B.V.\, Canon Nederland N.V.\nAwarded value: EUR 2.3 M\nFramework agree
+ ment\nAward notice: https://ted.europa.eu/en/notice/-/detail/364442-2024
+URL:https://ted.europa.eu/en/notice/-/detail/364442-2024
+END:VEVENT
+BEGIN:VEVENT
+UID:450877-2024@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20271217
+DTEND;VALUE=DATE:20271218
+SUMMARY:Watch for re-tender: ICT Hardware
+DESCRIPTION:Contract ends (estimate): 2028-06-17 (start + duration)\nBuyer:
+  BIJ12 namens IPO\, Den Haag\nIncumbent: Bechtle B.V.\, Bossers & Cnossen 
+ B.V.\, Dustin Netherlands B.V.\, Protinus IT B.V.\nAwarded value: EUR 28 M
+ \nFramework agreement\nAward notice: https://ted.europa.eu/en/notice/-/det
+ ail/450877-2024
+URL:https://ted.europa.eu/en/notice/-/detail/450877-2024
+END:VEVENT
 END:VCALENDAR

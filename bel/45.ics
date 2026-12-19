@@ -4,31 +4,6 @@ PRODID:-//ArvtekEarn//Re-tender Radar//EN
 CALSCALE:GREGORIAN
 X-WR-CALNAME:Re-tender Radar: Construction work (Belgium)
 BEGIN:VEVENT
-UID:802694-2025@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260617
-DTEND;VALUE=DATE:20260618
-SUMMARY:Watch for re-tender: Chemisage des piles P6\, P7\, et P8 du viaduc 
- d'Huccorgne sur l'A15 BL 25.7 (BDOA 4751)
-DESCRIPTION:Contract ends (estimate): 2026-12-17 (start + duration)\nBuyer:
-  Service public de wallonie / SOFICO\, Glain / Angleur\nIncumbent: N.V. BE
- SIX S.A.\nAwarded value: EUR 5.2 M\nAward notice: https://ted.europa.eu/en
- /notice/-/detail/802694-2025
-URL:https://ted.europa.eu/en/notice/-/detail/802694-2025
-END:VEVENT
-BEGIN:VEVENT
-UID:780262-2024@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260618
-DTEND;VALUE=DATE:20260619
-SUMMARY:Watch for re-tender: Aanbesteding werken Hoogveldweg
-DESCRIPTION:Contract ends (estimate): 2026-12-18 (end date in notice)\nBuye
- r: Autonoom Gemeentebedrijf Stadsontwikkeling Leuven\, Leuven\nIncumbent: 
- Bouwbedrijf Meekers\nAwarded value: EUR 2.4 M\nAward notice: https://ted.e
- uropa.eu/en/notice/-/detail/780262-2024
-URL:https://ted.europa.eu/en/notice/-/detail/780262-2024
-END:VEVENT
-BEGIN:VEVENT
 UID:245841-2025@retender-radar
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20260619
@@ -595,6 +570,18 @@ DESCRIPTION:Contract ends (estimate): 2027-02-16 (start + duration)\nBuyer:
  umbent: REGA INFRA\, Vermetten Wegenbouw\nAwarded value: EUR 6.0 M\nAward 
  notice: https://ted.europa.eu/en/notice/-/detail/80302-2026
 URL:https://ted.europa.eu/en/notice/-/detail/80302-2026
+END:VEVENT
+BEGIN:VEVENT
+UID:881376-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20260818
+DTEND;VALUE=DATE:20260819
+SUMMARY:Watch for re-tender: Slopen van bovengrondse hospitaalvleugel en as
+ bestverwijdering
+DESCRIPTION:Contract ends (estimate): 2027-02-18 (start + duration)\nBuyer:
+  Toerisme Vlaanderen\, Brussel\nIncumbent: Croes NV\nAwarded value: EUR 12
+ 6 k\nAward notice: https://ted.europa.eu/en/notice/-/detail/881376-2026
+URL:https://ted.europa.eu/en/notice/-/detail/881376-2026
 END:VEVENT
 BEGIN:VEVENT
 UID:30149-2026@retender-radar
@@ -1916,6 +1903,19 @@ DESCRIPTION:Contract ends (estimate): 2027-06-30 (end date in notice)\nBuye
 URL:https://ted.europa.eu/en/notice/-/detail/664200-2025
 END:VEVENT
 BEGIN:VEVENT
+UID:882593-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270104
+DTEND;VALUE=DATE:20270105
+SUMMARY:Watch for re-tender: Zonhoven\, Poelstraat ea
+DESCRIPTION:Contract ends (estimate): 2027-07-04 (start + duration)\nBuyer:
+  Fluvius System Operator cv (Klassieke Sectoren) / Gemeente Zonhoven\, Mer
+ elbeke-Melle / Zonhoven\nIncumbent: HOOGMARTENS WEGENBOUW\nAwarded value: 
+ EUR 5.3 M\nAward notice: https://ted.europa.eu/en/notice/-/detail/882593-2
+ 026
+URL:https://ted.europa.eu/en/notice/-/detail/882593-2026
+END:VEVENT
+BEGIN:VEVENT
 UID:740416-2026@retender-radar
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270107
@@ -3074,6 +3074,19 @@ DESCRIPTION:Contract ends (estimate): 2027-12-16 (start + duration)\nBuyer:
 URL:https://ted.europa.eu/en/notice/-/detail/341634-2026
 END:VEVENT
 BEGIN:VEVENT
+UID:880436-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270616
+DTEND;VALUE=DATE:20270617
+SUMMARY:Watch for re-tender: Onderhoud en dringende interventies in het amb
+ tsgebied van district 4 : Dender & Moervaart. Raamovereenkomst.
+DESCRIPTION:Contract ends (estimate): 2027-12-16 (start + duration)\nBuyer:
+  De Vlaamse Waterweg nv\, Hasselt\nIncumbent: nv Heyrman - De Roeck\nAward
+ ed value: EUR 9.5 M\nFramework agreement\nAward notice: https://ted.europa
+ .eu/en/notice/-/detail/880436-2026
+URL:https://ted.europa.eu/en/notice/-/detail/880436-2026
+END:VEVENT
+BEGIN:VEVENT
 UID:364659-2026@retender-radar
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270621
@@ -4014,5 +4027,18 @@ DESCRIPTION:Contract ends (estimate): 2028-06-10 (start + duration (unit gu
  S DE WAELE CONSTRUCTION\nFramework agreement\nAward notice: https://ted.eu
  ropa.eu/en/notice/-/detail/501270-2024
 URL:https://ted.europa.eu/en/notice/-/detail/501270-2024
+END:VEVENT
+BEGIN:VEVENT
+UID:532553-2024@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20271219
+DTEND;VALUE=DATE:20271220
+SUMMARY:Watch for re-tender: MOG 2 : 220 kV Submarine Cable System
+DESCRIPTION:Contract ends (estimate): 2028-06-19 (start + duration)\nBuyer:
+  Elia Asset nv/sa\, Brussels\nIncumbent: DEME Offshore BE NV\, HELLENIC CA
+ BLES S.A. HELLENIC CABLE INDUSTRY SINGLE MEMBER SOCIETE ANONYME\, JAN DE N
+ UL NV\, LS CABLE & SYSTEM LTD.\nAward notice: https://ted.europa.eu/en/not
+ ice/-/detail/532553-2024
+URL:https://ted.europa.eu/en/notice/-/detail/532553-2024
 END:VEVENT
 END:VCALENDAR

@@ -2735,4 +2735,49 @@ DESCRIPTION:Contract ends (estimate): 2028-06-10 (start + duration (unit gu
   notice: https://ted.europa.eu/en/notice/-/detail/345994-2024
 URL:https://ted.europa.eu/en/notice/-/detail/345994-2024
 END:VEVENT
+BEGIN:VEVENT
+UID:423690-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20271217
+DTEND;VALUE=DATE:20271218
+SUMMARY:Watch for re-tender: Landkreis Leer\, Hauptamt - Sachgebiet Digital
+ isierung und Organisation\, Hybrider Postausgang
+DESCRIPTION:Contract ends (estimate): 2028-06-17 (start + duration)\nBuyer:
+  Hauptamt\, Sachgebiet Digitalisierung und Organisation\, Leer\nIncumbent:
+  hpc DUAL Deutschland GmbH\nFramework agreement\nAward notice: https://ted
+ .europa.eu/en/notice/-/detail/423690-2026
+URL:https://ted.europa.eu/en/notice/-/detail/423690-2026
+END:VEVENT
+BEGIN:VEVENT
+UID:644662-2024@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20271217
+DTEND;VALUE=DATE:20271218
+SUMMARY:Watch for re-tender: Content-Marketing und Corporate Publishing Ver
+ sichertenkommunikation - Versand
+DESCRIPTION:Contract ends (estimate): 2028-06-17 (end date in notice)\nBuye
+ r: AOK Baden - Württemberg / AOK Bayern - Die Gesundheitskasse / AOK - Di
+ e Gesundheitskasse in Hessen / AOK - Die Gesundheitskasse für Niedersachs
+ en / AOK Nordost - Die Gesundheitskasse / AOK NordWest - Die Gesundheitska
+ sse / AOK PLUS - Die Gesundheitskasse für Sachsen und Thürigen / AOK Rhe
+ inland/Hamburg - Die Gesundheitskasse / AOK Rheinland-Pfalz/Saarland - Die
+  Gesundheitskasse / AOK Sachsen-Anhalt - Die Gesundheitskasse\, Stuttgart 
+ / München / Bad Homburg / Hannover / Potsdam / Dortmund / Dresden / Düss
+ eldorf / Eisenberg / Magdeburg\nIncumbent: Boxit GmbH\, MEDIA Logistik Gmb
+ H\nFramework agreement\nAward notice: https://ted.europa.eu/en/notice/-/de
+ tail/644662-2024
+URL:https://ted.europa.eu/en/notice/-/detail/644662-2024
+END:VEVENT
+BEGIN:VEVENT
+UID:416215-2024@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20271218
+DTEND;VALUE=DATE:20271219
+SUMMARY:Watch for re-tender: Identifizierungsverfahren für Notruf-App nora
+DESCRIPTION:Contract ends (estimate): 2028-06-18 (start + duration)\nBuyer:
+  Ministerium des Innern des Landes NRW\, Düsseldorf\nIncumbent: Deutsche 
+ Post AG\nAwarded value: EUR 1.6 M\nFramework agreement\nAward notice: http
+ s://ted.europa.eu/en/notice/-/detail/416215-2024
+URL:https://ted.europa.eu/en/notice/-/detail/416215-2024
+END:VEVENT
 END:VCALENDAR

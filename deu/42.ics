@@ -4,207 +4,6 @@ PRODID:-//ArvtekEarn//Re-tender Radar//EN
 CALSCALE:GREGORIAN
 X-WR-CALNAME:Re-tender Radar: Industrial machinery (Germany)
 BEGIN:VEVENT
-UID:311568-2025@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260614
-DTEND;VALUE=DATE:20260615
-SUMMARY:Watch for re-tender: 4-Achser LKW mit Hochdruckspül- und Saugdruck
- -Tankwagen mit Wasserrückgewinnung - Lieferung
-DESCRIPTION:Contract ends (estimate): 2026-12-14 (end date in notice)\nBuye
- r: Landeshauptstadt Erfurt\, Stadtverwaltung\, Stadtkämmerei-Verdingungss
- telle\, Erfurt\nIncumbent: FFG Umwelttechnik GmbH & Co. KG\nAwarded value:
-  EUR 634 k\nAward notice: https://ted.europa.eu/en/notice/-/detail/311568-
- 2025
-URL:https://ted.europa.eu/en/notice/-/detail/311568-2025
-END:VEVENT
-BEGIN:VEVENT
-UID:665434-2026@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260614
-DTEND;VALUE=DATE:20260615
-SUMMARY:Watch for re-tender: FGW Drahterodierung WH
-DESCRIPTION:Contract ends (estimate): 2026-12-14 (start + duration)\nBuyer:
-  FGW Forschungsgemeinschaft Werkzeuge und Werkstoffe e. V.\, Remscheid\nIn
- cumbent: United Machining Germany GmbH\nAwarded value: EUR 151 k\nAward no
- tice: https://ted.europa.eu/en/notice/-/detail/665434-2026
-URL:https://ted.europa.eu/en/notice/-/detail/665434-2026
-END:VEVENT
-BEGIN:VEVENT
-UID:424505-2026@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260615
-DTEND;VALUE=DATE:20260616
-SUMMARY:Watch for re-tender: Beschaffung einer Stanz-Laser-Maschine sowie e
- iner Blechbiegema-schine inkl. Lieferung\, Montage und Inbetriebnahme
-DESCRIPTION:Contract ends (estimate): 2026-12-15 (end date in notice)\nBuye
- r: BIBA - Bremer Institut für Produktion und Logistik GmbH\, For-schungsg
- ruppe Interdisziplinäre Energieforschung\, Bremen\nIncumbent: not publish
- ed\nAward notice: https://ted.europa.eu/en/notice/-/detail/424505-2026
-URL:https://ted.europa.eu/en/notice/-/detail/424505-2026
-END:VEVENT
-BEGIN:VEVENT
-UID:528743-2026@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260615
-DTEND;VALUE=DATE:20260616
-SUMMARY:Watch for re-tender: Ersatzneubau der Staatlichen Berufsschule in R
- egen mit FOS: Trockenkammer
-DESCRIPTION:Contract ends (estimate): 2026-12-15 (end date in notice)\nBuye
- r: Landkreis Regen\, Regen\nIncumbent: LAUBER GmbH\nAward notice: https://
- ted.europa.eu/en/notice/-/detail/528743-2026
-URL:https://ted.europa.eu/en/notice/-/detail/528743-2026
-END:VEVENT
-BEGIN:VEVENT
-UID:555278-2026@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260615
-DTEND;VALUE=DATE:20260616
-SUMMARY:Watch for re-tender: Ersatzneubau der Staatlichen Berufsschule in R
- egen mit FOS: Standardmaschinen Metallbearbeitung - Teil 1
-DESCRIPTION:Contract ends (estimate): 2026-12-15 (end date in notice)\nBuye
- r: Landkreis Regen\, Regen\nIncumbent: FPS Werkzeugmaschinen GmbH\nAward n
- otice: https://ted.europa.eu/en/notice/-/detail/555278-2026
-URL:https://ted.europa.eu/en/notice/-/detail/555278-2026
-END:VEVENT
-BEGIN:VEVENT
-UID:591166-2026@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260615
-DTEND;VALUE=DATE:20260616
-SUMMARY:Watch for re-tender: Ersatzneubau der Staatlichen Berufsschule in R
- egen mit FOS: Laserschneider
-DESCRIPTION:Contract ends (estimate): 2026-12-15 (end date in notice)\nBuye
- r: Landkreis Regen\, Regen\nIncumbent: cameolaser GmbH\nAward notice: http
- s://ted.europa.eu/en/notice/-/detail/591166-2026
-URL:https://ted.europa.eu/en/notice/-/detail/591166-2026
-END:VEVENT
-BEGIN:VEVENT
-UID:602464-2026@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260615
-DTEND;VALUE=DATE:20260616
-SUMMARY:Watch for re-tender: Ersatzneubau der Staatlichen Berufsschule in R
- egen mit FOS: Standardmaschinen Metallbearbeitung - Teil 2
-DESCRIPTION:Contract ends (estimate): 2026-12-15 (end date in notice)\nBuye
- r: Landkreis Regen\, Regen\nIncumbent: WEILER Werkzeugmaschinen GmbH\nAwar
- d notice: https://ted.europa.eu/en/notice/-/detail/602464-2026
-URL:https://ted.europa.eu/en/notice/-/detail/602464-2026
-END:VEVENT
-BEGIN:VEVENT
-UID:649949-2026@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260615
-DTEND;VALUE=DATE:20260616
-SUMMARY:Watch for re-tender: Beschaffung einer begehbaren Klimakammer - X/U
- 2CE/VA019/MB590
-DESCRIPTION:Contract ends (estimate): 2026-12-15 (end date in notice)\nBuye
- r: Bundesamt für Ausrüstung\, Informationstechnik und Nutzung der Bundes
- wehr\, Koblenz\nIncumbent: Weiss Technik GmbH\nAwarded value: EUR 389 k\nA
- ward notice: https://ted.europa.eu/en/notice/-/detail/649949-2026
-URL:https://ted.europa.eu/en/notice/-/detail/649949-2026
-END:VEVENT
-BEGIN:VEVENT
-UID:784603-2026@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260615
-DTEND;VALUE=DATE:20260616
-SUMMARY:Watch for re-tender: Lieferung Wäschereitechnik für die allg. Jus
- tiz
-DESCRIPTION:Contract ends (estimate): 2026-12-15 (end date in notice)\nBuye
- r: Justizvollzugsanstalt Chemnitz\, Chemnitz\nIncumbent: not published\nAw
- ard notice: https://ted.europa.eu/en/notice/-/detail/784603-2026
-URL:https://ted.europa.eu/en/notice/-/detail/784603-2026
-END:VEVENT
-BEGIN:VEVENT
-UID:812414-2026@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260615
-DTEND;VALUE=DATE:20260616
-SUMMARY:Watch for re-tender: Bekanntmachung vergebener Auftrag Schneecontai
- ner + Aufbau und Anschluss
-DESCRIPTION:Contract ends (estimate): 2026-12-15 (end date in notice)\nBuye
- r: Gemeindeverwaltung Masserberg\, Masserberg\nIncumbent: Technoalpin Deut
- schland GmbH\nAwarded value: EUR 1.0 M\nAward notice: https://ted.europa.e
- u/en/notice/-/detail/812414-2026
-URL:https://ted.europa.eu/en/notice/-/detail/812414-2026
-END:VEVENT
-BEGIN:VEVENT
-UID:154751-2026@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260618
-DTEND;VALUE=DATE:20260619
-SUMMARY:Watch for re-tender: Fertigungssystem zur Verarbeitung von thermopl
- astischen Tapes zur Realisierung endkonturnaher Lagenpakete und Wickelkör
- pern
-DESCRIPTION:Contract ends (estimate): 2026-12-18 (end date in notice)\nBuye
- r: Technische Universität Chemnitz\, Chemnitz\nIncumbent: AFPT GmbH\nAwar
- ded value: EUR 1\nAward notice: https://ted.europa.eu/en/notice/-/detail/1
- 54751-2026
-URL:https://ted.europa.eu/en/notice/-/detail/154751-2026
-END:VEVENT
-BEGIN:VEVENT
-UID:538396-2024@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260618
-DTEND;VALUE=DATE:20260619
-SUMMARY:Watch for re-tender: Lieferung und Installation einer Forschungsanl
- age zur Herstellung technischer Textilien
-DESCRIPTION:Contract ends (estimate): 2026-12-18 (end date in notice)\nBuye
- r: Technische Universität Chemnitz\, Chemnitz\nIncumbent: Technitex Sachs
- en GmbH\nAward notice: https://ted.europa.eu/en/notice/-/detail/538396-202
- 4
-URL:https://ted.europa.eu/en/notice/-/detail/538396-2024
-END:VEVENT
-BEGIN:VEVENT
-UID:550795-2024@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260618
-DTEND;VALUE=DATE:20260619
-SUMMARY:Watch for re-tender: "Black Line" Pilotanlage (BLP)
-DESCRIPTION:Contract ends (estimate): 2026-12-18 (end date in notice)\nBuye
- r: Technische Universität Chemnitz\, Chemnitz\nIncumbent: Dienes Apparate
- bau GmbH\nAward notice: https://ted.europa.eu/en/notice/-/detail/550795-20
- 24
-URL:https://ted.europa.eu/en/notice/-/detail/550795-2024
-END:VEVENT
-BEGIN:VEVENT
-UID:614004-2024@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260618
-DTEND;VALUE=DATE:20260619
-SUMMARY:Watch for re-tender: Forschungsanlage zur kontinuierlichen Herstell
- ung von endlosfaserverstärkten\, thermoplastischen Mehrlagenverbundprofil
- en
-DESCRIPTION:Contract ends (estimate): 2026-12-18 (end date in notice)\nBuye
- r: Technische Universität Chemnitz\, Chemnitz\nIncumbent: Teubert Maschin
- enbau GmbH\nAward notice: https://ted.europa.eu/en/notice/-/detail/614004-
- 2024
-URL:https://ted.europa.eu/en/notice/-/detail/614004-2024
-END:VEVENT
-BEGIN:VEVENT
-UID:720229-2025@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260618
-DTEND;VALUE=DATE:20260619
-SUMMARY:Watch for re-tender: Kinematikmoldingsystem
-DESCRIPTION:Contract ends (estimate): 2026-12-18 (end date in notice)\nBuye
- r: Technische Universität Chemnitz\, Chemnitz\nIncumbent: not published\n
- Award notice: https://ted.europa.eu/en/notice/-/detail/720229-2025
-URL:https://ted.europa.eu/en/notice/-/detail/720229-2025
-END:VEVENT
-BEGIN:VEVENT
-UID:859453-2025@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260618
-DTEND;VALUE=DATE:20260619
-SUMMARY:Watch for re-tender: Kinematikmoldingsystem
-DESCRIPTION:Contract ends (estimate): 2026-12-18 (end date in notice)\nBuye
- r: Technische Universität Chemnitz\, Chemnitz\nIncumbent: Fill Gesellscha
- ft m.b.H.\nAwarded value: EUR 1\nAward notice: https://ted.europa.eu/en/no
- tice/-/detail/859453-2025
-URL:https://ted.europa.eu/en/notice/-/detail/859453-2025
-END:VEVENT
-BEGIN:VEVENT
 UID:795660-2024@retender-radar
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20260619
@@ -1361,6 +1160,19 @@ DESCRIPTION:Contract ends (estimate): 2027-04-30 (end date in notice)\nBuye
 URL:https://ted.europa.eu/en/notice/-/detail/797795-2026
 END:VEVENT
 BEGIN:VEVENT
+UID:872829-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20261030
+DTEND;VALUE=DATE:20261031
+SUMMARY:Watch for re-tender: Lieferung\, Installation und Inbetriebnahme Sc
+ hneckenpresse Kläranlage Staßfurt
+DESCRIPTION:Contract ends (estimate): 2027-04-30 (end date in notice)\nBuye
+ r: Wasser- und Abwasserzweckverband "Bode Wipper"\, Staßfurt\nIncumbent: 
+ IEA MTI Engineering GmbH\nAward notice: https://ted.europa.eu/en/notice/-/
+ detail/872829-2026
+URL:https://ted.europa.eu/en/notice/-/detail/872829-2026
+END:VEVENT
+BEGIN:VEVENT
 UID:214447-2026@retender-radar
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20261101
@@ -1595,6 +1407,17 @@ DESCRIPTION:Contract ends (estimate): 2027-06-11 (start + duration)\nBuyer:
  mbH & Co. KG\nAward notice: https://ted.europa.eu/en/notice/-/detail/63417
  6-2026
 URL:https://ted.europa.eu/en/notice/-/detail/634176-2026
+END:VEVENT
+BEGIN:VEVENT
+UID:874188-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20261215
+DTEND;VALUE=DATE:20261216
+SUMMARY:Watch for re-tender: ScanClime Klimageräte Tierhaus 5
+DESCRIPTION:Contract ends (estimate): 2027-06-15 (start + duration)\nBuyer:
+  Universitätsklinikum Jena\, Jena\nIncumbent: SCANBUR A/S\nAward notice: 
+ https://ted.europa.eu/en/notice/-/detail/874188-2026
+URL:https://ted.europa.eu/en/notice/-/detail/874188-2026
 END:VEVENT
 BEGIN:VEVENT
 UID:579551-2026@retender-radar
@@ -1841,6 +1664,19 @@ DESCRIPTION:Contract ends (estimate): 2027-07-24 (start + duration)\nBuyer:
 URL:https://ted.europa.eu/en/notice/-/detail/207778-2026
 END:VEVENT
 BEGIN:VEVENT
+UID:875500-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270124
+DTEND;VALUE=DATE:20270125
+SUMMARY:Watch for re-tender: X-ray based measurement system (IPMS-MRS10.1) 
+ - PR1114595-2480-P
+DESCRIPTION:Contract ends (estimate): 2027-07-24 (start + duration)\nBuyer:
+  Fraunhofer-Gesellschaft - Einkauf B12\, München\nIncumbent: TELTEC Semic
+ onductor Technic GmbH\nAward notice: https://ted.europa.eu/en/notice/-/det
+ ail/875500-2026
+URL:https://ted.europa.eu/en/notice/-/detail/875500-2026
+END:VEVENT
+BEGIN:VEVENT
 UID:647672-2026@retender-radar
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270130
@@ -1877,6 +1713,31 @@ DESCRIPTION:Contract ends (estimate): 2027-07-31 (end date in notice)\nBuye
  r: Fraport AG\, Frankfurt am Main\nIncumbent: not published\nFramework agr
  eement\nAward notice: https://ted.europa.eu/en/notice/-/detail/81118-2025
 URL:https://ted.europa.eu/en/notice/-/detail/81118-2025
+END:VEVENT
+BEGIN:VEVENT
+UID:871533-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
+SUMMARY:Watch for re-tender: Erweiterung Membransatz Kläranlage - Lieferun
+ g und Einbau
+DESCRIPTION:Contract ends (estimate): 2027-07-31 (end date in notice)\nBuye
+ r: Stadtwerke Schramberg Eigenbetrieb Abwasserbehandlung e.K.\, Schramberg
+ \nIncumbent: VEOLIA WTS Germany GmbH\nAwarded value: EUR 199 k\nAward noti
+ ce: https://ted.europa.eu/en/notice/-/detail/871533-2026
+URL:https://ted.europa.eu/en/notice/-/detail/871533-2026
+END:VEVENT
+BEGIN:VEVENT
+UID:875379-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270210
+DTEND;VALUE=DATE:20270211
+SUMMARY:Watch for re-tender: Probe-station for 2.5D/3D memory device testin
+ g (IPMS-CNT01.1) - PR1035458-2480-P
+DESCRIPTION:Contract ends (estimate): 2027-08-10 (start + duration)\nBuyer:
+  Fraunhofer-Gesellschaft - Einkauf B12\, München\nIncumbent: ATV Systems 
+ GmbH\nAward notice: https://ted.europa.eu/en/notice/-/detail/875379-2026
+URL:https://ted.europa.eu/en/notice/-/detail/875379-2026
 END:VEVENT
 BEGIN:VEVENT
 UID:573870-2026@retender-radar
@@ -2522,6 +2383,28 @@ DESCRIPTION:Contract ends (estimate): 2027-12-15 (end date in notice)\nBuye
 URL:https://ted.europa.eu/en/notice/-/detail/647842-2025
 END:VEVENT
 BEGIN:VEVENT
+UID:870983-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270615
+DTEND;VALUE=DATE:20270616
+SUMMARY:Watch for re-tender: FIB & SEM system (HHI-01) - PR1216644-3220-P
+DESCRIPTION:Contract ends (estimate): 2027-12-15 (start + duration)\nBuyer:
+  Fraunhofer-Gesellschaft - Einkauf B12\, München\nIncumbent: TESCAN GmbH\
+ nAward notice: https://ted.europa.eu/en/notice/-/detail/870983-2026
+URL:https://ted.europa.eu/en/notice/-/detail/870983-2026
+END:VEVENT
+BEGIN:VEVENT
+UID:871990-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270615
+DTEND;VALUE=DATE:20270616
+SUMMARY:Watch for re-tender: PVD-Cluster (ISIT-04.1) - PR1207958-2390-P
+DESCRIPTION:Contract ends (estimate): 2027-12-15 (start + duration)\nBuyer:
+  Fraunhofer-Gesellschaft - Einkauf B12\, München\nIncumbent: Evatec Europ
+ e GmbH\nAward notice: https://ted.europa.eu/en/notice/-/detail/871990-2026
+URL:https://ted.europa.eu/en/notice/-/detail/871990-2026
+END:VEVENT
+BEGIN:VEVENT
 UID:742844-2026@retender-radar
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270617
@@ -3030,6 +2913,18 @@ DESCRIPTION:Contract ends (estimate): 2028-05-31 (end date in notice)\nBuye
  sser GmbH\nAward notice: https://ted.europa.eu/en/notice/-/detail/45354-20
  26
 URL:https://ted.europa.eu/en/notice/-/detail/45354-2026
+END:VEVENT
+BEGIN:VEVENT
+UID:872104-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20271201
+DTEND;VALUE=DATE:20271202
+SUMMARY:Watch for re-tender: Tandem-Unterflur-Radsatz-Drehmaschine (URD) f
+ ür das Werk Düsseldorf\, DB Regio AG
+DESCRIPTION:Contract ends (estimate): 2028-05-31 (end date in notice)\nBuye
+ r: DB Regio AG (Bukr 12)\, Frankfurt am Main\nIncumbent: HEGENSCHEIDT-MFD 
+ GmbH\nAward notice: https://ted.europa.eu/en/notice/-/detail/872104-2026
+URL:https://ted.europa.eu/en/notice/-/detail/872104-2026
 END:VEVENT
 BEGIN:VEVENT
 UID:339140-2024@retender-radar

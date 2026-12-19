@@ -5,84 +5,6 @@ CALSCALE:GREGORIAN
 X-WR-CALNAME:Re-tender Radar: Sewage\, refuse\, cleaning and environmental 
  services (Belgium)
 BEGIN:VEVENT
-UID:164005-2026@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260615
-DTEND;VALUE=DATE:20260616
-SUMMARY:Watch for re-tender: Collectes sélectives des déchets de l'Admini
- stration et autres bâtiments communaux pour l'année 2026\, reconductible
-  tacitement 3 fois
-DESCRIPTION:Contract ends (estimate): 2026-12-15 (start + duration)\nBuyer:
-  Commune de Saint-Josse-ten-Noode\, Saint-Josse-ten-Noode\\Sint-Joost-ten-
- Node\nIncumbent: Bruxelles - Propreté\, Agence régionale pour la propret
- é\nAwarded value: EUR 1.5 M\nAward notice: https://ted.europa.eu/en/notic
- e/-/detail/164005-2026
-URL:https://ted.europa.eu/en/notice/-/detail/164005-2026
-END:VEVENT
-BEGIN:VEVENT
-UID:659373-2026@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260615
-DTEND;VALUE=DATE:20260616
-SUMMARY:Watch for re-tender: Nettoyage des bâtiments scolaires
-DESCRIPTION:Contract ends (estimate): 2026-12-15 (start + duration)\nBuyer:
-  Groupe Scolaire Don Bosco\, Woluwe-Saint-Lambert\nIncumbent: Zikou Houssa
- in\, M&G Cleaning\nAwarded value: EUR 17 M\nAward notice: https://ted.euro
- pa.eu/en/notice/-/detail/659373-2026
-URL:https://ted.europa.eu/en/notice/-/detail/659373-2026
-END:VEVENT
-BEGIN:VEVENT
-UID:12643-2025@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260616
-DTEND;VALUE=DATE:20260617
-SUMMARY:Watch for re-tender: Capacity building in pollinator taxonomy
-DESCRIPTION:Contract ends (estimate): 2026-12-16 (start + duration)\nBuyer:
-  European Commission\, DG ENV - Environment\, Brussels\nIncumbent: UK CENT
- RE FOR ECOLOGY & HYDROLOGY\nAwarded value: EUR 300 k\nAward notice: https:
- //ted.europa.eu/en/notice/-/detail/12643-2025
-URL:https://ted.europa.eu/en/notice/-/detail/12643-2025
-END:VEVENT
-BEGIN:VEVENT
-UID:54502-2026@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260616
-DTEND;VALUE=DATE:20260617
-SUMMARY:Watch for re-tender: ARC-25-0058 - Vrijmaken van uitwateringen en v
- eersteigers d.m.v. slibslepen in de Beneden-Durme – Afdeling Regio Centr
- aal\, district 1
-DESCRIPTION:Contract ends (estimate): 2026-12-16 (start + duration)\nBuyer:
-  De Vlaamse Waterweg nv\, Hasselt\nIncumbent: GHENT DREDGING\nAwarded valu
- e: EUR 267 k\nFramework agreement\nAward notice: https://ted.europa.eu/en/
- notice/-/detail/54502-2026
-URL:https://ted.europa.eu/en/notice/-/detail/54502-2026
-END:VEVENT
-BEGIN:VEVENT
-UID:860177-2025@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260617
-DTEND;VALUE=DATE:20260618
-SUMMARY:Watch for re-tender: Schoonmaken van ontmoetingscentra - voorbehoud
- en opdracht (heraanbesteding)
-DESCRIPTION:Contract ends (estimate): 2026-12-17 (start + duration)\nBuyer:
-  Stad Ieper\, Ieper\nIncumbent: Consortium Argos vzw/Westlandia vzw\nAward
- ed value: EUR 357 k\nAward notice: https://ted.europa.eu/en/notice/-/detai
- l/860177-2025
-URL:https://ted.europa.eu/en/notice/-/detail/860177-2025
-END:VEVENT
-BEGIN:VEVENT
-UID:6027-2026@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260618
-DTEND;VALUE=DATE:20260619
-SUMMARY:Watch for re-tender: Marché de services de nettoyage
-DESCRIPTION:Contract ends (estimate): 2026-12-18 (start + duration)\nBuyer:
-  Institut du Sacré-Coeur ASBL\, Nivelles\nIncumbent: CLEAN-UP\, KOSE CLEA
- NING\nAwarded value: EUR 46 k\nAward notice: https://ted.europa.eu/en/noti
- ce/-/detail/6027-2026
-URL:https://ted.europa.eu/en/notice/-/detail/6027-2026
-END:VEVENT
-BEGIN:VEVENT
 UID:21933-2025@retender-radar
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20260620
@@ -877,6 +799,18 @@ DESCRIPTION:Contract ends (estimate): 2027-04-02 (end date in notice)\nBuye
 URL:https://ted.europa.eu/en/notice/-/detail/307282-2024
 END:VEVENT
 BEGIN:VEVENT
+UID:883737-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20261004
+DTEND;VALUE=DATE:20261005
+SUMMARY:Watch for re-tender: Natuurinrichting met rietaanplant Krekeldijk
+DESCRIPTION:Contract ends (estimate): 2027-04-04 (end date in notice)\nBuye
+ r: Haven van Antwerpen-Brugge\, NV van publiek recht\, Antwerpen\nIncumben
+ t: Smet Aannemingen bv\nAwarded value: EUR 1.0 M\nAward notice: https://te
+ d.europa.eu/en/notice/-/detail/883737-2026
+URL:https://ted.europa.eu/en/notice/-/detail/883737-2026
+END:VEVENT
+BEGIN:VEVENT
 UID:676576-2026@retender-radar
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20261009
@@ -1561,6 +1495,21 @@ DESCRIPTION:Contract ends (estimate): 2027-11-13 (start + duration)\nBuyer:
 URL:https://ted.europa.eu/en/notice/-/detail/725769-2024
 END:VEVENT
 BEGIN:VEVENT
+UID:869143-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270513
+DTEND;VALUE=DATE:20270514
+SUMMARY:Watch for re-tender: Direction des routes du Luxembourg - Bail d’
+ entretien des aires de repos autoroutières - Mise en place et gestion sé
+ lective des déchets\, entretien de la végétation\, dératisation e
+DESCRIPTION:Contract ends (estimate): 2027-11-13 (start + duration)\nBuyer:
+  SOFICO (Société Wallonne de Financement Complémentaire des Infrastruct
+ ures)\, Angleur\nIncumbent: SOTRAPLANT Travaux Routiers\nAwarded value: EU
+ R 2.9 M\nFramework agreement\nAward notice: https://ted.europa.eu/en/notic
+ e/-/detail/869143-2026
+URL:https://ted.europa.eu/en/notice/-/detail/869143-2026
+END:VEVENT
+BEGIN:VEVENT
 UID:814514-2026@retender-radar
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270516
@@ -1635,6 +1584,47 @@ DESCRIPTION:Contract ends (estimate): 2027-12-11 (start + duration)\nBuyer:
 URL:https://ted.europa.eu/en/notice/-/detail/17720-2025
 END:VEVENT
 BEGIN:VEVENT
+UID:873613-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270611
+DTEND;VALUE=DATE:20270612
+SUMMARY:Watch for re-tender: ARC-26-0028 - Raamovereenkomst voor de afvoer 
+ en verwerking van grond en bagger- en ruimingsspecie
+DESCRIPTION:Contract ends (estimate): 2027-12-11 (start + duration)\nBuyer:
+  De Vlaamse Waterweg nv\, Hasselt\nIncumbent: DEME Environmental NV\nAward
+ ed value: EUR 3.0 M\nFramework agreement\nAward notice: https://ted.europa
+ .eu/en/notice/-/detail/873613-2026
+URL:https://ted.europa.eu/en/notice/-/detail/873613-2026
+END:VEVENT
+BEGIN:VEVENT
+UID:879519-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270616
+DTEND;VALUE=DATE:20270617
+SUMMARY:Watch for re-tender: Verwijderen van zwerfvuil\, drijvend vuil en a
+ ndere obstakels in en om de bevaarbare waterlopen van district 5 : Kanalen
+ -Oost. Raamovereenkomst.
+DESCRIPTION:Contract ends (estimate): 2027-12-16 (start + duration)\nBuyer:
+  De Vlaamse Waterweg nv\, Hasselt\nIncumbent: nv Anrob\nAwarded value: EUR
+  800 k\nFramework agreement\nAward notice: https://ted.europa.eu/en/notice
+ /-/detail/879519-2026
+URL:https://ted.europa.eu/en/notice/-/detail/879519-2026
+END:VEVENT
+BEGIN:VEVENT
+UID:879627-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270616
+DTEND;VALUE=DATE:20270617
+SUMMARY:Watch for re-tender: Verwijderen van zwerfvuil\, drijvend vuil en a
+ ndere obstakels in en om de bevaarbare waterlopen van district 6 : Kanalen
+ -West. Raamovereenkomst.
+DESCRIPTION:Contract ends (estimate): 2027-12-16 (start + duration)\nBuyer:
+  De Vlaamse Waterweg nv\, Hasselt\nIncumbent: nv Krinkels\nAwarded value: 
+ EUR 800 k\nFramework agreement\nAward notice: https://ted.europa.eu/en/not
+ ice/-/detail/879627-2026
+URL:https://ted.europa.eu/en/notice/-/detail/879627-2026
+END:VEVENT
+BEGIN:VEVENT
 UID:166533-2025@retender-radar
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270617
@@ -1647,6 +1637,19 @@ DESCRIPTION:Contract ends (estimate): 2027-12-17 (start + duration)\nBuyer:
   INSTELLING VOOR TECHNOLOGISCH ONDERZOEK N.V.\nAwarded value: EUR 400 k\nA
  ward notice: https://ted.europa.eu/en/notice/-/detail/166533-2025
 URL:https://ted.europa.eu/en/notice/-/detail/166533-2025
+END:VEVENT
+BEGIN:VEVENT
+UID:884480-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270617
+DTEND;VALUE=DATE:20270618
+SUMMARY:Watch for re-tender: Juridisch technische ondersteuning Omzetting E
+ uropese bodemrichtlijn naar Vlaams beleid
+DESCRIPTION:Contract ends (estimate): 2027-12-17 (start + duration)\nBuyer:
+  Openbare Vlaamse Afvalstoffenmaatschappij\, Mechelen\nIncumbent: SERTIUS\
+ nAwarded value: EUR 411 k\nAward notice: https://ted.europa.eu/en/notice/-
+ /detail/884480-2026
+URL:https://ted.europa.eu/en/notice/-/detail/884480-2026
 END:VEVENT
 BEGIN:VEVENT
 UID:328489-2025@retender-radar
@@ -2828,5 +2831,33 @@ DESCRIPTION:Contract ends (estimate): 2028-06-07 (start + duration)\nBuyer:
   CLEAN\nAwarded value: EUR 1.2 M\nAward notice: https://ted.europa.eu/en/n
  otice/-/detail/258707-2025
 URL:https://ted.europa.eu/en/notice/-/detail/258707-2025
+END:VEVENT
+BEGIN:VEVENT
+UID:122000-2024@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20271216
+DTEND;VALUE=DATE:20271217
+SUMMARY:Watch for re-tender: 2024-004-ACCORD-CADRE DE SERVICES (ACCOMPAGNÉ
+ S DE FOURNITURES CONNEXES – LOT 02) AYANT POUR OBJET LA VALORISATION DES
+  DÉCHETS VERTS (LOT 01) ET LA FOURNITURE DE COMPOST DE QUALITÉ
+DESCRIPTION:Contract ends (estimate): 2028-06-16 (start + duration (unit gu
+ essed))\nBuyer: Tibi - Société coopérative - Intercommunale - Entrepris
+ e publique de Gestion intégrée des Déchets\, Couillet\nIncumbent: Sede 
+ Benelux\nFramework agreement\nAward notice: https://ted.europa.eu/en/notic
+ e/-/detail/122000-2024
+URL:https://ted.europa.eu/en/notice/-/detail/122000-2024
+END:VEVENT
+BEGIN:VEVENT
+UID:453107-2024@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20271217
+DTEND;VALUE=DATE:20271218
+SUMMARY:Watch for re-tender: Raamovereenkomst verwerking bodemmateriaal B-t
+ op
+DESCRIPTION:Contract ends (estimate): 2028-06-17 (start + duration (unit gu
+ essed))\nBuyer: Stad Hasselt\, Hasselt\nIncumbent: GRC ZOLDER\nAwarded val
+ ue: EUR 640 k\nFramework agreement\nAward notice: https://ted.europa.eu/en
+ /notice/-/detail/453107-2024
+URL:https://ted.europa.eu/en/notice/-/detail/453107-2024
 END:VEVENT
 END:VCALENDAR

@@ -87,6 +87,18 @@ DESCRIPTION:Contract ends (estimate): 2027-09-06 (start + duration)\nBuyer:
 URL:https://ted.europa.eu/en/notice/-/detail/775115-2024
 END:VEVENT
 BEGIN:VEVENT
+UID:882781-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270314
+DTEND;VALUE=DATE:20270315
+SUMMARY:Watch for re-tender: Critical Raw Materials heatmap
+DESCRIPTION:Contract ends (estimate): 2027-09-14 (start + duration)\nBuyer:
+  EUROPEAN INVESTMENT BANK\, Luxembourg\nIncumbent: The Boston Consulting G
+ roup BV/SR\nAwarded value: EUR 1.0 M\nAward notice: https://ted.europa.eu/
+ en/notice/-/detail/882781-2026
+URL:https://ted.europa.eu/en/notice/-/detail/882781-2026
+END:VEVENT
+BEGIN:VEVENT
 UID:601466-2026@retender-radar
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270414

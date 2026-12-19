@@ -4,127 +4,6 @@ PRODID:-//ArvtekEarn//Re-tender Radar//EN
 CALSCALE:GREGORIAN
 X-WR-CALNAME:Re-tender Radar: Transport equipment (France)
 BEGIN:VEVENT
-UID:200022-2026@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260614
-DTEND;VALUE=DATE:20260615
-SUMMARY:Watch for re-tender: ACHAT DE VEHICULES NEUFS AU PROFIT DE LA VILLE
-  DU LAMENTIN LOTS 4 ET 6
-DESCRIPTION:Contract ends (estimate): 2026-12-14 (start + duration)\nBuyer:
-  Mairie du Lamentin\, Lamentin\nIncumbent: SORELOC SAS\nAwarded value: EUR
-  50 k\nAward notice: https://ted.europa.eu/en/notice/-/detail/200022-2026
-URL:https://ted.europa.eu/en/notice/-/detail/200022-2026
-END:VEVENT
-BEGIN:VEVENT
-UID:19596-2026@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260615
-DTEND;VALUE=DATE:20260616
-SUMMARY:Watch for re-tender: Fourniture de pièces de rechange et prestatio
- ns d'entretien et de réparation de matériels de viabilité hivernale
-DESCRIPTION:Contract ends (estimate): 2026-12-15 (start + duration)\nBuyer:
-  Collectivité européenne d'Alsace\, STRASBOURG\nIncumbent: BUCHER MUNICI
- PAL COUDES SARL\, SAS VILLETON\, EUROPE SERVICE SAS\, ACOMETIS\nAwarded va
- lue: EUR 1.8 M\nFramework agreement\nAward notice: https://ted.europa.eu/e
- n/notice/-/detail/19596-2026
-URL:https://ted.europa.eu/en/notice/-/detail/19596-2026
-END:VEVENT
-BEGIN:VEVENT
-UID:215628-2025@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260615
-DTEND;VALUE=DATE:20260616
-SUMMARY:Watch for re-tender: ACQUISITION DE PNEUMATIQUES VL ET SERVICES CON
- NEXES
-DESCRIPTION:Contract ends (estimate): 2026-12-15 (end date in notice)\nBuye
- r: SDIS (17)\, Perigny\nIncumbent: EUROMASTER\nAwarded value: EUR 83 k\nFr
- amework agreement\nAward notice: https://ted.europa.eu/en/notice/-/detail/
- 215628-2025
-URL:https://ted.europa.eu/en/notice/-/detail/215628-2025
-END:VEVENT
-BEGIN:VEVENT
-UID:839573-2025@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260615
-DTEND;VALUE=DATE:20260616
-SUMMARY:Watch for re-tender: Fourniture et livraison de pièces détachées
-  génériques pour matériels agricoles et travaux publics
-DESCRIPTION:Contract ends (estimate): 2026-12-15 (start + duration)\nBuyer:
-  DEPARTEMENT DE L'AVEYRON\, Rodez cedex\nIncumbent: ETS LAGARRIGUE SAS\nAw
- arded value: EUR 400 k\nFramework agreement\nAward notice: https://ted.eur
- opa.eu/en/notice/-/detail/839573-2025
-URL:https://ted.europa.eu/en/notice/-/detail/839573-2025
-END:VEVENT
-BEGIN:VEVENT
-UID:845875-2025@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260615
-DTEND;VALUE=DATE:20260616
-SUMMARY:Watch for re-tender: Fourniture de produits para-peinture pour les 
- formations carrosserie automobile de la CMA Hauts-de- France
-DESCRIPTION:Contract ends (estimate): 2026-12-15 (start + duration)\nBuyer:
-  CMAR Hauts de France\, LILLE\nIncumbent: THERY MAGNIER\nAwarded value: EU
- R 200 k\nFramework agreement\nAward notice: https://ted.europa.eu/en/notic
- e/-/detail/845875-2025
-URL:https://ted.europa.eu/en/notice/-/detail/845875-2025
-END:VEVENT
-BEGIN:VEVENT
-UID:52834-2026@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260616
-DTEND;VALUE=DATE:20260617
-SUMMARY:Watch for re-tender: Acquisition de mobiliers urbains emblématique
- s
-DESCRIPTION:Contract ends (estimate): 2026-12-16 (start + duration)\nBuyer:
-  Commune de Talence\, Talence cedex\nIncumbent: Groupement SARL PROVILLE (
- mandataire) - SARL MOBIPOSE (co-traitant)\nAwarded value: EUR 900 k\nFrame
- work agreement\nAward notice: https://ted.europa.eu/en/notice/-/detail/528
- 34-2026
-URL:https://ted.europa.eu/en/notice/-/detail/52834-2026
-END:VEVENT
-BEGIN:VEVENT
-UID:8279-2026@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260616
-DTEND;VALUE=DATE:20260617
-SUMMARY:Watch for re-tender: Fourniture et livraison de pièces détachées
-  pour débroussailleuses portées pour le Département de la Creuse
-DESCRIPTION:Contract ends (estimate): 2026-12-16 (start + duration)\nBuyer:
-  CONSEIL DEPARTEMENTAL DE LA CREUSE\, Gueret\nIncumbent: SAS NOREMAT\, ALA
- MO GROUP AGRICULTURE FRANCE - FORGES GORCE\nAwarded value: EUR 1.8 M\nFram
- ework agreement\nAward notice: https://ted.europa.eu/en/notice/-/detail/82
- 79-2026
-URL:https://ted.europa.eu/en/notice/-/detail/8279-2026
-END:VEVENT
-BEGIN:VEVENT
-UID:527196-2025@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260617
-DTEND;VALUE=DATE:20260618
-SUMMARY:Watch for re-tender: Fournitures de pièces détachées\, prestatio
- ns de maintenance et réparations mécaniques pour véhicules légers\, ut
- ilitaires et poids lourds toutes marques de la Métropole et de la Vi
-DESCRIPTION:Contract ends (estimate): 2026-12-17 (start + duration)\nBuyer:
-  Orléans Métropole / Mairie d'Orléans\, Orléans / Orleans\nIncumbent: 
- ATAC PIECES AUTO SAS\, ALLIANCE AUTOMOTIVE\nAwarded value: EUR 8.6 M\nFram
- ework agreement\nAward notice: https://ted.europa.eu/en/notice/-/detail/52
- 7196-2025
-URL:https://ted.europa.eu/en/notice/-/detail/527196-2025
-END:VEVENT
-BEGIN:VEVENT
-UID:859852-2025@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260617
-DTEND;VALUE=DATE:20260618
-SUMMARY:Watch for re-tender: Fourniture et pose de pneumatiques et prestati
- ons associées pour les véhicules du Département de l'Aude
-DESCRIPTION:Contract ends (estimate): 2026-12-17 (start + duration)\nBuyer:
-  Département de l'Aude\, CARCASSONNE CEDEX 9\nIncumbent: SAS EUROMASTER F
- RANCE\, SAS BELOTTI PNEUS\, SAS GASTOU PNEUS\nAwarded value: EUR 258 k\nAw
- ard notice: https://ted.europa.eu/en/notice/-/detail/859852-2025
-URL:https://ted.europa.eu/en/notice/-/detail/859852-2025
-END:VEVENT
-BEGIN:VEVENT
 UID:356996-2025@retender-radar
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20260619
@@ -3071,6 +2950,19 @@ DESCRIPTION:Contract ends (estimate): 2027-07-01 (start + duration)\nBuyer:
 URL:https://ted.europa.eu/en/notice/-/detail/705318-2026
 END:VEVENT
 BEGIN:VEVENT
+UID:882228-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:Watch for re-tender: Fourniture de six simulateurs de conduite d'en
+ gins avec solution pédagogique intégrée
+DESCRIPTION:Contract ends (estimate): 2027-07-01 (start + duration)\nBuyer:
+  LYCEE DES METIERS BLAISE PASCAL\, Saint Jean D'Angely\nIncumbent: GROUPE 
+ ATELIERS DE VILLETANEUSE\nAwarded value: EUR 309 k\nAward notice: https://
+ ted.europa.eu/en/notice/-/detail/882228-2026
+URL:https://ted.europa.eu/en/notice/-/detail/882228-2026
+END:VEVENT
+BEGIN:VEVENT
 UID:518159-2026@retender-radar
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270102
@@ -5204,6 +5096,19 @@ DESCRIPTION:Contract ends (estimate): 2027-12-05 (start + duration)\nBuyer:
 URL:https://ted.europa.eu/en/notice/-/detail/372997-2025
 END:VEVENT
 BEGIN:VEVENT
+UID:874300-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270607
+DTEND;VALUE=DATE:20270608
+SUMMARY:Watch for re-tender: FOURNITURE DE VEHICULE TOUT USAGE COMPACT (CH
+ ÂSSIS + EQUIPEMENT)
+DESCRIPTION:Contract ends (estimate): 2027-12-07 (end date in notice)\nBuye
+ r: SERVICE D'INCENDIE ET DE SECOURS DU HAUT-RHIN\, Colmar\nIncumbent: LIDY
+  SAS\nAwarded value: EUR 554 k\nFramework agreement\nAward notice: https:/
+ /ted.europa.eu/en/notice/-/detail/874300-2026
+URL:https://ted.europa.eu/en/notice/-/detail/874300-2026
+END:VEVENT
+BEGIN:VEVENT
 UID:564043-2025@retender-radar
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270608
@@ -5258,6 +5163,31 @@ DESCRIPTION:Contract ends (estimate): 2027-12-12 (start + duration)\nBuyer:
 URL:https://ted.europa.eu/en/notice/-/detail/817683-2026
 END:VEVENT
 BEGIN:VEVENT
+UID:871595-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270614
+DTEND;VALUE=DATE:20270615
+SUMMARY:Watch for re-tender: Fourniture et livraison de colonnes aériennes
+  d'apport volontaire (relance)
+DESCRIPTION:Contract ends (estimate): 2027-12-14 (end date in notice)\nBuye
+ r: Communauté de Communes Côte d'Emeraude\, PLEURTUIT\nIncumbent: SAS EC
+ ONOX\nAwarded value: EUR 225 k\nFramework agreement\nAward notice: https:/
+ /ted.europa.eu/en/notice/-/detail/871595-2026
+URL:https://ted.europa.eu/en/notice/-/detail/871595-2026
+END:VEVENT
+BEGIN:VEVENT
+UID:880195-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270614
+DTEND;VALUE=DATE:20270615
+SUMMARY:Watch for re-tender: Location Longue Durée de Véhicules - 2 lots
+DESCRIPTION:Contract ends (estimate): 2027-12-14 (start + duration)\nBuyer:
+  VILLE DE MARSEILLE\, MARSEILLE cedex 20\nIncumbent: FRAIKIN ASSETS/FRAIKI
+ N FRANCE\nAwarded value: EUR 1.7 M\nAward notice: https://ted.europa.eu/en
+ /notice/-/detail/880195-2026
+URL:https://ted.europa.eu/en/notice/-/detail/880195-2026
+END:VEVENT
+BEGIN:VEVENT
 UID:232373-2026@retender-radar
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270615
@@ -5270,6 +5200,19 @@ DESCRIPTION:Contract ends (estimate): 2027-12-15 (start + duration)\nBuyer:
  00 k\nFramework agreement\nAward notice: https://ted.europa.eu/en/notice/-
  /detail/232373-2026
 URL:https://ted.europa.eu/en/notice/-/detail/232373-2026
+END:VEVENT
+BEGIN:VEVENT
+UID:880682-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270615
+DTEND;VALUE=DATE:20270616
+SUMMARY:Watch for re-tender: FOURNITURE DE BACS ROULANTS POUR LA COLLECTE D
+ ES DECHETS MENAGERS
+DESCRIPTION:Contract ends (estimate): 2027-12-15 (start + duration)\nBuyer:
+  SICTOM Issoire Brioude\, BRIOUDE cedex\nIncumbent: CONTENUR - Agence seco
+ ndaire LYON\nAwarded value: EUR 1.0 M\nFramework agreement\nAward notice: 
+ https://ted.europa.eu/en/notice/-/detail/880682-2026
+URL:https://ted.europa.eu/en/notice/-/detail/880682-2026
 END:VEVENT
 BEGIN:VEVENT
 UID:112751-2024@retender-radar
@@ -5571,6 +5514,19 @@ DESCRIPTION:Contract ends (estimate): 2027-12-31 (end date in notice)\nBuye
  agreement\nAward notice: https://ted.europa.eu/en/notice/-/detail/84134-20
  24
 URL:https://ted.europa.eu/en/notice/-/detail/84134-2024
+END:VEVENT
+BEGIN:VEVENT
+UID:876602-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270701
+DTEND;VALUE=DATE:20270702
+SUMMARY:Watch for re-tender: Accord Cadre MONO ATTRIBUTAIRE de fourniture d
+ e lanternes d'éclairage public
+DESCRIPTION:Contract ends (estimate): 2027-12-31 (end date in notice)\nBuye
+ r: Ville de Saint Etienne\, Saint Etienne\nIncumbent: L'ECLAIRAGE TECHNIQU
+ E ECLATEC SA\nAwarded value: EUR 4.8 M\nFramework agreement\nAward notice:
+  https://ted.europa.eu/en/notice/-/detail/876602-2026
+URL:https://ted.europa.eu/en/notice/-/detail/876602-2026
 END:VEVENT
 BEGIN:VEVENT
 UID:181616-2024@retender-radar

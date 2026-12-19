@@ -5,295 +5,6 @@ CALSCALE:GREGORIAN
 X-WR-CALNAME:Re-tender Radar: Laboratory\, optical and precision equipment 
  (Germany)
 BEGIN:VEVENT
-UID:591051-2026@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260614
-DTEND;VALUE=DATE:20260615
-SUMMARY:Watch for re-tender: Beschaffung einer Prüfmaschine mit integriert
- em Kamerasystem zur 3D-Bildkorrelation
-DESCRIPTION:Contract ends (estimate): 2026-12-14 (start + duration)\nBuyer:
-  Technische Universität Berlin\, Berlin\nIncumbent: ZwickRoell GmbH & Co.
-  KG\nAwarded value: EUR 301 k\nAward notice: https://ted.europa.eu/en/noti
- ce/-/detail/591051-2026
-URL:https://ted.europa.eu/en/notice/-/detail/591051-2026
-END:VEVENT
-BEGIN:VEVENT
-UID:680153-2025@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260614
-DTEND;VALUE=DATE:20260615
-SUMMARY:Watch for re-tender: Vector Signal Analyzer (EMFT-06.5) + Frequency
-  Extenders (EMFT-06.6) - PR930632-2270-P
-DESCRIPTION:Contract ends (estimate): 2026-12-14 (start + duration)\nBuyer:
-  Fraunhofer-Gesellschaft - Einkauf B12\, München\nIncumbent: Rohde & Schw
- arz GmbH & Co.KG\nAward notice: https://ted.europa.eu/en/notice/-/detail/6
- 80153-2025
-URL:https://ted.europa.eu/en/notice/-/detail/680153-2025
-END:VEVENT
-BEGIN:VEVENT
-UID:719305-2026@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260614
-DTEND;VALUE=DATE:20260615
-SUMMARY:Watch for re-tender: Fluoreszenzmikroskope für aufrechte und inver
- se Anwendung
-DESCRIPTION:Contract ends (estimate): 2026-12-14 (end date in notice)\nBuye
- r: Universität Bielefeld\, Bielefeld\nIncumbent: CYTENA GmbH\nAwarded val
- ue: EUR 310 k\nAward notice: https://ted.europa.eu/en/notice/-/detail/7193
- 05-2026
-URL:https://ted.europa.eu/en/notice/-/detail/719305-2026
-END:VEVENT
-BEGIN:VEVENT
-UID:250375-2024@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260615
-DTEND;VALUE=DATE:20260616
-SUMMARY:Watch for re-tender: STEM
-DESCRIPTION:Contract ends (estimate): 2026-12-15 (end date in notice)\nBuye
- r: Philipps-Universität Marburg\, Marburg\nIncumbent: JEOL (Germany) GmbH
- \nAward notice: https://ted.europa.eu/en/notice/-/detail/250375-2024
-URL:https://ted.europa.eu/en/notice/-/detail/250375-2024
-END:VEVENT
-BEGIN:VEVENT
-UID:567076-2026@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260615
-DTEND;VALUE=DATE:20260616
-SUMMARY:Watch for re-tender: HRMS-System
-DESCRIPTION:Contract ends (estimate): 2026-12-15 (end date in notice)\nBuye
- r: Martin-Luther-Universität Halle-Wittenberg\, Abteilung 4 - Bau\, Liege
- nschaften und Gebäudemanagement\, Halle (Saale)\nIncumbent: Thermo Fisher
-  Scientific\nAwarded value: EUR 888 k\nAward notice: https://ted.europa.eu
- /en/notice/-/detail/567076-2026
-URL:https://ted.europa.eu/en/notice/-/detail/567076-2026
-END:VEVENT
-BEGIN:VEVENT
-UID:578181-2026@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260615
-DTEND;VALUE=DATE:20260616
-SUMMARY:Watch for re-tender: FIB REM
-DESCRIPTION:Contract ends (estimate): 2026-12-15 (end date in notice)\nBuye
- r: fem Forschungsinstitut\, Schwäbisch Gmünd\nIncumbent: TESCAN GmbH\nAw
- ard notice: https://ted.europa.eu/en/notice/-/detail/578181-2026
-URL:https://ted.europa.eu/en/notice/-/detail/578181-2026
-END:VEVENT
-BEGIN:VEVENT
-UID:643905-2025@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260615
-DTEND;VALUE=DATE:20260616
-SUMMARY:Watch for re-tender: Ionenstrahlätzanlage
-DESCRIPTION:Contract ends (estimate): 2026-12-15 (end date in notice)\nBuye
- r: Leibniz-Institut für Photonische Technologien e.V.\, Jena\nIncumbent: 
- scia Systems GmbH\nAwarded value: EUR 119 k\nAward notice: https://ted.eur
- opa.eu/en/notice/-/detail/643905-2025
-URL:https://ted.europa.eu/en/notice/-/detail/643905-2025
-END:VEVENT
-BEGIN:VEVENT
-UID:649568-2025@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260615
-DTEND;VALUE=DATE:20260616
-SUMMARY:Watch for re-tender: Kauf\, Lieferung und Installation eines Reakti
- vgastauglichen Ionenstrahlbearbeitungssystems
-DESCRIPTION:Contract ends (estimate): 2026-12-15 (end date in notice)\nBuye
- r: Leibniz-Institut für Oberflächenmodifizierung e.V.\, Leipzig\nIncumbe
- nt: scia-systems GmbH\nAward notice: https://ted.europa.eu/en/notice/-/det
- ail/649568-2025
-URL:https://ted.europa.eu/en/notice/-/detail/649568-2025
-END:VEVENT
-BEGIN:VEVENT
-UID:694556-2026@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260615
-DTEND;VALUE=DATE:20260616
-SUMMARY:Watch for re-tender: Massenspektrometer
-DESCRIPTION:Contract ends (estimate): 2026-12-15 (end date in notice)\nBuye
- r: GEOMAR Helmholtz-Zentrum für Ozeanforschung Kiel\, Kiel\nIncumbent: Th
- ermo Fisher Scientific GmbH\nAward notice: https://ted.europa.eu/en/notice
- /-/detail/694556-2026
-URL:https://ted.europa.eu/en/notice/-/detail/694556-2026
-END:VEVENT
-BEGIN:VEVENT
-UID:695898-2026@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260615
-DTEND;VALUE=DATE:20260616
-SUMMARY:Watch for re-tender: ADCP-System
-DESCRIPTION:Contract ends (estimate): 2026-12-15 (end date in notice)\nBuye
- r: GEOMAR Helmholtz-Zentrum für Ozeanforschung Kiel\, Kiel\nIncumbent: Te
- rra4-Gesellschaft für Geosystemanalyse mbH\nAward notice: https://ted.eur
- opa.eu/en/notice/-/detail/695898-2026
-URL:https://ted.europa.eu/en/notice/-/detail/695898-2026
-END:VEVENT
-BEGIN:VEVENT
-UID:795265-2026@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260615
-DTEND;VALUE=DATE:20260616
-SUMMARY:Watch for re-tender: Lieferung eines Mobile Mapping Systems inkl. S
- oftware und Zubehör
-DESCRIPTION:Contract ends (estimate): 2026-12-15 (end date in notice)\nBuye
- r: Hanse- und Universitätsstadt Rostock\, Die Oberbürgermeisterin\, Rech
- ts- und Vergabeamt\, SG Zentrale Vergabe und Beschaffung\, Rostock\nIncumb
- ent: Leica Geosystems GmbH Vertrieb\nAward notice: https://ted.europa.eu/e
- n/notice/-/detail/795265-2026
-URL:https://ted.europa.eu/en/notice/-/detail/795265-2026
-END:VEVENT
-BEGIN:VEVENT
-UID:807087-2026@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260615
-DTEND;VALUE=DATE:20260616
-SUMMARY:Watch for re-tender: Kauf eines LC-MS/MS für das Landesuntersuchun
- gsamt\, ILC Trier
-DESCRIPTION:Contract ends (estimate): 2026-12-15 (end date in notice)\nBuye
- r: Landesuntersuchungsamt\, Trier\nIncumbent: not published\nAward notice:
-  https://ted.europa.eu/en/notice/-/detail/807087-2026
-URL:https://ted.europa.eu/en/notice/-/detail/807087-2026
-END:VEVENT
-BEGIN:VEVENT
-UID:831268-2026@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260615
-DTEND;VALUE=DATE:20260616
-SUMMARY:Watch for re-tender: Beschaffung von 18 fabrikneuen Diagnosesysteme
- n für die Autobahnmeistereien der Niederlassung Westfalen
-DESCRIPTION:Contract ends (estimate): 2026-12-15 (end date in notice)\nBuye
- r: Die Autobahn GmbH des Bundes - NL Westfalen\, Hamm\nIncumbent: Adolf W
- ürth GmbH & Co. KG\nAward notice: https://ted.europa.eu/en/notice/-/detai
- l/831268-2026
-URL:https://ted.europa.eu/en/notice/-/detail/831268-2026
-END:VEVENT
-BEGIN:VEVENT
-UID:387935-2026@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260616
-DTEND;VALUE=DATE:20260617
-SUMMARY:Watch for re-tender: Erneuerung Konsole Festkörper-NMR 400 MHz
-DESCRIPTION:Contract ends (estimate): 2026-12-16 (end date in notice)\nBuye
- r: Martin-Luther-Universität Halle-Wittenberg\, Abteilung 4 - Bau\, Liege
- nschaften und Gebäudemanagement\, Halle (Saale)\nIncumbent: Bruker BioSpi
- n GmbH & Co. KG\nAwarded value: EUR 397 k\nAward notice: https://ted.europ
- a.eu/en/notice/-/detail/387935-2026
-URL:https://ted.europa.eu/en/notice/-/detail/387935-2026
-END:VEVENT
-BEGIN:VEVENT
-UID:420430-2026@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260616
-DTEND;VALUE=DATE:20260617
-SUMMARY:Watch for re-tender: Multiphotonenmikroskop inkl. Lieferung\, Voror
- t-Installation und Training
-DESCRIPTION:Contract ends (estimate): 2026-12-16 (start + duration)\nBuyer:
-  Heinrich-Heine-Universität Düsseldorf\, Düsseldorf\nIncumbent: Leica M
- icrosystems\nAwarded value: EUR 1.5 M\nAward notice: https://ted.europa.eu
- /en/notice/-/detail/420430-2026
-URL:https://ted.europa.eu/en/notice/-/detail/420430-2026
-END:VEVENT
-BEGIN:VEVENT
-UID:663393-2026@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260616
-DTEND;VALUE=DATE:20260617
-SUMMARY:Watch for re-tender: Beschaffung eines Massenspektrometers (LC/MS/M
- S) für die die FILK Freiberg Institute gGmbH
-DESCRIPTION:Contract ends (estimate): 2026-12-16 (start + duration)\nBuyer:
-  FILK Freiberg Institute gGmbH\, Freiberg\nIncumbent: AB Sciex Germany Gmb
- H\nAwarded value: EUR 491 k\nAward notice: https://ted.europa.eu/en/notice
- /-/detail/663393-2026
-URL:https://ted.europa.eu/en/notice/-/detail/663393-2026
-END:VEVENT
-BEGIN:VEVENT
-UID:120153-2026@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260617
-DTEND;VALUE=DATE:20260618
-SUMMARY:Watch for re-tender: Mittelinfrarot (MIR) Lichtquelle
-DESCRIPTION:Contract ends (estimate): 2026-12-17 (end date in notice)\nBuye
- r: Martin-Luther-Universität Halle-Wittenberg\, Abteilung 4 - Bau\, Liege
- nschaften und Gebäudemanagement\, Halle (Saale)\nIncumbent: attocube syst
- ems GmbH\nAwarded value: EUR 345 k\nAward notice: https://ted.europa.eu/en
- /notice/-/detail/120153-2026
-URL:https://ted.europa.eu/en/notice/-/detail/120153-2026
-END:VEVENT
-BEGIN:VEVENT
-UID:122510-2026@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260617
-DTEND;VALUE=DATE:20260618
-SUMMARY:Watch for re-tender: Laser-Roboter - PR1076828-3610-W
-DESCRIPTION:Contract ends (estimate): 2026-12-17 (end date in notice)\nBuye
- r: Fraunhofer-Gesellschaft\, Einkauf B12\, München\nIncumbent: SK Laser G
- mbH\nAward notice: https://ted.europa.eu/en/notice/-/detail/122510-2026
-URL:https://ted.europa.eu/en/notice/-/detail/122510-2026
-END:VEVENT
-BEGIN:VEVENT
-UID:352710-2026@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260618
-DTEND;VALUE=DATE:20260619
-SUMMARY:Watch for re-tender: Hochauflösendes optisches 3D-Hochgeschwindigk
- eitsmesssystem zur Bauteilanalyse
-DESCRIPTION:Contract ends (estimate): 2026-12-18 (end date in notice)\nBuye
- r: Technische Universität Chemnitz\, Chemnitz\nIncumbent: Me-go GmbH\nAwa
- rded value: EUR 1\nAward notice: https://ted.europa.eu/en/notice/-/detail/
- 352710-2026
-URL:https://ted.europa.eu/en/notice/-/detail/352710-2026
-END:VEVENT
-BEGIN:VEVENT
-UID:684601-2026@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260618
-DTEND;VALUE=DATE:20260619
-SUMMARY:Watch for re-tender: Röntgen-Computertomographiesystem (µCT)
-DESCRIPTION:Contract ends (estimate): 2026-12-18 (end date in notice)\nBuye
- r: Technische Universität Bergakademie Freiberg\, Freiberg\nIncumbent: Br
- uker AXS SE\nAwarded value: EUR 745 k\nAward notice: https://ted.europa.eu
- /en/notice/-/detail/684601-2026
-URL:https://ted.europa.eu/en/notice/-/detail/684601-2026
-END:VEVENT
-BEGIN:VEVENT
-UID:696087-2026@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260618
-DTEND;VALUE=DATE:20260619
-SUMMARY:Watch for re-tender: Lieferung und Wartung eines Hochenergie Nanose
- kunden gepulsten Lasersystems bei 589 nm basierend auf Summenfrequenzmisch
- ung zweier Nd:YAG-Laser
-DESCRIPTION:Contract ends (estimate): 2026-12-18 (end date in notice)\nBuye
- r: Leibniz-Institut für Atmosphärenphysik e.V.\, Kühlungsborn\nIncumben
- t: InnoLas Laser\nAwarded value: EUR 395 k\nAward notice: https://ted.euro
- pa.eu/en/notice/-/detail/696087-2026
-URL:https://ted.europa.eu/en/notice/-/detail/696087-2026
-END:VEVENT
-BEGIN:VEVENT
-UID:780663-2026@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260618
-DTEND;VALUE=DATE:20260619
-SUMMARY:Watch for re-tender: 3D-Gelenkmessarm
-DESCRIPTION:Contract ends (estimate): 2026-12-18 (end date in notice)\nBuye
- r: FAIR - Facility for Antiproton and Ion Research in Europe GmbH\, Darmst
- adt\nIncumbent: FARO Europe GmbH\nAwarded value: EUR 62 k\nAward notice: h
- ttps://ted.europa.eu/en/notice/-/detail/780663-2026
-URL:https://ted.europa.eu/en/notice/-/detail/780663-2026
-END:VEVENT
-BEGIN:VEVENT
-UID:816999-2025@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260618
-DTEND;VALUE=DATE:20260619
-SUMMARY:Watch for re-tender: Hochdynamische Prüfeinrichtung für Strukturb
- auteile aus Recyclingmaterial mit zugehöriger Schnellmesstechnologie
-DESCRIPTION:Contract ends (estimate): 2026-12-18 (end date in notice)\nBuye
- r: Technische Universität Chemnitz\, Chemnitz\nIncumbent: Nordmetall GmbH
- \nAwarded value: EUR 1\nAward notice: https://ted.europa.eu/en/notice/-/de
- tail/816999-2025
-URL:https://ted.europa.eu/en/notice/-/detail/816999-2025
-END:VEVENT
-BEGIN:VEVENT
 UID:620117-2026@retender-radar
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20260620
@@ -954,6 +665,18 @@ DESCRIPTION:Contract ends (estimate): 2026-12-31 (end date in notice)\nBuye
  land GmbH\nAwarded value: EUR 315 k\nAward notice: https://ted.europa.eu/e
  n/notice/-/detail/859434-2026
 URL:https://ted.europa.eu/en/notice/-/detail/859434-2026
+END:VEVENT
+BEGIN:VEVENT
+UID:869290-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20260701
+DTEND;VALUE=DATE:20260702
+SUMMARY:Watch for re-tender: Mobile optische Bodenstation (OGS)
+DESCRIPTION:Contract ends (estimate): 2026-12-31 (end date in notice)\nBuye
+ r: Freistaat Bayern\, vertreten durch die Universität Erlangen-Nürnberg\
+ , Erlangen\nIncumbent: ASTELCO Systems GmbH\nAwarded value: EUR 0\nAward n
+ otice: https://ted.europa.eu/en/notice/-/detail/869290-2026
+URL:https://ted.europa.eu/en/notice/-/detail/869290-2026
 END:VEVENT
 BEGIN:VEVENT
 UID:88673-2025@retender-radar
@@ -1808,6 +1531,19 @@ DESCRIPTION:Contract ends (estimate): 2027-03-17 (start + duration)\nBuyer:
 URL:https://ted.europa.eu/en/notice/-/detail/644210-2026
 END:VEVENT
 BEGIN:VEVENT
+UID:871316-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20260919
+DTEND;VALUE=DATE:20260920
+SUMMARY:Watch for re-tender: Lieferung\, Aufbau\, Installation u. Einweisun
+ g 1 St. Hochgeschwindigkeits-Spektralzellsortiersystem
+DESCRIPTION:Contract ends (estimate): 2027-03-19 (end date in notice)\nBuye
+ r: Max-Planck-Institut für Immunbiologie und Epigenetik\, Freiburg\nIncum
+ bent: Becton Dickinson GmbH\nAward notice: https://ted.europa.eu/en/notice
+ /-/detail/871316-2026
+URL:https://ted.europa.eu/en/notice/-/detail/871316-2026
+END:VEVENT
+BEGIN:VEVENT
 UID:665816-2026@retender-radar
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20260924
@@ -1895,6 +1631,18 @@ DESCRIPTION:Contract ends (estimate): 2027-03-29 (start + duration)\nBuyer:
   Freie Universität Berlin\, Berlin\nIncumbent: Rigaku Europe\nAward notic
  e: https://ted.europa.eu/en/notice/-/detail/722876-2026
 URL:https://ted.europa.eu/en/notice/-/detail/722876-2026
+END:VEVENT
+BEGIN:VEVENT
+UID:873594-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20260930
+DTEND;VALUE=DATE:20261001
+SUMMARY:Watch for re-tender: Beschaffung eines Mobile-Mapping-Systems
+DESCRIPTION:Contract ends (estimate): 2027-03-30 (end date in notice)\nBuye
+ r: Landeshauptstadt Hannover - Fachbereich Planen und Stadtentwicklung\, H
+ annover\nIncumbent: Leica Geosystems GmbH Vertrieb\nAwarded value: EUR 282
+  k\nAward notice: https://ted.europa.eu/en/notice/-/detail/873594-2026
+URL:https://ted.europa.eu/en/notice/-/detail/873594-2026
 END:VEVENT
 BEGIN:VEVENT
 UID:225505-2026@retender-radar
@@ -1986,6 +1734,18 @@ DESCRIPTION:Contract ends (estimate): 2027-03-31 (end date in notice)\nBuye
 URL:https://ted.europa.eu/en/notice/-/detail/821800-2025
 END:VEVENT
 BEGIN:VEVENT
+UID:882141-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20261001
+DTEND;VALUE=DATE:20261002
+SUMMARY:Watch for re-tender: Laboreinrichtung
+DESCRIPTION:Contract ends (estimate): 2027-03-31 (end date in notice)\nBuye
+ r: Städtisches Krankenhaus Pirmasens gGmbH\, Pirmasens\nIncumbent: not pu
+ blished\nAward notice: https://ted.europa.eu/en/notice/-/detail/882141-202
+ 6
+URL:https://ted.europa.eu/en/notice/-/detail/882141-2026
+END:VEVENT
+BEGIN:VEVENT
 UID:94234-2026@retender-radar
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20261005
@@ -2034,6 +1794,19 @@ DESCRIPTION:Contract ends (estimate): 2027-04-09 (start + duration)\nBuyer:
  shafen\nIncumbent: RENISHAW GMBH\nAwarded value: EUR 239 k\nAward notice: 
  https://ted.europa.eu/en/notice/-/detail/536661-2024
 URL:https://ted.europa.eu/en/notice/-/detail/536661-2024
+END:VEVENT
+BEGIN:VEVENT
+UID:874230-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20261009
+DTEND;VALUE=DATE:20261010
+SUMMARY:Watch for re-tender: Extension of measurement capability (IAF-09.4)
+  - PR1279179-2050-P
+DESCRIPTION:Contract ends (estimate): 2027-04-09 (end date in notice)\nBuye
+ r: Fraunhofer-Gesellschaft - Einkauf B12\, München\nIncumbent: Keysight T
+ echnologies\nAward notice: https://ted.europa.eu/en/notice/-/detail/874230
+ -2026
+URL:https://ted.europa.eu/en/notice/-/detail/874230-2026
 END:VEVENT
 BEGIN:VEVENT
 UID:752070-2026@retender-radar
@@ -3034,6 +2807,18 @@ DESCRIPTION:Contract ends (estimate): 2027-09-30 (end date in notice)\nBuye
 URL:https://ted.europa.eu/en/notice/-/detail/838503-2025
 END:VEVENT
 BEGIN:VEVENT
+UID:876520-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270330
+DTEND;VALUE=DATE:20270331
+SUMMARY:Watch for re-tender: CT-Anlage
+DESCRIPTION:Contract ends (estimate): 2027-09-30 (end date in notice)\nBuye
+ r: Bundesamt für Ausrüstung\, Informationstechnik und Nutzung der Bundes
+ wehr\, Koblenz\nIncumbent: diondo GmbH\nAward notice: https://ted.europa.e
+ u/en/notice/-/detail/876520-2026
+URL:https://ted.europa.eu/en/notice/-/detail/876520-2026
+END:VEVENT
+BEGIN:VEVENT
 UID:649099-2025@retender-radar
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270401
@@ -3565,6 +3350,19 @@ DESCRIPTION:Contract ends (estimate): 2027-12-15 (end date in notice)\nBuye
  sellschaft\nAward notice: https://ted.europa.eu/en/notice/-/detail/238447-
  2025
 URL:https://ted.europa.eu/en/notice/-/detail/238447-2025
+END:VEVENT
+BEGIN:VEVENT
+UID:882742-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270620
+DTEND;VALUE=DATE:20270621
+SUMMARY:Watch for re-tender: Programmierbares Windfelderzeugungssystem für
+  einen Wind-Wellen-Kanal
+DESCRIPTION:Contract ends (estimate): 2027-12-20 (end date in notice)\nBuye
+ r: Helmholtz-Zentrum hereon GmbH\, Geesthacht\nIncumbent: WindShape SA\nAw
+ arded value: EUR 517 k\nAward notice: https://ted.europa.eu/en/notice/-/de
+ tail/882742-2026
+URL:https://ted.europa.eu/en/notice/-/detail/882742-2026
 END:VEVENT
 BEGIN:VEVENT
 UID:2229-2025@retender-radar

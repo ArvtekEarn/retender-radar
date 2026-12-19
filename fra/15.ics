@@ -4,60 +4,6 @@ PRODID:-//ArvtekEarn//Re-tender Radar//EN
 CALSCALE:GREGORIAN
 X-WR-CALNAME:Re-tender Radar: Food\, beverages and tobacco (France)
 BEGIN:VEVENT
-UID:869567-2025@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260615
-DTEND;VALUE=DATE:20260616
-SUMMARY:Watch for re-tender: MARCHE PUBLIC POUR LA FOURNITURE ET LA DISTRIB
- UTION DE REPAS EN LIAISON CHAUDE PREPARES PAR LA CUISINE CENTRALE DE LA VI
- LLE DE COUTRAS
-DESCRIPTION:Contract ends (estimate): 2026-12-15 (start + duration)\nBuyer:
-  Mairie de Coutras\, COUTRAS\nIncumbent: API RESTAURATION\nAward notice: h
- ttps://ted.europa.eu/en/notice/-/detail/869567-2025
-URL:https://ted.europa.eu/en/notice/-/detail/869567-2025
-END:VEVENT
-BEGIN:VEVENT
-UID:23122-2026@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260617
-DTEND;VALUE=DATE:20260618
-SUMMARY:Watch for re-tender: FOURNITURE DE FRUITS ET LÉGUMES FRAIS : ACCOR
- D-CADRE N° 25F004 (3 LOTS) ET MARCHÉS SUBSÉQUENTS N° 1 AUX LOTS 1\, 2 
- et 3
-DESCRIPTION:Contract ends (estimate): 2026-12-17 (start + duration)\nBuyer:
-  Assemblée nationale\, Paris\nIncumbent: MAURICE CHARRAIRE\, COFIDA\, LES
-  VERGERS SAINT-EUSTACHE\, PRO NATURA\, BIOVOR\, CRENO HALLES ORLY SUD\, AG
- RIAGORA\nAwarded value: EUR 12 M\nFramework agreement\nAward notice: https
- ://ted.europa.eu/en/notice/-/detail/23122-2026
-URL:https://ted.europa.eu/en/notice/-/detail/23122-2026
-END:VEVENT
-BEGIN:VEVENT
-UID:68522-2026@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260617
-DTEND;VALUE=DATE:20260618
-SUMMARY:Watch for re-tender: FOURNITURE DE DENREES ALIMENTAIRES
-DESCRIPTION:Contract ends (estimate): 2026-12-17 (start + duration)\nBuyer:
-  Ville de Châteauneuf-les-Martigues\, CHATEAUNEUF LES MARTIGUES CEDEX\nIn
- cumbent: SAS ALAZARD ET ROUX\, SAS SYSCO FRANCE\nAwarded value: EUR 680 k\
- nFramework agreement\nAward notice: https://ted.europa.eu/en/notice/-/deta
- il/68522-2026
-URL:https://ted.europa.eu/en/notice/-/detail/68522-2026
-END:VEVENT
-BEGIN:VEVENT
-UID:132728-2025@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260618
-DTEND;VALUE=DATE:20260619
-SUMMARY:Watch for re-tender: Marché de fourniture et de livraison de fruit
- s et légumes de 4e et 5e gamme
-DESCRIPTION:Contract ends (estimate): 2026-12-18 (start + duration)\nBuyer:
-  Groupement de commandes du Finistère\, Morlaix cedex\nIncumbent: POMONA 
- TERRE AZUR\nAwarded value: EUR 328 k\nFramework agreement\nAward notice: h
- ttps://ted.europa.eu/en/notice/-/detail/132728-2025
-URL:https://ted.europa.eu/en/notice/-/detail/132728-2025
-END:VEVENT
-BEGIN:VEVENT
 UID:13648-2026@retender-radar
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20260619
@@ -2618,6 +2564,48 @@ DESCRIPTION:Contract ends (estimate): 2027-12-04 (start + duration)\nBuyer:
 URL:https://ted.europa.eu/en/notice/-/detail/866150-2025
 END:VEVENT
 BEGIN:VEVENT
+UID:869051-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270608
+DTEND;VALUE=DATE:20270609
+SUMMARY:Watch for re-tender: Acquisition et livraison de denrées alimentai
+ res à destination des établissements d’accueil de jeunes enfants de la
+  Ville de Brest
+DESCRIPTION:Contract ends (estimate): 2027-12-08 (start + duration)\nBuyer:
+  VILLE DE BREST\, Brest cedex\nIncumbent: Sarl le Roy Muribane\, Associati
+ on PRELUDE\, LE SAINT (ASKEL)\, SAS Boulangerie Canevet\, BIOCOOP RESTAURA
+ TION\, SOLIDAC\, SYSCO France\nAwarded value: EUR 132 k\nFramework agreeme
+ nt\nAward notice: https://ted.europa.eu/en/notice/-/detail/869051-2026
+URL:https://ted.europa.eu/en/notice/-/detail/869051-2026
+END:VEVENT
+BEGIN:VEVENT
+UID:883433-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270609
+DTEND;VALUE=DATE:20270610
+SUMMARY:Watch for re-tender: Fourniture de pains frais (autres que surgelé
+ s)
+DESCRIPTION:Contract ends (estimate): 2027-12-09 (start + duration)\nBuyer:
+  Crous de Lille\, Lille Cedex\nIncumbent: Fournil des saveurs\, Ménissez 
+ SAS\nAwarded value: EUR 671 k\nAward notice: https://ted.europa.eu/en/noti
+ ce/-/detail/883433-2026
+URL:https://ted.europa.eu/en/notice/-/detail/883433-2026
+END:VEVENT
+BEGIN:VEVENT
+UID:879481-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270616
+DTEND;VALUE=DATE:20270617
+SUMMARY:Watch for re-tender: Relance lot 3 VOLAILLES LABELISEES ET PRODUITS
+  ELABORES FRAIS - Fournitures de denrées alimentaires pour la Ville de Re
+ zé
+DESCRIPTION:Contract ends (estimate): 2027-12-16 (end date in notice)\nBuye
+ r: MAIRIE DE REZE\, Rezé\nIncumbent: SAS GUILLET\nAwarded value: EUR 600 
+ k\nFramework agreement\nAward notice: https://ted.europa.eu/en/notice/-/de
+ tail/879481-2026
+URL:https://ted.europa.eu/en/notice/-/detail/879481-2026
+END:VEVENT
+BEGIN:VEVENT
 UID:14326-2026@retender-radar
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270617
@@ -2841,6 +2829,18 @@ DESCRIPTION:Contract ends (estimate): 2027-12-31 (end date in notice)\nBuye
  Awarded value: EUR 422 k\nAward notice: https://ted.europa.eu/en/notice/-/
  detail/864774-2026
 URL:https://ted.europa.eu/en/notice/-/detail/864774-2026
+END:VEVENT
+BEGIN:VEVENT
+UID:876813-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270701
+DTEND;VALUE=DATE:20270702
+SUMMARY:Watch for re-tender: Brasserie
+DESCRIPTION:Contract ends (estimate): 2027-12-31 (end date in notice)\nBuye
+ r: Sénat\, Paris\nIncumbent: ROUQUETTE SAS\nAwarded value: EUR 200 k\nFra
+ mework agreement\nAward notice: https://ted.europa.eu/en/notice/-/detail/8
+ 76813-2026
+URL:https://ted.europa.eu/en/notice/-/detail/876813-2026
 END:VEVENT
 BEGIN:VEVENT
 UID:54610-2026@retender-radar
@@ -3569,5 +3569,18 @@ DESCRIPTION:Contract ends (estimate): 2028-06-13 (start + duration)\nBuyer:
  d value: EUR 34 M\nFramework agreement\nAward notice: https://ted.europa.e
  u/en/notice/-/detail/563544-2025
 URL:https://ted.europa.eu/en/notice/-/detail/563544-2025
+END:VEVENT
+BEGIN:VEVENT
+UID:45132-2025@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20271218
+DTEND;VALUE=DATE:20271219
+SUMMARY:Watch for re-tender: E24_0401_FOURNITURE DE COLLATIONS DESTINEES AU
+  PERSONNEL DE NUIT DES HOSPICES CIVILS DE LYON
+DESCRIPTION:Contract ends (estimate): 2028-06-18 (start + duration)\nBuyer:
+  Hospices Civils de Lyon Direction des Achats GHT Val Rhône Centre\, Lyon
+  cedex 08\nIncumbent: LA SURIENNE\nAwarded value: EUR 1\nFramework agreeme
+ nt\nAward notice: https://ted.europa.eu/en/notice/-/detail/45132-2025
+URL:https://ted.europa.eu/en/notice/-/detail/45132-2025
 END:VEVENT
 END:VCALENDAR

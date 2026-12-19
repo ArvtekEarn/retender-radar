@@ -146,4 +146,31 @@ DESCRIPTION:Contract ends (estimate): 2028-06-06 (start + duration)\nBuyer:
  -/detail/518133-2024
 URL:https://ted.europa.eu/en/notice/-/detail/518133-2024
 END:VEVENT
+BEGIN:VEVENT
+UID:415338-2024@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20271215
+DTEND;VALUE=DATE:20271216
+SUMMARY:Watch for re-tender: Prestataire logistique pour l'opération Tél
+ évie
+DESCRIPTION:Contract ends (estimate): 2028-06-15 (start + duration (unit gu
+ essed))\nBuyer: F.R.S.- FNRS\, Bruxelles\nIncumbent: KICK AND RUSH\nAwarde
+ d value: EUR 481 k\nAward notice: https://ted.europa.eu/en/notice/-/detail
+ /415338-2024
+URL:https://ted.europa.eu/en/notice/-/detail/415338-2024
+END:VEVENT
+BEGIN:VEVENT
+UID:381860-2024@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20271219
+DTEND;VALUE=DATE:20271220
+SUMMARY:Watch for re-tender: Accord cadre pour l’organisation logistique 
+ des missions économiques conjointes et des Visites d’État 2024 - 2028
+DESCRIPTION:Contract ends (estimate): 2028-06-19 (end date in notice)\nBuye
+ r: Agence pour le Commerce Extérieur\, Bruxelles\\Brussel\nIncumbent: EAG
+ LE TRAVEL\, AXON TRAVEL NV\, BCD TRAVEL BELGIUM NV\, HERFURTH TRAVEL NV\, 
+ OMNIA NV\nAwarded value: EUR 1.4 M\nFramework agreement\nAward notice: htt
+ ps://ted.europa.eu/en/notice/-/detail/381860-2024
+URL:https://ted.europa.eu/en/notice/-/detail/381860-2024
+END:VEVENT
 END:VCALENDAR

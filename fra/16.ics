@@ -208,6 +208,19 @@ DESCRIPTION:Contract ends (estimate): 2027-05-11 (start + duration)\nBuyer:
 URL:https://ted.europa.eu/en/notice/-/detail/390453-2026
 END:VEVENT
 BEGIN:VEVENT
+UID:883836-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20261207
+DTEND;VALUE=DATE:20261208
+SUMMARY:Watch for re-tender: Acquisition d'un broyeur de déchets verts pou
+ r la compostière de Vieux Charmont
+DESCRIPTION:Contract ends (estimate): 2027-06-07 (start + duration)\nBuyer:
+  PAYS DE MONTBELIARD AGGLOMERATION\, Montbeliard\nIncumbent: D. HANTSCH SA
+ \nAwarded value: EUR 485 k\nAward notice: https://ted.europa.eu/en/notice/
+ -/detail/883836-2026
+URL:https://ted.europa.eu/en/notice/-/detail/883836-2026
+END:VEVENT
+BEGIN:VEVENT
 UID:470647-2025@retender-radar
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20261210

@@ -4,53 +4,6 @@ PRODID:-//ArvtekEarn//Re-tender Radar//EN
 CALSCALE:GREGORIAN
 X-WR-CALNAME:Re-tender Radar: Repair and maintenance services (Germany)
 BEGIN:VEVENT
-UID:301524-2025@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260616
-DTEND;VALUE=DATE:20260617
-SUMMARY:Watch for re-tender: Depotinstandsetzung (DI) 2026 Tender DONAU
-DESCRIPTION:Contract ends (estimate): 2026-12-16 (end date in notice)\nBuye
- r: Marinearsenal Dienstort Wilhelmshaven\, Wilhelmshaven\nIncumbent: not p
- ublished\nAward notice: https://ted.europa.eu/en/notice/-/detail/301524-20
- 25
-URL:https://ted.europa.eu/en/notice/-/detail/301524-2025
-END:VEVENT
-BEGIN:VEVENT
-UID:129869-2025@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260617
-DTEND;VALUE=DATE:20260618
-SUMMARY:Watch for re-tender: A 08-25 Neckarsulm\, Sicherungsleistungen
-DESCRIPTION:Contract ends (estimate): 2026-12-17 (end date in notice)\nBuye
- r: Albtal-Verkehrs-Gesellschaft mbH\, Karlsruhe\nIncumbent: Pfeil Sicherun
- g GmbH\nAward notice: https://ted.europa.eu/en/notice/-/detail/129869-2025
-URL:https://ted.europa.eu/en/notice/-/detail/129869-2025
-END:VEVENT
-BEGIN:VEVENT
-UID:780001-2024@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260617
-DTEND;VALUE=DATE:20260618
-SUMMARY:Watch for re-tender: Wartungsvertrag RLT- Anlagen 1. Bauabschnitt
-DESCRIPTION:Contract ends (estimate): 2026-12-17 (start + duration)\nBuyer:
-  Universitätsklinikum Jena\, Jena\nIncumbent: STRABAG Property and Facili
- ties Services GmbH\nAward notice: https://ted.europa.eu/en/notice/-/detail
- /780001-2024
-URL:https://ted.europa.eu/en/notice/-/detail/780001-2024
-END:VEVENT
-BEGIN:VEVENT
-UID:844326-2025@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260617
-DTEND;VALUE=DATE:20260618
-SUMMARY:Watch for re-tender: Wartung TK-Anlage
-DESCRIPTION:Contract ends (estimate): 2026-12-17 (start + duration)\nBuyer:
-  Essener Systemhaus\, Essen\nIncumbent: Unify Communications and Collabora
- tion GmbH & Co. KG\nAward notice: https://ted.europa.eu/en/notice/-/detail
- /844326-2025
-URL:https://ted.europa.eu/en/notice/-/detail/844326-2025
-END:VEVENT
-BEGIN:VEVENT
 UID:2252-2026@retender-radar
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20260619
@@ -3631,6 +3584,19 @@ DESCRIPTION:Contract ends (estimate): 2027-07-31 (end date in notice)\nBuye
 URL:https://ted.europa.eu/en/notice/-/detail/67267-2024
 END:VEVENT
 BEGIN:VEVENT
+UID:874664-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
+SUMMARY:Watch for re-tender: Rahmenvereinbarung für Übungsunterstützunge
+ n im Ausland am System PzH 2000
+DESCRIPTION:Contract ends (estimate): 2027-07-31 (end date in notice)\nBuye
+ r: HIL Heeresinstandsetzungslogistik GmbH\, Bonn\nIncumbent: KNDS Deutschl
+ and GmbH & Co. KG\nAwarded value: EUR 1\nFramework agreement\nAward notice
+ : https://ted.europa.eu/en/notice/-/detail/874664-2026
+URL:https://ted.europa.eu/en/notice/-/detail/874664-2026
+END:VEVENT
+BEGIN:VEVENT
 UID:522146-2025@retender-radar
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270202
@@ -6836,6 +6802,19 @@ DESCRIPTION:Contract ends (estimate): 2027-12-31 (end date in notice)\nBuye
  us Deutschland GmbH\nAwarded value: EUR 11 M\nFramework agreement\nAward n
  otice: https://ted.europa.eu/en/notice/-/detail/868777-2025
 URL:https://ted.europa.eu/en/notice/-/detail/868777-2025
+END:VEVENT
+BEGIN:VEVENT
+UID:877421-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270701
+DTEND;VALUE=DATE:20270702
+SUMMARY:Watch for re-tender: Wartung und Instandhaltung von Fahrzeugen mit 
+ verlasteter Ausstattung
+DESCRIPTION:Contract ends (estimate): 2027-12-31 (end date in notice)\nBuye
+ r: Bundesanstalt Technisches Hilfswerk THW\, Gelnhausen\nIncumbent: G:W: F
+ ischer GmbH\nAwarded value: EUR 416 k\nFramework agreement\nAward notice: 
+ https://ted.europa.eu/en/notice/-/detail/877421-2026
+URL:https://ted.europa.eu/en/notice/-/detail/877421-2026
 END:VEVENT
 BEGIN:VEVENT
 UID:93009-2024@retender-radar

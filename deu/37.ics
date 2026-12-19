@@ -158,6 +158,18 @@ DESCRIPTION:Contract ends (estimate): 2027-08-31 (end date in notice)\nBuye
 URL:https://ted.europa.eu/en/notice/-/detail/624433-2025
 END:VEVENT
 BEGIN:VEVENT
+UID:880088-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270303
+DTEND;VALUE=DATE:20270304
+SUMMARY:Watch for re-tender: Neubau Bildungszentrum Geradstetten - Lose Mö
+ blierung 4 - Sportgeräte
+DESCRIPTION:Contract ends (estimate): 2027-08-31 (end date in notice)\nBuye
+ r: Bauwirtschaft Baden-Württemberg e.V.\, Stuttgart\nIncumbent: not publi
+ shed\nAward notice: https://ted.europa.eu/en/notice/-/detail/880088-2026
+URL:https://ted.europa.eu/en/notice/-/detail/880088-2026
+END:VEVENT
+BEGIN:VEVENT
 UID:720351-2026@retender-radar
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270308

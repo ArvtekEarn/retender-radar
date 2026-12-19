@@ -4,46 +4,6 @@ PRODID:-//ArvtekEarn//Re-tender Radar//EN
 CALSCALE:GREGORIAN
 X-WR-CALNAME:Re-tender Radar: Installation services (Germany)
 BEGIN:VEVENT
-UID:9972-2026@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260614
-DTEND;VALUE=DATE:20260615
-SUMMARY:Watch for re-tender: TDR-250717-007 - Feuerfestauskleidung Kessel B
- lock 1+3
-DESCRIPTION:Contract ends (estimate): 2026-12-14 (end date in notice)\nBuye
- r: SWM Services GmbH\, München\nIncumbent: RHI Magnesita Sales Germany Gm
- bH\nAwarded value: EUR 1\nAward notice: https://ted.europa.eu/en/notice/-/
- detail/9972-2026
-URL:https://ted.europa.eu/en/notice/-/detail/9972-2026
-END:VEVENT
-BEGIN:VEVENT
-UID:125505-2026@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260615
-DTEND;VALUE=DATE:20260616
-SUMMARY:Watch for re-tender: Ertüchtigung Leitwarte der Kläranlage Schwer
- in Süd für die Schweriner Abwasserentsorgung\, Eigenbetrieb der Landesha
- uptstadt Schwerin
-DESCRIPTION:Contract ends (estimate): 2026-12-15 (end date in notice)\nBuye
- r: Schweriner Abwasserentsorgung\, Eigenbetrieb der Landeshauptstadt Schwe
- rin\, Schwerin\nIncumbent: not published\nAward notice: https://ted.europa
- .eu/en/notice/-/detail/125505-2026
-URL:https://ted.europa.eu/en/notice/-/detail/125505-2026
-END:VEVENT
-BEGIN:VEVENT
-UID:834316-2025@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260615
-DTEND;VALUE=DATE:20260616
-SUMMARY:Watch for re-tender: Plattform zur sicheren Nutzung generativer KI-
- Modelle in der öffentlichen Verwaltung
-DESCRIPTION:Contract ends (estimate): 2026-12-15 (start + duration)\nBuyer:
-  Landkreis Schaumburg - Vergabestelle\, Stadthagen\nIncumbent: publicplan 
- GmbH\nAwarded value: EUR 31 k\nAward notice: https://ted.europa.eu/en/noti
- ce/-/detail/834316-2025
-URL:https://ted.europa.eu/en/notice/-/detail/834316-2025
-END:VEVENT
-BEGIN:VEVENT
 UID:652373-2026@retender-radar
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20260620

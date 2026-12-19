@@ -5,20 +5,6 @@ CALSCALE:GREGORIAN
 X-WR-CALNAME:Re-tender Radar: Security\, fire-fighting\, police and defence
   equipment (France)
 BEGIN:VEVENT
-UID:200496-2026@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260617
-DTEND;VALUE=DATE:20260618
-SUMMARY:Watch for re-tender: Prestations de fournitures et services pour le
-  déploiement de cellules de comptage montées/descentes passagers aux por
- tes dans les transports en commun (tramway et bus) du réseau 
-DESCRIPTION:Contract ends (estimate): 2026-12-17 (start + duration)\nBuyer:
-  Saint-Etienne Métropole\, Saint Etienne\nIncumbent: WENIUS\nAwarded valu
- e: EUR 1.0 M\nFramework agreement\nAward notice: https://ted.europa.eu/en/
- notice/-/detail/200496-2026
-URL:https://ted.europa.eu/en/notice/-/detail/200496-2026
-END:VEVENT
-BEGIN:VEVENT
 UID:3524-2026@retender-radar
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20260629
@@ -710,6 +696,20 @@ DESCRIPTION:Contract ends (estimate): 2027-11-25 (start + duration)\nBuyer:
 URL:https://ted.europa.eu/en/notice/-/detail/828951-2026
 END:VEVENT
 BEGIN:VEVENT
+UID:882446-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270527
+DTEND;VALUE=DATE:20270528
+SUMMARY:Watch for re-tender: Marché d’installation d’une guérite de s
+ ûreté Vigipirate en entrée de site et des portiques haute sûreté dans
+  le hall d’accueil administratif
+DESCRIPTION:Contract ends (estimate): 2027-11-27 (start + duration)\nBuyer:
+  SCN Archives nationales\, Saint-Denis\nIncumbent: PRO TECH SECURITE\, ERI
+ S\nAwarded value: EUR 172 k\nAward notice: https://ted.europa.eu/en/notice
+ /-/detail/882446-2026
+URL:https://ted.europa.eu/en/notice/-/detail/882446-2026
+END:VEVENT
+BEGIN:VEVENT
 UID:813049-2026@retender-radar
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270530
@@ -721,6 +721,19 @@ DESCRIPTION:Contract ends (estimate): 2027-11-30 (start + duration)\nBuyer:
  SE D ECLAIRAGE\nAwarded value: EUR 3.2 M\nFramework agreement\nAward notic
  e: https://ted.europa.eu/en/notice/-/detail/813049-2026
 URL:https://ted.europa.eu/en/notice/-/detail/813049-2026
+END:VEVENT
+BEGIN:VEVENT
+UID:883560-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270611
+DTEND;VALUE=DATE:20270612
+SUMMARY:Watch for re-tender: Fourniture d’émulseur sans fluor\, de mouil
+ lant-moussant et d’émulseur de formation -groupement de commandes
+DESCRIPTION:Contract ends (estimate): 2027-12-11 (start + duration)\nBuyer:
+  SIS du Bas-Rhin\, STRASBOURG CEDEX 2\nIncumbent: EAU ET FEU\nAwarded valu
+ e: EUR 8.0 M\nFramework agreement\nAward notice: https://ted.europa.eu/en/
+ notice/-/detail/883560-2026
+URL:https://ted.europa.eu/en/notice/-/detail/883560-2026
 END:VEVENT
 BEGIN:VEVENT
 UID:79266-2026@retender-radar

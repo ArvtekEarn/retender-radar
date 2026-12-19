@@ -4,64 +4,6 @@ PRODID:-//ArvtekEarn//Re-tender Radar//EN
 CALSCALE:GREGORIAN
 X-WR-CALNAME:Re-tender Radar: Transport services (France)
 BEGIN:VEVENT
-UID:13668-2026@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260615
-DTEND;VALUE=DATE:20260616
-SUMMARY:Watch for re-tender: Transport routier régional de produits sangui
- ns labiles\, cellules souches\, tissus d’origine humaine et prestations 
- associées
-DESCRIPTION:Contract ends (estimate): 2026-12-15 (start + duration)\nBuyer:
-  ETABISSEMENT FRANCAIS DU SANG\, DECINES-CHARPIEU\nIncumbent: DIRECT TRANS
- \, JERRAR TRANSPORT EXPRESS\nAwarded value: EUR 286 k\nFramework agreement
- \nAward notice: https://ted.europa.eu/en/notice/-/detail/13668-2026
-URL:https://ted.europa.eu/en/notice/-/detail/13668-2026
-END:VEVENT
-BEGIN:VEVENT
-UID:842114-2025@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260616
-DTEND;VALUE=DATE:20260617
-SUMMARY:Watch for re-tender: Transport de personnes par car pour les activi
- tés de la ville de Chalon-sur-Saône\, de son CCAS\, et du Grand Chalon
-DESCRIPTION:Contract ends (estimate): 2026-12-16 (start + duration)\nBuyer:
-  Ville de Chalon sur Saône / Le Grand Chalon / Centre Communal d'Action S
- ociale de Chalon sur Saône\, Chalon-sur-Saône Cedex / Chalon-sur-Saône 
- Cedex / Chalon-sur-Saône Cedex\nIncumbent: Keolis Val de Saône\, TRANSDE
- V BFC SUD SAS\nAwarded value: EUR 70 k\nFramework agreement\nAward notice:
-  https://ted.europa.eu/en/notice/-/detail/842114-2025
-URL:https://ted.europa.eu/en/notice/-/detail/842114-2025
-END:VEVENT
-BEGIN:VEVENT
-UID:802037-2025@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260617
-DTEND;VALUE=DATE:20260618
-SUMMARY:Watch for re-tender: LOCATION DE VÉHICULES DE TRANSPORT EN COMMUN 
- AVEC CHAUFFEURS POUR LA VILLE D'ISTRES - RELANCE DU LOT 1 : LOCATION DE VE
- HICULES DE TRANSPORT EN COMMUN AVEC CHAUFFEURS
-DESCRIPTION:Contract ends (estimate): 2026-12-17 (start + duration)\nBuyer:
-  COMMUNE D'ISTRES\, Istres\nIncumbent: TRANSDEV BOUCHES DU RHONE\nAwarded 
- value: EUR 200 k\nAward notice: https://ted.europa.eu/en/notice/-/detail/8
- 02037-2025
-URL:https://ted.europa.eu/en/notice/-/detail/802037-2025
-END:VEVENT
-BEGIN:VEVENT
-UID:789114-2024@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260618
-DTEND;VALUE=DATE:20260619
-SUMMARY:Watch for re-tender: Prestations de déménagement et services asso
- ciés pour le transfert des pôles patrimoniaux du Département de Vauclus
- e vers le site MEMENTO à AVIGNON
-DESCRIPTION:Contract ends (estimate): 2026-12-18 (start + duration)\nBuyer:
-  Département de Vaucluse\, Avignon Cedex 9\nIncumbent: AVIZO - BRETAGNE D
- ÉMÉNAGEMENTS ENTREPRISES\, TRANSMANUDEM\nAwarded value: EUR 2.0 M\nFrame
- work agreement\nAward notice: https://ted.europa.eu/en/notice/-/detail/789
- 114-2024
-URL:https://ted.europa.eu/en/notice/-/detail/789114-2024
-END:VEVENT
-BEGIN:VEVENT
 UID:698624-2024@retender-radar
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20260623
@@ -2540,6 +2482,19 @@ DESCRIPTION:Contract ends (estimate): 2027-12-31 (end date in notice)\nBuye
 URL:https://ted.europa.eu/en/notice/-/detail/80781-2024
 END:VEVENT
 BEGIN:VEVENT
+UID:877701-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270701
+DTEND;VALUE=DATE:20270702
+SUMMARY:Watch for re-tender: Prestations de transport scolaire\, périscola
+ ire et extrascolaire
+DESCRIPTION:Contract ends (estimate): 2027-12-31 (end date in notice)\nBuye
+ r: Ville de Vence\, Vence Cedex\nIncumbent: TACAVL\nAwarded value: EUR 120
+  k\nFramework agreement\nAward notice: https://ted.europa.eu/en/notice/-/d
+ etail/877701-2026
+URL:https://ted.europa.eu/en/notice/-/detail/877701-2026
+END:VEVENT
+BEGIN:VEVENT
 UID:150813-2025@retender-radar
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270701
@@ -2605,6 +2560,19 @@ DESCRIPTION:Contract ends (estimate): 2028-01-01 (start + duration)\nBuyer:
   SOLUTIONS\nAwarded value: EUR 480 k\nAward notice: https://ted.europa.eu/
  en/notice/-/detail/796415-2024
 URL:https://ted.europa.eu/en/notice/-/detail/796415-2024
+END:VEVENT
+BEGIN:VEVENT
+UID:878599-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270701
+DTEND;VALUE=DATE:20270702
+SUMMARY:Watch for re-tender: Location et entretien d'engins\, de matériels
+  et d'équipements de chantier
+DESCRIPTION:Contract ends (estimate): 2028-01-01 (start + duration)\nBuyer:
+  Métropole Rouen Normandie\, Rouen\nIncumbent: MY TP LOC\nAwarded value: 
+ EUR 1.8 M\nFramework agreement\nAward notice: https://ted.europa.eu/en/not
+ ice/-/detail/878599-2026
+URL:https://ted.europa.eu/en/notice/-/detail/878599-2026
 END:VEVENT
 BEGIN:VEVENT
 UID:93844-2024@retender-radar
@@ -3158,5 +3126,73 @@ DESCRIPTION:Contract ends (estimate): 2028-06-14 (start + duration)\nBuyer:
  M\nFramework agreement\nAward notice: https://ted.europa.eu/en/notice/-/de
  tail/382509-2024
 URL:https://ted.europa.eu/en/notice/-/detail/382509-2024
+END:VEVENT
+BEGIN:VEVENT
+UID:393844-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20271215
+DTEND;VALUE=DATE:20271216
+SUMMARY:Watch for re-tender: Le présent marché concerne la mise en place 
+ de deux lignes de transport en commun sur le territoire des communes de Bo
+ urg-Saint-Maurice et Séez
+DESCRIPTION:Contract ends (estimate): 2028-06-15 (end date in notice)\nBuye
+ r: Communauté de Communes de Haute Tarentaise\, Seez\nIncumbent: TRANSDEV
+  MARTIN\nAwarded value: EUR 740 k\nAward notice: https://ted.europa.eu/en/
+ notice/-/detail/393844-2026
+URL:https://ted.europa.eu/en/notice/-/detail/393844-2026
+END:VEVENT
+BEGIN:VEVENT
+UID:463394-2025@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20271216
+DTEND;VALUE=DATE:20271217
+SUMMARY:Watch for re-tender: Prestations de transports : location d'autocar
+ s avec chauffeurs sur le territoire intercommunal à compter du 1er septem
+ bre 2025 dans le cadre d’un groupement de commandes - Relanc
+DESCRIPTION:Contract ends (estimate): 2028-06-16 (start + duration)\nBuyer:
+  Communauté de Communes Châteaubriant Derval (44)\, CHATEAUBRIANT\nIncum
+ bent: VOYAGES CAVE\nAwarded value: EUR 675 k\nFramework agreement\nAward n
+ otice: https://ted.europa.eu/en/notice/-/detail/463394-2025
+URL:https://ted.europa.eu/en/notice/-/detail/463394-2025
+END:VEVENT
+BEGIN:VEVENT
+UID:451262-2024@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20271217
+DTEND;VALUE=DATE:20271218
+SUMMARY:Watch for re-tender: Transport par cars avec conducteurs
+DESCRIPTION:Contract ends (estimate): 2028-06-17 (start + duration)\nBuyer:
+  Mairie de Garges-lès-Gonesse\, Garges-lès-Gonesse\nIncumbent: not publi
+ shed\nAwarded value: EUR 1.2 M\nFramework agreement\nAward notice: https:/
+ /ted.europa.eu/en/notice/-/detail/451262-2024
+URL:https://ted.europa.eu/en/notice/-/detail/451262-2024
+END:VEVENT
+BEGIN:VEVENT
+UID:487842-2024@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20271218
+DTEND;VALUE=DATE:20271219
+SUMMARY:Watch for re-tender: Transport en car de personnes d’un lieu de d
+ épart vendéen jusqu’au site de Trivalandes (Saint-Christophe du Ligner
+ on) ou au site de Vendée Tri (La Ferrière)
+DESCRIPTION:Contract ends (estimate): 2028-06-18 (start + duration)\nBuyer:
+  Trivalis (85)\, La Roche sur Yon Cedex\nIncumbent: SAS VOYAGES RIGAUDEAU\
+ , SAS SOVETOURS\nAwarded value: EUR 180 k\nFramework agreement\nAward noti
+ ce: https://ted.europa.eu/en/notice/-/detail/487842-2024
+URL:https://ted.europa.eu/en/notice/-/detail/487842-2024
+END:VEVENT
+BEGIN:VEVENT
+UID:402621-2024@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20271219
+DTEND;VALUE=DATE:20271220
+SUMMARY:Watch for re-tender: services de Lignes à la Carte sur le Territoi
+ re de la Métropole de Nice Côte d’Azur et de transport à la demande P
+ MR du service Mobil ’Azur
+DESCRIPTION:Contract ends (estimate): 2028-06-19 (start + duration)\nBuyer:
+  Régie Ligne d'Azur (06)\, Nice\nIncumbent: MOUV'IDEES\nAwarded value: EU
+ R 21 M\nFramework agreement\nAward notice: https://ted.europa.eu/en/notice
+ /-/detail/402621-2024
+URL:https://ted.europa.eu/en/notice/-/detail/402621-2024
 END:VEVENT
 END:VCALENDAR

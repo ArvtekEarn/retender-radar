@@ -5,48 +5,6 @@ CALSCALE:GREGORIAN
 X-WR-CALNAME:Re-tender Radar: Agricultural\, forestry\, horticultural servi
  ces (Netherlands)
 BEGIN:VEVENT
-UID:116452-2025@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260615
-DTEND;VALUE=DATE:20260616
-SUMMARY:Watch for re-tender: Raamovereenkomst inzet boomverzorgers en grond
- werkers Groenbedrijf
-DESCRIPTION:Contract ends (estimate): 2026-12-15 (end date in notice)\nBuye
- r: Gemeente Den Haag\, 's-Gravenhage\nIncumbent: A.H. Vrij Groen\, Grond e
- n Infra B.V.\, Hoogenboom Boom & Tuin Verzorging\, J.M. de Wit Groenvoorzi
- ening B.V.\, Lorsheijd Groen B.V.\, Nationale Bomenbank B.V.\, Van Dijk Bo
- omverzorging\, Van Ginkel West Nederland B.V.\nAwarded value: EUR 4.5 M\nF
- ramework agreement\nAward notice: https://ted.europa.eu/en/notice/-/detail
- /116452-2025
-URL:https://ted.europa.eu/en/notice/-/detail/116452-2025
-END:VEVENT
-BEGIN:VEVENT
-UID:771277-2024@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260616
-DTEND;VALUE=DATE:20260617
-SUMMARY:Watch for re-tender: Aanbesteding hanging baskets\, piramides en bl
- oembakken 2025-2027
-DESCRIPTION:Contract ends (estimate): 2026-12-16 (start + duration)\nBuyer:
-  Gemeente Goes\, Goes\nIncumbent: Karreman v.o.f.\nAwarded value: EUR 360 
- k\nFramework agreement\nAward notice: https://ted.europa.eu/en/notice/-/de
- tail/771277-2024
-URL:https://ted.europa.eu/en/notice/-/detail/771277-2024
-END:VEVENT
-BEGIN:VEVENT
-UID:854714-2025@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260618
-DTEND;VALUE=DATE:20260619
-SUMMARY:Watch for re-tender: Integraal onderhoud aan de openbare ruimte Hav
- engebied
-DESCRIPTION:Contract ends (estimate): 2026-12-18 (start + duration)\nBuyer:
-  Gemeente Waalwijk\, Waalwijk\nIncumbent: Integral Green Solutions B.V.\nA
- warded value: EUR 1\nAward notice: https://ted.europa.eu/en/notice/-/detai
- l/854714-2025
-URL:https://ted.europa.eu/en/notice/-/detail/854714-2025
-END:VEVENT
-BEGIN:VEVENT
 UID:349329-2024@retender-radar
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20260630
@@ -4674,5 +4632,44 @@ DESCRIPTION:Contract ends (estimate): 2028-06-11 (start + duration)\nBuyer:
  e: EUR 1.5 M\nFramework agreement\nAward notice: https://ted.europa.eu/en/
  notice/-/detail/441245-2026
 URL:https://ted.europa.eu/en/notice/-/detail/441245-2026
+END:VEVENT
+BEGIN:VEVENT
+UID:460375-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20271218
+DTEND;VALUE=DATE:20271219
+SUMMARY:Watch for re-tender: Raamovereenkomst renovaties en reconstructies 
+ groenvoorzieningen
+DESCRIPTION:Contract ends (estimate): 2028-06-18 (start + duration)\nBuyer:
+  Gemeente Vlaardingen\, Vlaardingen\nIncumbent: Grondbewerkingsbedrijf Bli
+ jdorp B.V.\, Wallaard Groen B.V.\nAwarded value: EUR 1.8 M\nFramework agre
+ ement\nAward notice: https://ted.europa.eu/en/notice/-/detail/460375-2026
+URL:https://ted.europa.eu/en/notice/-/detail/460375-2026
+END:VEVENT
+BEGIN:VEVENT
+UID:629249-2024@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20271218
+DTEND;VALUE=DATE:20271219
+SUMMARY:Watch for re-tender: Raamovereenkomst onderhoud Groen
+DESCRIPTION:Contract ends (estimate): 2028-06-18 (start + duration)\nBuyer:
+  Gemeente De Ronde Venen\, Mijdrecht\nIncumbent: Zeldenrijk Groenvoorzieni
+ ng B.V.\, Weverling Groenproviders\nAwarded value: EUR 4.0 M\nFramework ag
+ reement\nAward notice: https://ted.europa.eu/en/notice/-/detail/629249-202
+ 4
+URL:https://ted.europa.eu/en/notice/-/detail/629249-2024
+END:VEVENT
+BEGIN:VEVENT
+UID:704220-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20271219
+DTEND;VALUE=DATE:20271220
+SUMMARY:Watch for re-tender: Maaien bermen en watergangen 2026 ev - Gemeent
+ e Son en Breugel
+DESCRIPTION:Contract ends (estimate): 2028-06-19 (start + duration)\nBuyer:
+  Gemeente Son en Breugel\, Son\nIncumbent: Loon-\, maai- en grondwerken J.
+  Bouw BV\nAwarded value: EUR 508 k\nAward notice: https://ted.europa.eu/en
+ /notice/-/detail/704220-2026
+URL:https://ted.europa.eu/en/notice/-/detail/704220-2026
 END:VEVENT
 END:VCALENDAR

@@ -5,19 +5,6 @@ CALSCALE:GREGORIAN
 X-WR-CALNAME:Re-tender Radar: Financial and insurance services (Netherlands
  )
 BEGIN:VEVENT
-UID:780427-2024@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260617
-DTEND;VALUE=DATE:20260618
-SUMMARY:Watch for re-tender: Brandverzekering Gemeente Groningen
-DESCRIPTION:Contract ends (estimate): 2026-12-17 (start + duration)\nBuyer:
-  Gemeente Groningen\, GRONINGEN\nIncumbent: MS Amlin Insurance SE\, XL Ins
- urance Company SE\, Allianz Benelux N.V.\, Intermont Assuradeuren B.V.\, V
- eerhaven Assuradeuren B.V.\nAwarded value: EUR 1.3 M\nAward notice: https:
- //ted.europa.eu/en/notice/-/detail/780427-2024
-URL:https://ted.europa.eu/en/notice/-/detail/780427-2024
-END:VEVENT
-BEGIN:VEVENT
 UID:10914-2024@retender-radar
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20260701
@@ -2567,6 +2554,18 @@ DESCRIPTION:Contract ends (estimate): 2027-12-31 (end date in notice)\nBuye
 URL:https://ted.europa.eu/en/notice/-/detail/865211-2025
 END:VEVENT
 BEGIN:VEVENT
+UID:881017-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270701
+DTEND;VALUE=DATE:20270702
+SUMMARY:Watch for re-tender: Wagenparkverzekering
+DESCRIPTION:Contract ends (estimate): 2027-12-31 (end date in notice)\nBuye
+ r: Gemeente Maastricht\, Maastricht\nIncumbent: One Underwriting B.V.\nAwa
+ rded value: EUR 400 k\nAward notice: https://ted.europa.eu/en/notice/-/det
+ ail/881017-2026
+URL:https://ted.europa.eu/en/notice/-/detail/881017-2026
+END:VEVENT
+BEGIN:VEVENT
 UID:10990-2025@retender-radar
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270701
@@ -3778,6 +3777,18 @@ DESCRIPTION:Contract ends (estimate): 2028-01-01 (end date in notice)\nBuye
  wiss Re International SE\nAwarded value: EUR 1\nAward notice: https://ted.
  europa.eu/en/notice/-/detail/843948-2025
 URL:https://ted.europa.eu/en/notice/-/detail/843948-2025
+END:VEVENT
+BEGIN:VEVENT
+UID:873733-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270701
+DTEND;VALUE=DATE:20270702
+SUMMARY:Watch for re-tender: Brandverzekering gemeente Etten-Leur
+DESCRIPTION:Contract ends (estimate): 2028-01-01 (end date in notice)\nBuye
+ r: Gemeente Etten-Leur\, Etten-Leur\nIncumbent: Veerhaven Assuradeuren B.V
+ .\, Mandatis\, Allianz Benelux N.V.\nAwarded value: EUR 3\nAward notice: h
+ ttps://ted.europa.eu/en/notice/-/detail/873733-2026
+URL:https://ted.europa.eu/en/notice/-/detail/873733-2026
 END:VEVENT
 BEGIN:VEVENT
 UID:9064-2026@retender-radar

@@ -5,75 +5,6 @@ CALSCALE:GREGORIAN
 X-WR-CALNAME:Re-tender Radar: Furniture and furnishings\, cleaning products
   (France)
 BEGIN:VEVENT
-UID:14571-2026@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260615
-DTEND;VALUE=DATE:20260616
-SUMMARY:Watch for re-tender: Acquisition et livraison de fournitures éduca
- tives et pédagogiques pour les établissements scolaires publics\, péri-
- éducatifs et petite enfance - matériel et jeux
-DESCRIPTION:Contract ends (estimate): 2026-12-15 (start + duration)\nBuyer:
-  Mairie de Coueron\, Coueron\nIncumbent: Papeterie Pichon\nAwarded value: 
- EUR 150 k\nFramework agreement\nAward notice: https://ted.europa.eu/en/not
- ice/-/detail/14571-2026
-URL:https://ted.europa.eu/en/notice/-/detail/14571-2026
-END:VEVENT
-BEGIN:VEVENT
-UID:469094-2026@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260615
-DTEND;VALUE=DATE:20260616
-SUMMARY:Watch for re-tender: prestations et travaux scénographiques pour l
- 'exposition "les festins de Chambord"
-DESCRIPTION:Contract ends (estimate): 2026-12-15 (start + duration)\nBuyer:
-  Domaine national de Chambord\, Chambord\nIncumbent: BAREM SASU\, ARTECHNI
- C\, l'Atelier 2UP\, PRESTACOM AUDIOVISUEL\nAwarded value: EUR 264 k\nAward
-  notice: https://ted.europa.eu/en/notice/-/detail/469094-2026
-URL:https://ted.europa.eu/en/notice/-/detail/469094-2026
-END:VEVENT
-BEGIN:VEVENT
-UID:869114-2025@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260615
-DTEND;VALUE=DATE:20260616
-SUMMARY:Watch for re-tender: Fourniture\, livraison et installation d'équi
- pements et de matériels pédagogiques pour les CMA Formation de la régio
- n Hauts-de-France
-DESCRIPTION:Contract ends (estimate): 2026-12-15 (start + duration)\nBuyer:
-  CMAR Hauts de France\, LILLE\nIncumbent: SOMABO\nAwarded value: EUR 130 k
- \nFramework agreement\nAward notice: https://ted.europa.eu/en/notice/-/det
- ail/869114-2025
-URL:https://ted.europa.eu/en/notice/-/detail/869114-2025
-END:VEVENT
-BEGIN:VEVENT
-UID:869171-2025@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260615
-DTEND;VALUE=DATE:20260616
-SUMMARY:Watch for re-tender: Fourniture et livraison d'équipements et de m
- atériels pédagogiques pour les formations coiffure de la CMA Hauts-de-Fr
- ance
-DESCRIPTION:Contract ends (estimate): 2026-12-15 (start + duration)\nBuyer:
-  CMAR Hauts de France\, LILLE\nIncumbent: HAIR AGENCY\nAwarded value: EUR 
- 120 k\nFramework agreement\nAward notice: https://ted.europa.eu/en/notice/
- -/detail/869171-2025
-URL:https://ted.europa.eu/en/notice/-/detail/869171-2025
-END:VEVENT
-BEGIN:VEVENT
-UID:843980-2025@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260616
-DTEND;VALUE=DATE:20260617
-SUMMARY:Watch for re-tender: Fourniture de consommables\, café\, lait\, ch
- ocolat avec mise à disposition gratuite de machines et chariots petits d
- éjeuners neufs ou d'occasion et accessoires CHES CHB
-DESCRIPTION:Contract ends (estimate): 2026-12-16 (start + duration)\nBuyer:
-  GHT Eure-Seine Pays D'ouche / Centre Hospitalier de Bernay\, Evreux / BER
- NAY\nIncumbent: ILLICO CAFE\nAwarded value: EUR 139 k\nAward notice: https
- ://ted.europa.eu/en/notice/-/detail/843980-2025
-URL:https://ted.europa.eu/en/notice/-/detail/843980-2025
-END:VEVENT
-BEGIN:VEVENT
 UID:85783-2026@retender-radar
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20260620
@@ -1490,6 +1421,20 @@ DESCRIPTION:Contract ends (estimate): 2027-03-23 (start + duration)\nBuyer:
  rded value: EUR 1.7 M\nAward notice: https://ted.europa.eu/en/notice/-/det
  ail/281740-2026
 URL:https://ted.europa.eu/en/notice/-/detail/281740-2026
+END:VEVENT
+BEGIN:VEVENT
+UID:875479-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20260923
+DTEND;VALUE=DATE:20260924
+SUMMARY:Watch for re-tender: Conception\, fabrication\, fourniture\, pose e
+ t dépose d'éléments décoratifs et ludiques reconstituant la féérie d
+ e noël
+DESCRIPTION:Contract ends (estimate): 2027-03-23 (start + duration)\nBuyer:
+  Commune d'Enghien-les-Bains\, Enghien les Bains\nIncumbent: CRYSTAL\nAwar
+ ded value: EUR 256 k\nAward notice: https://ted.europa.eu/en/notice/-/deta
+ il/875479-2026
+URL:https://ted.europa.eu/en/notice/-/detail/875479-2026
 END:VEVENT
 BEGIN:VEVENT
 UID:538304-2026@retender-radar
@@ -3941,6 +3886,20 @@ DESCRIPTION:Contract ends (estimate): 2027-11-26 (start + duration)\nBuyer:
 URL:https://ted.europa.eu/en/notice/-/detail/836064-2026
 END:VEVENT
 BEGIN:VEVENT
+UID:875041-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270526
+DTEND;VALUE=DATE:20270527
+SUMMARY:Watch for re-tender: Accord-cadre à bons de commande pour la fourn
+ iture de produits et matériels d'entretien et de nettoyage pour les bâti
+ ments communaux
+DESCRIPTION:Contract ends (estimate): 2027-11-26 (start + duration)\nBuyer:
+  Mairie De Noeux Les Mines\, Noeux-les-Mines\nIncumbent: DIPROC\, SOCOLDIS
+ \nAwarded value: EUR 250 k\nFramework agreement\nAward notice: https://ted
+ .europa.eu/en/notice/-/detail/875041-2026
+URL:https://ted.europa.eu/en/notice/-/detail/875041-2026
+END:VEVENT
+BEGIN:VEVENT
 UID:110584-2026@retender-radar
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270527
@@ -4676,6 +4635,20 @@ DESCRIPTION:Contract ends (estimate): 2028-01-26 (start + duration)\nBuyer:
  e: EUR 613 k\nFramework agreement\nAward notice: https://ted.europa.eu/en/
  notice/-/detail/581659-2024
 URL:https://ted.europa.eu/en/notice/-/detail/581659-2024
+END:VEVENT
+BEGIN:VEVENT
+UID:872972-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270726
+DTEND;VALUE=DATE:20270727
+SUMMARY:Watch for re-tender: Conception\, fabrication et pose de fauteuils 
+ dans le cadre de la modernisation et réhabilitation de l'Opéra Théâtre
+  de l'Eurométropole de Metz
+DESCRIPTION:Contract ends (estimate): 2028-01-26 (start + duration)\nBuyer:
+  Euro-Métropole de Metz\, Metz\nIncumbent: SAMIA DEVIANNE\nAwarded value:
+  EUR 498 k\nAward notice: https://ted.europa.eu/en/notice/-/detail/872972-
+ 2026
+URL:https://ted.europa.eu/en/notice/-/detail/872972-2026
 END:VEVENT
 BEGIN:VEVENT
 UID:107301-2024@retender-radar
@@ -5578,6 +5551,21 @@ DESCRIPTION:Contract ends (estimate): 2028-06-01 (start + duration)\nBuyer:
 URL:https://ted.europa.eu/en/notice/-/detail/476457-2026
 END:VEVENT
 BEGIN:VEVENT
+UID:873845-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20271201
+DTEND;VALUE=DATE:20271202
+SUMMARY:Watch for re-tender: Restructuration du Palais Episcopal à Rodez (
+ 8 lots scénographiques)
+DESCRIPTION:Contract ends (estimate): 2028-06-01 (start + duration)\nBuyer:
+  DEPARTEMENT DE L'AVEYRON (CD12)\, Rodez Cedex\nIncumbent: BAREM SASU\, L'
+ ATELIER\, EMPREINTE\, TACTILE STUDIO\, ANAMNESIA\, ANAGRAM AUDIOVISUEL\, K
+ ALEO SARL\, MAZEDIA\, SIRVENTES SCOP\, Fleur de papier\, LA MEDUSE\nAwarde
+ d value: EUR 2.0 M\nAward notice: https://ted.europa.eu/en/notice/-/detail
+ /873845-2026
+URL:https://ted.europa.eu/en/notice/-/detail/873845-2026
+END:VEVENT
+BEGIN:VEVENT
 UID:307182-2025@retender-radar
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20271202
@@ -5685,5 +5673,76 @@ DESCRIPTION:Contract ends (estimate): 2028-06-12 (start + duration)\nBuyer:
  ork agreement\nAward notice: https://ted.europa.eu/en/notice/-/detail/6933
  12-2024
 URL:https://ted.europa.eu/en/notice/-/detail/693312-2024
+END:VEVENT
+BEGIN:VEVENT
+UID:417003-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20271216
+DTEND;VALUE=DATE:20271217
+SUMMARY:Watch for re-tender: RELANCE - ACQUISITION D'ÉQUIPEMENTS PÉDAGOGI
+ QUES POUR LE NOUVEAU LYCÉE POLYVALENT À SAINT-PHILBERT-DE-GRAND-LIEU (44
+ )
+DESCRIPTION:Contract ends (estimate): 2028-06-16 (start + duration)\nBuyer:
+  REGION DES PAYS DE LA LOIRE\, NANTES cedex\nIncumbent: GROUPE ATELIERS DE
+  VILLETANEUSE\nAwarded value: EUR 118 k\nAward notice: https://ted.europa.
+ eu/en/notice/-/detail/417003-2026
+URL:https://ted.europa.eu/en/notice/-/detail/417003-2026
+END:VEVENT
+BEGIN:VEVENT
+UID:387665-2024@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20271217
+DTEND;VALUE=DATE:20271218
+SUMMARY:Watch for re-tender: FOURNITURES SCOLAIRES\, TRAVAUX MANUELS\, ACTI
+ VITES CREATIVES ET PEINTURE
+DESCRIPTION:Contract ends (estimate): 2028-06-17 (start + duration)\nBuyer:
+  Ville de Melun - pôle ressources et services à la population - directio
+ n des Finances\, de la Commande Publique et du Contrôle de gestion\, Hôt
+ el de Ville\, Melun cedex\nIncumbent: CYRANO ILE DE FRANCE\nAwarded value:
+  EUR 964 k\nFramework agreement\nAward notice: https://ted.europa.eu/en/no
+ tice/-/detail/387665-2024
+URL:https://ted.europa.eu/en/notice/-/detail/387665-2024
+END:VEVENT
+BEGIN:VEVENT
+UID:388864-2024@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20271217
+DTEND;VALUE=DATE:20271218
+SUMMARY:Watch for re-tender: FOURNITURE ET LIVRAISON DE COMPOSTEURS ET MATE
+ RIELS DE COMPOSTAGE
+DESCRIPTION:Contract ends (estimate): 2028-06-17 (start + duration (unit gu
+ essed))\nBuyer: Syded\, PANAZOL\nIncumbent: CONTAINEUR TRADING WFW\, FONDA
+ TION DES AMIS DE L'ATELIER\, SULO FRANCE\, FM DEVELOPPEMENT\nAwarded value
+ : EUR 2.3 M\nFramework agreement\nAward notice: https://ted.europa.eu/en/n
+ otice/-/detail/388864-2024
+URL:https://ted.europa.eu/en/notice/-/detail/388864-2024
+END:VEVENT
+BEGIN:VEVENT
+UID:368878-2024@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20271218
+DTEND;VALUE=DATE:20271219
+SUMMARY:Watch for re-tender: Fourniture\, livraison et installation de mobi
+ liers dans les collèges publics et bâtiments départementaux-.
+DESCRIPTION:Contract ends (estimate): 2028-06-18 (start + duration (unit gu
+ essed))\nBuyer: Département de l'Aube\, TROYES\nIncumbent: MOBILIER GOZ' 
+ COLLECTIVITES\, HUSSON INTERNATIONAL\, CASIERS VESTIAIRES CONSIGNES - LES 
+ GATINES D OULINS\, MANUTAN COLLECTIVITES\, ETABLISSEMENT TOQUARD\nAwarded 
+ value: EUR 3.7 M\nFramework agreement\nAward notice: https://ted.europa.eu
+ /en/notice/-/detail/368878-2024
+URL:https://ted.europa.eu/en/notice/-/detail/368878-2024
+END:VEVENT
+BEGIN:VEVENT
+UID:373593-2024@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20271219
+DTEND;VALUE=DATE:20271220
+SUMMARY:Watch for re-tender: Fourniture et livraison de composteurs individ
+ uels et collectifs\, lombricomposteurs\, bio-seaux
+DESCRIPTION:Contract ends (estimate): 2028-06-19 (start + duration)\nBuyer:
+  COMMUNAUTE DE COMMUNES DE LA DOMBES\, ChÂtillon sur chalaronne\nIncumben
+ t: MISTER GREEN SINCE 2019\, SOLUBIO SAS\nFramework agreement\nAward notic
+ e: https://ted.europa.eu/en/notice/-/detail/373593-2024
+URL:https://ted.europa.eu/en/notice/-/detail/373593-2024
 END:VEVENT
 END:VCALENDAR

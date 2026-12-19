@@ -5,33 +5,6 @@ CALSCALE:GREGORIAN
 X-WR-CALNAME:Re-tender Radar: Architectural\, engineering\, construction an
  d inspection services (Netherlands)
 BEGIN:VEVENT
-UID:2733-2025@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260616
-DTEND;VALUE=DATE:20260617
-SUMMARY:Watch for re-tender: Advies en onderzoek inzake infrastructurele pr
- ojecten en mobiliteit
-DESCRIPTION:Contract ends (estimate): 2026-12-16 (start + duration)\nBuyer:
-  Vervoerregio Amsterdam\, AMSTERDAM\nIncumbent: Witteveen+Bos Raadgevende 
- ingenieurs B.V.\, Arcadis Nederland B.V.\, Goudappel B.V.\, HaskoningDHV N
- ederland B.V.\, Sweco Nederland B.V.\nAwarded value: EUR 36 M\nFramework a
- greement\nAward notice: https://ted.europa.eu/en/notice/-/detail/2733-2025
-URL:https://ted.europa.eu/en/notice/-/detail/2733-2025
-END:VEVENT
-BEGIN:VEVENT
-UID:6872-2025@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260617
-DTEND;VALUE=DATE:20260618
-SUMMARY:Watch for re-tender: 6062397: Keurings-\, Inspectie\, Onderzoek en 
- Advies werkzaamheden Trainingsfaciliteiten werken op hoogte Defensie
-DESCRIPTION:Contract ends (estimate): 2026-12-17 (start + duration)\nBuyer:
-  Rijksvastgoedbedrijf\, Den Haag\nIncumbent: ACU Control & Safety B.V.\nAw
- arded value: EUR 1.4 M\nAward notice: https://ted.europa.eu/en/notice/-/de
- tail/6872-2025
-URL:https://ted.europa.eu/en/notice/-/detail/6872-2025
-END:VEVENT
-BEGIN:VEVENT
 UID:498329-2026@retender-radar
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20260625
@@ -1541,6 +1514,18 @@ DESCRIPTION:Contract ends (estimate): 2027-05-31 (end date in notice)\nBuye
  nAwarded value: EUR 3.0 M\nFramework agreement\nAward notice: https://ted.
  europa.eu/en/notice/-/detail/516918-2025
 URL:https://ted.europa.eu/en/notice/-/detail/516918-2025
+END:VEVENT
+BEGIN:VEVENT
+UID:870599-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20261201
+DTEND;VALUE=DATE:20261202
+SUMMARY:Watch for re-tender: Architect gemeente Beuningen
+DESCRIPTION:Contract ends (estimate): 2027-05-31 (end date in notice)\nBuye
+ r: Gemeente Beuningen\, BEUNINGEN GLD\nIncumbent: Thomas Architecten B.V.\
+ nAwarded value: EUR 425 k\nAward notice: https://ted.europa.eu/en/notice/-
+ /detail/870599-2026
+URL:https://ted.europa.eu/en/notice/-/detail/870599-2026
 END:VEVENT
 BEGIN:VEVENT
 UID:227928-2025@retender-radar
@@ -3781,6 +3766,19 @@ DESCRIPTION:Contract ends (estimate): 2027-12-31 (end date in notice)\nBuye
 URL:https://ted.europa.eu/en/notice/-/detail/821478-2025
 END:VEVENT
 BEGIN:VEVENT
+UID:872882-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270701
+DTEND;VALUE=DATE:20270702
+SUMMARY:Watch for re-tender: Benthic Survey of the Doordewind Wind Farm Zon
+ e
+DESCRIPTION:Contract ends (estimate): 2027-12-31 (end date in notice)\nBuye
+ r: Ministerie van Economische Zaken\, Den Haag\nIncumbent: Fugro Netherlan
+ ds Marine B.V.\nAwarded value: EUR 401 k\nAward notice: https://ted.europa
+ .eu/en/notice/-/detail/872882-2026
+URL:https://ted.europa.eu/en/notice/-/detail/872882-2026
+END:VEVENT
+BEGIN:VEVENT
 UID:87571-2026@retender-radar
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270701
@@ -5466,5 +5464,17 @@ DESCRIPTION:Contract ends (estimate): 2028-06-12 (start + duration)\nBuyer:
  : EUR 600 k\nFramework agreement\nAward notice: https://ted.europa.eu/en/n
  otice/-/detail/409472-2026
 URL:https://ted.europa.eu/en/notice/-/detail/409472-2026
+END:VEVENT
+BEGIN:VEVENT
+UID:414346-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20271216
+DTEND;VALUE=DATE:20271217
+SUMMARY:Watch for re-tender: Laboratoriumdiensten
+DESCRIPTION:Contract ends (estimate): 2028-06-16 (start + duration)\nBuyer:
+  GGD regio Utrecht\, ZEIST\nIncumbent: Stichting Star-SHL\nAwarded value: 
+ EUR 640 k\nFramework agreement\nAward notice: https://ted.europa.eu/en/not
+ ice/-/detail/414346-2026
+URL:https://ted.europa.eu/en/notice/-/detail/414346-2026
 END:VEVENT
 END:VCALENDAR

@@ -4,30 +4,6 @@ PRODID:-//ArvtekEarn//Re-tender Radar//EN
 CALSCALE:GREGORIAN
 X-WR-CALNAME:Re-tender Radar: Transport equipment (Netherlands)
 BEGIN:VEVENT
-UID:20771-2026@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260617
-DTEND;VALUE=DATE:20260618
-SUMMARY:Watch for re-tender: Koop voertuigen inclusief ROB
-DESCRIPTION:Contract ends (estimate): 2026-12-17 (start + duration)\nBuyer:
-  Regio Gooi en Vechtstreek\, Bussum\nIncumbent: Van Mossel Automotive Grou
- p B.V.\nAwarded value: EUR 7.0 M\nFramework agreement\nAward notice: https
- ://ted.europa.eu/en/notice/-/detail/20771-2026
-URL:https://ted.europa.eu/en/notice/-/detail/20771-2026
-END:VEVENT
-BEGIN:VEVENT
-UID:618632-2026@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260617
-DTEND;VALUE=DATE:20260618
-SUMMARY:Watch for re-tender: Aanschaf 3 bedrijfsbussen
-DESCRIPTION:Contract ends (estimate): 2026-12-17 (end date in notice)\nBuye
- r: Gemeente Drimmelen\, Made\nIncumbent: Auto Sturm B.V.\nAwarded value: E
- UR 279 k\nAward notice: https://ted.europa.eu/en/notice/-/detail/618632-20
- 26
-URL:https://ted.europa.eu/en/notice/-/detail/618632-2026
-END:VEVENT
-BEGIN:VEVENT
 UID:128199-2026@retender-radar
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20260621
@@ -2642,5 +2618,30 @@ DESCRIPTION:Contract ends (estimate): 2028-06-12 (start + duration)\nBuyer:
  EUR 2.4 M\nAward notice: https://ted.europa.eu/en/notice/-/detail/417408-2
  025
 URL:https://ted.europa.eu/en/notice/-/detail/417408-2025
+END:VEVENT
+BEGIN:VEVENT
+UID:434471-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20271215
+DTEND;VALUE=DATE:20271216
+SUMMARY:Watch for re-tender: Levering bedrijfsvoertuigen voor gemeentewerf 
+ 1Stroom
+DESCRIPTION:Contract ends (estimate): 2028-06-15 (start + duration)\nBuyer:
+  Samenwerking De Liemers\, Duiven\nIncumbent: Wassink AutoGroep B.V.\nAwar
+ ded value: EUR 150 k\nFramework agreement\nAward notice: https://ted.europ
+ a.eu/en/notice/-/detail/434471-2026
+URL:https://ted.europa.eu/en/notice/-/detail/434471-2026
+END:VEVENT
+BEGIN:VEVENT
+UID:365510-2024@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20271217
+DTEND;VALUE=DATE:20271218
+SUMMARY:Watch for re-tender: Levering van fietsen
+DESCRIPTION:Contract ends (estimate): 2028-06-17 (start + duration (unit gu
+ essed))\nBuyer: Gemeente Eemsdelta\, Appingedam\nIncumbent: Franeker Tweew
+ ielers B.V.\nAwarded value: EUR 650 k\nFramework agreement\nAward notice: 
+ https://ted.europa.eu/en/notice/-/detail/365510-2024
+URL:https://ted.europa.eu/en/notice/-/detail/365510-2024
 END:VEVENT
 END:VCALENDAR

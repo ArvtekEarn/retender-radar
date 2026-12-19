@@ -5,19 +5,6 @@ CALSCALE:GREGORIAN
 X-WR-CALNAME:Re-tender Radar: Radio\, TV\, communication equipment (Netherl
  ands)
 BEGIN:VEVENT
-UID:138385-2026@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260614
-DTEND;VALUE=DATE:20260615
-SUMMARY:Watch for re-tender: Surplus- Raamovereenkomst voor levering van to
- uchscreens
-DESCRIPTION:Contract ends (estimate): 2026-12-14 (end date in notice)\nBuye
- r: Anculus B.V. / Stichting Surplus\, Eindhoven / Schagen\nIncumbent: Prow
- ise B.V.\nAwarded value: EUR 173 k\nFramework agreement\nAward notice: htt
- ps://ted.europa.eu/en/notice/-/detail/138385-2026
-URL:https://ted.europa.eu/en/notice/-/detail/138385-2026
-END:VEVENT
-BEGIN:VEVENT
 UID:601216-2024@retender-radar
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20260701
@@ -647,5 +634,17 @@ DESCRIPTION:Contract ends (estimate): 2028-06-10 (start + duration)\nBuyer:
  e: EUR 220 k\nFramework agreement\nAward notice: https://ted.europa.eu/en/
  notice/-/detail/372998-2025
 URL:https://ted.europa.eu/en/notice/-/detail/372998-2025
+END:VEVENT
+BEGIN:VEVENT
+UID:6642-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20271219
+DTEND;VALUE=DATE:20271220
+SUMMARY:Watch for re-tender: AVLX Infrastructuur Stadstheater Arnhem
+DESCRIPTION:Contract ends (estimate): 2028-06-19 (start + duration)\nBuyer:
+  Musis & Stadstheater Arnhem\, ARNHEM\nIncumbent: Audio Acoustics B.V.\nAw
+ arded value: EUR 1\nAward notice: https://ted.europa.eu/en/notice/-/detail
+ /6642-2026
+URL:https://ted.europa.eu/en/notice/-/detail/6642-2026
 END:VEVENT
 END:VCALENDAR

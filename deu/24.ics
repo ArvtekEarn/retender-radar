@@ -1564,6 +1564,31 @@ DESCRIPTION:Contract ends (estimate): 2027-12-31 (end date in notice)\nBuye
 URL:https://ted.europa.eu/en/notice/-/detail/863348-2026
 END:VEVENT
 BEGIN:VEVENT
+UID:871526-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270701
+DTEND;VALUE=DATE:20270702
+SUMMARY:Watch for re-tender: Lieferung Reinmethanol zur Abwasserbehandlung 
+ auf der Kläranlage Flensburg im Vertragszeitraum 2027
+DESCRIPTION:Contract ends (estimate): 2027-12-31 (end date in notice)\nBuye
+ r: Technisches Betriebszentrum AöR\, Flensburg\nIncumbent: Brenntag GmbH\
+ nAward notice: https://ted.europa.eu/en/notice/-/detail/871526-2026
+URL:https://ted.europa.eu/en/notice/-/detail/871526-2026
+END:VEVENT
+BEGIN:VEVENT
+UID:882613-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270701
+DTEND;VALUE=DATE:20270702
+SUMMARY:Watch for re-tender: Lieferung von Kalkhydrat als Betriebsmittel f
+ ür die Rauchgasreinigung
+DESCRIPTION:Contract ends (estimate): 2027-12-31 (end date in notice)\nBuye
+ r: MHB Hamm Betriebsführungsgesellschaft mbH\, Hamm\nIncumbent: Lhoist Ge
+ rmany | Rheinkalk GmbH\nAwarded value: EUR 1.4 M\nAward notice: https://te
+ d.europa.eu/en/notice/-/detail/882613-2026
+URL:https://ted.europa.eu/en/notice/-/detail/882613-2026
+END:VEVENT
+BEGIN:VEVENT
 UID:64375-2026@retender-radar
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270726

@@ -5,19 +5,6 @@ CALSCALE:GREGORIAN
 X-WR-CALNAME:Re-tender Radar: Hotel\, restaurant and catering services (Fra
  nce)
 BEGIN:VEVENT
-UID:845700-2025@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260617
-DTEND;VALUE=DATE:20260618
-SUMMARY:Watch for re-tender: PREPARATION ET LIVRAISON DE REPAS EN LIAISON F
- ROIDE POUR LES EHPAD DU CCAS DE DAX
-DESCRIPTION:Contract ends (estimate): 2026-12-17 (start + duration)\nBuyer:
-  CCAS DE DAX\, DAX\nIncumbent: ELIOR RESTAURATION FRANCE\nAwarded value: E
- UR 560 k\nAward notice: https://ted.europa.eu/en/notice/-/detail/845700-20
- 25
-URL:https://ted.europa.eu/en/notice/-/detail/845700-2025
-END:VEVENT
-BEGIN:VEVENT
 UID:40565-2025@retender-radar
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20260620
@@ -2607,6 +2594,19 @@ DESCRIPTION:Contract ends (estimate): 2027-12-31 (end date in notice)\nBuye
 URL:https://ted.europa.eu/en/notice/-/detail/847548-2025
 END:VEVENT
 BEGIN:VEVENT
+UID:883101-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270701
+DTEND;VALUE=DATE:20270702
+SUMMARY:Watch for re-tender: Fourniture et livraison de repas en liaison fr
+ oide pour les restaurants scolaires
+DESCRIPTION:Contract ends (estimate): 2027-12-31 (end date in notice)\nBuye
+ r: Commune de Conches en Ouche\, Conches en Ouche\nIncumbent: DUPONT RESTA
+ URATION\nAwarded value: EUR 1.0 M\nFramework agreement\nAward notice: http
+ s://ted.europa.eu/en/notice/-/detail/883101-2026
+URL:https://ted.europa.eu/en/notice/-/detail/883101-2026
+END:VEVENT
+BEGIN:VEVENT
 UID:20816-2025@retender-radar
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270701
@@ -2694,6 +2694,20 @@ DESCRIPTION:Contract ends (estimate): 2028-01-03 (end date in notice)\nBuye
   LAGRANGE OUEST\nFramework agreement\nAward notice: https://ted.europa.eu/
  en/notice/-/detail/5447-2025
 URL:https://ted.europa.eu/en/notice/-/detail/5447-2025
+END:VEVENT
+BEGIN:VEVENT
+UID:880385-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270711
+DTEND;VALUE=DATE:20270712
+SUMMARY:Watch for re-tender: Fournitures et livraison de repas en liaison f
+ roide à destination des structures d'accueil des enfants de 10 semaines 
+ à 4 ans
+DESCRIPTION:Contract ends (estimate): 2028-01-11 (start + duration)\nBuyer:
+  Communauté de Communes Coeur et Coteaux Comminges\, Saint-gaudens\nIncum
+ bent: ANSAMBLE\nAwarded value: EUR 600 k\nFramework agreement\nAward notic
+ e: https://ted.europa.eu/en/notice/-/detail/880385-2026
+URL:https://ted.europa.eu/en/notice/-/detail/880385-2026
 END:VEVENT
 BEGIN:VEVENT
 UID:94870-2024@retender-radar
@@ -3026,6 +3040,19 @@ DESCRIPTION:Contract ends (estimate): 2028-05-31 (start + duration)\nBuyer:
 URL:https://ted.europa.eu/en/notice/-/detail/342739-2024
 END:VEVENT
 BEGIN:VEVENT
+UID:870495-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20271201
+DTEND;VALUE=DATE:20271202
+SUMMARY:Watch for re-tender: Acquisition de titres de transports et de pres
+ tations d'hébergement hôtelier
+DESCRIPTION:Contract ends (estimate): 2028-05-31 (end date in notice)\nBuye
+ r: Conseil départemental Meurthe et Moselle\, Nancy\nIncumbent: JANCARTHI
+ ER\nAwarded value: EUR 840 k\nFramework agreement\nAward notice: https://t
+ ed.europa.eu/en/notice/-/detail/870495-2026
+URL:https://ted.europa.eu/en/notice/-/detail/870495-2026
+END:VEVENT
+BEGIN:VEVENT
 UID:473836-2025@retender-radar
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20271201
@@ -3064,5 +3091,45 @@ DESCRIPTION:Contract ends (estimate): 2028-06-10 (start + duration (unit gu
  essed))\nBuyer: CCAS de Toulon\, Toulon\nIncumbent: LA POSTE\nAward notice
  : https://ted.europa.eu/en/notice/-/detail/445009-2024
 URL:https://ted.europa.eu/en/notice/-/detail/445009-2024
+END:VEVENT
+BEGIN:VEVENT
+UID:342713-2024@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20271215
+DTEND;VALUE=DATE:20271216
+SUMMARY:Watch for re-tender: Prestations de service de séjours de vacances
+  d’hiver en pension complète et en location meublée
+DESCRIPTION:Contract ends (estimate): 2028-06-15 (start + duration)\nBuyer:
+  Association EPAF\, Montreuil cedex\nIncumbent: MILEADE\, ODALYS VACANCES\
+ , VVF Villages\, UCPA SPORT VACANCES\nAwarded value: EUR 3.3 M\nFramework 
+ agreement\nAward notice: https://ted.europa.eu/en/notice/-/detail/342713-2
+ 024
+URL:https://ted.europa.eu/en/notice/-/detail/342713-2024
+END:VEVENT
+BEGIN:VEVENT
+UID:343823-2024@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20271215
+DTEND;VALUE=DATE:20271216
+SUMMARY:Watch for re-tender: Prestations de service de séjours de vacances
+  d'hiver - site proposant de la location meublée dans la station de Valme
+ nier (73))
+DESCRIPTION:Contract ends (estimate): 2028-06-15 (start + duration)\nBuyer:
+  Association EPAF\, Montreuil cedex\nIncumbent: ODALYS VACANCES\nAwarded v
+ alue: EUR 320 k\nFramework agreement\nAward notice: https://ted.europa.eu/
+ en/notice/-/detail/343823-2024
+URL:https://ted.europa.eu/en/notice/-/detail/343823-2024
+END:VEVENT
+BEGIN:VEVENT
+UID:395781-2025@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20271217
+DTEND;VALUE=DATE:20271218
+SUMMARY:Watch for re-tender: SERVICE DE RESTAURATION CANTINE SCOLAIRE-.
+DESCRIPTION:Contract ends (estimate): 2028-06-17 (start + duration)\nBuyer:
+  Commune de Charmes\, CHARMES\nIncumbent: API RESTAURATION\nAwarded value:
+  EUR 381 k\nFramework agreement\nAward notice: https://ted.europa.eu/en/no
+ tice/-/detail/395781-2025
+URL:https://ted.europa.eu/en/notice/-/detail/395781-2025
 END:VEVENT
 END:VCALENDAR

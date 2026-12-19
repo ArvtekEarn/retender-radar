@@ -5,18 +5,6 @@ CALSCALE:GREGORIAN
 X-WR-CALNAME:Re-tender Radar: Furniture and furnishings\, cleaning products
   (Netherlands)
 BEGIN:VEVENT
-UID:69507-2025@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260618
-DTEND;VALUE=DATE:20260619
-SUMMARY:Watch for re-tender: Schoonmaakartikelen
-DESCRIPTION:Contract ends (estimate): 2026-12-18 (start + duration)\nBuyer:
-  Werkse!\, Den Hoorn\nIncumbent: Gelecon B.V.\nAwarded value: EUR 600 k\nF
- ramework agreement\nAward notice: https://ted.europa.eu/en/notice/-/detail
- /69507-2025
-URL:https://ted.europa.eu/en/notice/-/detail/69507-2025
-END:VEVENT
-BEGIN:VEVENT
 UID:132675-2025@retender-radar
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20260701
@@ -1594,5 +1582,53 @@ DESCRIPTION:Contract ends (estimate): 2028-06-04 (start + duration (unit gu
  alvanitas B.V.\nAwarded value: EUR 290 k\nAward notice: https://ted.europa
  .eu/en/notice/-/detail/358675-2024
 URL:https://ted.europa.eu/en/notice/-/detail/358675-2024
+END:VEVENT
+BEGIN:VEVENT
+UID:448784-2025@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20271215
+DTEND;VALUE=DATE:20271216
+SUMMARY:Watch for re-tender: Veegborstels
+DESCRIPTION:Contract ends (estimate): 2028-06-15 (end date in notice)\nBuye
+ r: Gemeente Amsterdam\, Amsterdam\nIncumbent: Spekking B.V.\nAwarded value
+ : EUR 800 k\nFramework agreement\nAward notice: https://ted.europa.eu/en/n
+ otice/-/detail/448784-2025
+URL:https://ted.europa.eu/en/notice/-/detail/448784-2025
+END:VEVENT
+BEGIN:VEVENT
+UID:391272-2024@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20271216
+DTEND;VALUE=DATE:20271217
+SUMMARY:Watch for re-tender: Stand ExpoReal
+DESCRIPTION:Contract ends (estimate): 2028-06-16 (start + duration (unit gu
+ essed))\nBuyer: Gemeente Utrecht\, UTRECHT\nIncumbent: Hoynck B.V.\nAwarde
+ d value: EUR 551 k\nAward notice: https://ted.europa.eu/en/notice/-/detail
+ /391272-2024
+URL:https://ted.europa.eu/en/notice/-/detail/391272-2024
+END:VEVENT
+BEGIN:VEVENT
+UID:467470-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20271218
+DTEND;VALUE=DATE:20271219
+SUMMARY:Watch for re-tender: Meubilair
+DESCRIPTION:Contract ends (estimate): 2028-06-18 (start + duration)\nBuyer:
+  Stichting ROC Summa College\, Eindhoven\nIncumbent: Heutink B.V.\, Eromes
+ marko B.V.\, Gispen Nederland BV\nAwarded value: EUR 3.3 M\nFramework agre
+ ement\nAward notice: https://ted.europa.eu/en/notice/-/detail/467470-2026
+URL:https://ted.europa.eu/en/notice/-/detail/467470-2026
+END:VEVENT
+BEGIN:VEVENT
+UID:418982-2024@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20271219
+DTEND;VALUE=DATE:20271220
+SUMMARY:Watch for re-tender: Leermiddelen
+DESCRIPTION:Contract ends (estimate): 2028-06-19 (start + duration)\nBuyer:
+  O.S.G. De Hogeberg\, Den Burg\nIncumbent: VanDijk B.V.\nAwarded value: EU
+ R 909 k\nFramework agreement\nAward notice: https://ted.europa.eu/en/notic
+ e/-/detail/418982-2024
+URL:https://ted.europa.eu/en/notice/-/detail/418982-2024
 END:VEVENT
 END:VCALENDAR

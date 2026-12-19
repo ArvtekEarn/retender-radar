@@ -4,19 +4,6 @@ PRODID:-//ArvtekEarn//Re-tender Radar//EN
 CALSCALE:GREGORIAN
 X-WR-CALNAME:Re-tender Radar: Health and social work services (France)
 BEGIN:VEVENT
-UID:852311-2025@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260615
-DTEND;VALUE=DATE:20260616
-SUMMARY:Watch for re-tender: REALISATION DE PRESTATIONS DE MEDECINE PROFESS
- IONNELLE ET PREVENTIVE AU BENEFICE DES AGENTS DE LA VILLE DE BOIS-COLOMBES
-DESCRIPTION:Contract ends (estimate): 2026-12-15 (start + duration)\nBuyer:
-  COMMUNE DE BOIS-COLOMBES\, Bois-Colombes\nIncumbent: ASSOCIATION HORIZON 
- SANTE TRAVAIL\nFramework agreement\nAward notice: https://ted.europa.eu/en
- /notice/-/detail/852311-2025
-URL:https://ted.europa.eu/en/notice/-/detail/852311-2025
-END:VEVENT
-BEGIN:VEVENT
 UID:6088-2026@retender-radar
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20260619
@@ -1665,6 +1652,19 @@ DESCRIPTION:Contract ends (estimate): 2027-11-30 (end date in notice)\nBuye
 URL:https://ted.europa.eu/en/notice/-/detail/820412-2026
 END:VEVENT
 BEGIN:VEVENT
+UID:883325-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270601
+DTEND;VALUE=DATE:20270602
+SUMMARY:Watch for re-tender: Intensification du suivi de l'insertion des al
+ locataires du Revenu de Solidarité Active (RSA)
+DESCRIPTION:Contract ends (estimate): 2027-12-01 (start + duration)\nBuyer:
+  Département de l'Isère\, Grenoble\nIncumbent: Bimbamjob\nAwarded value:
+  EUR 4.0 M\nFramework agreement\nAward notice: https://ted.europa.eu/en/no
+ tice/-/detail/883325-2026
+URL:https://ted.europa.eu/en/notice/-/detail/883325-2026
+END:VEVENT
+BEGIN:VEVENT
 UID:775432-2026@retender-radar
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270612
@@ -1896,6 +1896,32 @@ DESCRIPTION:Contract ends (estimate): 2028-01-01 (start + duration)\nBuyer:
   VAL DE LOIRE\nAwarded value: EUR 514 k\nAward notice: https://ted.europa.
  eu/en/notice/-/detail/860646-2026
 URL:https://ted.europa.eu/en/notice/-/detail/860646-2026
+END:VEVENT
+BEGIN:VEVENT
+UID:873467-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270701
+DTEND;VALUE=DATE:20270702
+SUMMARY:Watch for re-tender: Prestations de médecine du travail à destina
+ tion des salariés du FGAO du site de Vincennes
+DESCRIPTION:Contract ends (estimate): 2028-01-01 (start + duration)\nBuyer:
+  Fonds de Garantie des Assurances Obligatoires de Dommages\, Vincennes\nIn
+ cumbent: ASS POUR PREVENTION ET MEDECINE TRAVAIL\nAwarded value: EUR 600 k
+ \nAward notice: https://ted.europa.eu/en/notice/-/detail/873467-2026
+URL:https://ted.europa.eu/en/notice/-/detail/873467-2026
+END:VEVENT
+BEGIN:VEVENT
+UID:881966-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270701
+DTEND;VALUE=DATE:20270702
+SUMMARY:Watch for re-tender: Accompagnement et suivi des travailleurs indé
+ pendants bénéficiaires du RSA
+DESCRIPTION:Contract ends (estimate): 2028-01-01 (start + duration)\nBuyer:
+  Conseil Départemental de la Gironde\, Bordeaux\nIncumbent: ASS POUR DROI
+ T A L INITIATIVE ECONOMIQUE\nAwarded value: EUR 520 k\nFramework agreement
+ \nAward notice: https://ted.europa.eu/en/notice/-/detail/881966-2026
+URL:https://ted.europa.eu/en/notice/-/detail/881966-2026
 END:VEVENT
 BEGIN:VEVENT
 UID:824661-2026@retender-radar
@@ -2225,5 +2251,19 @@ DESCRIPTION:Contract ends (estimate): 2028-06-10 (start + duration)\nBuyer:
   Défense cedex\nIncumbent: EVANCIA SAS\nAwarded value: EUR 2.0 M\nAward n
  otice: https://ted.europa.eu/en/notice/-/detail/441651-2026
 URL:https://ted.europa.eu/en/notice/-/detail/441651-2026
+END:VEVENT
+BEGIN:VEVENT
+UID:436490-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20271215
+DTEND;VALUE=DATE:20271216
+SUMMARY:Watch for re-tender: Activ’Découverte du Secteur et des métiers
+  de l’Aide à la Personne (seniors et petite enfance) (ADSAP) - France T
+ ravail Normandie
+DESCRIPTION:Contract ends (estimate): 2028-06-15 (start + duration)\nBuyer:
+  France Travail Normandie\, Rouen\nIncumbent: GRETA DES PORTES NORMANDES\n
+ Awarded value: EUR 485 k\nFramework agreement\nAward notice: https://ted.e
+ uropa.eu/en/notice/-/detail/436490-2026
+URL:https://ted.europa.eu/en/notice/-/detail/436490-2026
 END:VEVENT
 END:VCALENDAR

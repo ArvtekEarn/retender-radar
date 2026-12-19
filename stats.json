@@ -1,36 +1,36 @@
 {
- "generated": "2026-12-14",
- "until": "2028-06-14",
+ "generated": "2026-12-19",
+ "until": "2028-06-19",
  "countries": {
   "BEL": {
-   "notices": 18403,
-   "total": 18403,
-   "dated": 13264,
-   "ending": 2642
+   "notices": 18525,
+   "total": 18525,
+   "dated": 13367,
+   "ending": 2660
   },
   "DEU": {
-   "notices": 184532,
-   "total": 184532,
-   "dated": 135017,
-   "ending": 38568
+   "notices": 185877,
+   "total": 185877,
+   "dated": 136107,
+   "ending": 38251
   },
   "FRA": {
-   "notices": 103609,
-   "total": 103609,
-   "dated": 53344,
-   "ending": 13095
+   "notices": 104253,
+   "total": 104253,
+   "dated": 53820,
+   "ending": 13167
   },
   "LUX": {
-   "notices": 2431,
-   "total": 2431,
-   "dated": 456,
-   "ending": 48
+   "notices": 2448,
+   "total": 2448,
+   "dated": 462,
+   "ending": 50
   },
   "NLD": {
-   "notices": 27518,
-   "total": 27518,
-   "dated": 19979,
-   "ending": 5313
+   "notices": 27736,
+   "total": 27736,
+   "dated": 20164,
+   "ending": 5321
   }
  }
 }

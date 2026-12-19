@@ -5,82 +5,6 @@ CALSCALE:GREGORIAN
 X-WR-CALNAME:Re-tender Radar: Sewage\, refuse\, cleaning and environmental 
  services (Netherlands)
 BEGIN:VEVENT
-UID:766429-2024@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260614
-DTEND;VALUE=DATE:20260615
-SUMMARY:Watch for re-tender: Preventief- en correctief onderhoud rioolgemal
- en en bergbezinkinstallaties\, gemeente Hoeksche Waard
-DESCRIPTION:Contract ends (estimate): 2026-12-14 (end date in notice)\nBuye
- r: Gemeente Hoeksche Waard\, Maasdam\nIncumbent: Xylem Water Solutions Ned
- erland B.V.\nAwarded value: EUR 797 k\nAward notice: https://ted.europa.eu
- /en/notice/-/detail/766429-2024
-URL:https://ted.europa.eu/en/notice/-/detail/766429-2024
-END:VEVENT
-BEGIN:VEVENT
-UID:768722-2024@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260614
-DTEND;VALUE=DATE:20260615
-SUMMARY:Watch for re-tender: Preventief- en correctief onderhoud drukrioolg
- emalen en centrale voedingskasten\, gemeente Hoeksche Waard
-DESCRIPTION:Contract ends (estimate): 2026-12-14 (end date in notice)\nBuye
- r: Gemeente Hoeksche Waard\, Maasdam\nIncumbent: Aannemingsbedrijf Stoutje
- sdijK B.V.\nAwarded value: EUR 579 k\nAward notice: https://ted.europa.eu/
- en/notice/-/detail/768722-2024
-URL:https://ted.europa.eu/en/notice/-/detail/768722-2024
-END:VEVENT
-BEGIN:VEVENT
-UID:778394-2024@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260617
-DTEND;VALUE=DATE:20260618
-SUMMARY:Watch for re-tender: Beheersing eikenprocessierups
-DESCRIPTION:Contract ends (estimate): 2026-12-17 (start + duration)\nBuyer:
-  Gemeente Hardenberg\, Hardenberg\nIncumbent: Roel Timmerman B.V.\nAwarded
-  value: EUR 1.4 M\nFramework agreement\nAward notice: https://ted.europa.e
- u/en/notice/-/detail/778394-2024
-URL:https://ted.europa.eu/en/notice/-/detail/778394-2024
-END:VEVENT
-BEGIN:VEVENT
-UID:783129-2024@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260617
-DTEND;VALUE=DATE:20260618
-SUMMARY:Watch for re-tender: Onderhoud drukriolering en gemalen en verhelpe
- n storingen 2025
-DESCRIPTION:Contract ends (estimate): 2026-12-17 (start + duration)\nBuyer:
-  Gemeente Venray\, Venray\nIncumbent: Kanters BV\nAwarded value: EUR 146 k
- \nAward notice: https://ted.europa.eu/en/notice/-/detail/783129-2024
-URL:https://ted.europa.eu/en/notice/-/detail/783129-2024
-END:VEVENT
-BEGIN:VEVENT
-UID:841531-2025@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260617
-DTEND;VALUE=DATE:20260618
-SUMMARY:Watch for re-tender: Innemen en verwerken afvalstromen
-DESCRIPTION:Contract ends (estimate): 2026-12-17 (start + duration)\nBuyer:
-  Gemeente Almelo\, Almelo\nIncumbent: Groenrecycling Wolfshagen\, Reterra 
- B.V.\nAwarded value: EUR 440 k\nFramework agreement\nAward notice: https:/
- /ted.europa.eu/en/notice/-/detail/841531-2025
-URL:https://ted.europa.eu/en/notice/-/detail/841531-2025
-END:VEVENT
-BEGIN:VEVENT
-UID:424063-2026@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260618
-DTEND;VALUE=DATE:20260619
-SUMMARY:Watch for re-tender: UTV - Overbrugging Verwijderen Exotische Water
- planten 2026 (DIG-18733)
-DESCRIPTION:Contract ends (estimate): 2026-12-18 (start + duration)\nBuyer:
-  Hoogheemraadschap van Rijnland\, Leiden\nIncumbent: J. Jonker en Zonen\, 
- Aannemingsbedrijf Vermeulen Benthuizen B.V.\nAwarded value: EUR 3.0 M\nFra
- mework agreement\nAward notice: https://ted.europa.eu/en/notice/-/detail/4
- 24063-2026
-URL:https://ted.europa.eu/en/notice/-/detail/424063-2026
-END:VEVENT
-BEGIN:VEVENT
 UID:44064-2025@retender-radar
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20260623
@@ -687,6 +611,19 @@ DESCRIPTION:Contract ends (estimate): 2026-12-31 (end date in notice)\nBuye
  i Nederland B.V.\nAwarded value: EUR 143 k\nFramework agreement\nAward not
  ice: https://ted.europa.eu/en/notice/-/detail/85574-2025
 URL:https://ted.europa.eu/en/notice/-/detail/85574-2025
+END:VEVENT
+BEGIN:VEVENT
+UID:868922-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20260701
+DTEND;VALUE=DATE:20260702
+SUMMARY:Watch for re-tender: Opladen\, transporteren en verwerken van met P
+ FAS verontreinigde grond
+DESCRIPTION:Contract ends (estimate): 2026-12-31 (start + duration)\nBuyer:
+  Veiligheidsregio Zeeland\, MIDDELBURG\nIncumbent: Aannemings- en Verhuurb
+ edrijf Hoondert B.V.\nAwarded value: EUR 432 k\nAward notice: https://ted.
+ europa.eu/en/notice/-/detail/868922-2026
+URL:https://ted.europa.eu/en/notice/-/detail/868922-2026
 END:VEVENT
 BEGIN:VEVENT
 UID:9103-2025@retender-radar
@@ -3609,6 +3546,19 @@ DESCRIPTION:Contract ends (estimate): 2027-12-31 (end date in notice)\nBuye
 URL:https://ted.europa.eu/en/notice/-/detail/859681-2025
 END:VEVENT
 BEGIN:VEVENT
+UID:884340-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270701
+DTEND;VALUE=DATE:20270702
+SUMMARY:Watch for re-tender: Inspecteren en reinigen riolering 2027-2030 ge
+ meente Echt-Susteren
+DESCRIPTION:Contract ends (estimate): 2027-12-31 (end date in notice)\nBuye
+ r: Gemeente Echt-Susteren\, Echt\nIncumbent: Van den Akker Cleaning & Insp
+ ection Services B.V.\nAwarded value: EUR 599 k\nAward notice: https://ted.
+ europa.eu/en/notice/-/detail/884340-2026
+URL:https://ted.europa.eu/en/notice/-/detail/884340-2026
+END:VEVENT
+BEGIN:VEVENT
 UID:88779-2026@retender-radar
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270701
@@ -3862,6 +3812,18 @@ DESCRIPTION:Contract ends (estimate): 2028-01-10 (start + duration)\nBuyer:
  e: EUR 335 k\nAward notice: https://ted.europa.eu/en/notice/-/detail/24652
  -2025
 URL:https://ted.europa.eu/en/notice/-/detail/24652-2025
+END:VEVENT
+BEGIN:VEVENT
+UID:873172-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270710
+DTEND;VALUE=DATE:20270711
+SUMMARY:Watch for re-tender: Rioolreiniging- en inspectie 2026 - 2029
+DESCRIPTION:Contract ends (estimate): 2028-01-10 (start + duration)\nBuyer:
+  Gemeente Westerkwartier\, Zuidhorn\nIncumbent: Rions Duiven B.V.\nAwarded
+  value: EUR 2.7 M\nFramework agreement\nAward notice: https://ted.europa.e
+ u/en/notice/-/detail/873172-2026
+URL:https://ted.europa.eu/en/notice/-/detail/873172-2026
 END:VEVENT
 BEGIN:VEVENT
 UID:461838-2025@retender-radar
@@ -5276,5 +5238,42 @@ DESCRIPTION:Contract ends (estimate): 2028-06-14 (end date in notice)\nBuye
  Omegam B.V.\nAwarded value: EUR 360 k\nAward notice: https://ted.europa.eu
  /en/notice/-/detail/396536-2026
 URL:https://ted.europa.eu/en/notice/-/detail/396536-2026
+END:VEVENT
+BEGIN:VEVENT
+UID:44590-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20271216
+DTEND;VALUE=DATE:20271217
+SUMMARY:Watch for re-tender: Opstellen soortenmanagementplan gemeente Hoeks
+ che Waard
+DESCRIPTION:Contract ends (estimate): 2028-06-16 (end date in notice)\nBuye
+ r: Gemeente Hoeksche Waard\, Maasdam\nIncumbent: Blom Ecologie B.V.\nAward
+ ed value: EUR 1.5 M\nAward notice: https://ted.europa.eu/en/notice/-/detai
+ l/44590-2026
+URL:https://ted.europa.eu/en/notice/-/detail/44590-2026
+END:VEVENT
+BEGIN:VEVENT
+UID:399711-2025@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20271219
+DTEND;VALUE=DATE:20271220
+SUMMARY:Watch for re-tender: Inzameling en verwerking bedrijfsafval
+DESCRIPTION:Contract ends (estimate): 2028-06-19 (start + duration)\nBuyer:
+  Koninklijke Nederlandse Akademie van Wetenschappen\, AMSTERDAM\nIncumbent
+ : Renewi Nederland B.V.\nAwarded value: EUR 798 k\nFramework agreement\nAw
+ ard notice: https://ted.europa.eu/en/notice/-/detail/399711-2025
+URL:https://ted.europa.eu/en/notice/-/detail/399711-2025
+END:VEVENT
+BEGIN:VEVENT
+UID:591403-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20271219
+DTEND;VALUE=DATE:20271220
+SUMMARY:Watch for re-tender: Soorten Management Plan Wageningen
+DESCRIPTION:Contract ends (estimate): 2028-06-19 (end date in notice)\nBuye
+ r: Gemeente Wageningen\, Wageningen\nIncumbent: ATKB B.V.\nAwarded value: 
+ EUR 206 k\nAward notice: https://ted.europa.eu/en/notice/-/detail/591403-2
+ 026
+URL:https://ted.europa.eu/en/notice/-/detail/591403-2026
 END:VEVENT
 END:VCALENDAR

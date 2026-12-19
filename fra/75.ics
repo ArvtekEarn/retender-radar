@@ -5,20 +5,6 @@ CALSCALE:GREGORIAN
 X-WR-CALNAME:Re-tender Radar: Administration\, defence and social security 
  services (France)
 BEGIN:VEVENT
-UID:52855-2026@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260618
-DTEND;VALUE=DATE:20260619
-SUMMARY:Watch for re-tender: Marché de services de réinsertion sociale et
-  professionnelle avec pour prestation support l'entretien et la restaurati
- on du site de l'abbaye de Vauclair-.
-DESCRIPTION:Contract ends (estimate): 2026-12-18 (start + duration)\nBuyer:
-  Département de l'Aisne\, Laon\nIncumbent: UN CHATEAU POUR L'EMPLOI\nAwar
- ded value: EUR 431 k\nFramework agreement\nAward notice: https://ted.europ
- a.eu/en/notice/-/detail/52855-2026
-URL:https://ted.europa.eu/en/notice/-/detail/52855-2026
-END:VEVENT
-BEGIN:VEVENT
 UID:43933-2026@retender-radar
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20260619
@@ -956,6 +942,23 @@ DESCRIPTION:Contract ends (estimate): 2027-10-01 (start + duration)\nBuyer:
 URL:https://ted.europa.eu/en/notice/-/detail/771953-2026
 END:VEVENT
 BEGIN:VEVENT
+UID:879551-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270401
+DTEND;VALUE=DATE:20270402
+SUMMARY:Watch for re-tender: Relance du lot 1 - Mission d'accompagnement de
+ s ménages dans le cadre du Pacte Territorial de la Métropole Rouen Norma
+ ndie
+DESCRIPTION:Contract ends (estimate): 2027-10-01 (start + duration)\nBuyer:
+  Metropole Rouen Normandie\, Rouen\nIncumbent: SOLIHA TERRITOIRES EN NORMA
+ NDIE\, Groupement OPTIM ECO / ACTE'R / AUDIT THERMOMAITRISE\, Groupement S
+ EINE ENERGIE / DESMARES EXPERTISES / AMO AUDIT ENERGIE\, Groupement SARL P
+ AGE 9 / SARL ENERGY-CONSULT\, CITEMETRIE SAS\nAwarded value: EUR 7.1 M\nFr
+ amework agreement\nAward notice: https://ted.europa.eu/en/notice/-/detail/
+ 879551-2026
+URL:https://ted.europa.eu/en/notice/-/detail/879551-2026
+END:VEVENT
+BEGIN:VEVENT
 UID:281576-2025@retender-radar
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270405
@@ -1076,6 +1079,20 @@ DESCRIPTION:Contract ends (estimate): 2027-10-31 (end date in notice)\nBuye
  : SARL CLAC\nAwarded value: EUR 409 k\nAward notice: https://ted.europa.eu
  /en/notice/-/detail/130565-2026
 URL:https://ted.europa.eu/en/notice/-/detail/130565-2026
+END:VEVENT
+BEGIN:VEVENT
+UID:881970-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270501
+DTEND;VALUE=DATE:20270502
+SUMMARY:Watch for re-tender: MARCHE D'INSERTION AYANT COMME SUPPORT LES PRE
+ STATIONS DE TRI\, DE NUMERISATION ET DE DESTRUCTION DE DOCUMENTS D'EST ENS
+ EMBLE HABITAT
+DESCRIPTION:Contract ends (estimate): 2027-11-01 (start + duration)\nBuyer:
+  EST ENSEMBLE HABITAT\, Montreuil\nIncumbent: AlterEos\nAwarded value: EUR
+  652 k\nFramework agreement\nAward notice: https://ted.europa.eu/en/notice
+ /-/detail/881970-2026
+URL:https://ted.europa.eu/en/notice/-/detail/881970-2026
 END:VEVENT
 BEGIN:VEVENT
 UID:94515-2025@retender-radar

@@ -5,45 +5,6 @@ CALSCALE:GREGORIAN
 X-WR-CALNAME:Re-tender Radar: Architectural\, engineering\, construction an
  d inspection services (Belgium)
 BEGIN:VEVENT
-UID:836355-2025@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260615
-DTEND;VALUE=DATE:20260616
-SUMMARY:Watch for re-tender: Tijdelijke consultancy-opdracht voor een proje
- ctingenieur met een generalistisch of multidisciplinair technisch profiel
-DESCRIPTION:Contract ends (estimate): 2026-12-15 (start + duration)\nBuyer:
-  Intercommunale voor Slib en Vuilverwijdering Antwerpse Gemeenten\, Wilrij
- k\nIncumbent: Verutop bv\nAwarded value: EUR 166 k\nAward notice: https://
- ted.europa.eu/en/notice/-/detail/836355-2025
-URL:https://ted.europa.eu/en/notice/-/detail/836355-2025
-END:VEVENT
-BEGIN:VEVENT
-UID:780948-2024@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260616
-DTEND;VALUE=DATE:20260617
-SUMMARY:Watch for re-tender: Inspectie\, onderhoud en kleine herstellingen 
- aan daken\, dakgoten en regenwaterafvoeren
-DESCRIPTION:Contract ends (estimate): 2026-12-16 (end date in notice)\nBuye
- r: Woonhaven Antwerpen\, Antwerpen\nIncumbent: BOUWWERKEN DE RAEDT IVAN\nA
- warded value: EUR 2.0 M\nFramework agreement\nAward notice: https://ted.eu
- ropa.eu/en/notice/-/detail/780948-2024
-URL:https://ted.europa.eu/en/notice/-/detail/780948-2024
-END:VEVENT
-BEGIN:VEVENT
-UID:862589-2025@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260618
-DTEND;VALUE=DATE:20260619
-SUMMARY:Watch for re-tender: Aanstelling ontwerper en veiligheidscoördinat
- or Larcohub
-DESCRIPTION:Contract ends (estimate): 2026-12-18 (start + duration)\nBuyer:
-  West-Vlaamse Duurzame Logistieke Werkvennootschap\, Sint-Michiels\nIncumb
- ent: ARCADIS BELGIUM\nAwarded value: EUR 325 k\nAward notice: https://ted.
- europa.eu/en/notice/-/detail/862589-2025
-URL:https://ted.europa.eu/en/notice/-/detail/862589-2025
-END:VEVENT
-BEGIN:VEVENT
 UID:5768-2026@retender-radar
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20260624
@@ -1621,6 +1582,20 @@ DESCRIPTION:Contract ends (estimate): 2027-12-09 (start + duration)\nBuyer:
 URL:https://ted.europa.eu/en/notice/-/detail/862333-2026
 END:VEVENT
 BEGIN:VEVENT
+UID:878882-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270609
+DTEND;VALUE=DATE:20270610
+SUMMARY:Watch for re-tender: INHUREN TECHNISCHE SPECIALIST 3D-TEKENAAR DIST
+ RIBUTIE EN TOEVOER - In het kader van het kwalificatiesysteem 20240062 “
+ Technische specialisten (consultancy)"
+DESCRIPTION:Contract ends (estimate): 2027-12-09 (start + duration)\nBuyer:
+  Vlaamse Maatschappij voor Watervoorziening cvba (De Watergroep)\, Schaarb
+ eek\nIncumbent: ENGI TALENTS\nAwarded value: EUR 122 k\nAward notice: http
+ s://ted.europa.eu/en/notice/-/detail/878882-2026
+URL:https://ted.europa.eu/en/notice/-/detail/878882-2026
+END:VEVENT
+BEGIN:VEVENT
 UID:839800-2025@retender-radar
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270611
@@ -2588,5 +2563,20 @@ DESCRIPTION:Contract ends (estimate): 2028-06-05 (start + duration)\nBuyer:
   Gemeente Laakdal\, Laakdal\nIncumbent: SWECO\nAwarded value: EUR 225 k\nA
  ward notice: https://ted.europa.eu/en/notice/-/detail/810724-2026
 URL:https://ted.europa.eu/en/notice/-/detail/810724-2026
+END:VEVENT
+BEGIN:VEVENT
+UID:850994-2025@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20271218
+DTEND;VALUE=DATE:20271219
+SUMMARY:Watch for re-tender: Sustaining the Mission Implementation Platform
+  for the Adaptation to Climate Change Mission
+DESCRIPTION:Contract ends (estimate): 2028-06-18 (start + duration)\nBuyer:
+  European Climate\, Infrastructure and Environment Executive Agency (CINEA
+ )\, CINEA - European Climate\, Infrastructure and Environment Executive Ag
+ ency\, Brussels\nIncumbent: RICARDO CONSULTING SL\, RICARDO-AEA LTD\, BWB 
+ CONNECT CLG\, CONSEIL DES COMMUNES ET REGIONS D'EUROPE\nAwarded value: EUR
+  5.1 M\nAward notice: https://ted.europa.eu/en/notice/-/detail/850994-2025
+URL:https://ted.europa.eu/en/notice/-/detail/850994-2025
 END:VEVENT
 END:VCALENDAR

@@ -4,32 +4,6 @@ PRODID:-//ArvtekEarn//Re-tender Radar//EN
 CALSCALE:GREGORIAN
 X-WR-CALNAME:Re-tender Radar: Electrical machinery and lighting (France)
 BEGIN:VEVENT
-UID:187591-2026@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260615
-DTEND;VALUE=DATE:20260616
-SUMMARY:Watch for re-tender: Fourniture des équipements de télégestion p
- our la direction du Cycle de l'Eau d’Agglopolys
-DESCRIPTION:Contract ends (estimate): 2026-12-15 (start + duration)\nBuyer:
-  Agglopolys (41)\, Blois\nIncumbent: LACROIX Sofrel S.A.S.\nFramework agre
- ement\nAward notice: https://ted.europa.eu/en/notice/-/detail/187591-2026
-URL:https://ted.europa.eu/en/notice/-/detail/187591-2026
-END:VEVENT
-BEGIN:VEVENT
-UID:600651-2026@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260617
-DTEND;VALUE=DATE:20260618
-SUMMARY:Watch for re-tender: Fourniture\, livraison et mise en ordre de mar
- che de bancs didactiques dédiés à l'étude de batteries électriques po
- ur l'électromobilité
-DESCRIPTION:Contract ends (estimate): 2026-12-17 (start + duration)\nBuyer:
-  Université du Littoral Côte d'Opale\, Dunkerque\nIncumbent: DEPHYS\nAwa
- rded value: EUR 140 k\nAward notice: https://ted.europa.eu/en/notice/-/det
- ail/600651-2026
-URL:https://ted.europa.eu/en/notice/-/detail/600651-2026
-END:VEVENT
-BEGIN:VEVENT
 UID:213577-2026@retender-radar
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20260625
@@ -1314,6 +1288,19 @@ DESCRIPTION:Contract ends (estimate): 2027-09-05 (start + duration)\nBuyer:
 URL:https://ted.europa.eu/en/notice/-/detail/627075-2026
 END:VEVENT
 BEGIN:VEVENT
+UID:881634-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270314
+DTEND;VALUE=DATE:20270315
+SUMMARY:Watch for re-tender: Achat d’un équipement de scellements de sub
+ strats (Bondeur)
+DESCRIPTION:Contract ends (estimate): 2027-09-14 (start + duration)\nBuyer:
+  CNRS Délégation Régionale Hauts-de-France\, Lille\nIncumbent: Electron
+  Mec SARL\nAwarded value: EUR 517 k\nAward notice: https://ted.europa.eu/e
+ n/notice/-/detail/881634-2026
+URL:https://ted.europa.eu/en/notice/-/detail/881634-2026
+END:VEVENT
+BEGIN:VEVENT
 UID:716848-2025@retender-radar
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270315
@@ -1510,6 +1497,19 @@ DESCRIPTION:Contract ends (estimate): 2027-10-16 (start + duration)\nBuyer:
 URL:https://ted.europa.eu/en/notice/-/detail/726914-2026
 END:VEVENT
 BEGIN:VEVENT
+UID:873562-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270419
+DTEND;VALUE=DATE:20270420
+SUMMARY:Watch for re-tender: Marché de fourniture\, installation et exploi
+ tation d'infrastructures de recharge pour véhicules électriques (IRVE)
+DESCRIPTION:Contract ends (estimate): 2027-10-19 (start + duration)\nBuyer:
+  Commune Les Belleville\, Les Belleville\nIncumbent: ENTREPRISE BRONNAZ\nA
+ warded value: EUR 200 k\nFramework agreement\nAward notice: https://ted.eu
+ ropa.eu/en/notice/-/detail/873562-2026
+URL:https://ted.europa.eu/en/notice/-/detail/873562-2026
+END:VEVENT
+BEGIN:VEVENT
 UID:296352-2026@retender-radar
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270428
@@ -1576,6 +1576,19 @@ DESCRIPTION:Contract ends (estimate): 2027-11-04 (start + duration)\nBuyer:
 URL:https://ted.europa.eu/en/notice/-/detail/395102-2026
 END:VEVENT
 BEGIN:VEVENT
+UID:870274-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270506
+DTEND;VALUE=DATE:20270507
+SUMMARY:Watch for re-tender: Acquisition et mise en service d’une platefo
+ rme de tests cryogénique composée de 2 cryostats à dilution pour le CEA
+  de GRENOBLE
+DESCRIPTION:Contract ends (estimate): 2027-11-06 (start + duration)\nBuyer:
+  CEA Grenoble\, Grenoble\nIncumbent: Quantum Design SAS\nAwarded value: EU
+ R 1\nAward notice: https://ted.europa.eu/en/notice/-/detail/870274-2026
+URL:https://ted.europa.eu/en/notice/-/detail/870274-2026
+END:VEVENT
+BEGIN:VEVENT
 UID:778933-2025@retender-radar
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270516
@@ -1627,6 +1640,31 @@ DESCRIPTION:Contract ends (estimate): 2027-11-20 (start + duration)\nBuyer:
   MAIRIE DE CORDEMAIS\, CORDEMAIS\nIncumbent: EDF\nAwarded value: EUR 750 k
  \nAward notice: https://ted.europa.eu/en/notice/-/detail/779310-2025
 URL:https://ted.europa.eu/en/notice/-/detail/779310-2025
+END:VEVENT
+BEGIN:VEVENT
+UID:870046-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270523
+DTEND;VALUE=DATE:20270524
+SUMMARY:Watch for re-tender: Fourniture d’un équipement de métrologie o
+ ptique 100/150/200mm
+DESCRIPTION:Contract ends (estimate): 2027-11-23 (start + duration)\nBuyer:
+  CEA/GRENOBLE\, Grenoble\nIncumbent: EUMETRYS\nAwarded value: EUR 1\nAward
+  notice: https://ted.europa.eu/en/notice/-/detail/870046-2026
+URL:https://ted.europa.eu/en/notice/-/detail/870046-2026
+END:VEVENT
+BEGIN:VEVENT
+UID:868396-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270529
+DTEND;VALUE=DATE:20270530
+SUMMARY:Watch for re-tender: Fourniture d’un émulateur de canal pour le 
+ CEA de GRENOBLE
+DESCRIPTION:Contract ends (estimate): 2027-11-29 (start + duration)\nBuyer:
+  CEA Grenoble\, Grenoble\nIncumbent: KEYSIGHT Technologies France\nAwarded
+  value: USN 827 k\nAward notice: https://ted.europa.eu/en/notice/-/detail/
+ 868396-2026
+URL:https://ted.europa.eu/en/notice/-/detail/868396-2026
 END:VEVENT
 BEGIN:VEVENT
 UID:44444-2026@retender-radar
@@ -2306,5 +2344,18 @@ DESCRIPTION:Contract ends (estimate): 2028-06-10 (start + duration)\nBuyer:
  k agreement\nAward notice: https://ted.europa.eu/en/notice/-/detail/710023
  -2024
 URL:https://ted.europa.eu/en/notice/-/detail/710023-2024
+END:VEVENT
+BEGIN:VEVENT
+UID:443358-2024@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20271218
+DTEND;VALUE=DATE:20271219
+SUMMARY:Watch for re-tender: Fourniture et mise en service d'un contrôle-c
+ ommande type "Daphné d" pour la Centrale du Larivot Guyane
+DESCRIPTION:Contract ends (estimate): 2028-06-18 (start + duration)\nBuyer:
+  EDF SA - Direction des Achats Groupe - Direction Opérations Achats Produ
+ ction Grand Paris\, ROUEN\nIncumbent: SDEL CONTROLE COMMANDE\nAward notice
+ : https://ted.europa.eu/en/notice/-/detail/443358-2024
+URL:https://ted.europa.eu/en/notice/-/detail/443358-2024
 END:VEVENT
 END:VCALENDAR

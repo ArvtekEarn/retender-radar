@@ -5,31 +5,6 @@ CALSCALE:GREGORIAN
 X-WR-CALNAME:Re-tender Radar: Software packages and information systems (Ne
  therlands)
 BEGIN:VEVENT
-UID:666260-2023@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260614
-DTEND;VALUE=DATE:20260615
-SUMMARY:Watch for re-tender: Security Orchestration\, Automation and Respon
- se oplossing
-DESCRIPTION:Contract ends (estimate): 2026-12-14 (end date in notice)\nBuye
- r: Belastingdienst\, IUC Belastingdienst\, Apeldoorn\nIncumbent: not publi
- shed\nAward notice: https://ted.europa.eu/en/notice/-/detail/666260-2023
-URL:https://ted.europa.eu/en/notice/-/detail/666260-2023
-END:VEVENT
-BEGIN:VEVENT
-UID:784862-2023@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260614
-DTEND;VALUE=DATE:20260615
-SUMMARY:Watch for re-tender: Security Orchestration\, Automation and Respon
- se oplossing
-DESCRIPTION:Contract ends (estimate): 2026-12-14 (end date in notice)\nBuye
- r: Belastingdienst\, IUC Belastingdienst\, Apeldoorn\nIncumbent: ON2IT B.V
- .\nAwarded value: EUR 8.8 M\nAward notice: https://ted.europa.eu/en/notice
- /-/detail/784862-2023
-URL:https://ted.europa.eu/en/notice/-/detail/784862-2023
-END:VEVENT
-BEGIN:VEVENT
 UID:521453-2026@retender-radar
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20260624
@@ -1304,6 +1279,19 @@ DESCRIPTION:Contract ends (estimate): 2028-02-15 (end date in notice)\nBuye
  .\nAwarded value: EUR 195 k\nAward notice: https://ted.europa.eu/en/notice
  /-/detail/212513-2024
 URL:https://ted.europa.eu/en/notice/-/detail/212513-2024
+END:VEVENT
+BEGIN:VEVENT
+UID:878622-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270815
+DTEND;VALUE=DATE:20270816
+SUMMARY:Watch for re-tender: Europese aanbesteding Enterprise Resource Plan
+ ning GGD Zuid-Limburg
+DESCRIPTION:Contract ends (estimate): 2028-02-15 (start + duration)\nBuyer:
+  GGD Zuid Limburg\, Heerlen\nIncumbent: Afas Software B.V.\nAwarded value:
+  EUR 1.6 M\nFramework agreement\nAward notice: https://ted.europa.eu/en/no
+ tice/-/detail/878622-2026
+URL:https://ted.europa.eu/en/notice/-/detail/878622-2026
 END:VEVENT
 BEGIN:VEVENT
 UID:163640-2024@retender-radar

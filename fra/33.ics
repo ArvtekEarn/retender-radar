@@ -5,34 +5,6 @@ CALSCALE:GREGORIAN
 X-WR-CALNAME:Re-tender Radar: Medical equipment and pharmaceuticals (France
  )
 BEGIN:VEVENT
-UID:848953-2025@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260615
-DTEND;VALUE=DATE:20260616
-SUMMARY:Watch for re-tender: Fourniture de produits et consommables pour l'
- hygiène\, la désinfection et l'entretien des bâtiments et des véhicule
- s
-DESCRIPTION:Contract ends (estimate): 2026-12-15 (start + duration)\nBuyer:
-  SDIS 74\, Meythet\nIncumbent: PAREDES DISTRIBUTION FRANCE\, L'ENTREPRISE 
- ADAPTEE\nAwarded value: EUR 344 k\nFramework agreement\nAward notice: http
- s://ted.europa.eu/en/notice/-/detail/848953-2025
-URL:https://ted.europa.eu/en/notice/-/detail/848953-2025
-END:VEVENT
-BEGIN:VEVENT
-UID:211649-2026@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260617
-DTEND;VALUE=DATE:20260618
-SUMMARY:Watch for re-tender: Fourniture de spécialités pharmaceutiques : 
- médicaments (2 lots) au groupement GAULoYS
-DESCRIPTION:Contract ends (estimate): 2026-12-17 (start + duration)\nBuyer:
-  Centre Hospitalier de l'Agglomération de Nevers\, NEVERS cedex\nIncumben
- t: ZENTIVA FRANCE\, LABORATOIRE AGUETTANT\nAwarded value: EUR 165 k\nFrame
- work agreement\nAward notice: https://ted.europa.eu/en/notice/-/detail/211
- 649-2026
-URL:https://ted.europa.eu/en/notice/-/detail/211649-2026
-END:VEVENT
-BEGIN:VEVENT
 UID:219299-2026@retender-radar
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20260619

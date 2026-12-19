@@ -4,81 +4,6 @@ PRODID:-//ArvtekEarn//Re-tender Radar//EN
 CALSCALE:GREGORIAN
 X-WR-CALNAME:Re-tender Radar: Electrical machinery and lighting (Germany)
 BEGIN:VEVENT
-UID:396865-2026@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260615
-DTEND;VALUE=DATE:20260616
-SUMMARY:Watch for re-tender: Bi-Spectral T2SL Epitaxy Evaluation - PR111928
- 0-2050-W
-DESCRIPTION:Contract ends (estimate): 2026-12-15 (end date in notice)\nBuye
- r: Fraunhofer-Gesellschaft\, Einkauf B12\, München\nIncumbent: IQE KC LLC
- \nAward notice: https://ted.europa.eu/en/notice/-/detail/396865-2026
-URL:https://ted.europa.eu/en/notice/-/detail/396865-2026
-END:VEVENT
-BEGIN:VEVENT
-UID:474645-2026@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260615
-DTEND;VALUE=DATE:20260616
-SUMMARY:Watch for re-tender: Ersatzneubau der Staatlichen Berufsschule in R
- egen mit FOS: Ausstattung Fachräume Elektro\, Hydraulik\, Pneumatik
-DESCRIPTION:Contract ends (estimate): 2026-12-15 (end date in notice)\nBuye
- r: Landkreis Regen\, Regen\nIncumbent: Festo Didactic SE\nAward notice: ht
- tps://ted.europa.eu/en/notice/-/detail/474645-2026
-URL:https://ted.europa.eu/en/notice/-/detail/474645-2026
-END:VEVENT
-BEGIN:VEVENT
-UID:581693-2026@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260615
-DTEND;VALUE=DATE:20260616
-SUMMARY:Watch for re-tender: Ersatzneubau der Staatlichen Berufsschule in R
- egen mit FOS: Ausbildungssystem Elektrofahrzeuge
-DESCRIPTION:Contract ends (estimate): 2026-12-15 (end date in notice)\nBuye
- r: Landkreis Regen\, Regen\nIncumbent: MRC Visions&Concepts UG\nAward noti
- ce: https://ted.europa.eu/en/notice/-/detail/581693-2026
-URL:https://ted.europa.eu/en/notice/-/detail/581693-2026
-END:VEVENT
-BEGIN:VEVENT
-UID:823816-2025@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260615
-DTEND;VALUE=DATE:20260616
-SUMMARY:Watch for re-tender: Manufacture and delivery of 4 dipole magnets T
- DL
-DESCRIPTION:Contract ends (estimate): 2026-12-15 (end date in notice)\nBuye
- r: Deutsches Elektronen-Synchrotron DESY\, Hamburg\nIncumbent: Danfysik A/
- S\nAwarded value: EUR 148 k\nAward notice: https://ted.europa.eu/en/notice
- /-/detail/823816-2025
-URL:https://ted.europa.eu/en/notice/-/detail/823816-2025
-END:VEVENT
-BEGIN:VEVENT
-UID:770894-2024@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260616
-DTEND;VALUE=DATE:20260617
-SUMMARY:Watch for re-tender: Rahmenvertrag zur Lieferung verschiedener Type
- n Kabel und Anschlussleitungen
-DESCRIPTION:Contract ends (estimate): 2026-12-16 (start + duration)\nBuyer:
-  Hamburg Verkehrsanlagen GmbH\, Hamburg\nIncumbent: TKW Elektrotechnische 
- Spezialkabel\, Leitungen & Zubehör\, Sonepar Deutschland/Region Nord-Ost 
- GmbH\nFramework agreement\nAward notice: https://ted.europa.eu/en/notice/-
- /detail/770894-2024
-URL:https://ted.europa.eu/en/notice/-/detail/770894-2024
-END:VEVENT
-BEGIN:VEVENT
-UID:619973-2025@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260617
-DTEND;VALUE=DATE:20260618
-SUMMARY:Watch for re-tender: Coater&Developer (HHI-06.1) - PR880027 - 3220 
- -P
-DESCRIPTION:Contract ends (estimate): 2026-12-17 (start + duration)\nBuyer:
-  Fraunhofer-Gesellschaft - Einkauf B12\, München\nIncumbent: Amcoss GmbH\
- nAward notice: https://ted.europa.eu/en/notice/-/detail/619973-2025
-URL:https://ted.europa.eu/en/notice/-/detail/619973-2025
-END:VEVENT
-BEGIN:VEVENT
 UID:455485-2026@retender-radar
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20260621
@@ -695,6 +620,18 @@ DESCRIPTION:Contract ends (estimate): 2026-12-31 (end date in notice)\nBuye
   Rail GmbH\, böhm Kabeltechnik GmbH\nFramework agreement\nAward notice: h
  ttps://ted.europa.eu/en/notice/-/detail/847520-2025
 URL:https://ted.europa.eu/en/notice/-/detail/847520-2025
+END:VEVENT
+BEGIN:VEVENT
+UID:883162-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20260701
+DTEND;VALUE=DATE:20260702
+SUMMARY:Watch for re-tender: 164 - Accelerator 3500K
+DESCRIPTION:Contract ends (estimate): 2026-12-31 (start + duration)\nBuyer:
+  RWTH Aachen University\, Aachen\nIncumbent: ELEMENT 3-5 GmbH\nAwarded val
+ ue: EUR 4.9 M\nAward notice: https://ted.europa.eu/en/notice/-/detail/8831
+ 62-2026
+URL:https://ted.europa.eu/en/notice/-/detail/883162-2026
 END:VEVENT
 BEGIN:VEVENT
 UID:376895-2026@retender-radar
@@ -2276,6 +2213,19 @@ DESCRIPTION:Contract ends (estimate): 2027-08-31 (end date in notice)\nBuye
 URL:https://ted.europa.eu/en/notice/-/detail/738099-2024
 END:VEVENT
 BEGIN:VEVENT
+UID:883137-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270303
+DTEND;VALUE=DATE:20270304
+SUMMARY:Watch for re-tender: Anlagen für die Geschwindigkeitsüberwachung 
+ mit PTB-Zulassung für die Stadt Esslingen am Neckar
+DESCRIPTION:Contract ends (estimate): 2027-08-31 (end date in notice)\nBuye
+ r: Stadt Esslingen am Neckar\, Ordnungs- und Standesamt\, Baurechtsamt\, V
+ ergabestelle\, Esslingen am Neckar\nIncumbent: VITRONIC GmbH\nAward notice
+ : https://ted.europa.eu/en/notice/-/detail/883137-2026
+URL:https://ted.europa.eu/en/notice/-/detail/883137-2026
+END:VEVENT
+BEGIN:VEVENT
 UID:313270-2026@retender-radar
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270305
@@ -2593,6 +2543,19 @@ DESCRIPTION:Contract ends (estimate): 2027-10-31 (end date in notice)\nBuye
 URL:https://ted.europa.eu/en/notice/-/detail/84024-2026
 END:VEVENT
 BEGIN:VEVENT
+UID:871023-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270501
+DTEND;VALUE=DATE:20270502
+SUMMARY:Watch for re-tender: LED-Umrüstung von bestehenden SOX-Außenleuch
+ ten
+DESCRIPTION:Contract ends (estimate): 2027-10-31 (end date in notice)\nBuye
+ r: Wasserstraßen- u. Schifffahrtsamt Westdeutsche Kanäle\, Rheine\nIncum
+ bent: Elektrotechnik Jörg Gensmann GmbH\nAwarded value: EUR 815 k\nAward 
+ notice: https://ted.europa.eu/en/notice/-/detail/871023-2026
+URL:https://ted.europa.eu/en/notice/-/detail/871023-2026
+END:VEVENT
+BEGIN:VEVENT
 UID:762595-2026@retender-radar
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270505
@@ -2856,6 +2819,18 @@ DESCRIPTION:Contract ends (estimate): 2027-12-15 (end date in notice)\nBuye
  r: DB Energie GmbH (Bukr 31)\, Frankfurt Main\nIncumbent: OHB Teledata Gmb
  H\nAward notice: https://ted.europa.eu/en/notice/-/detail/466530-2025
 URL:https://ted.europa.eu/en/notice/-/detail/466530-2025
+END:VEVENT
+BEGIN:VEVENT
+UID:873062-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270615
+DTEND;VALUE=DATE:20270616
+SUMMARY:Watch for re-tender: Herstellung und Lieferung von Undulatorgestell
+ en für FLASH Radiatoren
+DESCRIPTION:Contract ends (estimate): 2027-12-15 (start + duration)\nBuyer:
+  Deutsches Elektronen-Synchrotron DESY\, Hamburg\nIncumbent: Nortemecanica
+ \nAward notice: https://ted.europa.eu/en/notice/-/detail/873062-2026
+URL:https://ted.europa.eu/en/notice/-/detail/873062-2026
 END:VEVENT
 BEGIN:VEVENT
 UID:259790-2026@retender-radar
@@ -3138,6 +3113,19 @@ DESCRIPTION:Contract ends (estimate): 2027-12-31 (end date in notice)\nBuye
 URL:https://ted.europa.eu/en/notice/-/detail/865199-2025
 END:VEVENT
 BEGIN:VEVENT
+UID:873253-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270701
+DTEND;VALUE=DATE:20270702
+SUMMARY:Watch for re-tender: Ladeinfrastruktur für batterieelektrische Lin
+ ienbusse
+DESCRIPTION:Contract ends (estimate): 2027-12-31 (end date in notice)\nBuye
+ r: Stadtwerke Bad Vilbel GmbH\, Bad Vilbel\nIncumbent: SBRS GmbH\nAwarded 
+ value: EUR 1\nAward notice: https://ted.europa.eu/en/notice/-/detail/87325
+ 3-2026
+URL:https://ted.europa.eu/en/notice/-/detail/873253-2026
+END:VEVENT
+BEGIN:VEVENT
 UID:367738-2026@retender-radar
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270704
@@ -3343,6 +3331,18 @@ DESCRIPTION:Contract ends (estimate): 2028-02-28 (end date in notice)\nBuye
  ndeswehr\, Bonn\nIncumbent: ERVENTEC GmbH & Co. KG\nFramework agreement\nA
  ward notice: https://ted.europa.eu/en/notice/-/detail/49335-2024
 URL:https://ted.europa.eu/en/notice/-/detail/49335-2024
+END:VEVENT
+BEGIN:VEVENT
+UID:873923-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270829
+DTEND;VALUE=DATE:20270830
+SUMMARY:Watch for re-tender: APECS FBH-01.3 ION BEAM ETCHING
+DESCRIPTION:Contract ends (estimate): 2028-02-29 (end date in notice)\nBuye
+ r: Ferdinand-Braun-Institut gGmbH\, Leibniz-Institut für Höchstfrequenzt
+ echnik\, Berlin\nIncumbent: scia Systems GmbH\nAwarded value: EUR 741 k\nA
+ ward notice: https://ted.europa.eu/en/notice/-/detail/873923-2026
+URL:https://ted.europa.eu/en/notice/-/detail/873923-2026
 END:VEVENT
 BEGIN:VEVENT
 UID:88787-2024@retender-radar

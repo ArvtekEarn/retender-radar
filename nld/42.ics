@@ -4,18 +4,6 @@ PRODID:-//ArvtekEarn//Re-tender Radar//EN
 CALSCALE:GREGORIAN
 X-WR-CALNAME:Re-tender Radar: Industrial machinery (Netherlands)
 BEGIN:VEVENT
-UID:239327-2026@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260614
-DTEND;VALUE=DATE:20260615
-SUMMARY:Watch for re-tender: Levering van 8 Zelfaanzuigende Noodpompen
-DESCRIPTION:Contract ends (estimate): 2026-12-14 (end date in notice)\nBuye
- r: Hoogheemraadschap van Delfland\, Delft\nIncumbent: Distrimex Pompen & S
- ervice B.V.\nAwarded value: EUR 500 k\nAward notice: https://ted.europa.eu
- /en/notice/-/detail/239327-2026
-URL:https://ted.europa.eu/en/notice/-/detail/239327-2026
-END:VEVENT
-BEGIN:VEVENT
 UID:377371-2026@retender-radar
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20260701
@@ -274,6 +262,18 @@ DESCRIPTION:Contract ends (estimate): 2027-09-30 (end date in notice)\nBuye
   Sulteq Pompen en Revisie B.V.\nAwarded value: EUR 710 k\nAward notice: ht
  tps://ted.europa.eu/en/notice/-/detail/689797-2024
 URL:https://ted.europa.eu/en/notice/-/detail/689797-2024
+END:VEVENT
+BEGIN:VEVENT
+UID:868414-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270415
+DTEND;VALUE=DATE:20270416
+SUMMARY:Watch for re-tender: Levering van Persluchtinstallaties VRZ
+DESCRIPTION:Contract ends (estimate): 2027-10-15 (start + duration)\nBuyer:
+  Veiligheidsregio Zeeland\, MIDDELBURG\nIncumbent: Overlander B.V.\nAwarde
+ d value: EUR 478 k\nAward notice: https://ted.europa.eu/en/notice/-/detail
+ /868414-2026
+URL:https://ted.europa.eu/en/notice/-/detail/868414-2026
 END:VEVENT
 BEGIN:VEVENT
 UID:671643-2023@retender-radar
@@ -576,5 +576,17 @@ DESCRIPTION:Contract ends (estimate): 2028-06-10 (end date in notice)\nBuye
  arded value: EUR 1.1 M\nAward notice: https://ted.europa.eu/en/notice/-/de
  tail/546744-2026
 URL:https://ted.europa.eu/en/notice/-/detail/546744-2026
+END:VEVENT
+BEGIN:VEVENT
+UID:435540-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20271216
+DTEND;VALUE=DATE:20271217
+SUMMARY:Watch for re-tender: Non Patterned Defectivity system (TNO38)
+DESCRIPTION:Contract ends (estimate): 2028-06-16 (start + duration)\nBuyer:
+  Nederlandse Organisatie voor toegepast-natuurwetenschappelijk onderzoek T
+ NO\, Den Haag\nIncumbent: KLA\nAwarded value: EUR 532 k\nAward notice: htt
+ ps://ted.europa.eu/en/notice/-/detail/435540-2026
+URL:https://ted.europa.eu/en/notice/-/detail/435540-2026
 END:VEVENT
 END:VCALENDAR

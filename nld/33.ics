@@ -540,6 +540,19 @@ DESCRIPTION:Contract ends (estimate): 2027-12-10 (start + duration)\nBuyer:
 URL:https://ted.europa.eu/en/notice/-/detail/6331-2026
 END:VEVENT
 BEGIN:VEVENT
+UID:873306-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270615
+DTEND;VALUE=DATE:20270616
+SUMMARY:Watch for re-tender: levering\, installatie en onderhoud AED’s\, 
+ optioneel EHBO-artikelen
+DESCRIPTION:Contract ends (estimate): 2027-12-15 (start + duration)\nBuyer:
+  gemeente Sittard-Geleen\, Sittard\nIncumbent: AED Solutions bv.\nAwarded 
+ value: EUR 525 k\nFramework agreement\nAward notice: https://ted.europa.eu
+ /en/notice/-/detail/873306-2026
+URL:https://ted.europa.eu/en/notice/-/detail/873306-2026
+END:VEVENT
+BEGIN:VEVENT
 UID:786744-2024@retender-radar
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270617

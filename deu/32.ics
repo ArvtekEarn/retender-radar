@@ -5,55 +5,6 @@ CALSCALE:GREGORIAN
 X-WR-CALNAME:Re-tender Radar: Radio\, TV\, communication equipment (Germany
  )
 BEGIN:VEVENT
-UID:531715-2026@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260615
-DTEND;VALUE=DATE:20260616
-SUMMARY:Watch for re-tender: Bestandserweiterung/Erneuerung Netzwerk Access
-  Layer Campus Universität Erfurt
-DESCRIPTION:Contract ends (estimate): 2026-12-15 (end date in notice)\nBuye
- r: Universität Erfurt\, Erfurt\nIncumbent: B.I.N.S.S Datennetze und Softw
- are GmbH\nAwarded value: EUR 1\nAward notice: https://ted.europa.eu/en/not
- ice/-/detail/531715-2026
-URL:https://ted.europa.eu/en/notice/-/detail/531715-2026
-END:VEVENT
-BEGIN:VEVENT
-UID:77293-2024@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260615
-DTEND;VALUE=DATE:20260616
-SUMMARY:Watch for re-tender: A 12-23 Erneuerung Fahrzeugfunkgeräte
-DESCRIPTION:Contract ends (estimate): 2026-12-15 (end date in notice)\nBuye
- r: Albtal-Verkehrs-Gesellschaft mbH\, Karlsruhe\nIncumbent: not published\
- nAward notice: https://ted.europa.eu/en/notice/-/detail/77293-2024
-URL:https://ted.europa.eu/en/notice/-/detail/77293-2024
-END:VEVENT
-BEGIN:VEVENT
-UID:213948-2026@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260616
-DTEND;VALUE=DATE:20260617
-SUMMARY:Watch for re-tender: BER Austausch WLAN-Accesspoints
-DESCRIPTION:Contract ends (estimate): 2026-12-16 (start + duration)\nBuyer:
-  Flughafen Berlin Brandenburg GmbH\, Berlin\nIncumbent: SPIE Information &
-  Communication Services GmbH\, Niederlassung Berlin\nAwarded value: EUR 1\
- nFramework agreement\nAward notice: https://ted.europa.eu/en/notice/-/deta
- il/213948-2026
-URL:https://ted.europa.eu/en/notice/-/detail/213948-2026
-END:VEVENT
-BEGIN:VEVENT
-UID:27306-2025@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260618
-DTEND;VALUE=DATE:20260619
-SUMMARY:Watch for re-tender: Rahmenvereinbarung Palo Alto
-DESCRIPTION:Contract ends (estimate): 2026-12-18 (start + duration (unit gu
- essed))\nBuyer: Land Baden-Württemberg vertreten durch die IT Baden-Würt
- temberg\, Stuttgart\nIncumbent: NTT DATA Deutschland SE\nFramework agreeme
- nt\nAward notice: https://ted.europa.eu/en/notice/-/detail/27306-2025
-URL:https://ted.europa.eu/en/notice/-/detail/27306-2025
-END:VEVENT
-BEGIN:VEVENT
 UID:2608-2026@retender-radar
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20260619
@@ -291,6 +242,18 @@ DESCRIPTION:Contract ends (estimate): 2027-01-15 (end date in notice)\nBuye
  nIncumbent: Bayerische Kabelwerke AG\nAward notice: https://ted.europa.eu/
  en/notice/-/detail/405250-2026
 URL:https://ted.europa.eu/en/notice/-/detail/405250-2026
+END:VEVENT
+BEGIN:VEVENT
+UID:878812-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20260716
+DTEND;VALUE=DATE:20260717
+SUMMARY:Watch for re-tender: Beschaffung FibreChannel Switche
+DESCRIPTION:Contract ends (estimate): 2027-01-16 (start + duration)\nBuyer:
+  Berufsförderungswerk Leipzig gemeinnützige GmbH\, Leipzig\nIncumbent: S
+ erverhero GmbH\nAwarded value: EUR 98 k\nAward notice: https://ted.europa.
+ eu/en/notice/-/detail/878812-2026
+URL:https://ted.europa.eu/en/notice/-/detail/878812-2026
 END:VEVENT
 BEGIN:VEVENT
 UID:57454-2026@retender-radar
@@ -685,6 +648,18 @@ DESCRIPTION:Contract ends (estimate): 2027-03-31 (end date in notice)\nBuye
  erg-Buchholz\nIncumbent: not published\nAward notice: https://ted.europa.e
  u/en/notice/-/detail/867084-2026
 URL:https://ted.europa.eu/en/notice/-/detail/867084-2026
+END:VEVENT
+BEGIN:VEVENT
+UID:870145-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20261001
+DTEND;VALUE=DATE:20261002
+SUMMARY:Watch for re-tender: Erstausstattung Medientechnik CPS Dresden - PR
+ 1287546-9940
+DESCRIPTION:Contract ends (estimate): 2027-03-31 (end date in notice)\nBuye
+ r: Fraunhofer-Gesellschaft - Einkauf B12\, München\nIncumbent: Matec GmbH
+ \nAward notice: https://ted.europa.eu/en/notice/-/detail/870145-2026
+URL:https://ted.europa.eu/en/notice/-/detail/870145-2026
 END:VEVENT
 BEGIN:VEVENT
 UID:480897-2025@retender-radar
@@ -1271,6 +1246,20 @@ DESCRIPTION:Contract ends (estimate): 2027-08-23 (start + duration)\nBuyer:
 URL:https://ted.europa.eu/en/notice/-/detail/722338-2025
 END:VEVENT
 BEGIN:VEVENT
+UID:877507-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270226
+DTEND;VALUE=DATE:20270227
+SUMMARY:Watch for re-tender: Liefer-\, Service- und Unterstützungsleistung
+ en für Cisco UCC-Voice/Video
+DESCRIPTION:Contract ends (estimate): 2027-08-26 (end date in notice)\nBuye
+ r: Bundesrepublik Deutschland\, vertreten durch das Bundesministerium des 
+ Innern\, vertreten durch das Beschaffungsamt des BMI\, Bonn\nIncumbent: Ci
+ sco Solutions GmbH\nAwarded value: EUR 1\nFramework agreement\nAward notic
+ e: https://ted.europa.eu/en/notice/-/detail/877507-2026
+URL:https://ted.europa.eu/en/notice/-/detail/877507-2026
+END:VEVENT
+BEGIN:VEVENT
 UID:554889-2024@retender-radar
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270301
@@ -1536,6 +1525,19 @@ DESCRIPTION:Contract ends (estimate): 2027-10-29 (end date in notice)\nBuye
   EUR 118 k\nAward notice: https://ted.europa.eu/en/notice/-/detail/802127-
  2026
 URL:https://ted.europa.eu/en/notice/-/detail/802127-2026
+END:VEVENT
+BEGIN:VEVENT
+UID:878528-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270429
+DTEND;VALUE=DATE:20270430
+SUMMARY:Watch for re-tender: Teilregeneration Führungsakademie Fachzentrum
+  AV
+DESCRIPTION:Contract ends (estimate): 2027-10-29 (end date in notice)\nBuye
+ r: Bundesamt für Ausrüstung\, Informationstechnik und Nutzung der Bundes
+ wehr\, Koblenz\nIncumbent: KST Moschkau GmbH\nAward notice: https://ted.eu
+ ropa.eu/en/notice/-/detail/878528-2026
+URL:https://ted.europa.eu/en/notice/-/detail/878528-2026
 END:VEVENT
 BEGIN:VEVENT
 UID:587941-2026@retender-radar
@@ -2860,5 +2862,18 @@ DESCRIPTION:Contract ends (estimate): 2028-06-14 (end date in notice)\nBuye
  nFramework agreement\nAward notice: https://ted.europa.eu/en/notice/-/deta
  il/318496-2024
 URL:https://ted.europa.eu/en/notice/-/detail/318496-2024
+END:VEVENT
+BEGIN:VEVENT
+UID:169913-2024@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20271216
+DTEND;VALUE=DATE:20271217
+SUMMARY:Watch for re-tender: 1/BIUD/W0293 - Rahmenvereinbarung über die Li
+ eferung von Fernsehgeräten u. Zubehör
+DESCRIPTION:Contract ends (estimate): 2028-06-16 (end date in notice)\nBuye
+ r: Bundesamt für Infrastruktur\, Umweltschutz und Dienstleistungen der Bu
+ ndeswehr\, Bonn\nIncumbent: Strijbosch GmbH\nFramework agreement\nAward no
+ tice: https://ted.europa.eu/en/notice/-/detail/169913-2024
+URL:https://ted.europa.eu/en/notice/-/detail/169913-2024
 END:VEVENT
 END:VCALENDAR
