@@ -5,31 +5,6 @@ CALSCALE:GREGORIAN
 X-WR-CALNAME:Re-tender Radar: Business services: law\, marketing\, consulti
  ng\, recruitment\, printing\, security (Netherlands)
 BEGIN:VEVENT
-UID:6879-2025@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260619
-DTEND;VALUE=DATE:20260620
-SUMMARY:Watch for re-tender: Beveiliging opvanglocaties Oekraïne Gemeente 
- Heusden
-DESCRIPTION:Contract ends (estimate): 2026-12-19 (start + duration)\nBuyer:
-  Gemeente Heusden\, VLIJMEN\nIncumbent: W&R Beveiliging B.V.\nAwarded valu
- e: EUR 4000 M\nFramework agreement\nAward notice: https://ted.europa.eu/en
- /notice/-/detail/6879-2025
-URL:https://ted.europa.eu/en/notice/-/detail/6879-2025
-END:VEVENT
-BEGIN:VEVENT
-UID:790790-2024@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260620
-DTEND;VALUE=DATE:20260621
-SUMMARY:Watch for re-tender: Uitvoering sorteeranalyses
-DESCRIPTION:Contract ends (estimate): 2026-12-20 (start + duration)\nBuyer:
-  DAR N.V.\, NIJMEGEN\nIncumbent: Eureco\nAwarded value: EUR 920 k\nFramewo
- rk agreement\nAward notice: https://ted.europa.eu/en/notice/-/detail/79079
- 0-2024
-URL:https://ted.europa.eu/en/notice/-/detail/790790-2024
-END:VEVENT
-BEGIN:VEVENT
 UID:130552-2026@retender-radar
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20260629

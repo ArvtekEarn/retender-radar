@@ -5,18 +5,6 @@ CALSCALE:GREGORIAN
 X-WR-CALNAME:Re-tender Radar: Other community\, social and personal service
  s (Germany)
 BEGIN:VEVENT
-UID:111152-2025@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260620
-DTEND;VALUE=DATE:20260621
-SUMMARY:Watch for re-tender: Transportleistungen Standort Hannover
-DESCRIPTION:Contract ends (estimate): 2026-12-20 (start + duration)\nBuyer:
-  Medizinischer Dienst Niedersachsen\, Hannover\nIncumbent: Deutsche Post A
- G\nAwarded value: EUR 164 k\nAward notice: https://ted.europa.eu/en/notice
- /-/detail/111152-2025
-URL:https://ted.europa.eu/en/notice/-/detail/111152-2025
-END:VEVENT
-BEGIN:VEVENT
 UID:217776-2026@retender-radar
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20260630

@@ -4,41 +4,6 @@ PRODID:-//ArvtekEarn//Re-tender Radar//EN
 CALSCALE:GREGORIAN
 X-WR-CALNAME:Re-tender Radar: Construction work (Netherlands)
 BEGIN:VEVENT
-UID:356611-2025@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260619
-DTEND;VALUE=DATE:20260620
-SUMMARY:Watch for re-tender: HSAN - Lot 1 Hulpwarmtecentrale
-DESCRIPTION:Contract ends (estimate): 2026-12-19 (start + duration)\nBuyer:
-  Vattenfall\, Amsterdam\nIncumbent: not published\nAward notice: https://t
- ed.europa.eu/en/notice/-/detail/356611-2025
-URL:https://ted.europa.eu/en/notice/-/detail/356611-2025
-END:VEVENT
-BEGIN:VEVENT
-UID:647723-2025@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260619
-DTEND;VALUE=DATE:20260620
-SUMMARY:Watch for re-tender: Herinrichting Besterdring
-DESCRIPTION:Contract ends (estimate): 2026-12-19 (end date in notice)\nBuye
- r: Gemeente Tilburg\, Tilburg\nIncumbent: Broeren B.V.\nAwarded value: EUR
-  7.5 M\nAward notice: https://ted.europa.eu/en/notice/-/detail/647723-2025
-URL:https://ted.europa.eu/en/notice/-/detail/647723-2025
-END:VEVENT
-BEGIN:VEVENT
-UID:750888-2026@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260620
-DTEND;VALUE=DATE:20260621
-SUMMARY:Watch for re-tender: Aanbesteding uitvoerende partijen nieuwbouw Gr
- afisch Lyceum Rotterdam vmbo
-DESCRIPTION:Contract ends (estimate): 2026-12-20 (start + duration)\nBuyer:
-  Grafisch Lyceum Rotterdam\, Rotterdam\nIncumbent: BM Utiliteit B.V.\, Ins
- tallatiebedrijf Willems B.V.\, BRI Electrotechniek B.V.\nAwarded value: EU
- R 14 M\nAward notice: https://ted.europa.eu/en/notice/-/detail/750888-2026
-URL:https://ted.europa.eu/en/notice/-/detail/750888-2026
-END:VEVENT
-BEGIN:VEVENT
 UID:700053-2026@retender-radar
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20260622
@@ -3796,6 +3761,18 @@ DESCRIPTION:Contract ends (estimate): 2027-10-05 (start + duration)\nBuyer:
 URL:https://ted.europa.eu/en/notice/-/detail/184615-2026
 END:VEVENT
 BEGIN:VEVENT
+UID:888973-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270405
+DTEND;VALUE=DATE:20270406
+SUMMARY:Watch for re-tender: Aannemer realisatie Opstallen - nieuwbouw ople
+ idingsfaciliteit Marknesse
+DESCRIPTION:Contract ends (estimate): 2027-10-05 (end date in notice)\nBuye
+ r: Politie\, 's-Gravenhage\nIncumbent: Geveke Bouw B.V.\nAwarded value: EU
+ R 13 M\nAward notice: https://ted.europa.eu/en/notice/-/detail/888973-2026
+URL:https://ted.europa.eu/en/notice/-/detail/888973-2026
+END:VEVENT
+BEGIN:VEVENT
 UID:808807-2025@retender-radar
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270406
@@ -4446,6 +4423,18 @@ DESCRIPTION:Contract ends (estimate): 2027-12-10 (end date in notice)\nBuye
  ed value: EUR 1\nAward notice: https://ted.europa.eu/en/notice/-/detail/21
  0677-2026
 URL:https://ted.europa.eu/en/notice/-/detail/210677-2026
+END:VEVENT
+BEGIN:VEVENT
+UID:886877-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270610
+DTEND;VALUE=DATE:20270611
+SUMMARY:Watch for re-tender: Nieuwbouw De Middenstip Enter
+DESCRIPTION:Contract ends (estimate): 2027-12-10 (end date in notice)\nBuye
+ r: Stichting Katholiek Onderwijs Twenterand\, Enter\nIncumbent: KlaassenGr
+ oep BV\, WSi techniek Projecten BV\nAwarded value: EUR 9.2 M\nAward notice
+ : https://ted.europa.eu/en/notice/-/detail/886877-2026
+URL:https://ted.europa.eu/en/notice/-/detail/886877-2026
 END:VEVENT
 BEGIN:VEVENT
 UID:652459-2025@retender-radar
@@ -5965,6 +5954,19 @@ DESCRIPTION:Contract ends (estimate): 2028-04-01 (end date in notice)\nBuye
 URL:https://ted.europa.eu/en/notice/-/detail/857000-2026
 END:VEVENT
 BEGIN:VEVENT
+UID:887928-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20271001
+DTEND;VALUE=DATE:20271002
+SUMMARY:Watch for re-tender: Visvriendelijk maken en capaciteit verhogen va
+ n drie aanvoergemalen
+DESCRIPTION:Contract ends (estimate): 2028-04-01 (end date in notice)\nBuye
+ r: Waterschap Hunze en Aa's\, Veendam\nIncumbent: Flowserve\nAwarded value
+ : EUR 2.5 M\nAward notice: https://ted.europa.eu/en/notice/-/detail/887928
+ -2026
+URL:https://ted.europa.eu/en/notice/-/detail/887928-2026
+END:VEVENT
+BEGIN:VEVENT
 UID:279236-2026@retender-radar
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20271002
@@ -6056,6 +6058,18 @@ DESCRIPTION:Contract ends (estimate): 2028-04-22 (start + duration (unit gu
  alue: EUR 33 M\nFramework agreement\nAward notice: https://ted.europa.eu/e
  n/notice/-/detail/318201-2024
 URL:https://ted.europa.eu/en/notice/-/detail/318201-2024
+END:VEVENT
+BEGIN:VEVENT
+UID:886565-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20271028
+DTEND;VALUE=DATE:20271029
+SUMMARY:Watch for re-tender: realisatie De Nieuwste School Tilburg
+DESCRIPTION:Contract ends (estimate): 2028-04-28 (end date in notice)\nBuye
+ r: Ons Middelbaar Onderwijs\, TILBURG\nIncumbent: Heerkens van Bavel Bouw 
+ B.V.\nAwarded value: EUR 16 M\nAward notice: https://ted.europa.eu/en/noti
+ ce/-/detail/886565-2026
+URL:https://ted.europa.eu/en/notice/-/detail/886565-2026
 END:VEVENT
 BEGIN:VEVENT
 UID:195923-2026@retender-radar
@@ -6499,5 +6513,19 @@ DESCRIPTION:Contract ends (estimate): 2028-06-14 (start + duration)\nBuyer:
   value: EUR 23 M\nAward notice: https://ted.europa.eu/en/notice/-/detail/7
  96952-2026
 URL:https://ted.europa.eu/en/notice/-/detail/796952-2026
+END:VEVENT
+BEGIN:VEVENT
+UID:629264-2024@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20271220
+DTEND;VALUE=DATE:20271221
+SUMMARY:Watch for re-tender: Raamovereenkomst Elementenverharding
+DESCRIPTION:Contract ends (estimate): 2028-06-20 (start + duration)\nBuyer:
+  Gemeente De Ronde Venen\, Mijdrecht\nIncumbent: W.S.C. Scheenaart Bestrat
+ ings- en Grondwerk B.V.\, Straatmakersbedrijf H.C. Koot B.V.\, Aann.bedr. 
+ A. van Ooijen & Zn. B.V.\, AW Onderhoud B.V.\nAwarded value: EUR 6.0 M\nFr
+ amework agreement\nAward notice: https://ted.europa.eu/en/notice/-/detail/
+ 629264-2024
+URL:https://ted.europa.eu/en/notice/-/detail/629264-2024
 END:VEVENT
 END:VCALENDAR

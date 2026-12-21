@@ -5,20 +5,6 @@ CALSCALE:GREGORIAN
 X-WR-CALNAME:Re-tender Radar: Hotel\, restaurant and catering services (Fra
  nce)
 BEGIN:VEVENT
-UID:40565-2025@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260620
-DTEND;VALUE=DATE:20260621
-SUMMARY:Watch for re-tender: Fourniture et livraison de repas en liaison fr
- oide ainsi que de goûters aux établissements de la petite enfance de Din
- an Agglomération
-DESCRIPTION:Contract ends (estimate): 2026-12-20 (start + duration)\nBuyer:
-  Dinan Agglomération\, Dinan\nIncumbent: ANSAMBLE\nAwarded value: EUR 400
-  k\nFramework agreement\nAward notice: https://ted.europa.eu/en/notice/-/d
- etail/40565-2025
-URL:https://ted.europa.eu/en/notice/-/detail/40565-2025
-END:VEVENT
-BEGIN:VEVENT
 UID:834479-2025@retender-radar
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20260621
@@ -2447,6 +2433,20 @@ DESCRIPTION:Contract ends (estimate): 2027-12-12 (end date in notice)\nBuye
 URL:https://ted.europa.eu/en/notice/-/detail/76316-2024
 END:VEVENT
 BEGIN:VEVENT
+UID:885341-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270615
+DTEND;VALUE=DATE:20270616
+SUMMARY:Watch for re-tender: Prestations de traiteurs pour Centrale Lyon : 
+ campus de Lyon-Ecully et de Saint-Etienne
+DESCRIPTION:Contract ends (estimate): 2027-12-15 (start + duration)\nBuyer:
+  Ecole centrale de Lyon\, Ecully\nIncumbent: Class'croute Oullins- Les Jar
+ dins de la Saulaie\, Del Forno\, AUX RENDEZ-VOUS DES SAVEURS\nAwarded valu
+ e: EUR 595 k\nFramework agreement\nAward notice: https://ted.europa.eu/en/
+ notice/-/detail/885341-2026
+URL:https://ted.europa.eu/en/notice/-/detail/885341-2026
+END:VEVENT
+BEGIN:VEVENT
 UID:46406-2025@retender-radar
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270622
@@ -2605,6 +2605,19 @@ DESCRIPTION:Contract ends (estimate): 2027-12-31 (end date in notice)\nBuye
  URATION\nAwarded value: EUR 1.0 M\nFramework agreement\nAward notice: http
  s://ted.europa.eu/en/notice/-/detail/883101-2026
 URL:https://ted.europa.eu/en/notice/-/detail/883101-2026
+END:VEVENT
+BEGIN:VEVENT
+UID:888638-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270701
+DTEND;VALUE=DATE:20270702
+SUMMARY:Watch for re-tender: Confection et livraison de repas du midi et de
+  collation en liaison froide dans les crèches de la CAPSO
+DESCRIPTION:Contract ends (estimate): 2027-12-31 (end date in notice)\nBuye
+ r: COMMUNAUTE D'AGGLOMERATION DU PAYS DE SAINT-OMER\, Longuenesse\nIncumbe
+ nt: CROC LA VIE\nAwarded value: EUR 220 k\nFramework agreement\nAward noti
+ ce: https://ted.europa.eu/en/notice/-/detail/888638-2026
+URL:https://ted.europa.eu/en/notice/-/detail/888638-2026
 END:VEVENT
 BEGIN:VEVENT
 UID:20816-2025@retender-radar

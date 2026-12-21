@@ -5,32 +5,6 @@ CALSCALE:GREGORIAN
 X-WR-CALNAME:Re-tender Radar: Other community\, social and personal service
  s (France)
 BEGIN:VEVENT
-UID:4160-2026@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260619
-DTEND;VALUE=DATE:20260620
-SUMMARY:Watch for re-tender: Plan de communication de l'Office de Tourisme 
- de Noirmoutier
-DESCRIPTION:Contract ends (estimate): 2026-12-19 (start + duration)\nBuyer:
-  Communauté de Communes de l'Île de Noirmoutier (85)\, Noirmoutier-en-l'
- Île\nIncumbent: LMWR\nAwarded value: EUR 213 k\nFramework agreement\nAwar
- d notice: https://ted.europa.eu/en/notice/-/detail/4160-2026
-URL:https://ted.europa.eu/en/notice/-/detail/4160-2026
-END:VEVENT
-BEGIN:VEVENT
-UID:121945-2025@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260620
-DTEND;VALUE=DATE:20260621
-SUMMARY:Watch for re-tender: Aménagement du pavillon NAE au salon du Bourg
- et 2025
-DESCRIPTION:Contract ends (estimate): 2026-12-20 (start + duration (unit gu
- essed))\nBuyer: Normandie AeroEspace\, Saint-Etienne du Rouvray\nIncumbent
- : GM PRODUCTIONS\nAwarded value: EUR 196 k\nAward notice: https://ted.euro
- pa.eu/en/notice/-/detail/121945-2025
-URL:https://ted.europa.eu/en/notice/-/detail/121945-2025
-END:VEVENT
-BEGIN:VEVENT
 UID:41631-2026@retender-radar
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20260622

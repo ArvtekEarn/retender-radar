@@ -5,19 +5,6 @@ CALSCALE:GREGORIAN
 X-WR-CALNAME:Re-tender Radar: Furniture and furnishings\, cleaning products
   (Germany)
 BEGIN:VEVENT
-UID:605121-2026@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260620
-DTEND;VALUE=DATE:20260621
-SUMMARY:Watch for re-tender: Neue Grundschule\, Lorsch - Neubau - Ergänzen
- des Mobiliar (T3)
-DESCRIPTION:Contract ends (estimate): 2026-12-20 (end date in notice)\nBuye
- r: Eigenbetrieb Schule und Gebäudewirtschaft - Kreis Bergstraße - Vergab
- estelle\, Heppenheim\nIncumbent: flex-i gmbh\nAwarded value: EUR 323 k\nAw
- ard notice: https://ted.europa.eu/en/notice/-/detail/605121-2026
-URL:https://ted.europa.eu/en/notice/-/detail/605121-2026
-END:VEVENT
-BEGIN:VEVENT
 UID:441427-2026@retender-radar
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20260622
@@ -1782,6 +1769,19 @@ DESCRIPTION:Contract ends (estimate): 2027-04-14 (end date in notice)\nBuye
  , Nowy Styl Deutschland GmbH\nFramework agreement\nAward notice: https://t
  ed.europa.eu/en/notice/-/detail/288938-2025
 URL:https://ted.europa.eu/en/notice/-/detail/288938-2025
+END:VEVENT
+BEGIN:VEVENT
+UID:885909-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20261021
+DTEND;VALUE=DATE:20261022
+SUMMARY:Watch for re-tender: Zwingende Dringlichkeitsbeschaffung: Übergang
+ slösung BVS Schule Containeranlage\, LOS 8: Lieferung und Montage Inventa
+ r Werkräume
+DESCRIPTION:Contract ends (estimate): 2027-04-21 (end date in notice)\nBuye
+ r: Stadt Geesthacht\, Geesthacht\nIncumbent: weba Schulausstattung GmbH\nA
+ ward notice: https://ted.europa.eu/en/notice/-/detail/885909-2026
+URL:https://ted.europa.eu/en/notice/-/detail/885909-2026
 END:VEVENT
 BEGIN:VEVENT
 UID:342948-2025@retender-radar

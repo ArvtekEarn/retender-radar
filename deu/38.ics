@@ -5,19 +5,6 @@ CALSCALE:GREGORIAN
 X-WR-CALNAME:Re-tender Radar: Laboratory\, optical and precision equipment 
  (Germany)
 BEGIN:VEVENT
-UID:620117-2026@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260620
-DTEND;VALUE=DATE:20260621
-SUMMARY:Watch for re-tender: Erneuerung Rasterelektronenmikroskop (FEI XL30
- )
-DESCRIPTION:Contract ends (estimate): 2026-12-20 (start + duration)\nBuyer:
-  Otto-von-Guericke-Universität Magdeburg\, Abt. Beschaffung\, Zahlstelle 
- (K13)\, Magdeburg\nIncumbent: point electronic GmbH\nAwarded value: EUR 27
- 5 k\nAward notice: https://ted.europa.eu/en/notice/-/detail/620117-2026
-URL:https://ted.europa.eu/en/notice/-/detail/620117-2026
-END:VEVENT
-BEGIN:VEVENT
 UID:210909-2026@retender-radar
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20260621
@@ -1014,6 +1001,19 @@ DESCRIPTION:Contract ends (estimate): 2027-01-24 (start + duration)\nBuyer:
  e: EUR 549 k\nAward notice: https://ted.europa.eu/en/notice/-/detail/61821
  8-2026
 URL:https://ted.europa.eu/en/notice/-/detail/618218-2026
+END:VEVENT
+BEGIN:VEVENT
+UID:888912-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20260724
+DTEND;VALUE=DATE:20260725
+SUMMARY:Watch for re-tender: Beschaffung eines Mikrokalorimetersystems TAM 
+ IV zur thermischen In-situ-Analyse
+DESCRIPTION:Contract ends (estimate): 2027-01-24 (start + duration)\nBuyer:
+  INM – Leibniz-Institut für Neue Materialien gGmbH\, Saarbrücken\nIncu
+ mbent: Waters GmbH\nAwarded value: EUR 291 k\nAward notice: https://ted.eu
+ ropa.eu/en/notice/-/detail/888912-2026
+URL:https://ted.europa.eu/en/notice/-/detail/888912-2026
 END:VEVENT
 BEGIN:VEVENT
 UID:483793-2026@retender-radar
@@ -2390,6 +2390,33 @@ DESCRIPTION:Contract ends (estimate): 2027-07-09 (start + duration)\nBuyer:
 URL:https://ted.europa.eu/en/notice/-/detail/786231-2026
 END:VEVENT
 BEGIN:VEVENT
+UID:889403-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270114
+DTEND;VALUE=DATE:20270115
+SUMMARY:Watch for re-tender: Modernisierung einer Mehrkammeranlage zum Plas
+ maätzen und zur Plasmabeschichtung
+DESCRIPTION:Contract ends (estimate): 2027-07-14 (start + duration)\nBuyer:
+  Technische Universität Berlin - Zentrale Beschaffung - Strategischer Ein
+ kauf\, Berlin\nIncumbent: SENTECH Gesellschaft für Sensortechnik mbH\nAwa
+ rded value: EUR 411 k\nAward notice: https://ted.europa.eu/en/notice/-/det
+ ail/889403-2026
+URL:https://ted.europa.eu/en/notice/-/detail/889403-2026
+END:VEVENT
+BEGIN:VEVENT
+UID:885001-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270116
+DTEND;VALUE=DATE:20270117
+SUMMARY:Watch for re-tender: NMR-Konsole
+DESCRIPTION:Contract ends (estimate): 2027-07-16 (start + duration)\nBuyer:
+  Der Kanzler der Johann Wolfgang Goethe-Universität\, Bereich Finanzen un
+ d Controlling\, Einkaufsmanagement\, Frankfurt am Main\nIncumbent: Bruker 
+ BioSpin GmbH & Co. KG\nAward notice: https://ted.europa.eu/en/notice/-/det
+ ail/885001-2026
+URL:https://ted.europa.eu/en/notice/-/detail/885001-2026
+END:VEVENT
+BEGIN:VEVENT
 UID:736888-2026@retender-radar
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270122
@@ -2401,6 +2428,19 @@ DESCRIPTION:Contract ends (estimate): 2027-07-22 (start + duration)\nBuyer:
  hnologies\nAward notice: https://ted.europa.eu/en/notice/-/detail/736888-2
  026
 URL:https://ted.europa.eu/en/notice/-/detail/736888-2026
+END:VEVENT
+BEGIN:VEVENT
+UID:885342-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270122
+DTEND;VALUE=DATE:20270123
+SUMMARY:Watch for re-tender: Beschaffung einer Atomic Layer Deposition (ALD
+ )-Anlage
+DESCRIPTION:Contract ends (estimate): 2027-07-22 (start + duration)\nBuyer:
+  INM – Leibniz-Institut für Neue Materialien gGmbH\, Saarbrücken\nIncu
+ mbent: Oxford Instruments GmbH\nAwarded value: EUR 1.0 M\nAward notice: ht
+ tps://ted.europa.eu/en/notice/-/detail/885342-2026
+URL:https://ted.europa.eu/en/notice/-/detail/885342-2026
 END:VEVENT
 BEGIN:VEVENT
 UID:564997-2025@retender-radar

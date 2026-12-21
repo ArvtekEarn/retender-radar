@@ -5,18 +5,6 @@ CALSCALE:GREGORIAN
 X-WR-CALNAME:Re-tender Radar: Medical equipment and pharmaceuticals (Nether
  lands)
 BEGIN:VEVENT
-UID:38835-2025@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260620
-DTEND;VALUE=DATE:20260621
-SUMMARY:Watch for re-tender: Haarwerken en kappersgebruiksmaterialen
-DESCRIPTION:Contract ends (estimate): 2026-12-20 (start + duration)\nBuyer:
-  Stichting Regionaal Opleidingen Centrum Aventus\, Apeldoorn\nIncumbent: S
- udac B.V.\nAwarded value: EUR 265 k\nFramework agreement\nAward notice: ht
- tps://ted.europa.eu/en/notice/-/detail/38835-2025
-URL:https://ted.europa.eu/en/notice/-/detail/38835-2025
-END:VEVENT
-BEGIN:VEVENT
 UID:5145-2024@retender-radar
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20260627

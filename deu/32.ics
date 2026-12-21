@@ -5,31 +5,6 @@ CALSCALE:GREGORIAN
 X-WR-CALNAME:Re-tender Radar: Radio\, TV\, communication equipment (Germany
  )
 BEGIN:VEVENT
-UID:2608-2026@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260619
-DTEND;VALUE=DATE:20260620
-SUMMARY:Watch for re-tender: Umrüstung der kompletten Anlagensteuerung fü
- r die SHF1-Antenne
-DESCRIPTION:Contract ends (estimate): 2026-12-19 (start + duration)\nBuyer:
-  Bundesnetzagentur\, Mainz\nIncumbent: CPI VERTEX ANTENNENTECHNIK GmbH\nAw
- arded value: EUR 370 k\nAward notice: https://ted.europa.eu/en/notice/-/de
- tail/2608-2026
-URL:https://ted.europa.eu/en/notice/-/detail/2608-2026
-END:VEVENT
-BEGIN:VEVENT
-UID:40132-2024@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260619
-DTEND;VALUE=DATE:20260620
-SUMMARY:Watch for re-tender: Digitalisierung des Datentransportnetzwerks un
- d der Fahrgaststromerfassung (DigiDaFa) - Baustufe 1 (Los 3)
-DESCRIPTION:Contract ends (estimate): 2026-12-19 (start + duration (unit gu
- essed))\nBuyer: Stadtwerke Bonn GmbH\, Bonn\nIncumbent: telent GmbH\nAward
-  notice: https://ted.europa.eu/en/notice/-/detail/40132-2024
-URL:https://ted.europa.eu/en/notice/-/detail/40132-2024
-END:VEVENT
-BEGIN:VEVENT
 UID:297373-2026@retender-radar
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20260622
@@ -1766,6 +1741,20 @@ DESCRIPTION:Contract ends (estimate): 2027-12-05 (start + duration (unit gu
  essed))\nBuyer: Stadt Hof\, Hof\nIncumbent: HELDELE GmbH\nFramework agreem
  ent\nAward notice: https://ted.europa.eu/en/notice/-/detail/26329-2024
 URL:https://ted.europa.eu/en/notice/-/detail/26329-2024
+END:VEVENT
+BEGIN:VEVENT
+UID:888230-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270608
+DTEND;VALUE=DATE:20270609
+SUMMARY:Watch for re-tender: Poly Videokonferenz-Produkte
+DESCRIPTION:Contract ends (estimate): 2027-12-08 (start + duration)\nBuyer:
+  Bundesrepublik Deutschland\, vertreten durch das Bundesministerium des In
+ nern\, vertreten durch das Beschaffungsamt des BMI\, Bonn\nIncumbent: H&G 
+ Hansen & Gieraths EDV Vertriebsgesellschaft mbH\nAwarded value: EUR 1\nFra
+ mework agreement\nAward notice: https://ted.europa.eu/en/notice/-/detail/8
+ 88230-2026
+URL:https://ted.europa.eu/en/notice/-/detail/888230-2026
 END:VEVENT
 BEGIN:VEVENT
 UID:841902-2025@retender-radar

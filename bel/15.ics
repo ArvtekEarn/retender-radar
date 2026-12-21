@@ -4,18 +4,6 @@ PRODID:-//ArvtekEarn//Re-tender Radar//EN
 CALSCALE:GREGORIAN
 X-WR-CALNAME:Re-tender Radar: Food\, beverages and tobacco (Belgium)
 BEGIN:VEVENT
-UID:96002-2025@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260619
-DTEND;VALUE=DATE:20260620
-SUMMARY:Watch for re-tender: Raamcontract voor het leveren van C-bron (incl
- . Circulaire producten) voor de waterlijn
-DESCRIPTION:Contract ends (estimate): 2026-12-19 (start + duration)\nBuyer:
-  Aquafin NV\, Aartselaar\nIncumbent: not published\nFramework agreement\nA
- ward notice: https://ted.europa.eu/en/notice/-/detail/96002-2025
-URL:https://ted.europa.eu/en/notice/-/detail/96002-2025
-END:VEVENT
-BEGIN:VEVENT
 UID:23248-2026@retender-radar
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20260701
@@ -1510,5 +1498,19 @@ DESCRIPTION:Contract ends (estimate): 2028-06-10 (end date in notice)\nBuye
  ramework agreement\nAward notice: https://ted.europa.eu/en/notice/-/detail
  /360732-2024
 URL:https://ted.europa.eu/en/notice/-/detail/360732-2024
+END:VEVENT
+BEGIN:VEVENT
+UID:602689-2025@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20271221
+DTEND;VALUE=DATE:20271222
+SUMMARY:Watch for re-tender: Livraison de produits alimentaires pour la Mai
+ son de Repos et de Soins et les repas à domicile 2025-2028
+DESCRIPTION:Contract ends (estimate): 2028-06-21 (start + duration)\nBuyer:
+  CPAS de Berchem-Sainte-Agathe\, Berchem-Sainte-Agathe\\Sint-Agatha-Berche
+ m\nIncumbent: Meco NV\, Mowi Belgium\, Solucious NV\, Sligro Food Group Be
+ lgium\, Panifex BVBA\, Allgro\, Fribona NV\nAwarded value: EUR 1.2 M\nAwar
+ d notice: https://ted.europa.eu/en/notice/-/detail/602689-2025
+URL:https://ted.europa.eu/en/notice/-/detail/602689-2025
 END:VEVENT
 END:VCALENDAR

@@ -4,19 +4,6 @@ PRODID:-//ArvtekEarn//Re-tender Radar//EN
 CALSCALE:GREGORIAN
 X-WR-CALNAME:Re-tender Radar: Financial and insurance services (France)
 BEGIN:VEVENT
-UID:790314-2024@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260619
-DTEND;VALUE=DATE:20260620
-SUMMARY:Watch for re-tender: SERVICES D’ASSURANCES DES VEHICULES A MOTEUR
-  ET RISQUES ANNEXES POUR LA COMMUNAUTE D’AGGLOMERATION CREIL SUD OISE
-DESCRIPTION:Contract ends (estimate): 2026-12-19 (start + duration)\nBuyer:
-  Communauté d'Agglomération Creil Sud Oise\, Creil\nIncumbent: SMACL\nAw
- arded value: EUR 95 k\nAward notice: https://ted.europa.eu/en/notice/-/det
- ail/790314-2024
-URL:https://ted.europa.eu/en/notice/-/detail/790314-2024
-END:VEVENT
-BEGIN:VEVENT
 UID:864942-2025@retender-radar
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20260622
@@ -2322,6 +2309,19 @@ DESCRIPTION:Contract ends (estimate): 2027-11-19 (start + duration)\nBuyer:
 URL:https://ted.europa.eu/en/notice/-/detail/821914-2026
 END:VEVENT
 BEGIN:VEVENT
+UID:886608-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270521
+DTEND;VALUE=DATE:20270522
+SUMMARY:Watch for re-tender: Courtier d'assurances
+DESCRIPTION:Contract ends (estimate): 2027-11-21 (start + duration)\nBuyer:
+  Association Vélo au sommet - comité d'organisation des championnats du 
+ monde de cyclisme 2027\, Annecy\nIncumbent: RAFFIN & ASSOCIES COURTAGE\nAw
+ arded value: EUR 380 k\nAward notice: https://ted.europa.eu/en/notice/-/de
+ tail/886608-2026
+URL:https://ted.europa.eu/en/notice/-/detail/886608-2026
+END:VEVENT
+BEGIN:VEVENT
 UID:837478-2026@retender-radar
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270526
@@ -2334,6 +2334,20 @@ DESCRIPTION:Contract ends (estimate): 2027-11-26 (start + duration)\nBuyer:
  ork agreement\nAward notice: https://ted.europa.eu/en/notice/-/detail/8374
  78-2026
 URL:https://ted.europa.eu/en/notice/-/detail/837478-2026
+END:VEVENT
+BEGIN:VEVENT
+UID:887685-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270526
+DTEND;VALUE=DATE:20270527
+SUMMARY:Watch for re-tender: Protection sociale complémentaire prévoyance
+  des agents de l'Anact
+DESCRIPTION:Contract ends (estimate): 2027-11-26 (start + duration)\nBuyer:
+  Anact : agence nationale pour l'amélioration des conditions de travail\,
+  Lyon\nIncumbent: MGAS (Mutuelle Générale des Affaires Sociales)\nAwarde
+ d value: EUR 2.2 M\nFramework agreement\nAward notice: https://ted.europa.
+ eu/en/notice/-/detail/887685-2026
+URL:https://ted.europa.eu/en/notice/-/detail/887685-2026
 END:VEVENT
 BEGIN:VEVENT
 UID:861414-2025@retender-radar
@@ -4138,6 +4152,20 @@ DESCRIPTION:Contract ends (estimate): 2028-01-01 (start + duration)\nBuyer:
 URL:https://ted.europa.eu/en/notice/-/detail/879246-2026
 END:VEVENT
 BEGIN:VEVENT
+UID:886881-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270701
+DTEND;VALUE=DATE:20270702
+SUMMARY:Watch for re-tender: DELIVRANCE ET GESTION DE TITRES-RESTAURANT DEM
+ ATERIALISES POUR LES AGENTS CONCERNES DES DELEGATIONS REGIONALES DU CNRS E
+ T POUR LES AGENTS DES ETABLISSEMENTS BENEFICIAIRES DE L’ACT
+DESCRIPTION:Contract ends (estimate): 2028-01-01 (start + duration)\nBuyer:
+  CNRS\, Meudon\nIncumbent: SWILE SAS\nAwarded value: EUR 17 M\nFramework a
+ greement\nAward notice: https://ted.europa.eu/en/notice/-/detail/886881-20
+ 26
+URL:https://ted.europa.eu/en/notice/-/detail/886881-2026
+END:VEVENT
+BEGIN:VEVENT
 UID:95389-2024@retender-radar
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270701
@@ -4754,5 +4782,18 @@ DESCRIPTION:Contract ends (estimate): 2028-06-06 (start + duration)\nBuyer:
   Toulouse Métropole\, Toulouse\nIncumbent: JDG\nAwarded value: EUR 68 k\n
  Award notice: https://ted.europa.eu/en/notice/-/detail/824226-2025
 URL:https://ted.europa.eu/en/notice/-/detail/824226-2025
+END:VEVENT
+BEGIN:VEVENT
+UID:409298-2024@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20271221
+DTEND;VALUE=DATE:20271222
+SUMMARY:Watch for re-tender: FOURNITURE ET GESTION DE TITRES-RESTAURANT DEM
+ ATERIALISES
+DESCRIPTION:Contract ends (estimate): 2028-06-21 (start + duration)\nBuyer:
+  Communauté de Communes du Pays de Mortagne (85)\, CHANVERRIE\nIncumbent:
+  SWILE\nAwarded value: EUR 600 k\nFramework agreement\nAward notice: https
+ ://ted.europa.eu/en/notice/-/detail/409298-2024
+URL:https://ted.europa.eu/en/notice/-/detail/409298-2024
 END:VEVENT
 END:VCALENDAR

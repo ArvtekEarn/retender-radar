@@ -1272,4 +1272,16 @@ DESCRIPTION:Contract ends (estimate): 2028-06-12 (start + duration)\nBuyer:
  .europa.eu/en/notice/-/detail/388693-2024
 URL:https://ted.europa.eu/en/notice/-/detail/388693-2024
 END:VEVENT
+BEGIN:VEVENT
+UID:379174-2024@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20271221
+DTEND;VALUE=DATE:20271222
+SUMMARY:Watch for re-tender: Entretien et maintenance des systèmes de dét
+ ection intrusion dans les bâtiments Ville et Police
+DESCRIPTION:Contract ends (estimate): 2028-06-21 (start + duration (unit gu
+ essed))\nBuyer: Ville de Charleroi\, Charleroi\nIncumbent: Relaitron SA\nA
+ ward notice: https://ted.europa.eu/en/notice/-/detail/379174-2024
+URL:https://ted.europa.eu/en/notice/-/detail/379174-2024
+END:VEVENT
 END:VCALENDAR

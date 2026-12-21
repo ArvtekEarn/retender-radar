@@ -2524,6 +2524,19 @@ DESCRIPTION:Contract ends (estimate): 2027-04-30 (end date in notice)\nBuye
 URL:https://ted.europa.eu/en/notice/-/detail/510355-2026
 END:VEVENT
 BEGIN:VEVENT
+UID:887558-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20261030
+DTEND;VALUE=DATE:20261031
+SUMMARY:Watch for re-tender: Monoplanes Angiographiesystem inkl. Installati
+ on\, Service und Instandhaltung
+DESCRIPTION:Contract ends (estimate): 2027-04-30 (end date in notice)\nBuye
+ r: Nardini Klinikum GmbH\, Zweibrücken\nIncumbent: United Imaging Healthc
+ are Germany GmbH\nAward notice: https://ted.europa.eu/en/notice/-/detail/8
+ 87558-2026
+URL:https://ted.europa.eu/en/notice/-/detail/887558-2026
+END:VEVENT
+BEGIN:VEVENT
 UID:19342-2026@retender-radar
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20261101
@@ -4851,6 +4864,18 @@ DESCRIPTION:Contract ends (estimate): 2027-12-03 (start + duration)\nBuyer:
   not published\nAwarded value: EUR 0\nAward notice: https://ted.europa.eu/
  en/notice/-/detail/123154-2026
 URL:https://ted.europa.eu/en/notice/-/detail/123154-2026
+END:VEVENT
+BEGIN:VEVENT
+UID:888606-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270611
+DTEND;VALUE=DATE:20270612
+SUMMARY:Watch for re-tender: Lieferung von Jemperli
+DESCRIPTION:Contract ends (estimate): 2027-12-11 (start + duration)\nBuyer:
+  clinicpartner eG\, Gelsenkirchen\nIncumbent: GlaxoSmithKline GmbH & Co. K
+ G\nAwarded value: EUR 1\nFramework agreement\nAward notice: https://ted.eu
+ ropa.eu/en/notice/-/detail/888606-2026
+URL:https://ted.europa.eu/en/notice/-/detail/888606-2026
 END:VEVENT
 BEGIN:VEVENT
 UID:628961-2024@retender-radar

@@ -5,18 +5,6 @@ CALSCALE:GREGORIAN
 X-WR-CALNAME:Re-tender Radar: Research and development services (Netherland
  s)
 BEGIN:VEVENT
-UID:771929-2025@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260620
-DTEND;VALUE=DATE:20260621
-SUMMARY:Watch for re-tender: Opstellen Soortenmanagementplan 2025
-DESCRIPTION:Contract ends (estimate): 2026-12-20 (start + duration)\nBuyer:
-  Gemeente Roermond\, Roermond\nIncumbent: Nationaal Soorten Management B.V
- .\nAwarded value: EUR 850 k\nAward notice: https://ted.europa.eu/en/notice
- /-/detail/771929-2025
-URL:https://ted.europa.eu/en/notice/-/detail/771929-2025
-END:VEVENT
-BEGIN:VEVENT
 UID:126180-2025@retender-radar
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20260630

@@ -4,30 +4,6 @@ PRODID:-//ArvtekEarn//Re-tender Radar//EN
 CALSCALE:GREGORIAN
 X-WR-CALNAME:Re-tender Radar: Office and computing machinery (Netherlands)
 BEGIN:VEVENT
-UID:164415-2026@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260619
-DTEND;VALUE=DATE:20260620
-SUMMARY:Watch for re-tender: ICT End User Devices
-DESCRIPTION:Contract ends (estimate): 2026-12-19 (start + duration)\nBuyer:
-  Gemeente Tilburg\, Tilburg\nIncumbent: ARP Nederland B.V.\nAwarded value:
-  EUR 4.0 M\nFramework agreement\nAward notice: https://ted.europa.eu/en/no
- tice/-/detail/164415-2026
-URL:https://ted.europa.eu/en/notice/-/detail/164415-2026
-END:VEVENT
-BEGIN:VEVENT
-UID:180089-2025@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260619
-DTEND;VALUE=DATE:20260620
-SUMMARY:Watch for re-tender: Kantoorartikelen (EA)
-DESCRIPTION:Contract ends (estimate): 2026-12-19 (start + duration)\nBuyer:
-  Open Universiteit\, Heerlen\nIncumbent: Lyreco Nederland BV\nAwarded valu
- e: EUR 160 k\nFramework agreement\nAward notice: https://ted.europa.eu/en/
- notice/-/detail/180089-2025
-URL:https://ted.europa.eu/en/notice/-/detail/180089-2025
-END:VEVENT
-BEGIN:VEVENT
 UID:135750-2024@retender-radar
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20260701

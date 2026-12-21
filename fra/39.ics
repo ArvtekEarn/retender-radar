@@ -5,18 +5,6 @@ CALSCALE:GREGORIAN
 X-WR-CALNAME:Re-tender Radar: Furniture and furnishings\, cleaning products
   (France)
 BEGIN:VEVENT
-UID:85783-2026@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260620
-DTEND;VALUE=DATE:20260621
-SUMMARY:Watch for re-tender: Acquisition de mobilier
-DESCRIPTION:Contract ends (estimate): 2026-12-20 (start + duration)\nBuyer:
-  Commune de La Hague\, La Hague\nIncumbent: VASSARD-OMB-MOBILIER\, EQUILIB
- RE\nAwarded value: EUR 1.7 M\nFramework agreement\nAward notice: https://t
- ed.europa.eu/en/notice/-/detail/85783-2026
-URL:https://ted.europa.eu/en/notice/-/detail/85783-2026
-END:VEVENT
-BEGIN:VEVENT
 UID:740189-2026@retender-radar
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20260622
@@ -909,6 +897,20 @@ DESCRIPTION:Contract ends (estimate): 2027-01-27 (start + duration)\nBuyer:
  agreement\nAward notice: https://ted.europa.eu/en/notice/-/detail/613175-2
  026
 URL:https://ted.europa.eu/en/notice/-/detail/613175-2026
+END:VEVENT
+BEGIN:VEVENT
+UID:885192-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20260729
+DTEND;VALUE=DATE:20260730
+SUMMARY:Watch for re-tender: 26N0177 - Acquisition de matériel et équipem
+ ent pédagogique pour les ateliers alimentaires du CFA MNCA (relance des l
+ ots 1\,2 et 3 du marché 24N0659).
+DESCRIPTION:Contract ends (estimate): 2027-01-29 (start + duration)\nBuyer:
+  METROPOLE NICE CÔTE D'AZUR\, Nice\nIncumbent: Groupe LCI - SERAFEC Litto
+ ral Cuisines Industrielles\nAwarded value: EUR 2.6 M\nAward notice: https:
+ //ted.europa.eu/en/notice/-/detail/885192-2026
+URL:https://ted.europa.eu/en/notice/-/detail/885192-2026
 END:VEVENT
 BEGIN:VEVENT
 UID:115677-2026@retender-radar
@@ -5744,5 +5746,36 @@ DESCRIPTION:Contract ends (estimate): 2028-06-19 (start + duration)\nBuyer:
  t: MISTER GREEN SINCE 2019\, SOLUBIO SAS\nFramework agreement\nAward notic
  e: https://ted.europa.eu/en/notice/-/detail/373593-2024
 URL:https://ted.europa.eu/en/notice/-/detail/373593-2024
+END:VEVENT
+BEGIN:VEVENT
+UID:461465-2024@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20271220
+DTEND;VALUE=DATE:20271221
+SUMMARY:Watch for re-tender: Equipement en mobilier et matériels des servi
+ ces et collèges publics du Département de l'Eure - Lot 11 - Mobilier adm
+ inistratif de réemploi
+DESCRIPTION:Contract ends (estimate): 2028-06-20 (start + duration)\nBuyer:
+  Département de l'Eure\, ÉVREUX\nIncumbent: VASSE TRANSFERT SAS\nAwarded
+  value: EUR 800 k\nFramework agreement\nAward notice: https://ted.europa.e
+ u/en/notice/-/detail/461465-2024
+URL:https://ted.europa.eu/en/notice/-/detail/461465-2024
+END:VEVENT
+BEGIN:VEVENT
+UID:387414-2024@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20271221
+DTEND;VALUE=DATE:20271222
+SUMMARY:Watch for re-tender: CAISSE DES ECOLES- Acquisition de fournitures 
+ scolaires et extrascolaires\, de manuels scolaires et de livres de bibliot
+ hèque- Accords-cadres à bons de commande
+DESCRIPTION:Contract ends (estimate): 2028-06-21 (start + duration)\nBuyer:
+  Caisse des écoles d'Hyères\, Hyères Cedex\nIncumbent: SA SOCIETE NOUVE
+ LLE LIBRAIRIE CHARLEMAGNE (CHARLEMAGNE PROFESSIONNEL)\, Groupement conjoin
+ t SA SOCIETE NOUVELLE LIBRAIRIE CHARLEMAGNE (CHARLEMAGNE PROFESSIONNEL) (m
+ andataire) / SA SOCIETE NOUVELLE LIBRAIRIE CHARLEMAGNE (Agence de Toulon) 
+ / SARL LA SOUPE DE L'ESPACE\nAwarded value: EUR 1.5 M\nFramework agreement
+ \nAward notice: https://ted.europa.eu/en/notice/-/detail/387414-2024
+URL:https://ted.europa.eu/en/notice/-/detail/387414-2024
 END:VEVENT
 END:VCALENDAR

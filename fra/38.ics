@@ -2985,4 +2985,17 @@ DESCRIPTION:Contract ends (estimate): 2028-06-15 (start + duration)\nBuyer:
  tail/350159-2024
 URL:https://ted.europa.eu/en/notice/-/detail/350159-2024
 END:VEVENT
+BEGIN:VEVENT
+UID:824842-2025@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20271220
+DTEND;VALUE=DATE:20271221
+SUMMARY:Watch for re-tender: Acquisition d'un système 4D-STEM avec fonctio
+ n de précession électronique pour le laboratoire IRCELYON
+DESCRIPTION:Contract ends (estimate): 2028-06-20 (end date in notice)\nBuye
+ r: CNRS Rhône Auvergne\, Villeurbanne\nIncumbent: Eloïse SAS\nAwarded va
+ lue: EUR 191 k\nAward notice: https://ted.europa.eu/en/notice/-/detail/824
+ 842-2025
+URL:https://ted.europa.eu/en/notice/-/detail/824842-2025
+END:VEVENT
 END:VCALENDAR

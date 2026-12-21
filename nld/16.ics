@@ -167,6 +167,18 @@ DESCRIPTION:Contract ends (estimate): 2027-10-04 (start + duration)\nBuyer:
 URL:https://ted.europa.eu/en/notice/-/detail/678860-2024
 END:VEVENT
 BEGIN:VEVENT
+UID:885947-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270523
+DTEND;VALUE=DATE:20270524
+SUMMARY:Watch for re-tender: Levering tractor met snippermachine
+DESCRIPTION:Contract ends (estimate): 2027-11-23 (end date in notice)\nBuye
+ r: Gemeente Westerkwartier\, Zuidhorn\nIncumbent: Landbouwmechanisatiebedr
+ ijf Oosterhof B.V.\nAwarded value: EUR 1\nAward notice: https://ted.europa
+ .eu/en/notice/-/detail/885947-2026
+URL:https://ted.europa.eu/en/notice/-/detail/885947-2026
+END:VEVENT
+BEGIN:VEVENT
 UID:870061-2025@retender-radar
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270530

@@ -5,46 +5,6 @@ CALSCALE:GREGORIAN
 X-WR-CALNAME:Re-tender Radar: Business services: law\, marketing\, consulti
  ng\, recruitment\, printing\, security (France)
 BEGIN:VEVENT
-UID:23115-2025@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260619
-DTEND;VALUE=DATE:20260620
-SUMMARY:Watch for re-tender: Formation et les media-training des porte-paro
- les de RTE
-DESCRIPTION:Contract ends (estimate): 2026-12-19 (start + duration)\nBuyer:
-  RTE RESEAU DE TRANSPORT D'ELECTRICITE\, Puteaux\nIncumbent: WEMEAN\nAward
- ed value: EUR 626 k\nFramework agreement\nAward notice: https://ted.europa
- .eu/en/notice/-/detail/23115-2025
-URL:https://ted.europa.eu/en/notice/-/detail/23115-2025
-END:VEVENT
-BEGIN:VEVENT
-UID:37562-2026@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260619
-DTEND;VALUE=DATE:20260620
-SUMMARY:Watch for re-tender: Prestations de publication assistée par ordin
- ateur (PAO) pour le compte du ministère de l’Agriculture et de la Souve
- raineté alimentaire
-DESCRIPTION:Contract ends (estimate): 2026-12-19 (start + duration)\nBuyer:
-  Ministère de l'Agriculture\, de l'Agro-alimentaire et de la Souverainet
- é alimentaire\, Paris 07 sp\nIncumbent: DESK\nAwarded value: EUR 240 k\nA
- ward notice: https://ted.europa.eu/en/notice/-/detail/37562-2026
-URL:https://ted.europa.eu/en/notice/-/detail/37562-2026
-END:VEVENT
-BEGIN:VEVENT
-UID:14525-2026@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260620
-DTEND;VALUE=DATE:20260621
-SUMMARY:Watch for re-tender: Prestations d'accompagnement conseil en commun
- ication institutionnelle et relations publiques des hauts dirigeants et pe
- rsonnalités de ESCP
-DESCRIPTION:Contract ends (estimate): 2026-12-20 (start + duration)\nBuyer:
-  EESC ESCP EUROPE\, Paris\nIncumbent: ALVA\nAwarded value: EUR 324 k\nAwar
- d notice: https://ted.europa.eu/en/notice/-/detail/14525-2026
-URL:https://ted.europa.eu/en/notice/-/detail/14525-2026
-END:VEVENT
-BEGIN:VEVENT
 UID:44538-2026@retender-radar
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20260621
@@ -10687,6 +10647,19 @@ DESCRIPTION:Contract ends (estimate): 2027-11-26 (start + duration)\nBuyer:
 URL:https://ted.europa.eu/en/notice/-/detail/867740-2026
 END:VEVENT
 BEGIN:VEVENT
+UID:885144-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270526
+DTEND;VALUE=DATE:20270527
+SUMMARY:Watch for re-tender: Constitution\, analyse et mise à jour des car
+ tographies de formation
+DESCRIPTION:Contract ends (estimate): 2027-11-26 (start + duration)\nBuyer:
+  OCAPIAT\, Paris\nIncumbent: OLECIO\, KYU Associés\, SVP\nAwarded value: 
+ EUR 696 k\nFramework agreement\nAward notice: https://ted.europa.eu/en/not
+ ice/-/detail/885144-2026
+URL:https://ted.europa.eu/en/notice/-/detail/885144-2026
+END:VEVENT
+BEGIN:VEVENT
 UID:828856-2026@retender-radar
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270527
@@ -10698,6 +10671,19 @@ DESCRIPTION:Contract ends (estimate): 2027-11-27 (start + duration)\nBuyer:
  rk agreement\nAward notice: https://ted.europa.eu/en/notice/-/detail/82885
  6-2026
 URL:https://ted.europa.eu/en/notice/-/detail/828856-2026
+END:VEVENT
+BEGIN:VEVENT
+UID:885825-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270527
+DTEND;VALUE=DATE:20270528
+SUMMARY:Watch for re-tender: Gestion et entretien des trois aires d'accueil
+  des gens du voyage communautaires
+DESCRIPTION:Contract ends (estimate): 2027-11-27 (end date in notice)\nBuye
+ r: Communauté d'agglomération Plaine Vallée\, Plaine vallée\nIncumbent
+ : Saint-Nabor Services\nAwarded value: EUR 239 k\nAward notice: https://te
+ d.europa.eu/en/notice/-/detail/885825-2026
+URL:https://ted.europa.eu/en/notice/-/detail/885825-2026
 END:VEVENT
 BEGIN:VEVENT
 UID:495717-2025@retender-radar
@@ -11164,6 +11150,19 @@ DESCRIPTION:Contract ends (estimate): 2027-12-16 (start + duration)\nBuyer:
  nAwarded value: EUR 796 k\nFramework agreement\nAward notice: https://ted.
  europa.eu/en/notice/-/detail/883200-2026
 URL:https://ted.europa.eu/en/notice/-/detail/883200-2026
+END:VEVENT
+BEGIN:VEVENT
+UID:884900-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270617
+DTEND;VALUE=DATE:20270618
+SUMMARY:Watch for re-tender: Dispositif Attractivité du territoire : "Atti
+ rer de nouveaux actifs dans le département des Vosges".-.
+DESCRIPTION:Contract ends (estimate): 2027-12-17 (start + duration)\nBuyer:
+  Conseil Départemental des Vosges\, Epinal\nIncumbent: LAOU\nAwarded valu
+ e: EUR 373 k\nFramework agreement\nAward notice: https://ted.europa.eu/en/
+ notice/-/detail/884900-2026
+URL:https://ted.europa.eu/en/notice/-/detail/884900-2026
 END:VEVENT
 BEGIN:VEVENT
 UID:417673-2025@retender-radar
@@ -11850,6 +11849,18 @@ DESCRIPTION:Contract ends (estimate): 2027-12-31 (start + duration)\nBuyer:
  \nFramework agreement\nAward notice: https://ted.europa.eu/en/notice/-/det
  ail/884088-2026
 URL:https://ted.europa.eu/en/notice/-/detail/884088-2026
+END:VEVENT
+BEGIN:VEVENT
+UID:885355-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270701
+DTEND;VALUE=DATE:20270702
+SUMMARY:Watch for re-tender: Mise à disposition de personnel interimaire
+DESCRIPTION:Contract ends (estimate): 2027-12-31 (end date in notice)\nBuye
+ r: ALCEANE\, Le Havre Cedex\nIncumbent: SYNERGIE\nAwarded value: EUR 2\nFr
+ amework agreement\nAward notice: https://ted.europa.eu/en/notice/-/detail/
+ 885355-2026
+URL:https://ted.europa.eu/en/notice/-/detail/885355-2026
 END:VEVENT
 BEGIN:VEVENT
 UID:10443-2025@retender-radar
@@ -15340,5 +15351,31 @@ DESCRIPTION:Contract ends (estimate): 2028-06-18 (start + duration)\nBuyer:
  work agreement\nAward notice: https://ted.europa.eu/en/notice/-/detail/787
  513-2024
 URL:https://ted.europa.eu/en/notice/-/detail/787513-2024
+END:VEVENT
+BEGIN:VEVENT
+UID:379376-2024@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20271220
+DTEND;VALUE=DATE:20271221
+SUMMARY:Watch for re-tender: Travaux d'impression de supports de communicat
+ ion
+DESCRIPTION:Contract ends (estimate): 2028-06-20 (end date in notice)\nBuye
+ r: Dracénie Provence Verdon Agglomération\, Draguignan\nIncumbent: SARL 
+ XPLOSIV’_PUB STORE\nAwarded value: EUR 450 k\nFramework agreement\nAward
+  notice: https://ted.europa.eu/en/notice/-/detail/379376-2024
+URL:https://ted.europa.eu/en/notice/-/detail/379376-2024
+END:VEVENT
+BEGIN:VEVENT
+UID:417651-2025@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20271220
+DTEND;VALUE=DATE:20271221
+SUMMARY:Watch for re-tender: Évaluation de la campagne de communication n
+ °101194173 FreerangePoultryEgg2\, dédiée aux volailles fermières et au
+ x œufs Label Rouge dans 3 pays européens
+DESCRIPTION:Contract ends (estimate): 2028-06-20 (start + duration)\nBuyer:
+  SYNALAF\, Paris\nIncumbent: IPSOS\nAwarded value: EUR 99 k\nAward notice:
+  https://ted.europa.eu/en/notice/-/detail/417651-2025
+URL:https://ted.europa.eu/en/notice/-/detail/417651-2025
 END:VEVENT
 END:VCALENDAR

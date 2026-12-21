@@ -4,18 +4,6 @@ PRODID:-//ArvtekEarn//Re-tender Radar//EN
 CALSCALE:GREGORIAN
 X-WR-CALNAME:Re-tender Radar: Agricultural machinery (Belgium)
 BEGIN:VEVENT
-UID:657554-2026@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260620
-DTEND;VALUE=DATE:20260621
-SUMMARY:Watch for re-tender: Aankoop van een tractor\, kiepwagen en turbine
-  met ombouw maaiarm Herder
-DESCRIPTION:Contract ends (estimate): 2026-12-20 (end date in notice)\nBuye
- r: Gemeente Brasschaat\, Brasschaat\nIncumbent: Briton\nAwarded value: EUR
-  358 k\nAward notice: https://ted.europa.eu/en/notice/-/detail/657554-2026
-URL:https://ted.europa.eu/en/notice/-/detail/657554-2026
-END:VEVENT
-BEGIN:VEVENT
 UID:751904-2026@retender-radar
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20260825

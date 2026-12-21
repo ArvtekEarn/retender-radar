@@ -4,19 +4,6 @@ PRODID:-//ArvtekEarn//Re-tender Radar//EN
 CALSCALE:GREGORIAN
 X-WR-CALNAME:Re-tender Radar: Health and social work services (Netherlands)
 BEGIN:VEVENT
-UID:796748-2024@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260620
-DTEND;VALUE=DATE:20260621
-SUMMARY:Watch for re-tender: Wmo Immateriële ondersteuningstaken Innovatie
- -aanbod: Hybride Teams
-DESCRIPTION:Contract ends (estimate): 2026-12-20 (start + duration)\nBuyer:
-  Gemeente Veenendaal\, Veenendaal\nIncumbent: Stichting Kwintes\nAwarded v
- alue: EUR 100 M\nFramework agreement\nAward notice: https://ted.europa.eu/
- en/notice/-/detail/796748-2024
-URL:https://ted.europa.eu/en/notice/-/detail/796748-2024
-END:VEVENT
-BEGIN:VEVENT
 UID:49101-2025@retender-radar
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20260630
@@ -760,6 +747,22 @@ DESCRIPTION:Contract ends (estimate): 2027-03-07 (start + duration (unit gu
  .V.\nAwarded value: EUR 543 k\nFramework agreement\nAward notice: https://
  ted.europa.eu/en/notice/-/detail/195387-2024
 URL:https://ted.europa.eu/en/notice/-/detail/195387-2024
+END:VEVENT
+BEGIN:VEVENT
+UID:885496-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20260907
+DTEND;VALUE=DATE:20260908
+SUMMARY:Watch for re-tender: Overbruggingsovereenkomst Jeugdhulp zonder ver
+ blijf 2025 Begeleiding perceel 2
+DESCRIPTION:Contract ends (estimate): 2027-03-07 (start + duration)\nBuyer:
+  Gemeente Almere\, Almere\nIncumbent: Ctrl Care B.V.\, Cumulus Home B.V.\,
+  All4Youth B.V.\, Arhin Zorg\, Arti Care BV\, BGwonen-zorg B.V. - Triple D
+ \, Gripzorg B.V.\, Dapowerkt B.V.\, De Zorggiraf B.V.\, FOORNU ZORG B.V.\,
+  Familysupporters B.V.\, FIVE2CONNECT B.V.\nAwarded value: EUR 1\nFramewor
+ k agreement\nAward notice: https://ted.europa.eu/en/notice/-/detail/885496
+ -2026
+URL:https://ted.europa.eu/en/notice/-/detail/885496-2026
 END:VEVENT
 BEGIN:VEVENT
 UID:265794-2025@retender-radar

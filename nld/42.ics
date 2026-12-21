@@ -589,4 +589,16 @@ DESCRIPTION:Contract ends (estimate): 2028-06-16 (start + duration)\nBuyer:
  ps://ted.europa.eu/en/notice/-/detail/435540-2026
 URL:https://ted.europa.eu/en/notice/-/detail/435540-2026
 END:VEVENT
+BEGIN:VEVENT
+UID:553518-2024@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20271221
+DTEND;VALUE=DATE:20271222
+SUMMARY:Watch for re-tender: Check valves for CO2
+DESCRIPTION:Contract ends (estimate): 2028-06-21 (start + duration)\nBuyer:
+  Porthos Offshore Transport and Storage C.V.\, Rotterdam\nIncumbent: Mokve
+ ld Valves B.V.\nAwarded value: EUR 238 k\nAward notice: https://ted.europa
+ .eu/en/notice/-/detail/553518-2024
+URL:https://ted.europa.eu/en/notice/-/detail/553518-2024
+END:VEVENT
 END:VCALENDAR

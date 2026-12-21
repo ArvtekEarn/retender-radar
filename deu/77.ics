@@ -5,32 +5,6 @@ CALSCALE:GREGORIAN
 X-WR-CALNAME:Re-tender Radar: Agricultural\, forestry\, horticultural servi
  ces (Germany)
 BEGIN:VEVENT
-UID:237594-2025@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260620
-DTEND;VALUE=DATE:20260621
-SUMMARY:Watch for re-tender: 2EU/25 Gärtnerische Jahrespflege auf öffentl
- ichen Grünflächen 2025 und 2026
-DESCRIPTION:Contract ends (estimate): 2026-12-20 (end date in notice)\nBuye
- r: Stadt Trier\, Trier\nIncumbent: KRS Dienstleistungen GmbH\, MT-Anlagenp
- flege GmbH & Co.KG\, ATK Garten- und Landschaftsbau GmbH\nAwarded value: E
- UR 147 k\nAward notice: https://ted.europa.eu/en/notice/-/detail/237594-20
- 25
-URL:https://ted.europa.eu/en/notice/-/detail/237594-2025
-END:VEVENT
-BEGIN:VEVENT
-UID:82763-2026@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260620
-DTEND;VALUE=DATE:20260621
-SUMMARY:Watch for re-tender: Externe Baumkontrolle 2026_SM Schwarzheide
-DESCRIPTION:Contract ends (estimate): 2026-12-20 (end date in notice)\nBuye
- r: Landesbetrieb Straßenwesen Brandenburg Dienststätte Cottbus\, Cottbus
- \nIncumbent: SVBAG\nAward notice: https://ted.europa.eu/en/notice/-/detail
- /82763-2026
-URL:https://ted.europa.eu/en/notice/-/detail/82763-2026
-END:VEVENT
-BEGIN:VEVENT
 UID:34195-2025@retender-radar
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20260623
@@ -7441,8 +7415,9 @@ DTEND;VALUE=DATE:20270702
 SUMMARY:Watch for re-tender: Rückung 2027
 DESCRIPTION:Contract ends (estimate): 2027-12-31 (end date in notice)\nBuye
  r: Staatsbetrieb Sachsenforst - Forstbezirk Baerenfels\, Altenberg\nIncumb
- ent: not published\nAward notice: https://ted.europa.eu/en/notice/-/detail
- /855410-2026
+ ent: Forstbetrieb Rinke\, Thomas Behrisch Holzeinschlags- und Rückeuntern
+ ehmen e.K.\, Forstunternehmen Behrisch GbR\nAwarded value: EUR 262 k\nAwar
+ d notice: https://ted.europa.eu/en/notice/-/detail/855410-2026
 URL:https://ted.europa.eu/en/notice/-/detail/855410-2026
 END:VEVENT
 BEGIN:VEVENT
@@ -7500,6 +7475,19 @@ DESCRIPTION:Contract ends (estimate): 2027-12-31 (end date in notice)\nBuye
  Stefan Holtwick\, Die Starke Truppe\nAwarded value: EUR 3\nFramework agree
  ment\nAward notice: https://ted.europa.eu/en/notice/-/detail/884222-2026
 URL:https://ted.europa.eu/en/notice/-/detail/884222-2026
+END:VEVENT
+BEGIN:VEVENT
+UID:885770-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270701
+DTEND;VALUE=DATE:20270702
+SUMMARY:Watch for re-tender: Reinigung und Grünpflege auf kommunalen Fläc
+ hen
+DESCRIPTION:Contract ends (estimate): 2027-12-31 (end date in notice)\nBuye
+ r: Stadtverwaltung Gera\, Gera\nIncumbent: Lebenshilfe Werkstätten Gera g
+ GmbH\, ST GrünBau GmbH\nAwarded value: EUR 396 k\nAward notice: https://t
+ ed.europa.eu/en/notice/-/detail/885770-2026
+URL:https://ted.europa.eu/en/notice/-/detail/885770-2026
 END:VEVENT
 BEGIN:VEVENT
 UID:95227-2026@retender-radar

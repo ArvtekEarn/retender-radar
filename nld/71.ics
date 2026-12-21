@@ -5477,4 +5477,17 @@ DESCRIPTION:Contract ends (estimate): 2028-06-16 (start + duration)\nBuyer:
  ice/-/detail/414346-2026
 URL:https://ted.europa.eu/en/notice/-/detail/414346-2026
 END:VEVENT
+BEGIN:VEVENT
+UID:463801-2024@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20271220
+DTEND;VALUE=DATE:20271221
+SUMMARY:Watch for re-tender: Onderzoeken van de bodem\, wegen en werken gem
+ eenten Ede en Barneveld
+DESCRIPTION:Contract ends (estimate): 2028-06-20 (start + duration)\nBuyer:
+  Gemeente Ede\, Ede\nIncumbent: TAUW bv\, Ingenieursbureau Land\, Antea Ne
+ derland B.V.\nAwarded value: EUR 2.4 M\nFramework agreement\nAward notice:
+  https://ted.europa.eu/en/notice/-/detail/463801-2024
+URL:https://ted.europa.eu/en/notice/-/detail/463801-2024
+END:VEVENT
 END:VCALENDAR

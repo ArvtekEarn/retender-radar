@@ -5,34 +5,6 @@ CALSCALE:GREGORIAN
 X-WR-CALNAME:Re-tender Radar: Business services: law\, marketing\, consulti
  ng\, recruitment\, printing\, security (Belgium)
 BEGIN:VEVENT
-UID:45613-2025@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260620
-DTEND;VALUE=DATE:20260621
-SUMMARY:Watch for re-tender: Pilot Action: Building Capacity for Tourism
-DESCRIPTION:Contract ends (estimate): 2026-12-20 (start + duration)\nBuyer:
-  European Innovation Council and SMEs Executive Agency (EISMEA)\, EISMEA -
-  European Innovation Council and SMEs Executive Agency\, Brussels\nIncumbe
- nt: KPMG ASESORES SL\, ARCTIK SRL\, KPMG Advisors Single Member S.A.\nAwar
- ded value: EUR 2.4 M\nAward notice: https://ted.europa.eu/en/notice/-/deta
- il/45613-2025
-URL:https://ted.europa.eu/en/notice/-/detail/45613-2025
-END:VEVENT
-BEGIN:VEVENT
-UID:788838-2024@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260620
-DTEND;VALUE=DATE:20260621
-SUMMARY:Watch for re-tender: European 5G Observatory "Path to the Digital D
- ecade"
-DESCRIPTION:Contract ends (estimate): 2026-12-20 (start + duration)\nBuyer:
-  European Commission\, DG CNECT - Communications Networks\, Content and Te
- chnology\, Brussels\nIncumbent: SAS IDATE\, SCHUMAN ASSOCIATES SCRL\nAward
- ed value: EUR 281 k\nAward notice: https://ted.europa.eu/en/notice/-/detai
- l/788838-2024
-URL:https://ted.europa.eu/en/notice/-/detail/788838-2024
-END:VEVENT
-BEGIN:VEVENT
 UID:2058-2024@retender-radar
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20260622

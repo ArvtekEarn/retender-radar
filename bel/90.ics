@@ -5,46 +5,6 @@ CALSCALE:GREGORIAN
 X-WR-CALNAME:Re-tender Radar: Sewage\, refuse\, cleaning and environmental 
  services (Belgium)
 BEGIN:VEVENT
-UID:21933-2025@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260620
-DTEND;VALUE=DATE:20260621
-SUMMARY:Watch for re-tender: Support for modelling better integrated biodiv
- ersity-mitigation-adaptation policies and measures
-DESCRIPTION:Contract ends (estimate): 2026-12-20 (start + duration)\nBuyer:
-  European Commission\, DG ENV - Environment\, Brussels\nIncumbent: INTERNA
- TIONALES INSTITUT FUER ANGEWANDTE SYSTEMANALYSE\, ECORYS BRUSSELS NV\, EUR
- OPEAN CENTER FOR AGRICULTURAL\, REGIONAL AND ENVIRONMENTAL POLICY RESEARCH
- \, EUROCARE\nAwarded value: EUR 1000 k\nAward notice: https://ted.europa.e
- u/en/notice/-/detail/21933-2025
-URL:https://ted.europa.eu/en/notice/-/detail/21933-2025
-END:VEVENT
-BEGIN:VEVENT
-UID:734487-2023@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260620
-DTEND;VALUE=DATE:20260621
-SUMMARY:Watch for re-tender: Transport Vloeibaar slib - perceel 6
-DESCRIPTION:Contract ends (estimate): 2026-12-20 (start + duration (unit gu
- essed))\nBuyer: Aquafin NV\, Aartselaar\nIncumbent: Batraco NV\nAwarded va
- lue: EUR 2.5 M\nFramework agreement\nAward notice: https://ted.europa.eu/e
- n/notice/-/detail/734487-2023
-URL:https://ted.europa.eu/en/notice/-/detail/734487-2023
-END:VEVENT
-BEGIN:VEVENT
-UID:781603-2025@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260620
-DTEND;VALUE=DATE:20260621
-SUMMARY:Watch for re-tender: Winterdienst 2026 - 2030 : Preventief strooien
- \, sneeuwruimen en strooien
-DESCRIPTION:Contract ends (estimate): 2026-12-20 (end date in notice)\nBuye
- r: Universiteit Gent\, Gent\nIncumbent: KRINKELS nv\, IceFree north-west B
- V\nAwarded value: EUR 200 k\nAward notice: https://ted.europa.eu/en/notice
- /-/detail/781603-2025
-URL:https://ted.europa.eu/en/notice/-/detail/781603-2025
-END:VEVENT
-BEGIN:VEVENT
 UID:16756-2024@retender-radar
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20260701
@@ -2211,6 +2171,18 @@ DESCRIPTION:Contract ends (estimate): 2028-01-02 (start + duration (unit gu
 URL:https://ted.europa.eu/en/notice/-/detail/788717-2023
 END:VEVENT
 BEGIN:VEVENT
+UID:884933-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270704
+DTEND;VALUE=DATE:20270705
+SUMMARY:Watch for re-tender: Schoonmaak van scholen Arcadia vzw
+DESCRIPTION:Contract ends (estimate): 2028-01-04 (start + duration)\nBuyer:
+  Arcadia VZW\, Aarschot\nIncumbent: ISS FACILITY SERVICES\nAwarded value: 
+ EUR 396 k\nFramework agreement\nAward notice: https://ted.europa.eu/en/not
+ ice/-/detail/884933-2026
+URL:https://ted.europa.eu/en/notice/-/detail/884933-2026
+END:VEVENT
+BEGIN:VEVENT
 UID:50928-2026@retender-radar
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270705
@@ -2859,5 +2831,18 @@ DESCRIPTION:Contract ends (estimate): 2028-06-17 (start + duration (unit gu
  ue: EUR 640 k\nFramework agreement\nAward notice: https://ted.europa.eu/en
  /notice/-/detail/453107-2024
 URL:https://ted.europa.eu/en/notice/-/detail/453107-2024
+END:VEVENT
+BEGIN:VEVENT
+UID:351645-2024@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20271220
+DTEND;VALUE=DATE:20271221
+SUMMARY:Watch for re-tender: **GEGUNDE OPDRACHT** Raamovereenkomst voor asb
+ estonderzoek- en inventarisatie en sloopopvolgingsplannen voor gebouwen
+DESCRIPTION:Contract ends (estimate): 2028-06-20 (start + duration (unit gu
+ essed))\nBuyer: Farys\, Gent\nIncumbent: ABESCO CONTRACTS BV\, OCB VZW\nFr
+ amework agreement\nAward notice: https://ted.europa.eu/en/notice/-/detail/
+ 351645-2024
+URL:https://ted.europa.eu/en/notice/-/detail/351645-2024
 END:VEVENT
 END:VCALENDAR

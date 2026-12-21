@@ -756,6 +756,18 @@ DESCRIPTION:Contract ends (estimate): 2027-01-15 (end date in notice)\nBuye
 URL:https://ted.europa.eu/en/notice/-/detail/554867-2026
 END:VEVENT
 BEGIN:VEVENT
+UID:889702-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20260718
+DTEND;VALUE=DATE:20260719
+SUMMARY:Watch for re-tender: Compressed Air Components for FAIR
+DESCRIPTION:Contract ends (estimate): 2027-01-18 (start + duration)\nBuyer:
+  FAIR - Facility for Antiproton and Ion Research in Europe GmbH\, Darmstad
+ t\nIncumbent: B.E.S.T. Fluidsysteme GmbH Frankfurt\nAwarded value: EUR 118
+  k\nAward notice: https://ted.europa.eu/en/notice/-/detail/889702-2026
+URL:https://ted.europa.eu/en/notice/-/detail/889702-2026
+END:VEVENT
+BEGIN:VEVENT
 UID:813769-2026@retender-radar
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20260719
@@ -949,6 +961,18 @@ DESCRIPTION:Contract ends (estimate): 2027-01-31 (end date in notice)\nBuye
  r: DB Energie GmbH (Bukr 31)\, Frankfurt Main\nIncumbent: not published\nA
  ward notice: https://ted.europa.eu/en/notice/-/detail/671857-2023
 URL:https://ted.europa.eu/en/notice/-/detail/671857-2023
+END:VEVENT
+BEGIN:VEVENT
+UID:889336-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20260731
+DTEND;VALUE=DATE:20260801
+SUMMARY:Watch for re-tender: Kauf von mobilen Stromerzeugern für die human
+ itäre Unterstützung der Ukraine
+DESCRIPTION:Contract ends (estimate): 2027-01-31 (end date in notice)\nBuye
+ r: Stadt Leipzig\, Leipzig\nIncumbent: Hans Dorrestijn / DH Mobility\nAwar
+ d notice: https://ted.europa.eu/en/notice/-/detail/889336-2026
+URL:https://ted.europa.eu/en/notice/-/detail/889336-2026
 END:VEVENT
 BEGIN:VEVENT
 UID:80348-2026@retender-radar
@@ -2477,6 +2501,19 @@ DESCRIPTION:Contract ends (estimate): 2027-10-07 (start + duration)\nBuyer:
   Stadt Hildesheim\, Hildesheim\nIncumbent: AS Energiesysteme GmbH\nAward n
  otice: https://ted.europa.eu/en/notice/-/detail/735507-2026
 URL:https://ted.europa.eu/en/notice/-/detail/735507-2026
+END:VEVENT
+BEGIN:VEVENT
+UID:887496-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270422
+DTEND;VALUE=DATE:20270423
+SUMMARY:Watch for re-tender: 300mm D2W Plasma Activation and Cleaning (IZM-
+ 131.2) - PR1291177-3460-P
+DESCRIPTION:Contract ends (estimate): 2027-10-22 (end date in notice)\nBuye
+ r: Fraunhofer-Gesellschaft - Einkauf B12\, München\nIncumbent: EV Group E
+ . Thallner GmbH\nAward notice: https://ted.europa.eu/en/notice/-/detail/88
+ 7496-2026
+URL:https://ted.europa.eu/en/notice/-/detail/887496-2026
 END:VEVENT
 BEGIN:VEVENT
 UID:472109-2026@retender-radar

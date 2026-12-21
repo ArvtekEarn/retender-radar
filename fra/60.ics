@@ -3195,4 +3195,17 @@ DESCRIPTION:Contract ends (estimate): 2028-06-19 (start + duration)\nBuyer:
  /-/detail/402621-2024
 URL:https://ted.europa.eu/en/notice/-/detail/402621-2024
 END:VEVENT
+BEGIN:VEVENT
+UID:678278-2024@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20271221
+DTEND;VALUE=DATE:20271222
+SUMMARY:Watch for re-tender: AT42 Transports interurbains lignes dites "de 
+ proximité" - 3 lots - 2024
+DESCRIPTION:Contract ends (estimate): 2028-06-21 (start + duration)\nBuyer:
+  Région Auvergne-Rhône-Alpes\, Lyon\nIncumbent: LES COURRIERS RHODANIENS
+ \, TRANSARC AQUILON\nAwarded value: EUR 192 k\nFramework agreement\nAward 
+ notice: https://ted.europa.eu/en/notice/-/detail/678278-2024
+URL:https://ted.europa.eu/en/notice/-/detail/678278-2024
+END:VEVENT
 END:VCALENDAR

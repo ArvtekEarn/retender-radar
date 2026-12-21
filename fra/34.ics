@@ -4,31 +4,6 @@ PRODID:-//ArvtekEarn//Re-tender Radar//EN
 CALSCALE:GREGORIAN
 X-WR-CALNAME:Re-tender Radar: Transport equipment (France)
 BEGIN:VEVENT
-UID:356996-2025@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260619
-DTEND;VALUE=DATE:20260620
-SUMMARY:Watch for re-tender: Achat d'équipements de corbeilles publiques d
- estinées au tri sélectif
-DESCRIPTION:Contract ends (estimate): 2026-12-19 (start + duration)\nBuyer:
-  SICTOM MARSAN\, Saint Perdon\nIncumbent: not published\nFramework agreeme
- nt\nAward notice: https://ted.europa.eu/en/notice/-/detail/356996-2025
-URL:https://ted.europa.eu/en/notice/-/detail/356996-2025
-END:VEVENT
-BEGIN:VEVENT
-UID:618413-2025@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260619
-DTEND;VALUE=DATE:20260620
-SUMMARY:Watch for re-tender: Achat d'équipements de corbeilles publiques d
- estinées au tri sélectif
-DESCRIPTION:Contract ends (estimate): 2026-12-19 (end date in notice)\nBuye
- r: SICTOM MARSAN\, Saint Perdon\nIncumbent: ACTILEV\, CHALLENV\, RECYGO\nA
- warded value: EUR 300 k\nFramework agreement\nAward notice: https://ted.eu
- ropa.eu/en/notice/-/detail/618413-2025
-URL:https://ted.europa.eu/en/notice/-/detail/618413-2025
-END:VEVENT
-BEGIN:VEVENT
 UID:318519-2025@retender-radar
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20260621
@@ -4389,6 +4364,21 @@ DESCRIPTION:Contract ends (estimate): 2027-10-13 (start + duration)\nBuyer:
 URL:https://ted.europa.eu/en/notice/-/detail/743443-2026
 END:VEVENT
 BEGIN:VEVENT
+UID:888070-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270413
+DTEND;VALUE=DATE:20270414
+SUMMARY:Watch for re-tender: FOURNITURE ET LIVRAISON DE PIÈCES DÉTACHÉES
+  POUR VÉHICULES LÉGERS\, UTILITAIRES LÉGERS ET POIDS LOURDS ET FOURNITU
+ RE ET LIVRAISON DE BATTERIES AU PLOMB TOUS VÉHICULES ET BALAIS POU
+DESCRIPTION:Contract ends (estimate): 2027-10-13 (start + duration)\nBuyer:
+  CLERMONT AUVERGNE METROPOLE\, CLERMONT-FERRAND\nIncumbent: ESPACE AUTOMOB
+ ILE D'AUVERGNE\, AUTO PIECES AUVERGNE\, AAGS\, OUEST VENDEE BALAIS SAS - S
+ OVB\nAwarded value: EUR 1.2 M\nFramework agreement\nAward notice: https://
+ ted.europa.eu/en/notice/-/detail/888070-2026
+URL:https://ted.europa.eu/en/notice/-/detail/888070-2026
+END:VEVENT
+BEGIN:VEVENT
 UID:731911-2026@retender-radar
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270414
@@ -5135,6 +5125,19 @@ DESCRIPTION:Contract ends (estimate): 2027-12-09 (start + duration)\nBuyer:
 URL:https://ted.europa.eu/en/notice/-/detail/407380-2026
 END:VEVENT
 BEGIN:VEVENT
+UID:889005-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270610
+DTEND;VALUE=DATE:20270611
+SUMMARY:Watch for re-tender: Maintenance de la voirie métropolitaine. Four
+ niture de sel de déneigement.-.
+DESCRIPTION:Contract ends (estimate): 2027-12-10 (start + duration)\nBuyer:
+  Métropole du Grand Nancy\, NANCY Cedex\nIncumbent: ROCK\nAwarded value: 
+ EUR 2.0 M\nFramework agreement\nAward notice: https://ted.europa.eu/en/not
+ ice/-/detail/889005-2026
+URL:https://ted.europa.eu/en/notice/-/detail/889005-2026
+END:VEVENT
+BEGIN:VEVENT
 UID:767751-2024@retender-radar
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270612
@@ -5213,6 +5216,33 @@ DESCRIPTION:Contract ends (estimate): 2027-12-15 (start + duration)\nBuyer:
  ndaire LYON\nAwarded value: EUR 1.0 M\nFramework agreement\nAward notice: 
  https://ted.europa.eu/en/notice/-/detail/880682-2026
 URL:https://ted.europa.eu/en/notice/-/detail/880682-2026
+END:VEVENT
+BEGIN:VEVENT
+UID:887957-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270615
+DTEND;VALUE=DATE:20270616
+SUMMARY:Watch for re-tender: Fourniture et installation d'accessoires\, d'
+ équipements pour véhicules\, engins et matériels
+DESCRIPTION:Contract ends (estimate): 2027-12-15 (start + duration)\nBuyer:
+  Commune de Cherbourg-en-Cotentin / Centre Communal d'Action Sociale\, Che
+ rbourg-en-Cotentin / Cherbourg-En-Cotentin\nIncumbent: AM Concept\nAwarded
+  value: EUR 400 k\nFramework agreement\nAward notice: https://ted.europa.e
+ u/en/notice/-/detail/887957-2026
+URL:https://ted.europa.eu/en/notice/-/detail/887957-2026
+END:VEVENT
+BEGIN:VEVENT
+UID:889455-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270615
+DTEND;VALUE=DATE:20270616
+SUMMARY:Watch for re-tender: ACQUISITION DE VEHICULES 2026
+DESCRIPTION:Contract ends (estimate): 2027-12-15 (start + duration)\nBuyer:
+  Communauté d'agglomération du Grand Narbonne\, Narbonne\nIncumbent: LAN
+ GUEDOC AUTOMOBILES RENAULT\, TERBERG\, MAINTENANCE COTE SUD\, PACKMAT SYST
+ EMS\, SAVIM MANUTENTION\nAwarded value: EUR 1.2 M\nAward notice: https://t
+ ed.europa.eu/en/notice/-/detail/889455-2026
+URL:https://ted.europa.eu/en/notice/-/detail/889455-2026
 END:VEVENT
 BEGIN:VEVENT
 UID:112751-2024@retender-radar
@@ -5609,6 +5639,20 @@ DESCRIPTION:Contract ends (estimate): 2028-01-01 (start + duration)\nBuyer:
  R 1.0 M\nFramework agreement\nAward notice: https://ted.europa.eu/en/notic
  e/-/detail/854087-2026
 URL:https://ted.europa.eu/en/notice/-/detail/854087-2026
+END:VEVENT
+BEGIN:VEVENT
+UID:888331-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270701
+DTEND;VALUE=DATE:20270702
+SUMMARY:Watch for re-tender: 26MC0102AOO - FOURNITURE - MISE EN PLACE - ENT
+ RETIEN ET MAINTENANCE D'ÉQUIPEMENTS DE SIGNALISATION ROUTIÈRE DIRECTIONN
+ ELLE ET DE POTENCES - ANNÉES 2026 À 2030 - ST-EO
+DESCRIPTION:Contract ends (estimate): 2028-01-01 (start + duration)\nBuyer:
+  Toulouse Métropole / Commune de TOULOUSE\, Toulouse / Toulouse\nIncumben
+ t: ISOSIGN\nAwarded value: EUR 1.6 M\nFramework agreement\nAward notice: h
+ ttps://ted.europa.eu/en/notice/-/detail/888331-2026
+URL:https://ted.europa.eu/en/notice/-/detail/888331-2026
 END:VEVENT
 BEGIN:VEVENT
 UID:141757-2024@retender-radar

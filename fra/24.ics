@@ -4,18 +4,6 @@ PRODID:-//ArvtekEarn//Re-tender Radar//EN
 CALSCALE:GREGORIAN
 X-WR-CALNAME:Re-tender Radar: Chemical products (France)
 BEGIN:VEVENT
-UID:40447-2026@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260619
-DTEND;VALUE=DATE:20260620
-SUMMARY:Watch for re-tender: Fourniture et livraison de chlorure ferreux (F
- eCl2)
-DESCRIPTION:Contract ends (estimate): 2026-12-19 (start + duration)\nBuyer:
-  HAGANIS\, Metz\nIncumbent: KRONOS INTERNATIONAL INC\nFramework agreement\
- nAward notice: https://ted.europa.eu/en/notice/-/detail/40447-2026
-URL:https://ted.europa.eu/en/notice/-/detail/40447-2026
-END:VEVENT
-BEGIN:VEVENT
 UID:788623-2025@retender-radar
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20260701

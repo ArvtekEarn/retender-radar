@@ -1032,6 +1032,20 @@ DESCRIPTION:Contract ends (estimate): 2027-03-26 (end date in notice)\nBuye
 URL:https://ted.europa.eu/en/notice/-/detail/667196-2026
 END:VEVENT
 BEGIN:VEVENT
+UID:884940-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20260926
+DTEND;VALUE=DATE:20260927
+SUMMARY:Watch for re-tender: Gemeinde Rödinghausen\,Beschaffung von Feuerw
+ ehr-Ausrüstung für die technische Hilfeleistung sowie die Brandbekämpfu
+ ng
+DESCRIPTION:Contract ends (estimate): 2027-03-26 (end date in notice)\nBuye
+ r: Kreis Herford im Auftrag der Gemeinde Rödinghausen\, Herford\nIncumben
+ t: Carl Henkel GmbH & Co. KG\nAwarded value: EUR 301 k\nAward notice: http
+ s://ted.europa.eu/en/notice/-/detail/884940-2026
+URL:https://ted.europa.eu/en/notice/-/detail/884940-2026
+END:VEVENT
+BEGIN:VEVENT
 UID:467967-2025@retender-radar
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20260930
@@ -1607,6 +1621,19 @@ DESCRIPTION:Contract ends (estimate): 2027-06-10 (end date in notice)\nBuye
  nIncumbent: Hensoldt Optronics GmbH\nAward notice: https://ted.europa.eu/e
  n/notice/-/detail/520502-2025
 URL:https://ted.europa.eu/en/notice/-/detail/520502-2025
+END:VEVENT
+BEGIN:VEVENT
+UID:884978-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20261211
+DTEND;VALUE=DATE:20261212
+SUMMARY:Watch for re-tender: 125_6003117958-BAAINBw E2.5F (Rohrwaffenbaugru
+ ppe)
+DESCRIPTION:Contract ends (estimate): 2027-06-11 (end date in notice)\nBuye
+ r: Bundesamt für Ausrüstung\, Informationstechnik und Nutzung\, Koblenz\
+ nIncumbent: not published\nAward notice: https://ted.europa.eu/en/notice/-
+ /detail/884978-2026
+URL:https://ted.europa.eu/en/notice/-/detail/884978-2026
 END:VEVENT
 BEGIN:VEVENT
 UID:148211-2026@retender-radar
@@ -3767,5 +3794,19 @@ DESCRIPTION:Contract ends (estimate): 2028-06-18 (start + duration)\nBuyer:
  ncumbent: Unisto GmbH\nFramework agreement\nAward notice: https://ted.euro
  pa.eu/en/notice/-/detail/430544-2024
 URL:https://ted.europa.eu/en/notice/-/detail/430544-2024
+END:VEVENT
+BEGIN:VEVENT
+UID:416404-2025@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20271220
+DTEND;VALUE=DATE:20271221
+SUMMARY:Watch for re-tender: Waffenersatzteile für MP5\, G36C\, P30\, P30C
+ M
+DESCRIPTION:Contract ends (estimate): 2028-06-20 (start + duration)\nBuyer:
+  Bundesrepublik Deutschland\, vertreten durch das Bundesministerium des In
+ nern und für Heimat\, vertreten durch das Beschaffungsamt des BMI\, Bonn\
+ nIncumbent: Heckler und Koch\nAwarded value: EUR 3.7 M\nFramework agreemen
+ t\nAward notice: https://ted.europa.eu/en/notice/-/detail/416404-2025
+URL:https://ted.europa.eu/en/notice/-/detail/416404-2025
 END:VEVENT
 END:VCALENDAR

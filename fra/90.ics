@@ -5,43 +5,6 @@ CALSCALE:GREGORIAN
 X-WR-CALNAME:Re-tender Radar: Sewage\, refuse\, cleaning and environmental 
  services (France)
 BEGIN:VEVENT
-UID:338284-2025@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260619
-DTEND;VALUE=DATE:20260620
-SUMMARY:Watch for re-tender: Marché d'entretien courant des parties commun
- es du patrimoine Habellis - 2 secteurs Dpt 21 et 58
-DESCRIPTION:Contract ends (estimate): 2026-12-19 (start + duration)\nBuyer:
-  HABELLIS (21)\, Dijon\nIncumbent: CENTAURE SERVICES\, ENTREPRISE GENERALE
-  DE TRAVAUX\nAwarded value: EUR 346 k\nAward notice: https://ted.europa.eu
- /en/notice/-/detail/338284-2025
-URL:https://ted.europa.eu/en/notice/-/detail/338284-2025
-END:VEVENT
-BEGIN:VEVENT
-UID:40044-2026@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260619
-DTEND;VALUE=DATE:20260620
-SUMMARY:Watch for re-tender: Prestation de nettoyage des locaux
-DESCRIPTION:Contract ends (estimate): 2026-12-19 (start + duration)\nBuyer:
-  Haganis\, Metz Cedex 02\nIncumbent: SAMSIC SAS II\nAwarded value: EUR 674
-  k\nAward notice: https://ted.europa.eu/en/notice/-/detail/40044-2026
-URL:https://ted.europa.eu/en/notice/-/detail/40044-2026
-END:VEVENT
-BEGIN:VEVENT
-UID:178185-2025@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260620
-DTEND;VALUE=DATE:20260621
-SUMMARY:Watch for re-tender: Exploitation du service des eaux pluviales de 
- la C.A.C.P.L
-DESCRIPTION:Contract ends (estimate): 2026-12-20 (start + duration)\nBuyer:
-  Communauté d'Agglomération des Pays de Lérins (06)\, Cannes Cedex\nInc
- umbent: VEOLIA EAU\nAwarded value: EUR 3.6 M\nFramework agreement\nAward n
- otice: https://ted.europa.eu/en/notice/-/detail/178185-2025
-URL:https://ted.europa.eu/en/notice/-/detail/178185-2025
-END:VEVENT
-BEGIN:VEVENT
 UID:54908-2026@retender-radar
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20260622
@@ -6341,8 +6304,8 @@ SUMMARY:Watch for re-tender: Ramassage des petits détritus et vidage des c
  orbeilles de propreté sur les voies et espaces publics
 DESCRIPTION:Contract ends (estimate): 2027-06-30 (start + duration)\nBuyer:
   Communauté d'agglomération Plaine Vallée\, Plaine vallée\nIncumbent: 
- Le Colombier\nAwarded value: EUR 327 k\nAward notice: https://ted.europa.e
- u/en/notice/-/detail/490457-2026
+ Le Colombier\, Entreprise adaptée Le Colombier\nAwarded value: EUR 327 k\
+ nAward notice: https://ted.europa.eu/en/notice/-/detail/490457-2026
 URL:https://ted.europa.eu/en/notice/-/detail/490457-2026
 END:VEVENT
 BEGIN:VEVENT
@@ -8835,6 +8798,19 @@ DESCRIPTION:Contract ends (estimate): 2027-10-06 (start + duration)\nBuyer:
 URL:https://ted.europa.eu/en/notice/-/detail/704063-2026
 END:VEVENT
 BEGIN:VEVENT
+UID:888376-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270406
+DTEND;VALUE=DATE:20270407
+SUMMARY:Watch for re-tender: ENTRETIEN MÉNAGER DES LOCAUX DE LA COMMUNAUT
+ É D'AGGLOMÉRATION DE LA RÉGION DIEPPOISE
+DESCRIPTION:Contract ends (estimate): 2027-10-06 (start + duration)\nBuyer:
+  Communauté d'Agglomération de la Région Dieppoise\, Rouxmesnil-Bouteil
+ les\nIncumbent: GUILBERT PROPRETE\nAwarded value: EUR 613 k\nAward notice:
+  https://ted.europa.eu/en/notice/-/detail/888376-2026
+URL:https://ted.europa.eu/en/notice/-/detail/888376-2026
+END:VEVENT
+BEGIN:VEVENT
 UID:694437-2026@retender-radar
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270407
@@ -9847,6 +9823,19 @@ DESCRIPTION:Contract ends (estimate): 2027-11-16 (start + duration)\nBuyer:
 URL:https://ted.europa.eu/en/notice/-/detail/843616-2026
 END:VEVENT
 BEGIN:VEVENT
+UID:889753-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270516
+DTEND;VALUE=DATE:20270517
+SUMMARY:Watch for re-tender: Prestations de nettoyage des locaux administra
+ tifs du siège de Partélios à Saint-Contest (14280)
+DESCRIPTION:Contract ends (estimate): 2027-11-16 (end date in notice)\nBuye
+ r: PARTELIOS\, SAINT-CONTEST\nIncumbent: NETTO-DECOR PROPRETE\nAwarded val
+ ue: EUR 300 k\nFramework agreement\nAward notice: https://ted.europa.eu/en
+ /notice/-/detail/889753-2026
+URL:https://ted.europa.eu/en/notice/-/detail/889753-2026
+END:VEVENT
+BEGIN:VEVENT
 UID:68626-2026@retender-radar
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270517
@@ -10122,6 +10111,19 @@ DESCRIPTION:Contract ends (estimate): 2027-12-04 (start + duration)\nBuyer:
 URL:https://ted.europa.eu/en/notice/-/detail/183286-2024
 END:VEVENT
 BEGIN:VEVENT
+UID:888087-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270604
+DTEND;VALUE=DATE:20270605
+SUMMARY:Watch for re-tender: Nettoyage des locaux et de la vitrerie du Dép
+ artement de la Côte-d'Or
+DESCRIPTION:Contract ends (estimate): 2027-12-04 (start + duration)\nBuyer:
+  Conseil Départemental de Côte d'Or (21)\, Dijon CEDEX\nIncumbent: ATALI
+ AN PROPRETE\nAwarded value: EUR 3.4 M\nFramework agreement\nAward notice: 
+ https://ted.europa.eu/en/notice/-/detail/888087-2026
+URL:https://ted.europa.eu/en/notice/-/detail/888087-2026
+END:VEVENT
+BEGIN:VEVENT
 UID:549852-2026@retender-radar
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270605
@@ -10296,6 +10298,33 @@ DESCRIPTION:Contract ends (estimate): 2027-12-15 (start + duration)\nBuyer:
  oupe Labrenne\nAwarded value: EUR 2.3 M\nFramework agreement\nAward notice
  : https://ted.europa.eu/en/notice/-/detail/874643-2026
 URL:https://ted.europa.eu/en/notice/-/detail/874643-2026
+END:VEVENT
+BEGIN:VEVENT
+UID:885935-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270615
+DTEND;VALUE=DATE:20270616
+SUMMARY:Watch for re-tender: Prestations de nettoyage des bâtiments pour l
+ a Communauté d'Agglomération de Lamballe Terre et Mer - Lots 1 à 3
+DESCRIPTION:Contract ends (estimate): 2027-12-15 (start + duration)\nBuyer:
+  LAMBALLE TERRE ET MER\, LAMBALLE-ARMOR\nIncumbent: DESPS\, BRET-NET\nAwar
+ ded value: EUR 781 k\nAward notice: https://ted.europa.eu/en/notice/-/deta
+ il/885935-2026
+URL:https://ted.europa.eu/en/notice/-/detail/885935-2026
+END:VEVENT
+BEGIN:VEVENT
+UID:887584-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270616
+DTEND;VALUE=DATE:20270617
+SUMMARY:Watch for re-tender: Entretien et curage des réseaux\, prestation 
+ d'astreinte/dépannage électromécanique et entretien des ouvrages de tra
+ nsfert et de traitement des eaux usées sur le territoire d'Agglo
+DESCRIPTION:Contract ends (estimate): 2027-12-16 (start + duration)\nBuyer:
+  Agglopolys (41)\, Blois\nIncumbent: SOCIÉTÉ ORLÉANAISE D'ASSAINISSEMEN
+ T\, SAS SARC\, SOCIETE SAUR\nAwarded value: EUR 3.9 M\nFramework agreement
+ \nAward notice: https://ted.europa.eu/en/notice/-/detail/887584-2026
+URL:https://ted.europa.eu/en/notice/-/detail/887584-2026
 END:VEVENT
 BEGIN:VEVENT
 UID:76224-2024@retender-radar
@@ -13287,6 +13316,19 @@ DESCRIPTION:Contract ends (estimate): 2028-03-30 (start + duration)\nBuyer:
 URL:https://ted.europa.eu/en/notice/-/detail/345007-2026
 END:VEVENT
 BEGIN:VEVENT
+UID:885624-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270930
+DTEND;VALUE=DATE:20271001
+SUMMARY:Watch for re-tender: Réalisation d'une animation territoriale sur 
+ les Obligations Légales de Débroussaillement
+DESCRIPTION:Contract ends (estimate): 2028-03-30 (start + duration)\nBuyer:
+  Région Provence-Alpes-Côte d'Azur\, Marseille\nIncumbent: BURGEAP\nAwar
+ ded value: EUR 37 k\nAward notice: https://ted.europa.eu/en/notice/-/detai
+ l/885624-2026
+URL:https://ted.europa.eu/en/notice/-/detail/885624-2026
+END:VEVENT
+BEGIN:VEVENT
 UID:189127-2024@retender-radar
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20271001
@@ -14782,5 +14824,30 @@ DESCRIPTION:Contract ends (estimate): 2028-06-18 (start + duration)\nBuyer:
  ciation Compost'Age\nAwarded value: EUR 2.5 M\nFramework agreement\nAward 
  notice: https://ted.europa.eu/en/notice/-/detail/796111-2024
 URL:https://ted.europa.eu/en/notice/-/detail/796111-2024
+END:VEVENT
+BEGIN:VEVENT
+UID:436243-2024@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20271220
+DTEND;VALUE=DATE:20271221
+SUMMARY:Watch for re-tender: Location de bennes\, transport\, traitement de
+ s déchets
+DESCRIPTION:Contract ends (estimate): 2028-06-20 (start + duration)\nBuyer:
+  Ville d'Hénin-Beaumont (62)\, Hénin-Beaumont\nIncumbent: THEYS RECYCLAG
+ E\nAwarded value: EUR 800 k\nFramework agreement\nAward notice: https://te
+ d.europa.eu/en/notice/-/detail/436243-2024
+URL:https://ted.europa.eu/en/notice/-/detail/436243-2024
+END:VEVENT
+BEGIN:VEVENT
+UID:383327-2024@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20271221
+DTEND;VALUE=DATE:20271222
+SUMMARY:Watch for re-tender: NETTOYAGE DES LOCAUX DU PORT DE FORT DE FRANCE
+DESCRIPTION:Contract ends (estimate): 2028-06-21 (start + duration (unit gu
+ essed))\nBuyer: GRAND PORT MARITIME DE LA MARTINIQUE\, FORT DE FRANCE\nInc
+ umbent: MADIANET\nAwarded value: EUR 140 k\nFramework agreement\nAward not
+ ice: https://ted.europa.eu/en/notice/-/detail/383327-2024
+URL:https://ted.europa.eu/en/notice/-/detail/383327-2024
 END:VEVENT
 END:VCALENDAR

@@ -526,4 +526,16 @@ DESCRIPTION:Contract ends (estimate): 2028-05-15 (start + duration (unit gu
  /en/notice/-/detail/391595-2024
 URL:https://ted.europa.eu/en/notice/-/detail/391595-2024
 END:VEVENT
+BEGIN:VEVENT
+UID:726051-2024@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20271220
+DTEND;VALUE=DATE:20271221
+SUMMARY:Watch for re-tender: Frame agreement for supply and commissioning o
+ f Foup Stockers
+DESCRIPTION:Contract ends (estimate): 2028-06-20 (end date in notice)\nBuye
+ r: IMEC VZW\, Heverlee\nIncumbent: Murata Machinery\, Ltd\nFramework agree
+ ment\nAward notice: https://ted.europa.eu/en/notice/-/detail/726051-2024
+URL:https://ted.europa.eu/en/notice/-/detail/726051-2024
+END:VEVENT
 END:VCALENDAR

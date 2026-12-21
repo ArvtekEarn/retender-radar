@@ -5,30 +5,6 @@ CALSCALE:GREGORIAN
 X-WR-CALNAME:Re-tender Radar: Software packages and information systems (Ge
  rmany)
 BEGIN:VEVENT
-UID:24900-2025@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260620
-DTEND;VALUE=DATE:20260621
-SUMMARY:Watch for re-tender: digiBASE - Betriebsmittelinformations- und Wor
- kforcemanagement-System für Netzbetreiber
-DESCRIPTION:Contract ends (estimate): 2026-12-20 (start + duration)\nBuyer:
-  naturenergie netze GmbH\, Rheinfelden\nIncumbent: ITS Informationstechnik
-  Service GmbH\nAward notice: https://ted.europa.eu/en/notice/-/detail/2490
- 0-2025
-URL:https://ted.europa.eu/en/notice/-/detail/24900-2025
-END:VEVENT
-BEGIN:VEVENT
-UID:55406-2025@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260620
-DTEND;VALUE=DATE:20260621
-SUMMARY:Watch for re-tender: (vergA) Artifactory Enterprise
-DESCRIPTION:Contract ends (estimate): 2026-12-20 (start + duration)\nBuyer:
-  Bundesdruckerei GmbH\, Berlin\nIncumbent: JFrog Ltd.\nFramework agreement
- \nAward notice: https://ted.europa.eu/en/notice/-/detail/55406-2025
-URL:https://ted.europa.eu/en/notice/-/detail/55406-2025
-END:VEVENT
-BEGIN:VEVENT
 UID:754933-2026@retender-radar
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20260621
@@ -1444,6 +1420,18 @@ DESCRIPTION:Contract ends (estimate): 2027-03-06 (start + duration)\nBuyer:
   Fraunhofer-Gesellschaft - Einkauf B12\, München\nIncumbent: sysgen GmbH\
  nAward notice: https://ted.europa.eu/en/notice/-/detail/691296-2026
 URL:https://ted.europa.eu/en/notice/-/detail/691296-2026
+END:VEVENT
+BEGIN:VEVENT
+UID:887246-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20260907
+DTEND;VALUE=DATE:20260908
+SUMMARY:Watch for re-tender: Office und Access Lizenzen - Lieferung
+DESCRIPTION:Contract ends (estimate): 2027-03-07 (start + duration)\nBuyer:
+  Landeshauptstadt Erfurt\, Stadtverwaltung\, Stadtkämmerei\, Verdingungss
+ telle\, Erfurt\nIncumbent: Licensix GmbH\nAwarded value: EUR 81 k\nAward n
+ otice: https://ted.europa.eu/en/notice/-/detail/887246-2026
+URL:https://ted.europa.eu/en/notice/-/detail/887246-2026
 END:VEVENT
 BEGIN:VEVENT
 UID:156242-2025@retender-radar
@@ -7536,6 +7524,18 @@ DESCRIPTION:Contract ends (estimate): 2027-12-31 (end date in notice)\nBuye
  stems AG\nAwarded value: EUR 0\nAward notice: https://ted.europa.eu/en/not
  ice/-/detail/874785-2026
 URL:https://ted.europa.eu/en/notice/-/detail/874785-2026
+END:VEVENT
+BEGIN:VEVENT
+UID:885841-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270701
+DTEND;VALUE=DATE:20270702
+SUMMARY:Watch for re-tender: PolBln 445_26 EU Verlängerung Lizenzen Celleb
+ rite
+DESCRIPTION:Contract ends (estimate): 2027-12-31 (end date in notice)\nBuye
+ r: Polizei Berlin\, Berlin\nIncumbent: Cellebrite GmbH\nAwarded value: EUR
+  331 k\nAward notice: https://ted.europa.eu/en/notice/-/detail/885841-2026
+URL:https://ted.europa.eu/en/notice/-/detail/885841-2026
 END:VEVENT
 BEGIN:VEVENT
 UID:90993-2026@retender-radar

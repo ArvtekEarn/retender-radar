@@ -4,58 +4,6 @@ PRODID:-//ArvtekEarn//Re-tender Radar//EN
 CALSCALE:GREGORIAN
 X-WR-CALNAME:Re-tender Radar: IT services (Germany)
 BEGIN:VEVENT
-UID:782978-2024@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260619
-DTEND;VALUE=DATE:20260620
-SUMMARY:Watch for re-tender: Unterstützungs- und Beratungsleistung für Be
- trieb\, Rollout und Weiterentwicklung des SAP Identity Managements in der 
- Hessischen Landesverwaltung
-DESCRIPTION:Contract ends (estimate): 2026-12-19 (start + duration)\nBuyer:
-  Land Hessen\, vertreten durch die Hessische Zentrale für Datenverarbeitu
- ng\, Wiesbaden\nIncumbent: IBsolution GmbH\nFramework agreement\nAward not
- ice: https://ted.europa.eu/en/notice/-/detail/782978-2024
-URL:https://ted.europa.eu/en/notice/-/detail/782978-2024
-END:VEVENT
-BEGIN:VEVENT
-UID:784099-2024@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260619
-DTEND;VALUE=DATE:20260620
-SUMMARY:Watch for re-tender: Einführung einer Wissens- und Trainingsplattf
- orm
-DESCRIPTION:Contract ends (estimate): 2026-12-19 (start + duration)\nBuyer:
-  Universitätsklinikum Frankfurt\, Frankfurt am Main\nIncumbent: tts Knowl
- edge Products GmbH\nAwarded value: EUR 485 k\nAward notice: https://ted.eu
- ropa.eu/en/notice/-/detail/784099-2024
-URL:https://ted.europa.eu/en/notice/-/detail/784099-2024
-END:VEVENT
-BEGIN:VEVENT
-UID:787118-2024@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260619
-DTEND;VALUE=DATE:20260620
-SUMMARY:Watch for re-tender: Application Management Services und Changes f
- ür bestehendes GIS System auf Basis map.apps
-DESCRIPTION:Contract ends (estimate): 2026-12-19 (start + duration)\nBuyer:
-  TenneT TSO GmbH\, Bayreuth\nIncumbent: con terra GmbH\nAwarded value: EUR
-  1\nFramework agreement\nAward notice: https://ted.europa.eu/en/notice/-/d
- etail/787118-2024
-URL:https://ted.europa.eu/en/notice/-/detail/787118-2024
-END:VEVENT
-BEGIN:VEVENT
-UID:86300-2026@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260620
-DTEND;VALUE=DATE:20260621
-SUMMARY:Watch for re-tender: 81303272 Microsoft Unified Support Leistungen
-DESCRIPTION:Contract ends (estimate): 2026-12-20 (start + duration)\nBuyer:
-  Deutsche Gesellschaft für Internationale Zusammenarbeit (GIZ) GmbH\, Esc
- hborn\nIncumbent: Microsoft Deutschland GmbH\nAward notice: https://ted.eu
- ropa.eu/en/notice/-/detail/86300-2026
-URL:https://ted.europa.eu/en/notice/-/detail/86300-2026
-END:VEVENT
-BEGIN:VEVENT
 UID:41330-2025@retender-radar
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20260621
@@ -9176,6 +9124,18 @@ DESCRIPTION:Contract ends (estimate): 2027-12-01 (start + duration)\nBuyer:
 URL:https://ted.europa.eu/en/notice/-/detail/864025-2026
 END:VEVENT
 BEGIN:VEVENT
+UID:889109-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270601
+DTEND;VALUE=DATE:20270602
+SUMMARY:Watch for re-tender: IT-Systemservice des Gesamtsystems
+DESCRIPTION:Contract ends (estimate): 2027-12-01 (start + duration)\nBuyer:
+  Stiftung Flucht\, Vertreibung\, Versöhnung\, Berlin\nIncumbent: SHD Syst
+ em-Haus-Dresden GmbH\nAwarded value: EUR 156 k\nAward notice: https://ted.
+ europa.eu/en/notice/-/detail/889109-2026
+URL:https://ted.europa.eu/en/notice/-/detail/889109-2026
+END:VEVENT
+BEGIN:VEVENT
 UID:823144-2025@retender-radar
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270602
@@ -9580,6 +9540,18 @@ DESCRIPTION:Contract ends (estimate): 2027-12-18 (end date in notice)\nBuye
  a GmbH\nAwarded value: EUR 300 k\nAward notice: https://ted.europa.eu/en/n
  otice/-/detail/862459-2025
 URL:https://ted.europa.eu/en/notice/-/detail/862459-2025
+END:VEVENT
+BEGIN:VEVENT
+UID:887192-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270618
+DTEND;VALUE=DATE:20270619
+SUMMARY:Watch for re-tender: Beschaffung einer App zum Training von Kogniti
+ on und Sprache bei neurologischen Erkrankungen
+DESCRIPTION:Contract ends (estimate): 2027-12-18 (start + duration)\nBuyer:
+  DAK-Gesundheit\, Hamburg\nIncumbent: nyra health GmbH\nAwarded value: EUR
+  700 k\nAward notice: https://ted.europa.eu/en/notice/-/detail/887192-2026
+URL:https://ted.europa.eu/en/notice/-/detail/887192-2026
 END:VEVENT
 BEGIN:VEVENT
 UID:559517-2025@retender-radar
@@ -11717,6 +11689,18 @@ DESCRIPTION:Contract ends (estimate): 2027-12-31 (end date in notice)\nBuye
 URL:https://ted.europa.eu/en/notice/-/detail/87716-2024
 END:VEVENT
 BEGIN:VEVENT
+UID:885364-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270701
+DTEND;VALUE=DATE:20270702
+SUMMARY:Watch for re-tender: "Software-Dienstleistungen Mein Bildungsraum"\
+ , ECA-2026-051
+DESCRIPTION:Contract ends (estimate): 2027-12-31 (end date in notice)\nBuye
+ r: Bundesdruckerei GmbH\, Berlin\nIncumbent: Netlight Consulting GmbH\nAwa
+ rd notice: https://ted.europa.eu/en/notice/-/detail/885364-2026
+URL:https://ted.europa.eu/en/notice/-/detail/885364-2026
+END:VEVENT
+BEGIN:VEVENT
 UID:89240-2025@retender-radar
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270701
@@ -12713,6 +12697,18 @@ DESCRIPTION:Contract ends (estimate): 2028-02-15 (end date in notice)\nBuye
  r: degewo AG\, Berlin\nIncumbent: Neocosmo GmbH\nAwarded value: EUR 1\nAwa
  rd notice: https://ted.europa.eu/en/notice/-/detail/267528-2024
 URL:https://ted.europa.eu/en/notice/-/detail/267528-2024
+END:VEVENT
+BEGIN:VEVENT
+UID:886969-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270816
+DTEND;VALUE=DATE:20270817
+SUMMARY:Watch for re-tender: Lizenzen für Atlassian-Produkte
+DESCRIPTION:Contract ends (estimate): 2028-02-16 (end date in notice)\nBuye
+ r: GKV-Spitzenverband\, Deutsche Verbindungsstelle Krankenversicherung - A
+ usland (DVKA)\, Bonn\nIncumbent: ATVANTAGE GmbH\nAwarded value: EUR 218 k\
+ nAward notice: https://ted.europa.eu/en/notice/-/detail/886969-2026
+URL:https://ted.europa.eu/en/notice/-/detail/886969-2026
 END:VEVENT
 BEGIN:VEVENT
 UID:106856-2025@retender-radar

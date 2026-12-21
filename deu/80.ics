@@ -4,19 +4,6 @@ PRODID:-//ArvtekEarn//Re-tender Radar//EN
 CALSCALE:GREGORIAN
 X-WR-CALNAME:Re-tender Radar: Education and training services (Germany)
 BEGIN:VEVENT
-UID:456591-2025@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260620
-DTEND;VALUE=DATE:20260621
-SUMMARY:Watch for re-tender: REZ NRW 45Unt2mV JC Dortmund
-DESCRIPTION:Contract ends (estimate): 2026-12-20 (end date in notice)\nBuye
- r: Bundesagentur für Arbeit\, Regionales Einkaufszentrum NRW\, Düsseldor
- f\nIncumbent: Euro-Schulen Westfalen GmbH\nAwarded value: EUR 0\nFramework
-  agreement\nAward notice: https://ted.europa.eu/en/notice/-/detail/456591-
- 2025
-URL:https://ted.europa.eu/en/notice/-/detail/456591-2025
-END:VEVENT
-BEGIN:VEVENT
 UID:54591-2026@retender-radar
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20260623
@@ -17176,6 +17163,20 @@ DESCRIPTION:Contract ends (estimate): 2028-02-29 (end date in notice)\nBuye
 URL:https://ted.europa.eu/en/notice/-/detail/873879-2026
 END:VEVENT
 BEGIN:VEVENT
+UID:889316-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270829
+DTEND;VALUE=DATE:20270830
+SUMMARY:Watch for re-tender: REZ BBSAT 45ind Einzelcoaching Agentur für Ar
+ beit Berlin Nord
+DESCRIPTION:Contract ends (estimate): 2028-02-29 (end date in notice)\nBuye
+ r: Bundesagentur für Arbeit\, Regionales Einkaufszentrum BB/SAT\, Berlin\
+ nIncumbent: MIKRO PARTNER Service GmbH\nAwarded value: EUR 1\nFramework ag
+ reement\nAward notice: https://ted.europa.eu/en/notice/-/detail/889316-202
+ 6
+URL:https://ted.europa.eu/en/notice/-/detail/889316-2026
+END:VEVENT
+BEGIN:VEVENT
 UID:320348-2024@retender-radar
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270901
@@ -18053,6 +18054,19 @@ DESCRIPTION:Contract ends (estimate): 2028-04-23 (end date in notice)\nBuye
 URL:https://ted.europa.eu/en/notice/-/detail/871688-2026
 END:VEVENT
 BEGIN:VEVENT
+UID:888995-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20271026
+DTEND;VALUE=DATE:20271027
+SUMMARY:Watch for re-tender: REZ SW 45ind AA Saarland
+DESCRIPTION:Contract ends (estimate): 2028-04-26 (end date in notice)\nBuye
+ r: Bundesagentur für Arbeit\, Regionales Einkaufszentrum Südwest\, Frank
+ furt/Main\nIncumbent: momentum. IBOI GmbH u. Co. KG\nAwarded value: EUR 2\
+ nFramework agreement\nAward notice: https://ted.europa.eu/en/notice/-/deta
+ il/888995-2026
+URL:https://ted.europa.eu/en/notice/-/detail/888995-2026
+END:VEVENT
+BEGIN:VEVENT
 UID:179054-2026@retender-radar
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20271030
@@ -18181,6 +18195,19 @@ DESCRIPTION:Contract ends (estimate): 2028-04-30 (end date in notice)\nBuye
  UR 1\nFramework agreement\nAward notice: https://ted.europa.eu/en/notice/-
  /detail/866297-2026
 URL:https://ted.europa.eu/en/notice/-/detail/866297-2026
+END:VEVENT
+BEGIN:VEVENT
+UID:885416-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20271030
+DTEND;VALUE=DATE:20271031
+SUMMARY:Watch for re-tender: REZ Bayern_45Unt3mV_AA Kempten-Memmingen
+DESCRIPTION:Contract ends (estimate): 2028-04-30 (end date in notice)\nBuye
+ r: Bundesagentur für Arbeit\, Regionales Einkaufszentrum Bayern\, (mit Zu
+ ständigkeit für Bayern und Sachsen)\, Nürnberg\nIncumbent: DAA Deutsche
+  Angestellten Akademie gGmbH\nAwarded value: EUR 1\nFramework agreement\nA
+ ward notice: https://ted.europa.eu/en/notice/-/detail/885416-2026
+URL:https://ted.europa.eu/en/notice/-/detail/885416-2026
 END:VEVENT
 BEGIN:VEVENT
 UID:872368-2026@retender-radar
@@ -18646,5 +18673,30 @@ DESCRIPTION:Contract ends (estimate): 2028-06-18 (end date in notice)\nBuye
  ungs-gGmbH in der Diözese Augsburg\nAwarded value: EUR 1\nFramework agree
  ment\nAward notice: https://ted.europa.eu/en/notice/-/detail/849043-2026
 URL:https://ted.europa.eu/en/notice/-/detail/849043-2026
+END:VEVENT
+BEGIN:VEVENT
+UID:345426-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20271221
+DTEND;VALUE=DATE:20271222
+SUMMARY:Watch for re-tender: REZ NORD 45TC AA Rostock
+DESCRIPTION:Contract ends (estimate): 2028-06-21 (end date in notice)\nBuye
+ r: Bundesagentur für Arbeit\, Regionales Einkaufszentrum Nord\, Hannover\
+ nIncumbent: BilSE Institut\nAwarded value: EUR 1\nFramework agreement\nAwa
+ rd notice: https://ted.europa.eu/en/notice/-/detail/345426-2026
+URL:https://ted.europa.eu/en/notice/-/detail/345426-2026
+END:VEVENT
+BEGIN:VEVENT
+UID:417106-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20271221
+DTEND;VALUE=DATE:20271222
+SUMMARY:Watch for re-tender: REZ Bayern_16k_JC Aschaffenburg Stadt
+DESCRIPTION:Contract ends (estimate): 2028-06-21 (end date in notice)\nBuye
+ r: Bundesagentur für Arbeit\, Regionales Einkaufszentrum Bayern\, (mit Zu
+ ständigkeit für Bayern und Sachsen)\, Nürnberg\nIncumbent: USS GmbH\nAw
+ arded value: EUR 1\nFramework agreement\nAward notice: https://ted.europa.
+ eu/en/notice/-/detail/417106-2026
+URL:https://ted.europa.eu/en/notice/-/detail/417106-2026
 END:VEVENT
 END:VCALENDAR

@@ -4,31 +4,6 @@ PRODID:-//ArvtekEarn//Re-tender Radar//EN
 CALSCALE:GREGORIAN
 X-WR-CALNAME:Re-tender Radar: Research and development services (Germany)
 BEGIN:VEVENT
-UID:11085-2025@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260620
-DTEND;VALUE=DATE:20260621
-SUMMARY:Watch for re-tender: Forschungsprojekt - DZSF - Bestimmung der Scha
- llemission von abgestellten Schienenfahrzeugen
-DESCRIPTION:Contract ends (estimate): 2026-12-20 (start + duration)\nBuyer:
-  Eisenbahn-Bundesamt\, Bonn\nIncumbent: not published\nAwarded value: EUR 
- 630 k\nAward notice: https://ted.europa.eu/en/notice/-/detail/11085-2025
-URL:https://ted.europa.eu/en/notice/-/detail/11085-2025
-END:VEVENT
-BEGIN:VEVENT
-UID:96370-2025@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260620
-DTEND;VALUE=DATE:20260621
-SUMMARY:Watch for re-tender: 24100/LF16 - Forschungsprojekt zur Prüfung vo
- n Luftfracht mittels EVD-Technik
-DESCRIPTION:Contract ends (estimate): 2026-12-20 (start + duration)\nBuyer:
-  Bundesministerium für Digitales und Verkehr\, H14/Servicestelle-Vergabe\
- , Bonn\nIncumbent: Fraunhofer-Gesellschaft (für ICT)\nAwarded value: EUR 
- 280 k\nAward notice: https://ted.europa.eu/en/notice/-/detail/96370-2025
-URL:https://ted.europa.eu/en/notice/-/detail/96370-2025
-END:VEVENT
-BEGIN:VEVENT
 UID:127456-2026@retender-radar
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20260623

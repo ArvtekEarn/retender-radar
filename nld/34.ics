@@ -1345,6 +1345,18 @@ DESCRIPTION:Contract ends (estimate): 2027-09-17 (end date in notice)\nBuye
 URL:https://ted.europa.eu/en/notice/-/detail/645319-2026
 END:VEVENT
 BEGIN:VEVENT
+UID:889096-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270318
+DTEND;VALUE=DATE:20270319
+SUMMARY:Watch for re-tender: Levering 5 lichte vrachtwagens
+DESCRIPTION:Contract ends (estimate): 2027-09-18 (start + duration)\nBuyer:
+  Gemeente Montferland\, Didam\nIncumbent: Wensink Automotive B.V.\nAwarded
+  value: EUR 414 k\nAward notice: https://ted.europa.eu/en/notice/-/detail/
+ 889096-2026
+URL:https://ted.europa.eu/en/notice/-/detail/889096-2026
+END:VEVENT
+BEGIN:VEVENT
 UID:761429-2023@retender-radar
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270319
@@ -1419,6 +1431,18 @@ DESCRIPTION:Contract ends (estimate): 2027-10-06 (start + duration)\nBuyer:
  e: EUR 3.0 M\nAward notice: https://ted.europa.eu/en/notice/-/detail/68641
  0-2025
 URL:https://ted.europa.eu/en/notice/-/detail/686410-2025
+END:VEVENT
+BEGIN:VEVENT
+UID:889367-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270411
+DTEND;VALUE=DATE:20270412
+SUMMARY:Watch for re-tender: Levering van een truckgemonteerde veegmachine
+DESCRIPTION:Contract ends (estimate): 2027-10-11 (end date in notice)\nBuye
+ r: Blink GRR\, Helmond\nIncumbent: Aebi Schmidt Nederland B.V.\nAwarded va
+ lue: EUR 589 k\nAward notice: https://ted.europa.eu/en/notice/-/detail/889
+ 367-2026
+URL:https://ted.europa.eu/en/notice/-/detail/889367-2026
 END:VEVENT
 BEGIN:VEVENT
 UID:803005-2026@retender-radar

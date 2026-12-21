@@ -4,31 +4,6 @@ PRODID:-//ArvtekEarn//Re-tender Radar//EN
 CALSCALE:GREGORIAN
 X-WR-CALNAME:Re-tender Radar: Construction work (Belgium)
 BEGIN:VEVENT
-UID:245841-2025@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260619
-DTEND;VALUE=DATE:20260620
-SUMMARY:Watch for re-tender: nieuwbouw van 16 sociale huurwoningen\, 5 soci
- ale koopwoningen en 5 sociale huurappartementen te 8470 Gistel
-DESCRIPTION:Contract ends (estimate): 2026-12-19 (end date in notice)\nBuye
- r: Woonsprong bv\, Oostende\nIncumbent: Algemene Ondernemingen Himpe\nAwar
- ded value: EUR 5.3 M\nAward notice: https://ted.europa.eu/en/notice/-/deta
- il/245841-2025
-URL:https://ted.europa.eu/en/notice/-/detail/245841-2025
-END:VEVENT
-BEGIN:VEVENT
-UID:471138-2026@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260620
-DTEND;VALUE=DATE:20260621
-SUMMARY:Watch for re-tender: IASB - Rénovation de l'Atelier
-DESCRIPTION:Contract ends (estimate): 2026-12-20 (start + duration)\nBuyer:
-  Régie des Bâtiments\, Saint-Gilles\nIncumbent: GALERE\nAwarded value: E
- UR 14 M\nAward notice: https://ted.europa.eu/en/notice/-/detail/471138-202
- 6
-URL:https://ted.europa.eu/en/notice/-/detail/471138-2026
-END:VEVENT
-BEGIN:VEVENT
 UID:409219-2026@retender-radar
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20260621

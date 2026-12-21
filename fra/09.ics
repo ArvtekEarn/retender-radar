@@ -1394,6 +1394,20 @@ DESCRIPTION:Contract ends (estimate): 2027-12-15 (start + duration)\nBuyer:
 URL:https://ted.europa.eu/en/notice/-/detail/7859-2026
 END:VEVENT
 BEGIN:VEVENT
+UID:885292-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270618
+DTEND;VALUE=DATE:20270619
+SUMMARY:Watch for re-tender: Marché de Fourniture\, installation et exploi
+ tation d’une installation photovoltaïque\, avec un stockage d'électric
+ ité Lieu-dit LANRINOU - Commune de Plourin Phase candidature
+DESCRIPTION:Contract ends (estimate): 2027-12-18 (start + duration)\nBuyer:
+  Syndicat Départemental d'Energie du Finistère (SDEF)\, Quimper\nIncumbe
+ nt: ENTECH\nAwarded value: EUR 453 k\nAward notice: https://ted.europa.eu/
+ en/notice/-/detail/885292-2026
+URL:https://ted.europa.eu/en/notice/-/detail/885292-2026
+END:VEVENT
+BEGIN:VEVENT
 UID:60791-2025@retender-radar
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270623
@@ -2821,5 +2835,19 @@ DESCRIPTION:Contract ends (estimate): 2028-06-17 (start + duration)\nBuyer:
   700 k\nFramework agreement\nAward notice: https://ted.europa.eu/en/notice
  /-/detail/396974-2025
 URL:https://ted.europa.eu/en/notice/-/detail/396974-2025
+END:VEVENT
+BEGIN:VEVENT
+UID:388624-2024@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20271221
+DTEND;VALUE=DATE:20271222
+SUMMARY:Watch for re-tender: FOURNITURE D'ELECTRICITE ET DE GAZ ET PRESTATI
+ ONS DE SERVICES ASSOCIES POUR L'ALIMENTATION DES POINTS DE LIVRAISON DE LA
+  VILLE
+DESCRIPTION:Contract ends (estimate): 2028-06-21 (start + duration (unit gu
+ essed))\nBuyer: Commune de Douchy-les-Mines\, Douchy-les-Mines\nIncumbent:
+  EDF\nAwarded value: EUR 2.0 M\nFramework agreement\nAward notice: https:/
+ /ted.europa.eu/en/notice/-/detail/388624-2024
+URL:https://ted.europa.eu/en/notice/-/detail/388624-2024
 END:VEVENT
 END:VCALENDAR

@@ -5,32 +5,6 @@ CALSCALE:GREGORIAN
 X-WR-CALNAME:Re-tender Radar: Construction structures and materials (France
  )
 BEGIN:VEVENT
-UID:2570-2026@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260619
-DTEND;VALUE=DATE:20260620
-SUMMARY:Watch for re-tender: Achat de bacs roulants pour la collecte des d
- échets-.
-DESCRIPTION:Contract ends (estimate): 2026-12-19 (start + duration)\nBuyer:
-  Métropole du Grand Nancy\, NANCY Cedex\nIncumbent: ESE FRANCE\nAwarded v
- alue: EUR 1.6 M\nFramework agreement\nAward notice: https://ted.europa.eu/
- en/notice/-/detail/2570-2026
-URL:https://ted.europa.eu/en/notice/-/detail/2570-2026
-END:VEVENT
-BEGIN:VEVENT
-UID:40557-2026@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260619
-DTEND;VALUE=DATE:20260620
-SUMMARY:Watch for re-tender: Fourniture de matériaux de bâtiment
-DESCRIPTION:Contract ends (estimate): 2026-12-19 (start + duration)\nBuyer:
-  Commune de Montigny-lès-Cormeilles\, Montigny-lès-cormeilles\nIncumbent
- : CHROMATIS\, LEGALLAIS\, NOLLET & FILS SAS\, FOUSSIER\nAwarded value: EUR
-  960 k\nFramework agreement\nAward notice: https://ted.europa.eu/en/notice
- /-/detail/40557-2026
-URL:https://ted.europa.eu/en/notice/-/detail/40557-2026
-END:VEVENT
-BEGIN:VEVENT
 UID:393370-2026@retender-radar
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20260621
@@ -4161,5 +4135,30 @@ DESCRIPTION:Contract ends (estimate): 2028-06-17 (start + duration)\nBuyer:
  ework agreement\nAward notice: https://ted.europa.eu/en/notice/-/detail/37
  1363-2024
 URL:https://ted.europa.eu/en/notice/-/detail/371363-2024
+END:VEVENT
+BEGIN:VEVENT
+UID:429348-2024@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20271220
+DTEND;VALUE=DATE:20271221
+SUMMARY:Watch for re-tender: Fourniture de composteurs collectifs
+DESCRIPTION:Contract ends (estimate): 2028-06-20 (start + duration (unit gu
+ essed))\nBuyer: SDED 52\, CHAUMONT\nIncumbent: ESAT APAJH\nAwarded value: 
+ EUR 250 k\nFramework agreement\nAward notice: https://ted.europa.eu/en/not
+ ice/-/detail/429348-2024
+URL:https://ted.europa.eu/en/notice/-/detail/429348-2024
+END:VEVENT
+BEGIN:VEVENT
+UID:434110-2024@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20271220
+DTEND;VALUE=DATE:20271221
+SUMMARY:Watch for re-tender: Fourniture de matériaux de travaux publics en
+  vrac et big bags
+DESCRIPTION:Contract ends (estimate): 2028-06-20 (start + duration)\nBuyer:
+  Régie Eau d'Azur (06)\, Nice Cedex 3\nIncumbent: DAMIANI\nAwarded value:
+  EUR 1.7 M\nFramework agreement\nAward notice: https://ted.europa.eu/en/no
+ tice/-/detail/434110-2024
+URL:https://ted.europa.eu/en/notice/-/detail/434110-2024
 END:VEVENT
 END:VCALENDAR

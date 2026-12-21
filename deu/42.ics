@@ -4,19 +4,6 @@ PRODID:-//ArvtekEarn//Re-tender Radar//EN
 CALSCALE:GREGORIAN
 X-WR-CALNAME:Re-tender Radar: Industrial machinery (Germany)
 BEGIN:VEVENT
-UID:795660-2024@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260619
-DTEND;VALUE=DATE:20260620
-SUMMARY:Watch for re-tender: IMS Chips - Europaweite Vergabe eines Partikel
- messgeräts zur Messung von 150 mm und 200 mm Wafern
-DESCRIPTION:Contract ends (estimate): 2026-12-19 (start + duration)\nBuyer:
-  Institut für Mikroelektronik Stuttgart Stiftung des bürgerlichen Rechts
- \, Stuttgart\nIncumbent: ClassOne Equipment\nAwarded value: EUR 1\nAward n
- otice: https://ted.europa.eu/en/notice/-/detail/795660-2024
-URL:https://ted.europa.eu/en/notice/-/detail/795660-2024
-END:VEVENT
-BEGIN:VEVENT
 UID:551247-2026@retender-radar
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20260621
@@ -2416,6 +2403,18 @@ DESCRIPTION:Contract ends (estimate): 2027-12-17 (end date in notice)\nBuye
  Gesellschaft für - EMV-Technik mbH\nAward notice: https://ted.europa.eu/e
  n/notice/-/detail/742844-2026
 URL:https://ted.europa.eu/en/notice/-/detail/742844-2026
+END:VEVENT
+BEGIN:VEVENT
+UID:887556-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270622
+DTEND;VALUE=DATE:20270623
+SUMMARY:Watch for re-tender: Lieferung und Inbetriebnahme von drei Smart Fa
+ ctories in den Berufskollegs Berliner Platz\, Meschede und Olsberg
+DESCRIPTION:Contract ends (estimate): 2027-12-22 (end date in notice)\nBuye
+ r: Hochsauerlandkreis\, Arnsberg\nIncumbent: ETS DIDACTIC GMBH\nAward noti
+ ce: https://ted.europa.eu/en/notice/-/detail/887556-2026
+URL:https://ted.europa.eu/en/notice/-/detail/887556-2026
 END:VEVENT
 BEGIN:VEVENT
 UID:152435-2026@retender-radar

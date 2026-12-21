@@ -4,19 +4,6 @@ PRODID:-//ArvtekEarn//Re-tender Radar//EN
 CALSCALE:GREGORIAN
 X-WR-CALNAME:Re-tender Radar: Financial and insurance services (Germany)
 BEGIN:VEVENT
-UID:851536-2025@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260619
-DTEND;VALUE=DATE:20260620
-SUMMARY:Watch for re-tender: Terrorversicherung
-DESCRIPTION:Contract ends (estimate): 2026-12-19 (start + duration)\nBuyer:
-  BG Kliniken - Klinikverbund der gesetzlichen Unfallversicherung gGmbH\, B
- erlin\nIncumbent: Ecclesia Gruppe Assekuranz-Service GmbH\nAwarded value: 
- EUR 325 k\nAward notice: https://ted.europa.eu/en/notice/-/detail/851536-2
- 025
-URL:https://ted.europa.eu/en/notice/-/detail/851536-2025
-END:VEVENT
-BEGIN:VEVENT
 UID:543794-2024@retender-radar
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20260630
@@ -1105,6 +1092,30 @@ DESCRIPTION:Contract ends (estimate): 2027-11-29 (start + duration)\nBuyer:
 URL:https://ted.europa.eu/en/notice/-/detail/748573-2024
 END:VEVENT
 BEGIN:VEVENT
+UID:888509-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270603
+DTEND;VALUE=DATE:20270604
+SUMMARY:Watch for re-tender: Gebäude- und Inhaltsversicherung
+DESCRIPTION:Contract ends (estimate): 2027-12-03 (start + duration)\nBuyer:
+  Zentrale Vergabestelle der Stadt Rösrath\, Rösrath\nIncumbent: Büchner
+ Barella\nAward notice: https://ted.europa.eu/en/notice/-/detail/888509-202
+ 6
+URL:https://ted.europa.eu/en/notice/-/detail/888509-2026
+END:VEVENT
+BEGIN:VEVENT
+UID:889370-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270614
+DTEND;VALUE=DATE:20270615
+SUMMARY:Watch for re-tender: Abschluss eines Versicherungsvertrages für di
+ e Kraftfahrzeuge des Rhein-Sieg-Kreises
+DESCRIPTION:Contract ends (estimate): 2027-12-14 (start + duration)\nBuyer:
+  Rhein-Sieg-Kreis\, Siegburg\nIncumbent: GVV Kommunalversicherung VVaG\nAw
+ ard notice: https://ted.europa.eu/en/notice/-/detail/889370-2026
+URL:https://ted.europa.eu/en/notice/-/detail/889370-2026
+END:VEVENT
+BEGIN:VEVENT
 UID:837201-2025@retender-radar
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270616
@@ -1509,6 +1520,18 @@ DESCRIPTION:Contract ends (estimate): 2027-12-31 (end date in notice)\nBuye
  r: Landkreis Stade\, Stade\nIncumbent: VGH Versicherungen\nAward notice: h
  ttps://ted.europa.eu/en/notice/-/detail/839489-2025
 URL:https://ted.europa.eu/en/notice/-/detail/839489-2025
+END:VEVENT
+BEGIN:VEVENT
+UID:885397-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270701
+DTEND;VALUE=DATE:20270702
+SUMMARY:Watch for re-tender: Gebäude- und Inventarversicherungen
+DESCRIPTION:Contract ends (estimate): 2027-12-31 (end date in notice)\nBuye
+ r: Landkreis Grafschaft Bentheim\, Nordhorn\nIncumbent: Landschaftliche Br
+ andkasse Hannover\nAward notice: https://ted.europa.eu/en/notice/-/detail/
+ 885397-2026
+URL:https://ted.europa.eu/en/notice/-/detail/885397-2026
 END:VEVENT
 BEGIN:VEVENT
 UID:46887-2025@retender-radar

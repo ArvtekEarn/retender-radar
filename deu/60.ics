@@ -4,18 +4,6 @@ PRODID:-//ArvtekEarn//Re-tender Radar//EN
 CALSCALE:GREGORIAN
 X-WR-CALNAME:Re-tender Radar: Transport services (Germany)
 BEGIN:VEVENT
-UID:4898-2026@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260619
-DTEND;VALUE=DATE:20260620
-SUMMARY:Watch for re-tender: Mietfahrzeuge Rettungsdienst
-DESCRIPTION:Contract ends (estimate): 2026-12-19 (start + duration)\nBuyer:
-  Vergabe und Beschaffungszentrum Dortmund\, Dortmund\nIncumbent: Gerken Ar
- beitsbühnen GmbH\nAwarded value: EUR 381 k\nAward notice: https://ted.eur
- opa.eu/en/notice/-/detail/4898-2026
-URL:https://ted.europa.eu/en/notice/-/detail/4898-2026
-END:VEVENT
-BEGIN:VEVENT
 UID:793772-2024@retender-radar
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20260622

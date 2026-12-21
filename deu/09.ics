@@ -5412,6 +5412,19 @@ DESCRIPTION:Contract ends (estimate): 2027-11-30 (end date in notice)\nBuye
 URL:https://ted.europa.eu/en/notice/-/detail/788042-2026
 END:VEVENT
 BEGIN:VEVENT
+UID:884917-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270530
+DTEND;VALUE=DATE:20270531
+SUMMARY:Watch for re-tender: Flugturbinenkraftstoff Jet A-1/F-35 sowie SAF 
+ ins CEPS
+DESCRIPTION:Contract ends (estimate): 2027-11-30 (end date in notice)\nBuye
+ r: Bundesamt für Ausrüstung\, Informationstechnik und Nutzung der Bundes
+ wehr\, Koblenz\nIncumbent: Vitol Aviation B.V.\nAward notice: https://ted.
+ europa.eu/en/notice/-/detail/884917-2026
+URL:https://ted.europa.eu/en/notice/-/detail/884917-2026
+END:VEVENT
+BEGIN:VEVENT
 UID:807389-2025@retender-radar
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270601

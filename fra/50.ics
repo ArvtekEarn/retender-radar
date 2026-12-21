@@ -4,32 +4,6 @@ PRODID:-//ArvtekEarn//Re-tender Radar//EN
 CALSCALE:GREGORIAN
 X-WR-CALNAME:Re-tender Radar: Repair and maintenance services (France)
 BEGIN:VEVENT
-UID:868641-2025@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260619
-DTEND;VALUE=DATE:20260620
-SUMMARY:Watch for re-tender: PRESTATION DE LOCATION DE CHAMBRES FROIDES MOD
- ULAIRES POUR L’ETABLISSEMENT FRANÇAIS DU SANG HAUTS DE FRANCE NORMANDIE
-DESCRIPTION:Contract ends (estimate): 2026-12-19 (start + duration)\nBuyer:
-  ETABLISSEMENT FRANCAIS DU SANG HAUTS-DE-FRANCE – NORMANDIE\, LOOS CEDEX
- \nIncumbent: COOLWORLD RENTALS\nAwarded value: EUR 1.4 M\nFramework agreem
- ent\nAward notice: https://ted.europa.eu/en/notice/-/detail/868641-2025
-URL:https://ted.europa.eu/en/notice/-/detail/868641-2025
-END:VEVENT
-BEGIN:VEVENT
-UID:9105-2026@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260620
-DTEND;VALUE=DATE:20260621
-SUMMARY:Watch for re-tender: Relance Lot 6 - Entretien préventif et mainte
- nance curative des abris-voyageurs métalliques dans le Var (83)
-DESCRIPTION:Contract ends (estimate): 2026-12-20 (start + duration)\nBuyer:
-  Région Provence-Alpes-Côte d'Azur\, Marseille\nIncumbent: NT SAS URBANE
- O\nAwarded value: EUR 143 k\nFramework agreement\nAward notice: https://te
- d.europa.eu/en/notice/-/detail/9105-2026
-URL:https://ted.europa.eu/en/notice/-/detail/9105-2026
-END:VEVENT
-BEGIN:VEVENT
 UID:280567-2026@retender-radar
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20260622
@@ -7981,6 +7955,20 @@ DESCRIPTION:Contract ends (estimate): 2027-11-16 (start + duration)\nBuyer:
  UR 3.6 M\nFramework agreement\nAward notice: https://ted.europa.eu/en/noti
  ce/-/detail/809719-2026
 URL:https://ted.europa.eu/en/notice/-/detail/809719-2026
+END:VEVENT
+BEGIN:VEVENT
+UID:889376-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270516
+DTEND;VALUE=DATE:20270517
+SUMMARY:Watch for re-tender: Exploitation et maintenance des installations 
+ de chauffage et de climatisation du Centre d'Échanges de Lyon Perrache (C
+ ELP)
+DESCRIPTION:Contract ends (estimate): 2027-11-16 (start + duration)\nBuyer:
+  Métropole de Lyon\, Lyon\nIncumbent: Equans Services Bâtiments & Infras
+ tructures\nAwarded value: EUR 400 k\nFramework agreement\nAward notice: ht
+ tps://ted.europa.eu/en/notice/-/detail/889376-2026
+URL:https://ted.europa.eu/en/notice/-/detail/889376-2026
 END:VEVENT
 BEGIN:VEVENT
 UID:810892-2026@retender-radar

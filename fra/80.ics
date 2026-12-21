@@ -1024,6 +1024,20 @@ DESCRIPTION:Contract ends (estimate): 2027-12-14 (start + duration)\nBuyer:
 URL:https://ted.europa.eu/en/notice/-/detail/881043-2026
 END:VEVENT
 BEGIN:VEVENT
+UID:889552-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270614
+DTEND;VALUE=DATE:20270615
+SUMMARY:Watch for re-tender: Démarche maîtrise DSAC
+DESCRIPTION:Contract ends (estimate): 2027-12-14 (start + duration)\nBuyer:
+  Ministère des transports - Direction générale de l'aviation civile - D
+ irection de la sécurité de l'aviation civile\, Paris cedex 15\nIncumbent
+ : DELOITTE CONSEIL\, GHO LILLE AEROPORT\nAwarded value: EUR 1.1 M\nFramewo
+ rk agreement\nAward notice: https://ted.europa.eu/en/notice/-/detail/88955
+ 2-2026
+URL:https://ted.europa.eu/en/notice/-/detail/889552-2026
+END:VEVENT
+BEGIN:VEVENT
 UID:181959-2026@retender-radar
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270625

@@ -5,33 +5,6 @@ CALSCALE:GREGORIAN
 X-WR-CALNAME:Re-tender Radar: Architectural\, engineering\, construction an
  d inspection services (France)
 BEGIN:VEVENT
-UID:15961-2025@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260619
-DTEND;VALUE=DATE:20260620
-SUMMARY:Watch for re-tender: Actualisation de l'étude de dangers ouvrage e
- t de l'étude de dangers aménagement hydraulique du barrage du gouffre d'
- enfer
-DESCRIPTION:Contract ends (estimate): 2026-12-19 (start + duration)\nBuyer:
-  Saint-Etienne Métropole\, Saint Etienne\nIncumbent: I S L INGENIERIE\nAw
- arded value: EUR 82 k\nAward notice: https://ted.europa.eu/en/notice/-/det
- ail/15961-2025
-URL:https://ted.europa.eu/en/notice/-/detail/15961-2025
-END:VEVENT
-BEGIN:VEVENT
-UID:401483-2024@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260620
-DTEND;VALUE=DATE:20260621
-SUMMARY:Watch for re-tender: Création d'une école maternelle et d'un rest
- aurant scolaire - Chef-Lieu
-DESCRIPTION:Contract ends (estimate): 2026-12-20 (start + duration)\nBuyer:
-  Commune de Bassens (73)\, BASSENS\nIncumbent: Atelier Regis Roudil Archit
- ectes (ARRA)\nAwarded value: EUR 824 k\nAward notice: https://ted.europa.e
- u/en/notice/-/detail/401483-2024
-URL:https://ted.europa.eu/en/notice/-/detail/401483-2024
-END:VEVENT
-BEGIN:VEVENT
 UID:187656-2026@retender-radar
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20260621
@@ -12889,6 +12862,19 @@ DESCRIPTION:Contract ends (estimate): 2027-09-21 (start + duration)\nBuyer:
 URL:https://ted.europa.eu/en/notice/-/detail/659943-2026
 END:VEVENT
 BEGIN:VEVENT
+UID:888776-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270321
+DTEND;VALUE=DATE:20270322
+SUMMARY:Watch for re-tender: DIAGNOSTICS DE SOLS DANS LA CIRCONSCRIPTION DE
+  HAROPA PORT | LE HAVRE
+DESCRIPTION:Contract ends (estimate): 2027-09-21 (start + duration)\nBuyer:
+  Grand port fluvio maritime de l'axe Seine - Direction territoriale du Hav
+ re\, Le Havre\nIncumbent: ENVISOL\nAwarded value: EUR 54 k\nFramework agre
+ ement\nAward notice: https://ted.europa.eu/en/notice/-/detail/888776-2026
+URL:https://ted.europa.eu/en/notice/-/detail/888776-2026
+END:VEVENT
+BEGIN:VEVENT
 UID:698807-2025@retender-radar
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270322
@@ -15528,6 +15514,22 @@ DESCRIPTION:Contract ends (estimate): 2027-11-17 (start + duration)\nBuyer:
 URL:https://ted.europa.eu/en/notice/-/detail/800750-2026
 END:VEVENT
 BEGIN:VEVENT
+UID:885885-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270517
+DTEND;VALUE=DATE:20270518
+SUMMARY:Watch for re-tender: ACCORD-CADRE DE MAITRISE D’ŒUVRE - PROJET D
+ E RÉUTILISATION DE L'ANCIENNE CHAUFFERIE DE LA DOUA
+DESCRIPTION:Contract ends (estimate): 2027-11-17 (start + duration)\nBuyer:
+  COMUE LYON SAINT-ETIENNE\, LYON\nIncumbent: GROUPEMENT H2O ARCHITECTES (c
+ o-traitants : LIS & DANEAU ARCHITECTES\, IGREC INGENIERIE\, ALTITUDE 35\, 
+ EQUILIBRE STRUCTURES\, PEUTZ & ASSOCIES\, SUR&TIS\, MILIEUR STUDIO\, WANJA
+  LEDOWSKI STUDIO\, LES ECLAIREURS)\nAwarded value: EUR 3.0 M\nFramework ag
+ reement\nAward notice: https://ted.europa.eu/en/notice/-/detail/885885-202
+ 6
+URL:https://ted.europa.eu/en/notice/-/detail/885885-2026
+END:VEVENT
+BEGIN:VEVENT
 UID:847936-2026@retender-radar
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270518
@@ -16443,6 +16445,19 @@ DESCRIPTION:Contract ends (estimate): 2027-12-09 (start + duration)\nBuyer:
 URL:https://ted.europa.eu/en/notice/-/detail/864613-2026
 END:VEVENT
 BEGIN:VEVENT
+UID:888596-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270609
+DTEND;VALUE=DATE:20270610
+SUMMARY:Watch for re-tender: Prélèvements\, analyses physico-chimiques et
+  chimiques pour le Département des Landes et l'ESAT de Nonères - 6 lots
+DESCRIPTION:Contract ends (estimate): 2027-12-09 (start + duration)\nBuyer:
+  Département des Landes\, Mont de Marsan\nIncumbent: LABORATOIRES DES PYR
+ ENEES ET DES LANDES\, ARTEMIS\nAwarded value: EUR 3.6 M\nFramework agreeme
+ nt\nAward notice: https://ted.europa.eu/en/notice/-/detail/888596-2026
+URL:https://ted.europa.eu/en/notice/-/detail/888596-2026
+END:VEVENT
+BEGIN:VEVENT
 UID:10056-2026@retender-radar
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270610
@@ -16771,6 +16786,21 @@ DESCRIPTION:Contract ends (estimate): 2027-12-16 (start + duration)\nBuyer:
  d value: EUR 4.6 M\nFramework agreement\nAward notice: https://ted.europa.
  eu/en/notice/-/detail/784512-2024
 URL:https://ted.europa.eu/en/notice/-/detail/784512-2024
+END:VEVENT
+BEGIN:VEVENT
+UID:885288-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270616
+DTEND;VALUE=DATE:20270617
+SUMMARY:Watch for re-tender: Missions de CT\, CSSI\, CSPS\, GEOTECHNIQUES s
+ atellites aux opérations de travaux de bâtiment\, de voirie et d’espac
+ e vert
+DESCRIPTION:Contract ends (estimate): 2027-12-16 (start + duration)\nBuyer:
+  Mairie d'Antony\, Antony\nIncumbent: BUREAU ALPES CONTROLES\, SOCOTEC CON
+ STRUCTION\, LEVEIL*/FRANCK /\, JPS CONTROLE\, CEFTEC\, 4G INGENIERIE & CON
+ SULTING\, SOLPROJET\nAwarded value: EUR 5.6 M\nFramework agreement\nAward 
+ notice: https://ted.europa.eu/en/notice/-/detail/885288-2026
+URL:https://ted.europa.eu/en/notice/-/detail/885288-2026
 END:VEVENT
 BEGIN:VEVENT
 UID:195587-2025@retender-radar
@@ -22461,6 +22491,19 @@ DESCRIPTION:Contract ends (estimate): 2028-04-01 (start + duration)\nBuyer:
 URL:https://ted.europa.eu/en/notice/-/detail/858519-2025
 END:VEVENT
 BEGIN:VEVENT
+UID:884924-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20271001
+DTEND;VALUE=DATE:20271002
+SUMMARY:Watch for re-tender: Réalisation du Schéma directeur d'alimentati
+ on en eau potable (SDAEP)
+DESCRIPTION:Contract ends (estimate): 2028-04-01 (start + duration)\nBuyer:
+  CC du Bassin de Pont à Mousson\, Pont-A-Mousson\nIncumbent: SAFEGE\nAwar
+ ded value: EUR 80 k\nAward notice: https://ted.europa.eu/en/notice/-/detai
+ l/884924-2026
+URL:https://ted.europa.eu/en/notice/-/detail/884924-2026
+END:VEVENT
+BEGIN:VEVENT
 UID:198118-2024@retender-radar
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20271002
@@ -26258,5 +26301,46 @@ DESCRIPTION:Contract ends (estimate): 2028-06-19 (start + duration)\nBuyer:
  alue: EUR 4.5 M\nFramework agreement\nAward notice: https://ted.europa.eu/
  en/notice/-/detail/737946-2024
 URL:https://ted.europa.eu/en/notice/-/detail/737946-2024
+END:VEVENT
+BEGIN:VEVENT
+UID:233405-2025@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20271220
+DTEND;VALUE=DATE:20271221
+SUMMARY:Watch for re-tender: Diagnostic des ouvrages maritimes de l'île Sa
+ inte Marguerite
+DESCRIPTION:Contract ends (estimate): 2028-06-20 (start + duration)\nBuyer:
+  Mairie de Cannes\, Cannes\nIncumbent: GROUPEMENT PIERRE LOUIS INGENIEURS 
+ CONSEILS/P2A DEVELOPPEMENT\nAwarded value: EUR 97 k\nAward notice: https:/
+ /ted.europa.eu/en/notice/-/detail/233405-2025
+URL:https://ted.europa.eu/en/notice/-/detail/233405-2025
+END:VEVENT
+BEGIN:VEVENT
+UID:437195-2024@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20271220
+DTEND;VALUE=DATE:20271221
+SUMMARY:Watch for re-tender: MISSIONS DE MAÎTRISE D'OEUVRE POUR L'AMENAGEM
+ ENT DE LA LIAISON ENTRE LES STATIONS DE PRA-LOUP ET DE LA FOUX D'ALLOS - C
+ ONSTRUCTION D'UNE TELECABINE ET AMENAGEMENT DE PISTES
+DESCRIPTION:Contract ends (estimate): 2028-06-20 (start + duration)\nBuyer:
+  SYNDICAT MIXTE DE L'ESPACE LUMIERE\, Digne les bains\nIncumbent: Groupeme
+ nt ERIC / AD2i / A-TEAM / CTH INGENIERIE\nAwarded value: EUR 660 k\nAward 
+ notice: https://ted.europa.eu/en/notice/-/detail/437195-2024
+URL:https://ted.europa.eu/en/notice/-/detail/437195-2024
+END:VEVENT
+BEGIN:VEVENT
+UID:483559-2024@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20271221
+DTEND;VALUE=DATE:20271222
+SUMMARY:Watch for re-tender: PRESTATIONS D'ETUDE SUR LES BARRAGES EXPLOITES
+  PAR L'OFFICE D'EQUIPEMENT HYDRAULIQUE DE CORSE
+DESCRIPTION:Contract ends (estimate): 2028-06-21 (start + duration (unit gu
+ essed))\nBuyer: Office d'Equipement Hydraulique de Corse\, Bastia\nIncumbe
+ nt: I S L INGENIERIE\, EGIS EAU SA\, TRACTEBEL ENGINEERING\, ARTELIA\nAwar
+ ded value: EUR 400 k\nFramework agreement\nAward notice: https://ted.europ
+ a.eu/en/notice/-/detail/483559-2024
+URL:https://ted.europa.eu/en/notice/-/detail/483559-2024
 END:VEVENT
 END:VCALENDAR

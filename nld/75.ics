@@ -568,6 +568,18 @@ DESCRIPTION:Contract ends (estimate): 2027-12-31 (end date in notice)\nBuye
 URL:https://ted.europa.eu/en/notice/-/detail/643793-2025
 END:VEVENT
 BEGIN:VEVENT
+UID:886918-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270701
+DTEND;VALUE=DATE:20270702
+SUMMARY:Watch for re-tender: GBLT Invorderingsdiensten
+DESCRIPTION:Contract ends (estimate): 2027-12-31 (end date in notice)\nBuye
+ r: GBLT\, ZWOLLE\nIncumbent: Landelijke Associatie Van Gerechtsdeurwaarder
+ s B.V.\nAwarded value: EUR 2.9 M\nAward notice: https://ted.europa.eu/en/n
+ otice/-/detail/886918-2026
+URL:https://ted.europa.eu/en/notice/-/detail/886918-2026
+END:VEVENT
+BEGIN:VEVENT
 UID:135766-2026@retender-radar
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270701

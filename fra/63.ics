@@ -1133,6 +1133,20 @@ DESCRIPTION:Contract ends (estimate): 2028-01-04 (start + duration (unit gu
 URL:https://ted.europa.eu/en/notice/-/detail/45951-2024
 END:VEVENT
 BEGIN:VEVENT
+UID:888030-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270704
+DTEND;VALUE=DATE:20270705
+SUMMARY:Watch for re-tender: Service Gestion des déplacements des Elus et 
+ des membres du CESER de la Région Provence-Alpes-Côte d'Azur dans le cad
+ re de leurs missions institutionnelles
+DESCRIPTION:Contract ends (estimate): 2028-01-04 (start + duration)\nBuyer:
+  Région Provence-Alpes-Côte d'Azur\, Marseille\nIncumbent: SEEMORE TOURI
+ ST SERVICE\nAwarded value: EUR 2.0 M\nFramework agreement\nAward notice: h
+ ttps://ted.europa.eu/en/notice/-/detail/888030-2026
+URL:https://ted.europa.eu/en/notice/-/detail/888030-2026
+END:VEVENT
+BEGIN:VEVENT
 UID:174879-2024@retender-radar
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270725
@@ -1422,5 +1436,19 @@ DESCRIPTION:Contract ends (estimate): 2028-06-03 (start + duration)\nBuyer:
  , TRAIT D'UNION\nAwarded value: EUR 462 k\nFramework agreement\nAward noti
  ce: https://ted.europa.eu/en/notice/-/detail/390158-2025
 URL:https://ted.europa.eu/en/notice/-/detail/390158-2025
+END:VEVENT
+BEGIN:VEVENT
+UID:370922-2024@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20271220
+DTEND;VALUE=DATE:20271221
+SUMMARY:Watch for re-tender: Appel d'offres en vue des prestations de maint
+ enance\, de collecte des horodateurs et équipements connexes de la Ville 
+ de Toulon
+DESCRIPTION:Contract ends (estimate): 2028-06-20 (start + duration (unit gu
+ essed))\nBuyer: Ville de Toulon\, Toulon\nIncumbent: SAGS SERVICES\nAwarde
+ d value: EUR 527 k\nFramework agreement\nAward notice: https://ted.europa.
+ eu/en/notice/-/detail/370922-2024
+URL:https://ted.europa.eu/en/notice/-/detail/370922-2024
 END:VEVENT
 END:VCALENDAR

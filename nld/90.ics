@@ -1607,6 +1607,19 @@ DESCRIPTION:Contract ends (estimate): 2027-05-01 (start + duration)\nBuyer:
 URL:https://ted.europa.eu/en/notice/-/detail/312036-2025
 END:VEVENT
 BEGIN:VEVENT
+UID:889755-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20261101
+DTEND;VALUE=DATE:20261102
+SUMMARY:Watch for re-tender: Vrijwillige transparantie: Programma Energiesy
+ steem van de Toekomst
+DESCRIPTION:Contract ends (estimate): 2027-05-01 (start + duration)\nBuyer:
+  Gemeente Hoeksche Waard\, Maasdam\nIncumbent: Fuga Consultancy B.V.\nAwar
+ ded value: EUR 303 k\nAward notice: https://ted.europa.eu/en/notice/-/deta
+ il/889755-2026
+URL:https://ted.europa.eu/en/notice/-/detail/889755-2026
+END:VEVENT
+BEGIN:VEVENT
 UID:318295-2026@retender-radar
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20261106
@@ -3557,6 +3570,18 @@ DESCRIPTION:Contract ends (estimate): 2027-12-31 (end date in notice)\nBuye
  ection Services B.V.\nAwarded value: EUR 599 k\nAward notice: https://ted.
  europa.eu/en/notice/-/detail/884340-2026
 URL:https://ted.europa.eu/en/notice/-/detail/884340-2026
+END:VEVENT
+BEGIN:VEVENT
+UID:887255-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270701
+DTEND;VALUE=DATE:20270702
+SUMMARY:Watch for re-tender: Reinigen en inspecteren riolering 2027-2030
+DESCRIPTION:Contract ends (estimate): 2027-12-31 (end date in notice)\nBuye
+ r: Gemeente Peel en Maas\, PANNINGEN\nIncumbent: Veeg- en Rioolbedrijf Adr
+ iaans B.V.\, Rions B.V.\nAwarded value: EUR 3.4 M\nAward notice: https://t
+ ed.europa.eu/en/notice/-/detail/887255-2026
+URL:https://ted.europa.eu/en/notice/-/detail/887255-2026
 END:VEVENT
 BEGIN:VEVENT
 UID:88779-2026@retender-radar

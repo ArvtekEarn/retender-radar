@@ -4,133 +4,6 @@ PRODID:-//ArvtekEarn//Re-tender Radar//EN
 CALSCALE:GREGORIAN
 X-WR-CALNAME:Re-tender Radar: Construction work (France)
 BEGIN:VEVENT
-UID:197025-2026@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260619
-DTEND;VALUE=DATE:20260620
-SUMMARY:Watch for re-tender: Renouvellement des installations d'éclairage 
- public - 3 lots
-DESCRIPTION:Contract ends (estimate): 2026-12-19 (start + duration)\nBuyer:
-  Syndicat départemental d'énergie et d'équipement du Finistère\, Quimp
- er\nIncumbent: INEO RESEAUX CENTRE ATLANTIQUE\, CITEOS\, GARCZYNSKI TRAPLO
- IR CORNOUAILLE\, SPIE CityNetworks\nAwarded value: EUR 1.7 M\nAward notice
- : https://ted.europa.eu/en/notice/-/detail/197025-2026
-URL:https://ted.europa.eu/en/notice/-/detail/197025-2026
-END:VEVENT
-BEGIN:VEVENT
-UID:2023-2026@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260619
-DTEND;VALUE=DATE:20260620
-SUMMARY:Watch for re-tender: FOURNITURE ET POSE DE PANNEAUX DE SIGNALISATIO
- N ET DE PRODUITS DE MARQUAGE DE CHAUSSEES
-DESCRIPTION:Contract ends (estimate): 2026-12-19 (start + duration)\nBuyer:
-  LIMOGES METROPOLE - Communauté urbaine\, LIMOGES CEDEX\nIncumbent: SIGNA
- TURE\, AXIMUM\, SIGNAUX GIROD OUEST\nAwarded value: EUR 8.0 M\nFramework a
- greement\nAward notice: https://ted.europa.eu/en/notice/-/detail/2023-2026
-URL:https://ted.europa.eu/en/notice/-/detail/2023-2026
-END:VEVENT
-BEGIN:VEVENT
-UID:23078-2025@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260619
-DTEND;VALUE=DATE:20260620
-SUMMARY:Watch for re-tender: 712401115 - Requalification boulevard St-Marce
- l\, entre la rue Pierre Dravet et le théâtre l?Affranchi ? Marseille 130
- 11
-DESCRIPTION:Contract ends (estimate): 2026-12-19 (start + duration)\nBuyer:
-  Métropole Aix-Marseille-Provence\, Marseille\nIncumbent: EIFFAGE ROUTE G
- RAND SUD Etablissement Provence\nAwarded value: EUR 2.0 M\nAward notice: h
- ttps://ted.europa.eu/en/notice/-/detail/23078-2025
-URL:https://ted.europa.eu/en/notice/-/detail/23078-2025
-END:VEVENT
-BEGIN:VEVENT
-UID:461925-2025@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260619
-DTEND;VALUE=DATE:20260620
-SUMMARY:Watch for re-tender: Travaux de construction de la nouvelle Cité d
- es enfants et des parents de la Ville de Loos (59120)_14 lots
-DESCRIPTION:Contract ends (estimate): 2026-12-19 (start + duration)\nBuyer:
-  Ville de Loos\, Loos\nIncumbent: DONINNI\, RAMERY ENVELOPPE\, MSCM\, SOLI
- DUM\, CUPPENS\, RUDANT ET FILS\, SANTERNE FLUIDES LILLE METROPOLE\, CONSUL
- T ENERGIE BAT\, SAS EQUIP FROID ET COLLECTIVITE\, TK ELEVATOR\nAwarded val
- ue: EUR 4.8 M\nAward notice: https://ted.europa.eu/en/notice/-/detail/4619
- 25-2025
-URL:https://ted.europa.eu/en/notice/-/detail/461925-2025
-END:VEVENT
-BEGIN:VEVENT
-UID:5065-2025@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260619
-DTEND;VALUE=DATE:20260620
-SUMMARY:Watch for re-tender: Travaux de construction d’une centrale photo
- voltaïque au sol – « Les Prises de la Menuiserie »
-DESCRIPTION:Contract ends (estimate): 2026-12-19 (start + duration)\nBuyer:
-  Société d'Economie Mixte Locale Sorégies (86)\, Poitiers Cedex 9\nIncu
- mbent: SPIE BATIGNOLLES TP POITOU CHARENTES\, TRIANGLE HORIZON\, OMEXOM - 
- BARDE SUD OUEST\nAwarded value: EUR 2.0 M\nFramework agreement\nAward noti
- ce: https://ted.europa.eu/en/notice/-/detail/5065-2025
-URL:https://ted.europa.eu/en/notice/-/detail/5065-2025
-END:VEVENT
-BEGIN:VEVENT
-UID:732185-2025@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260619
-DTEND;VALUE=DATE:20260620
-SUMMARY:Watch for re-tender: LAGNY SUR MARNE (77) - RELANCE SUITE A DECLARA
- TION SANS SUITE DE LA CONSTRUCTION de 106 LGTS SIS 31-33 AV DU MARECHAL DE
-  LATTRE TASSIGNY ET 29 RUE MARTHE
-DESCRIPTION:Contract ends (estimate): 2026-12-19 (start + duration)\nBuyer:
-  ARCADE VYV PROMOTION IDF\, Paris\nIncumbent: ECD\, ALBUQUERQUE\, J4R\, DB
- S\, FBCC\, ARBAN GROFILLEX\, CMP\, MVMS\, ADC\, COFIMA\, DECORATION DE SOU
- SA\, SOMAG\nAwarded value: EUR 8.8 M\nAward notice: https://ted.europa.eu/
- en/notice/-/detail/732185-2025
-URL:https://ted.europa.eu/en/notice/-/detail/732185-2025
-END:VEVENT
-BEGIN:VEVENT
-UID:155128-2026@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260620
-DTEND;VALUE=DATE:20260621
-SUMMARY:Watch for re-tender: Travaux d'extension\, de renforcement et de re
- nouvellement du réseau d'alimentation en eau potable - Programme 2026
-DESCRIPTION:Contract ends (estimate): 2026-12-20 (start + duration)\nBuyer:
-  Atlanticeau\, NANTES Cedex 4\nIncumbent: SAS ATLASS'\, SAS LOIRE VENDEE
-  INFRASTRUCTURES\, SAS CHAUVIRE TP\, SAS TPC OUEST\, SAS COLAS FRANCE\, CO
- CA ATLANTIQUE\, LTP ENVIRONNEMENT\, SARC\, EHTP\, ARTP\, SAS ATLASS'S\, LV
- I\nAwarded value: EUR 10 M\nAward notice: https://ted.europa.eu/en/notice/
- -/detail/155128-2026
-URL:https://ted.europa.eu/en/notice/-/detail/155128-2026
-END:VEVENT
-BEGIN:VEVENT
-UID:504977-2024@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260620
-DTEND;VALUE=DATE:20260621
-SUMMARY:Watch for re-tender: Construction d'une école internationale\, d'u
- n accueil de loisirs\, d'un espace intergénérationnel dans le quartier J
- ules Guesde - Relance du lot n° 01 Installations de chantier / L
-DESCRIPTION:Contract ends (estimate): 2026-12-20 (start + duration (unit gu
- essed))\nBuyer: Commune de Troyes\, TROYES\nIncumbent: CRN-BROCARD\nAwarde
- d value: EUR 877 k\nFramework agreement\nAward notice: https://ted.europa.
- eu/en/notice/-/detail/504977-2024
-URL:https://ted.europa.eu/en/notice/-/detail/504977-2024
-END:VEVENT
-BEGIN:VEVENT
-UID:812436-2025@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260620
-DTEND;VALUE=DATE:20260621
-SUMMARY:Watch for re-tender: Travaux de Génie Civil Terrestre\, Maritimes 
- et Portuaires
-DESCRIPTION:Contract ends (estimate): 2026-12-20 (start + duration)\nBuyer:
-  Mairie de Cannes\, Cannes\nIncumbent: GROUPEMENT TRIVERIO CONSTRUCTION/TA
- MA TP/TPSPADA\nAwarded value: EUR 1.8 M\nFramework agreement\nAward notice
- : https://ted.europa.eu/en/notice/-/detail/812436-2025
-URL:https://ted.europa.eu/en/notice/-/detail/812436-2025
-END:VEVENT
-BEGIN:VEVENT
 UID:414403-2026@retender-radar
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20260621
@@ -9954,6 +9827,19 @@ DESCRIPTION:Contract ends (estimate): 2027-05-07 (start + duration)\nBuyer:
 URL:https://ted.europa.eu/en/notice/-/detail/684236-2024
 END:VEVENT
 BEGIN:VEVENT
+UID:884906-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20261107
+DTEND;VALUE=DATE:20261108
+SUMMARY:Watch for re-tender: 26V0131AOO - TRAVAUX DE REHABILITATION DU GROU
+ PE SCOLAIRE RANGUEIL - relance du lot 02B Désamiantage et déconstruction
+  de l'école maternelle
+DESCRIPTION:Contract ends (estimate): 2027-05-07 (end date in notice)\nBuye
+ r: Ville de Toulouse\, Toulouse\nIncumbent: SARL BMTP\nAwarded value: EUR 
+ 150 k\nAward notice: https://ted.europa.eu/en/notice/-/detail/884906-2026
+URL:https://ted.europa.eu/en/notice/-/detail/884906-2026
+END:VEVENT
+BEGIN:VEVENT
 UID:18147-2025@retender-radar
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20261108
@@ -17991,6 +17877,19 @@ DESCRIPTION:Contract ends (estimate): 2027-10-19 (start + duration)\nBuyer:
 URL:https://ted.europa.eu/en/notice/-/detail/726764-2026
 END:VEVENT
 BEGIN:VEVENT
+UID:887963-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270419
+DTEND;VALUE=DATE:20270420
+SUMMARY:Watch for re-tender: AMENAGEMENT JARDINS PARTAGES ET PAYSAGERS DES 
+ ABORDS DES RESIDENCES
+DESCRIPTION:Contract ends (estimate): 2027-10-19 (start + duration)\nBuyer:
+  ACM HABITAT - OPH Montpellier Méditerranée Métropole\, Montpellier\nIn
+ cumbent: ID VERDE\nAwarded value: EUR 229 k\nFramework agreement\nAward no
+ tice: https://ted.europa.eu/en/notice/-/detail/887963-2026
+URL:https://ted.europa.eu/en/notice/-/detail/887963-2026
+END:VEVENT
+BEGIN:VEVENT
 UID:721760-2025@retender-radar
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270420
@@ -23390,6 +23289,19 @@ DESCRIPTION:Contract ends (estimate): 2028-02-01 (start + duration)\nBuyer:
 URL:https://ted.europa.eu/en/notice/-/detail/836817-2026
 END:VEVENT
 BEGIN:VEVENT
+UID:887562-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270801
+DTEND;VALUE=DATE:20270802
+SUMMARY:Watch for re-tender: Travaux de confortement par ancrages des niche
+ s du tunnel de Moriez
+DESCRIPTION:Contract ends (estimate): 2028-02-01 (start + duration)\nBuyer:
+  Région Provence-Alpes-Côte d'Azur\, Marseille\nIncumbent: NA TRAVAUX SP
+ ECIAUX\nAwarded value: EUR 61 k\nAward notice: https://ted.europa.eu/en/no
+ tice/-/detail/887562-2026
+URL:https://ted.europa.eu/en/notice/-/detail/887562-2026
+END:VEVENT
+BEGIN:VEVENT
 UID:171773-2026@retender-radar
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270802
@@ -25039,6 +24951,21 @@ DESCRIPTION:Contract ends (estimate): 2028-03-12 (start + duration)\nBuyer:
  S- INFRA MARSEILLE\nAwarded value: EUR 6.3 M\nAward notice: https://ted.eu
  ropa.eu/en/notice/-/detail/370070-2025
 URL:https://ted.europa.eu/en/notice/-/detail/370070-2025
+END:VEVENT
+BEGIN:VEVENT
+UID:889032-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270912
+DTEND;VALUE=DATE:20270913
+SUMMARY:Watch for re-tender: CONSTRUCTION D'UN GROUPE SCOLAIRE-ZAC DES PIER
+ RINS OUEST ( 35)–LOTS 3\,4\,5\,6\,7\,11\,12\,15\,17\,19 et 20
+DESCRIPTION:Contract ends (estimate): 2028-03-12 (start + duration)\nBuyer:
+  COMMUNE DE CESSON-SEVIGNE\, Cesson-Sévigné\nIncumbent: SAS ANGEVIN\, SA
+ S SCOB\, SARL DUVAL ETANCHEITE\, SAS FERATTE\, MIROITERIE 35\, SAS CIMEO C
+ LOISONS DOUBLAGES\, SAS LE COQ\, FOUCHARD SAS\, ORAYTECHMA\, SBCP\, JOURDA
+ NIERE NATURE\nAwarded value: EUR 3.8 M\nAward notice: https://ted.europa.e
+ u/en/notice/-/detail/889032-2026
+URL:https://ted.europa.eu/en/notice/-/detail/889032-2026
 END:VEVENT
 BEGIN:VEVENT
 UID:159534-2026@retender-radar
@@ -27112,6 +27039,19 @@ DESCRIPTION:Contract ends (estimate): 2028-05-01 (start + duration)\nBuyer:
 URL:https://ted.europa.eu/en/notice/-/detail/784364-2025
 END:VEVENT
 BEGIN:VEVENT
+UID:889693-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20271101
+DTEND;VALUE=DATE:20271102
+SUMMARY:Watch for re-tender: Marché de travaux TOUS CORPS D'ETATS (TCE) po
+ ur la réhabilitation de 138 logements à LAXOU
+DESCRIPTION:Contract ends (estimate): 2028-05-01 (start + duration)\nBuyer:
+  BATIGERE HABITAT\, Nancy\nIncumbent: BOUYGUES BATIMENT NORD-EST\nAwarded 
+ value: EUR 8.3 M\nAward notice: https://ted.europa.eu/en/notice/-/detail/8
+ 89693-2026
+URL:https://ted.europa.eu/en/notice/-/detail/889693-2026
+END:VEVENT
+BEGIN:VEVENT
 UID:280970-2026@retender-radar
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20271102
@@ -28396,6 +28336,20 @@ DESCRIPTION:Contract ends (estimate): 2028-06-01 (start + duration)\nBuyer:
 URL:https://ted.europa.eu/en/notice/-/detail/776159-2026
 END:VEVENT
 BEGIN:VEVENT
+UID:886392-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20271201
+DTEND;VALUE=DATE:20271202
+SUMMARY:Watch for re-tender: Marché de travaux pour l'opération de réhab
+ ilitation et résidentialisation de la Jougarelle et restructuration des l
+ ocaux de l'ilot D de la Castellane à Marseille
+DESCRIPTION:Contract ends (estimate): 2028-06-01 (start + duration)\nBuyer:
+  SA ERILIA\, société à mission\, Marseille\nIncumbent: BOUYGUES BATIMEN
+ T SUD-EST\nAwarded value: EUR 11 M\nAward notice: https://ted.europa.eu/en
+ /notice/-/detail/886392-2026
+URL:https://ted.europa.eu/en/notice/-/detail/886392-2026
+END:VEVENT
+BEGIN:VEVENT
 UID:230197-2026@retender-radar
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20271202
@@ -28980,5 +28934,64 @@ DESCRIPTION:Contract ends (estimate): 2028-06-19 (start + duration)\nBuyer:
  Awarded value: EUR 5.9 M\nAward notice: https://ted.europa.eu/en/notice/-/
  detail/746000-2026
 URL:https://ted.europa.eu/en/notice/-/detail/746000-2026
+END:VEVENT
+BEGIN:VEVENT
+UID:402969-2024@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20271221
+DTEND;VALUE=DATE:20271222
+SUMMARY:Watch for re-tender: 2024-06CA CREATION DE BRANCHEMENTS ET ENTRETIE
+ N DES OUVRAGES D'ASSAINISSEMENT-.
+DESCRIPTION:Contract ends (estimate): 2028-06-21 (start + duration (unit gu
+ essed))\nBuyer: Communauté d'Agglomération Epernay Coteaux et Plaine de 
+ Champagne\, EPERNAY Cedex\nIncumbent: NORD EST T.P. CANALISATIONS\, SOGEA 
+ EST B T P\, SA CHAMPAGNE TRAVAUX PUBLICS\nAwarded value: EUR 2.6 M\nFramew
+ ork agreement\nAward notice: https://ted.europa.eu/en/notice/-/detail/4029
+ 69-2024
+URL:https://ted.europa.eu/en/notice/-/detail/402969-2024
+END:VEVENT
+BEGIN:VEVENT
+UID:544506-2024@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20271221
+DTEND;VALUE=DATE:20271222
+SUMMARY:Watch for re-tender: Marché de travaux (réf: 2021PEO008) relatif 
+ à la construction de la Nouvelle Aérogare Ouest de l’aéroport de La R
+ éunion Roland Garros - Avenant 5 du lot 15
+DESCRIPTION:Contract ends (estimate): 2028-06-21 (start + duration)\nBuyer:
+  Aéroport de La Réunion Roland Garros (974)\, Sainte-Marie\nIncumbent: C
+ OREM SAS\nAwarded value: EUR 102 k\nAward notice: https://ted.europa.eu/en
+ /notice/-/detail/544506-2024
+URL:https://ted.europa.eu/en/notice/-/detail/544506-2024
+END:VEVENT
+BEGIN:VEVENT
+UID:545943-2024@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20271221
+DTEND;VALUE=DATE:20271222
+SUMMARY:Watch for re-tender: Marché de travaux (réf: 2021PEO008) relatif 
+ à la construction de la Nouvelle Aérogare Ouest de l’aéroport de La R
+ éunion Roland Garros - Avenant 6 du lot 15
+DESCRIPTION:Contract ends (estimate): 2028-06-21 (start + duration)\nBuyer:
+  Aéroport de La Réunion Roland Garros (974)\, Sainte-Marie\nIncumbent: C
+ OREM SAS\nAwarded value: EUR 64 k\nAward notice: https://ted.europa.eu/en/
+ notice/-/detail/545943-2024
+URL:https://ted.europa.eu/en/notice/-/detail/545943-2024
+END:VEVENT
+BEGIN:VEVENT
+UID:81588-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20271221
+DTEND;VALUE=DATE:20271222
+SUMMARY:Watch for re-tender: Reconstruction de l’EHPAD Jules Rousse à Ta
+ rascon sur Ariège
+DESCRIPTION:Contract ends (estimate): 2028-06-21 (start + duration)\nBuyer:
+  Conseil Départemental de l'Ariège (09)\, FOIX CEDEX\nIncumbent: COLAS F
+ RANCE SAS\, SEG-FAYAT\, ANTRAS OSSATURE BOIS\, SAS FALGUIE\, SOPREMA\, SAR
+ L RODRIGUES\, EIFFAGE CONSTRUCTION MIDI-PYRENEES\, PLATRERIE LAGRANGE\, SC
+ EMED\, TECHNIS SAS\, SARL CERM SOLS\, SAS CARRELEURS MIDI PYRENEES\nAwarde
+ d value: EUR 23 M\nFramework agreement\nAward notice: https://ted.europa.e
+ u/en/notice/-/detail/81588-2026
+URL:https://ted.europa.eu/en/notice/-/detail/81588-2026
 END:VEVENT
 END:VCALENDAR

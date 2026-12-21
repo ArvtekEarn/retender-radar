@@ -4,21 +4,6 @@ PRODID:-//ArvtekEarn//Re-tender Radar//EN
 CALSCALE:GREGORIAN
 X-WR-CALNAME:Re-tender Radar: Radio\, TV\, communication equipment (France)
 BEGIN:VEVENT
-UID:49567-2026@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260619
-DTEND;VALUE=DATE:20260620
-SUMMARY:Watch for re-tender: Le présent accord-cadre porte sur la fournitu
- re d’équipement audiovisuel et de visioconférence avec services associ
- és pour l’université de Pau et des pays de l’Adour (UPPA). L’acc
-DESCRIPTION:Contract ends (estimate): 2026-12-19 (start + duration)\nBuyer:
-  Université de Pau et des pays de l’Adour (UPPA)\, Pau cedex\nIncumbent
- : SAS Audiomaster Technologie\, TRIAXE NOUVELLE AQUITAINE\, DEKOM FRANCE\,
-  SAS PSI Bordeaux\nAwarded value: EUR 2.0 M\nFramework agreement\nAward no
- tice: https://ted.europa.eu/en/notice/-/detail/49567-2026
-URL:https://ted.europa.eu/en/notice/-/detail/49567-2026
-END:VEVENT
-BEGIN:VEVENT
 UID:15104-2026@retender-radar
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20260622
@@ -1478,5 +1463,32 @@ DESCRIPTION:Contract ends (estimate): 2028-06-18 (start + duration)\nBuyer:
  M\nFramework agreement\nAward notice: https://ted.europa.eu/en/notice/-/de
  tail/605025-2026
 URL:https://ted.europa.eu/en/notice/-/detail/605025-2026
+END:VEVENT
+BEGIN:VEVENT
+UID:408957-2024@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20271220
+DTEND;VALUE=DATE:20271221
+SUMMARY:Watch for re-tender: Fourniture\, installation et maintenance de de
+ ux dispositifs électro-optiques / infrarouge de surveillance maritime lon
+ gue portée automatisés au profit de la FOSIT Manche-mer du No
+DESCRIPTION:Contract ends (estimate): 2028-06-20 (start + duration)\nBuyer:
+  MINARM/SCA/PFC BREST\, BREST\nIncumbent: not published\nAwarded value: EU
+ R 2.2 M\nFramework agreement\nAward notice: https://ted.europa.eu/en/notic
+ e/-/detail/408957-2024
+URL:https://ted.europa.eu/en/notice/-/detail/408957-2024
+END:VEVENT
+BEGIN:VEVENT
+UID:249610-2025@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20271221
+DTEND;VALUE=DATE:20271222
+SUMMARY:Watch for re-tender: Fourniture d'équipements réseau\, licences e
+ t accessoires associés
+DESCRIPTION:Contract ends (estimate): 2028-06-21 (start + duration)\nBuyer:
+  France Médias Monde SA\, Issy les Moulineaux\nIncumbent: SPIE ICS\, CONN
+ ECT 3 C\, STILL NETWORK\nAwarded value: EUR 1\nFramework agreement\nAward 
+ notice: https://ted.europa.eu/en/notice/-/detail/249610-2025
+URL:https://ted.europa.eu/en/notice/-/detail/249610-2025
 END:VEVENT
 END:VCALENDAR

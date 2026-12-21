@@ -4,31 +4,6 @@ PRODID:-//ArvtekEarn//Re-tender Radar//EN
 CALSCALE:GREGORIAN
 X-WR-CALNAME:Re-tender Radar: Health and social work services (France)
 BEGIN:VEVENT
-UID:6088-2026@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260619
-DTEND;VALUE=DATE:20260620
-SUMMARY:Watch for re-tender: MISE EN FOURRIERE D'ANIMAUX ERRANTS
-DESCRIPTION:Contract ends (estimate): 2026-12-19 (start + duration)\nBuyer:
-  Ville de Nîmes (30)\, Nîmes Cedex 9\nIncumbent: SACPA\nAwarded value: E
- UR 159 k\nAward notice: https://ted.europa.eu/en/notice/-/detail/6088-2026
-URL:https://ted.europa.eu/en/notice/-/detail/6088-2026
-END:VEVENT
-BEGIN:VEVENT
-UID:856328-2025@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260619
-DTEND;VALUE=DATE:20260620
-SUMMARY:Watch for re-tender: Capture\, enlèvement\, transport des animaux 
- errants ou en état de divagation\, blesses\, dangereux ou morts sur la co
- mmune de Saint-Dizier et prestation de fourrière animale-.
-DESCRIPTION:Contract ends (estimate): 2026-12-19 (start + duration)\nBuyer:
-  Commune de Saint-Dizier\, SAINT-DIZIER\nIncumbent: o'look toutou\nAwarded
-  value: EUR 96 k\nFramework agreement\nAward notice: https://ted.europa.eu
- /en/notice/-/detail/856328-2025
-URL:https://ted.europa.eu/en/notice/-/detail/856328-2025
-END:VEVENT
-BEGIN:VEVENT
 UID:1704-2026@retender-radar
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20260621
@@ -1784,6 +1759,19 @@ DESCRIPTION:Contract ends (estimate): 2027-12-31 (end date in notice)\nBuye
  arded value: EUR 265 k\nAward notice: https://ted.europa.eu/en/notice/-/de
  tail/847408-2025
 URL:https://ted.europa.eu/en/notice/-/detail/847408-2025
+END:VEVENT
+BEGIN:VEVENT
+UID:886945-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270701
+DTEND;VALUE=DATE:20270702
+SUMMARY:Watch for re-tender: Capture et garde des animaux trouvés errants 
+ sur le territoire d'Agglopolys
+DESCRIPTION:Contract ends (estimate): 2027-12-31 (end date in notice)\nBuye
+ r: Agglopolys (41)\, Blois\nIncumbent: SAS SACPA\nAwarded value: EUR 740 k
+ \nFramework agreement\nAward notice: https://ted.europa.eu/en/notice/-/det
+ ail/886945-2026
+URL:https://ted.europa.eu/en/notice/-/detail/886945-2026
 END:VEVENT
 BEGIN:VEVENT
 UID:361874-2026@retender-radar

@@ -4,18 +4,6 @@ PRODID:-//ArvtekEarn//Re-tender Radar//EN
 CALSCALE:GREGORIAN
 X-WR-CALNAME:Re-tender Radar: Installation services (Germany)
 BEGIN:VEVENT
-UID:652373-2026@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260620
-DTEND;VALUE=DATE:20260621
-SUMMARY:Watch for re-tender: Austausch von 10 Druckhaltern inklusive Kompre
- ssor Einheit und Steuerung
-DESCRIPTION:Contract ends (estimate): 2026-12-20 (end date in notice)\nBuye
- r: Deutsches Elektronen-Synchrotron DESY\, Hamburg\nIncumbent: Kliewe GmbH
- \nAward notice: https://ted.europa.eu/en/notice/-/detail/652373-2026
-URL:https://ted.europa.eu/en/notice/-/detail/652373-2026
-END:VEVENT
-BEGIN:VEVENT
 UID:639039-2026@retender-radar
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20260626
@@ -595,5 +583,18 @@ DESCRIPTION:Contract ends (estimate): 2028-05-31 (end date in notice)\nBuye
  Bilfinger Life Science Automation GmbH\nAwarded value: EUR 3.2 M\nAward no
  tice: https://ted.europa.eu/en/notice/-/detail/316102-2026
 URL:https://ted.europa.eu/en/notice/-/detail/316102-2026
+END:VEVENT
+BEGIN:VEVENT
+UID:434612-2024@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20271221
+DTEND;VALUE=DATE:20271222
+SUMMARY:Watch for re-tender: Audio/Media Services and Rental of Technical E
+ quipment
+DESCRIPTION:Contract ends (estimate): 2028-06-21 (start + duration)\nBuyer:
+  European Central Bank\, Frankfurt am Main\nIncumbent: Gahrens + Batterman
+ n GmbH & Co.\nAwarded value: EUR 2.0 M\nFramework agreement\nAward notice:
+  https://ted.europa.eu/en/notice/-/detail/434612-2024
+URL:https://ted.europa.eu/en/notice/-/detail/434612-2024
 END:VEVENT
 END:VCALENDAR

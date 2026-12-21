@@ -154,6 +154,21 @@ DESCRIPTION:Contract ends (estimate): 2027-01-27 (start + duration)\nBuyer:
 URL:https://ted.europa.eu/en/notice/-/detail/81940-2025
 END:VEVENT
 BEGIN:VEVENT
+UID:885976-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20260731
+DTEND;VALUE=DATE:20260801
+SUMMARY:Watch for re-tender: Lieferung von Medienpaketen für Leseclubs und
+  media.labs
+DESCRIPTION:Contract ends (estimate): 2027-01-31 (end date in notice)\nBuye
+ r: Stiftung Lesen\, Mainz\nIncumbent: Hoormann Lehrmittel e.K.\, autorenbu
+ chhandlung berlin GmbH\, Buchhandlung Hoffmann e.K.\, Kurt Heymann Buchzen
+ trum GmbH\, KAUFsave Handelsgesellschaft mbH Deutsche Buchhandlung\, H. Hu
+ gendubel GmbH & Co. KG\nAward notice: https://ted.europa.eu/en/notice/-/de
+ tail/885976-2026
+URL:https://ted.europa.eu/en/notice/-/detail/885976-2026
+END:VEVENT
+BEGIN:VEVENT
 UID:98533-2025@retender-radar
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20260731

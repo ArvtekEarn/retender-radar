@@ -4,20 +4,6 @@ PRODID:-//ArvtekEarn//Re-tender Radar//EN
 CALSCALE:GREGORIAN
 X-WR-CALNAME:Re-tender Radar: Clothing\, footwear and accessories (France)
 BEGIN:VEVENT
-UID:4745-2026@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260619
-DTEND;VALUE=DATE:20260620
-SUMMARY:Watch for re-tender: Fourniture d'équipements de protection indivi
- duelle\, de vêtements de travail et de sport pour la ville de Nogent-sur-
- Marne
-DESCRIPTION:Contract ends (estimate): 2026-12-19 (start + duration)\nBuyer:
-  Mairie de Nogent-sur-Marne\, Nogent sur marne\nIncumbent: PROLIANS\nFrame
- work agreement\nAward notice: https://ted.europa.eu/en/notice/-/detail/474
- 5-2026
-URL:https://ted.europa.eu/en/notice/-/detail/4745-2026
-END:VEVENT
-BEGIN:VEVENT
 UID:7138-2026@retender-radar
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20260623
@@ -711,6 +697,19 @@ DESCRIPTION:Contract ends (estimate): 2027-08-07 (start + duration)\nBuyer:
  S BFL\, G.K. PROFESSIONAL\, VELTIS\nAwarded value: EUR 1.6 M\nAward notice
  : https://ted.europa.eu/en/notice/-/detail/584701-2026
 URL:https://ted.europa.eu/en/notice/-/detail/584701-2026
+END:VEVENT
+BEGIN:VEVENT
+UID:887327-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270207
+DTEND;VALUE=DATE:20270208
+SUMMARY:Watch for re-tender: Achat d’uniformes\, d’accessoires et d’a
+ rticles chaussants pour le service de la police municipale
+DESCRIPTION:Contract ends (estimate): 2027-08-07 (start + duration)\nBuyer:
+  VILLE DE CLERMONT-FERRAND\, CLERMONT-FERRAND\nIncumbent: GROUPE ABILIS\nA
+ warded value: EUR 248 k\nFramework agreement\nAward notice: https://ted.eu
+ ropa.eu/en/notice/-/detail/887327-2026
+URL:https://ted.europa.eu/en/notice/-/detail/887327-2026
 END:VEVENT
 BEGIN:VEVENT
 UID:643057-2026@retender-radar

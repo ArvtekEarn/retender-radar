@@ -574,6 +574,18 @@ DESCRIPTION:Contract ends (estimate): 2027-03-14 (end date in notice)\nBuye
 URL:https://ted.europa.eu/en/notice/-/detail/197377-2025
 END:VEVENT
 BEGIN:VEVENT
+UID:887176-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20260917
+DTEND;VALUE=DATE:20260918
+SUMMARY:Watch for re-tender: Brandschade kennemer Theater Beverwijk
+DESCRIPTION:Contract ends (estimate): 2027-03-17 (start + duration)\nBuyer:
+  Gemeente Beverwijk / Gemeente Beverwijk\, Beverwijk / Beverwijk\nIncumben
+ t: Unican\nAwarded value: EUR 790 k\nAward notice: https://ted.europa.eu/e
+ n/notice/-/detail/887176-2026
+URL:https://ted.europa.eu/en/notice/-/detail/887176-2026
+END:VEVENT
+BEGIN:VEVENT
 UID:211272-2024@retender-radar
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20261001

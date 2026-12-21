@@ -4,18 +4,6 @@ PRODID:-//ArvtekEarn//Re-tender Radar//EN
 CALSCALE:GREGORIAN
 X-WR-CALNAME:Re-tender Radar: IT services (Netherlands)
 BEGIN:VEVENT
-UID:17336-2024@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260620
-DTEND;VALUE=DATE:20260621
-SUMMARY:Watch for re-tender: Netwerkdiensten
-DESCRIPTION:Contract ends (estimate): 2026-12-20 (start + duration (unit gu
- essed))\nBuyer: Stichting Regionaal Opleidingen Centrum Aventus\, Apeldoor
- n\nIncumbent: Axians Communication Solutions B.V.\nAward notice: https://t
- ed.europa.eu/en/notice/-/detail/17336-2024
-URL:https://ted.europa.eu/en/notice/-/detail/17336-2024
-END:VEVENT
-BEGIN:VEVENT
 UID:797617-2025@retender-radar
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20260624

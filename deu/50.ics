@@ -4,18 +4,6 @@ PRODID:-//ArvtekEarn//Re-tender Radar//EN
 CALSCALE:GREGORIAN
 X-WR-CALNAME:Re-tender Radar: Repair and maintenance services (Germany)
 BEGIN:VEVENT
-UID:2252-2026@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260619
-DTEND;VALUE=DATE:20260620
-SUMMARY:Watch for re-tender: JZV Schlüsseldienstarbeiten
-DESCRIPTION:Contract ends (estimate): 2026-12-19 (start + duration)\nBuyer:
-  Universitätsklinikum Düsseldorf\, Düsseldorf\nIncumbent: F&H Objektser
- vice KG\, Forster Sicherheitstechnik\nFramework agreement\nAward notice: h
- ttps://ted.europa.eu/en/notice/-/detail/2252-2026
-URL:https://ted.europa.eu/en/notice/-/detail/2252-2026
-END:VEVENT
-BEGIN:VEVENT
 UID:624700-2026@retender-radar
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20260621
@@ -4675,6 +4663,20 @@ DESCRIPTION:Contract ends (estimate): 2027-11-30 (start + duration)\nBuyer:
 URL:https://ted.europa.eu/en/notice/-/detail/852277-2026
 END:VEVENT
 BEGIN:VEVENT
+UID:886518-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270530
+DTEND;VALUE=DATE:20270531
+SUMMARY:Watch for re-tender: SK-Prüfung elektrischer Anlagen und Rauchwarn
+ melder - 3 Lose
+DESCRIPTION:Contract ends (estimate): 2027-11-30 (end date in notice)\nBuye
+ r: Stadt Münster - Zentrale Rechtsdienstleistungen und Vergabemanagement\
+ , Münster\nIncumbent: PRÜFHELDEN GmbH\, NORM Prüfservice GmbH\nAwarded 
+ value: EUR 252 k\nAward notice: https://ted.europa.eu/en/notice/-/detail/8
+ 86518-2026
+URL:https://ted.europa.eu/en/notice/-/detail/886518-2026
+END:VEVENT
+BEGIN:VEVENT
 UID:802172-2025@retender-radar
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270601
@@ -4776,6 +4778,19 @@ DESCRIPTION:Contract ends (estimate): 2027-12-18 (start + duration)\nBuyer:
  schweig\nIncumbent: Pacific Biosciences of California Inc\nAward notice: h
  ttps://ted.europa.eu/en/notice/-/detail/778848-2024
 URL:https://ted.europa.eu/en/notice/-/detail/778848-2024
+END:VEVENT
+BEGIN:VEVENT
+UID:888086-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270618
+DTEND;VALUE=DATE:20270619
+SUMMARY:Watch for re-tender: Instandhaltungsvertrag Gebäudeautomation / MS
+ R
+DESCRIPTION:Contract ends (estimate): 2027-12-18 (start + duration)\nBuyer:
+  Hochschule Niederrhein\, Krefeld\nIncumbent: Kieback&Peter GmbH & Co. KG\
+ nAwarded value: EUR 112 k\nAward notice: https://ted.europa.eu/en/notice/-
+ /detail/888086-2026
+URL:https://ted.europa.eu/en/notice/-/detail/888086-2026
 END:VEVENT
 BEGIN:VEVENT
 UID:854220-2025@retender-radar

@@ -183,6 +183,18 @@ DESCRIPTION:Contract ends (estimate): 2027-10-01 (start + duration (unit gu
 URL:https://ted.europa.eu/en/notice/-/detail/459492-2024
 END:VEVENT
 BEGIN:VEVENT
+UID:885635-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270507
+DTEND;VALUE=DATE:20270508
+SUMMARY:Watch for re-tender: Verhuisbeweging van sociale huurders
+DESCRIPTION:Contract ends (estimate): 2027-11-07 (end date in notice)\nBuye
+ r: Woonhaven Antwerpen\, Antwerpen\nIncumbent: DOCKX MOVERS\nAwarded value
+ : EUR 535 k\nFramework agreement\nAward notice: https://ted.europa.eu/en/n
+ otice/-/detail/885635-2026
+URL:https://ted.europa.eu/en/notice/-/detail/885635-2026
+END:VEVENT
+BEGIN:VEVENT
 UID:471703-2025@retender-radar
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270619

@@ -5,58 +5,6 @@ CALSCALE:GREGORIAN
 X-WR-CALNAME:Re-tender Radar: Business services: law\, marketing\, consulti
  ng\, recruitment\, printing\, security (Germany)
 BEGIN:VEVENT
-UID:803338-2025@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260619
-DTEND;VALUE=DATE:20260620
-SUMMARY:Watch for re-tender: Rahmenvereinbarung Gestaltung von Printprodukt
- en
-DESCRIPTION:Contract ends (estimate): 2026-12-19 (end date in notice)\nBuye
- r: Freistaat Bayern vertr. durch das Bayerische Staatsministerium für Ges
- undheit\, Pflege und Prävention\, München\nIncumbent: CMS - Cross Media 
- Solutions GmbH\nAwarded value: EUR 504 k\nFramework agreement\nAward notic
- e: https://ted.europa.eu/en/notice/-/detail/803338-2025
-URL:https://ted.europa.eu/en/notice/-/detail/803338-2025
-END:VEVENT
-BEGIN:VEVENT
-UID:869283-2025@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260619
-DTEND;VALUE=DATE:20260620
-SUMMARY:Watch for re-tender: Rahmenvereinbarungen Eventagentur und Messebau
-DESCRIPTION:Contract ends (estimate): 2026-12-19 (start + duration)\nBuyer:
-  gematik GmbH\, Berlin\nIncumbent: Jazzberry Projects GmbH\nAwarded value:
-  EUR 2.0 M\nAward notice: https://ted.europa.eu/en/notice/-/detail/869283-
- 2025
-URL:https://ted.europa.eu/en/notice/-/detail/869283-2025
-END:VEVENT
-BEGIN:VEVENT
-UID:53153-2025@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260620
-DTEND;VALUE=DATE:20260621
-SUMMARY:Watch for re-tender: Digitalisierung von Inhaltsverzeichnissen im R
- ahmen der laufenden Kataloganreicherung der Deutschen Nationalbibliothek
-DESCRIPTION:Contract ends (estimate): 2026-12-20 (start + duration)\nBuyer:
-  Deutsche Nationalbibliothek - Bundesunmittelbare Anstalt des Öffentliche
- n Rechts\, Frankfurt am Main\nIncumbent: newCOMer GmbH\nAwarded value: EUR
-  801 k\nAward notice: https://ted.europa.eu/en/notice/-/detail/53153-2025
-URL:https://ted.europa.eu/en/notice/-/detail/53153-2025
-END:VEVENT
-BEGIN:VEVENT
-UID:75529-2025@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260620
-DTEND;VALUE=DATE:20260621
-SUMMARY:Watch for re-tender: Steuerberatungsleistungen für die Bergische U
- niversität Wuppertal
-DESCRIPTION:Contract ends (estimate): 2026-12-20 (start + duration (unit gu
- essed))\nBuyer: Bergische Universität Wuppertal\, Wuppertal\nIncumbent: P
- ricewaterhouseCoopers GmbH\nAwarded value: EUR 157 k\nAward notice: https:
- //ted.europa.eu/en/notice/-/detail/75529-2025
-URL:https://ted.europa.eu/en/notice/-/detail/75529-2025
-END:VEVENT
-BEGIN:VEVENT
 UID:133741-2025@retender-radar
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20260623
@@ -13939,6 +13887,19 @@ DESCRIPTION:Contract ends (estimate): 2027-11-27 (start + duration)\nBuyer:
 URL:https://ted.europa.eu/en/notice/-/detail/719416-2025
 END:VEVENT
 BEGIN:VEVENT
+UID:887522-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270527
+DTEND;VALUE=DATE:20270528
+SUMMARY:Watch for re-tender: Bekanntmachung vergebener Auftrag: Stellenanze
+ igenmanagement\, ECA-2026-006
+DESCRIPTION:Contract ends (estimate): 2027-11-27 (start + duration)\nBuyer:
+  Bundesdruckerei GmbH\, Berlin\nIncumbent: Personalwerk GmbH\nAwarded valu
+ e: EUR 3.6 M\nFramework agreement\nAward notice: https://ted.europa.eu/en/
+ notice/-/detail/887522-2026
+URL:https://ted.europa.eu/en/notice/-/detail/887522-2026
+END:VEVENT
+BEGIN:VEVENT
 UID:307376-2026@retender-radar
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270528
@@ -19375,6 +19336,19 @@ DESCRIPTION:Contract ends (estimate): 2028-01-31 (end date in notice)\nBuye
  sing GmbH & Co.KG\, uniworks GmbH\nAwarded value: EUR 0\nFramework agreeme
  nt\nAward notice: https://ted.europa.eu/en/notice/-/detail/874758-2026
 URL:https://ted.europa.eu/en/notice/-/detail/874758-2026
+END:VEVENT
+BEGIN:VEVENT
+UID:887692-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270731
+DTEND;VALUE=DATE:20270801
+SUMMARY:Watch for re-tender: Dienstleistungen von Sicherheitsdiensten\, ANK
+ ER Manching-Ingolstadt (MIK und NBS)
+DESCRIPTION:Contract ends (estimate): 2028-01-31 (end date in notice)\nBuye
+ r: Regierung von Oberbayern\, München\nIncumbent: Mardini GmbH\, MS-Siche
+ rheitsdienst Magdeburg GmbH\nAward notice: https://ted.europa.eu/en/notice
+ /-/detail/887692-2026
+URL:https://ted.europa.eu/en/notice/-/detail/887692-2026
 END:VEVENT
 BEGIN:VEVENT
 UID:97155-2024@retender-radar

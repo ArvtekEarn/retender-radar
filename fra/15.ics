@@ -4,34 +4,6 @@ PRODID:-//ArvtekEarn//Re-tender Radar//EN
 CALSCALE:GREGORIAN
 X-WR-CALNAME:Re-tender Radar: Food\, beverages and tobacco (France)
 BEGIN:VEVENT
-UID:13648-2026@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260619
-DTEND;VALUE=DATE:20260620
-SUMMARY:Watch for re-tender: Fourniture de boissons destinées aux établis
- sements de la restauration municipale et au CCAS de Puteaux\, au Centre de
-  Vacances et au Village Vacances de la Résidence des 3 Hameaux
-DESCRIPTION:Contract ends (estimate): 2026-12-19 (start + duration)\nBuyer:
-  Ville de Puteaux / Centre Communal Action Sociale\, PUTEAUX / Puteaux\nIn
- cumbent: ROUQUETTE\, LAPLACE\nAwarded value: EUR 280 k\nFramework agreemen
- t\nAward notice: https://ted.europa.eu/en/notice/-/detail/13648-2026
-URL:https://ted.europa.eu/en/notice/-/detail/13648-2026
-END:VEVENT
-BEGIN:VEVENT
-UID:42482-2026@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260619
-DTEND;VALUE=DATE:20260620
-SUMMARY:Watch for re-tender: Fourniture et livraison de produits alimentair
- es destinés au Centre de Vacances l'Hôtel Le Crêt du Loup à La Clusaz 
- (Haute-Savoie)
-DESCRIPTION:Contract ends (estimate): 2026-12-19 (start + duration)\nBuyer:
-  Ville de Puteaux\, PUTEAUX\nIncumbent: SYSCO FRANCE\, POMONA TERRE AZUR S
- AVOIE\, TRANSGOURMET ALPES\nAwarded value: EUR 180 k\nFramework agreement\
- nAward notice: https://ted.europa.eu/en/notice/-/detail/42482-2026
-URL:https://ted.europa.eu/en/notice/-/detail/42482-2026
-END:VEVENT
-BEGIN:VEVENT
 UID:184919-2026@retender-radar
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20260622
@@ -2843,6 +2815,19 @@ DESCRIPTION:Contract ends (estimate): 2027-12-31 (end date in notice)\nBuye
 URL:https://ted.europa.eu/en/notice/-/detail/876813-2026
 END:VEVENT
 BEGIN:VEVENT
+UID:885420-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270701
+DTEND;VALUE=DATE:20270702
+SUMMARY:Watch for re-tender: Fourniture de repas pour l'EHPAD Au Grand Coeu
+ r du Centre Intercommunal d'Actions Sociales Ambert Livradois Forez
+DESCRIPTION:Contract ends (estimate): 2027-12-31 (end date in notice)\nBuye
+ r: Centre Intercommunal d'Action Sociale\, Ambert\nIncumbent: CENTRE HOSPI
+ TALIER D'AMBERT\nAwarded value: EUR 97 k\nFramework agreement\nAward notic
+ e: https://ted.europa.eu/en/notice/-/detail/885420-2026
+URL:https://ted.europa.eu/en/notice/-/detail/885420-2026
+END:VEVENT
+BEGIN:VEVENT
 UID:54610-2026@retender-radar
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270701
@@ -2911,6 +2896,20 @@ DESCRIPTION:Contract ends (estimate): 2028-01-01 (start + duration)\nBuyer:
   value: EUR 420 k\nFramework agreement\nAward notice: https://ted.europa.e
  u/en/notice/-/detail/846818-2026
 URL:https://ted.europa.eu/en/notice/-/detail/846818-2026
+END:VEVENT
+BEGIN:VEVENT
+UID:887326-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270701
+DTEND;VALUE=DATE:20270702
+SUMMARY:Watch for re-tender: Accord-cadre de fourniture et livraison de rep
+ as en liaison froide\, pour les personnes âgées ou présentant un handic
+ ap\, pour la Communauté de Communes Gally-Mauldre (78)
+DESCRIPTION:Contract ends (estimate): 2028-01-01 (start + duration)\nBuyer:
+  Communauté de communes Gally Mauldre\, Feucherolles\nIncumbent: SAVEURS 
+ ET VIE\nAwarded value: EUR 600 k\nAward notice: https://ted.europa.eu/en/n
+ otice/-/detail/887326-2026
+URL:https://ted.europa.eu/en/notice/-/detail/887326-2026
 END:VEVENT
 BEGIN:VEVENT
 UID:96506-2026@retender-radar
