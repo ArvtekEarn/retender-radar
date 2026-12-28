@@ -4,33 +4,6 @@ PRODID:-//ArvtekEarn//Re-tender Radar//EN
 CALSCALE:GREGORIAN
 X-WR-CALNAME:Re-tender Radar: Printed matter (France)
 BEGIN:VEVENT
-UID:35741-2026@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260623
-DTEND;VALUE=DATE:20260624
-SUMMARY:Watch for re-tender: Fourniture de livres pour le réseau des bibli
- othèques de la Communauté d’agglomération Saumur Val de Loire
-DESCRIPTION:Contract ends (estimate): 2026-12-23 (start + duration)\nBuyer:
-  Communauté d'agglomération Saumur Val de Loire (49)\, Saumur Cedex\nInc
- umbent: ALIZE-SFL\nAwarded value: EUR 1.1 M\nFramework agreement\nAward no
- tice: https://ted.europa.eu/en/notice/-/detail/35741-2026
-URL:https://ted.europa.eu/en/notice/-/detail/35741-2026
-END:VEVENT
-BEGIN:VEVENT
-UID:355172-2026@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260624
-DTEND;VALUE=DATE:20260625
-SUMMARY:Watch for re-tender: Achats de livres pour le département de la Dr
- ôme : les cinq sites de la médiathèque départementale - 2026-2029
-DESCRIPTION:Contract ends (estimate): 2026-12-24 (start + duration)\nBuyer:
-  Département de la Drôme\, Valence\nIncumbent: LIBRAIRIE ARTHAUD\, DECIT
- RE\, Librairie Au Détour des mots\, MOMIE GRENOBLE\nAwarded value: EUR 87
- 5 k\nFramework agreement\nAward notice: https://ted.europa.eu/en/notice/-/
- detail/355172-2026
-URL:https://ted.europa.eu/en/notice/-/detail/355172-2026
-END:VEVENT
-BEGIN:VEVENT
 UID:306779-2026@retender-radar
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20260701

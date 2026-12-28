@@ -3636,4 +3636,18 @@ DESCRIPTION:Contract ends (estimate): 2028-06-19 (start + duration)\nBuyer:
  tps://ted.europa.eu/en/notice/-/detail/468379-2024
 URL:https://ted.europa.eu/en/notice/-/detail/468379-2024
 END:VEVENT
+BEGIN:VEVENT
+UID:544948-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20271223
+DTEND;VALUE=DATE:20271224
+SUMMARY:Watch for re-tender: 81322138-Apoyo técnico en los sectores de gob
+ ernanza climática\, conservación de la biodiversidad y bosques y finanza
+ s sostenibles
+DESCRIPTION:Contract ends (estimate): 2028-06-23 (start + duration)\nBuyer:
+  Deutsche Gesellschaft für Internationale Zusammenarbeit (GIZ) GmbH\, Esc
+ hborn\nIncumbent: ECO Consult GmbH & Co KG\nAwarded value: EUR 1.2 M\nAwar
+ d notice: https://ted.europa.eu/en/notice/-/detail/544948-2026
+URL:https://ted.europa.eu/en/notice/-/detail/544948-2026
+END:VEVENT
 END:VCALENDAR

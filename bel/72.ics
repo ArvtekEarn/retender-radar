@@ -4,55 +4,6 @@ PRODID:-//ArvtekEarn//Re-tender Radar//EN
 CALSCALE:GREGORIAN
 X-WR-CALNAME:Re-tender Radar: IT services (Belgium)
 BEGIN:VEVENT
-UID:385820-2025@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260621
-DTEND;VALUE=DATE:20260622
-SUMMARY:Watch for re-tender: Marché pluriannuel (60 mois) pour des service
- s concernant la gestion des Safety Data Sheets et services afférents
-DESCRIPTION:Contract ends (estimate): 2026-12-21 (start + duration)\nBuyer:
-  Ministère de la Défense\, Evere\nIncumbent: Lisam Systems SA\nAwarded v
- alue: EUR 1.1 M\nAward notice: https://ted.europa.eu/en/notice/-/detail/38
- 5820-2025
-URL:https://ted.europa.eu/en/notice/-/detail/385820-2025
-END:VEVENT
-BEGIN:VEVENT
-UID:477555-2025@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260621
-DTEND;VALUE=DATE:20260622
-SUMMARY:Watch for re-tender: SUPPORT ET MAINTENANCE SAN
-DESCRIPTION:Contract ends (estimate): 2026-12-21 (end date in notice)\nBuye
- r: HUmani SC\, Charleroi\nIncumbent: GROUPEMENT PROXIMUS S.A-PROXIMUS NXT 
- IT N.V\nAwarded value: EUR 724 k\nAward notice: https://ted.europa.eu/en/n
- otice/-/detail/477555-2025
-URL:https://ted.europa.eu/en/notice/-/detail/477555-2025
-END:VEVENT
-BEGIN:VEVENT
-UID:255199-2025@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260622
-DTEND;VALUE=DATE:20260623
-SUMMARY:Watch for re-tender: Services e-Invoicing Continuity
-DESCRIPTION:Contract ends (estimate): 2026-12-22 (start + duration)\nBuyer:
-  SERVICE PUBLIC FÉDÉRAL STRATÉGIE ET APPUI\, Bruxelles\nIncumbent: Trad
- eshift Belgium\nAward notice: https://ted.europa.eu/en/notice/-/detail/255
- 199-2025
-URL:https://ted.europa.eu/en/notice/-/detail/255199-2025
-END:VEVENT
-BEGIN:VEVENT
-UID:255813-2025@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260622
-DTEND;VALUE=DATE:20260623
-SUMMARY:Watch for re-tender: Hermes continuity
-DESCRIPTION:Contract ends (estimate): 2026-12-22 (start + duration)\nBuyer:
-  SERVICE PUBLIC FÉDÉRAL STRATÉGIE ET APPUI\, Brussel\nIncumbent: Ixor\n
- Awarded value: EUR 688 k\nAward notice: https://ted.europa.eu/en/notice/-/
- detail/255813-2025
-URL:https://ted.europa.eu/en/notice/-/detail/255813-2025
-END:VEVENT
-BEGIN:VEVENT
 UID:14049-2026@retender-radar
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20260701
@@ -1282,6 +1233,19 @@ DESCRIPTION:Contract ends (estimate): 2027-12-16 (start + duration (unit gu
  essed))\nBuyer: Ministère de la Défense\, Evere\nIncumbent: PTV Group B.
  V.\nAward notice: https://ted.europa.eu/en/notice/-/detail/444139-2024
 URL:https://ted.europa.eu/en/notice/-/detail/444139-2024
+END:VEVENT
+BEGIN:VEVENT
+UID:897462-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270616
+DTEND;VALUE=DATE:20270617
+SUMMARY:Watch for re-tender: AWV/OND/2026/1_Leveren\, installeren en exploi
+ teren van een strooimanagementsysteem voor gladheidsbestrijding
+DESCRIPTION:Contract ends (estimate): 2027-12-16 (start + duration)\nBuyer:
+  Vlaamse Overheid\, Brussel\nIncumbent: SaberTask LDA\nAwarded value: EUR 
+ 1.7 M\nFramework agreement\nAward notice: https://ted.europa.eu/en/notice/
+ -/detail/897462-2026
+URL:https://ted.europa.eu/en/notice/-/detail/897462-2026
 END:VEVENT
 BEGIN:VEVENT
 UID:666393-2023@retender-radar

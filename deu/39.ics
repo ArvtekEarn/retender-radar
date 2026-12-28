@@ -5,45 +5,6 @@ CALSCALE:GREGORIAN
 X-WR-CALNAME:Re-tender Radar: Furniture and furnishings\, cleaning products
   (Germany)
 BEGIN:VEVENT
-UID:441427-2026@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260622
-DTEND;VALUE=DATE:20260623
-SUMMARY:Watch for re-tender: Ausstellungsbau und Grafik für die Dauerausst
- ellung des Salinemsuseums
-DESCRIPTION:Contract ends (estimate): 2026-12-22 (end date in notice)\nBuye
- r: Team Vergabe Lieferungen/Dienstleistungen\, Halle (Saale)\nIncumbent: K
- örling Interiors GmbH & Co. KG\nAward notice: https://ted.europa.eu/en/no
- tice/-/detail/441427-2026
-URL:https://ted.europa.eu/en/notice/-/detail/441427-2026
-END:VEVENT
-BEGIN:VEVENT
-UID:498239-2026@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260623
-DTEND;VALUE=DATE:20260624
-SUMMARY:Watch for re-tender: Neubau Mehrzweckgebäude in Krauschwitz Los 60
- 1 Lose Möbel
-DESCRIPTION:Contract ends (estimate): 2026-12-23 (end date in notice)\nBuye
- r: Gemeinde Krauschwitz i.d. O.L.\, Krauschwitz i.d. O.L.\nIncumbent: Kusc
- h + Co DK Sachsen\nAward notice: https://ted.europa.eu/en/notice/-/detail/
- 498239-2026
-URL:https://ted.europa.eu/en/notice/-/detail/498239-2026
-END:VEVENT
-BEGIN:VEVENT
-UID:832436-2026@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260626
-DTEND;VALUE=DATE:20260627
-SUMMARY:Watch for re-tender: Lieferung Mobiliar STARTer Kita Hibernia
-DESCRIPTION:Contract ends (estimate): 2026-12-26 (start + duration)\nBuyer:
-  Stadt Recklinghausen\, Recklinghausen\nIncumbent: RESCH Möbelwerkstätte
- n GmbH\, Berthold Widmaier GmbH & Co. KG\, Lieblingsshop GmbH\nAwarded val
- ue: EUR 4\nAward notice: https://ted.europa.eu/en/notice/-/detail/832436-2
- 026
-URL:https://ted.europa.eu/en/notice/-/detail/832436-2026
-END:VEVENT
-BEGIN:VEVENT
 UID:118225-2026@retender-radar
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20260701
@@ -706,6 +667,34 @@ DESCRIPTION:Contract ends (estimate): 2026-12-31 (end date in notice)\nBuye
  nger & Sailer GmbH\nAwarded value: EUR 360 k\nFramework agreement\nAward n
  otice: https://ted.europa.eu/en/notice/-/detail/86793-2026
 URL:https://ted.europa.eu/en/notice/-/detail/86793-2026
+END:VEVENT
+BEGIN:VEVENT
+UID:891325-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20260701
+DTEND;VALUE=DATE:20260702
+SUMMARY:Watch for re-tender: Hamburger Institut für Berufliche Bildung (HI
+ BB): Campus Ausschläger Weg der BS 12 - Möbelausschreibung Los 7
+DESCRIPTION:Contract ends (estimate): 2026-12-31 (end date in notice)\nBuye
+ r: Freie und Hansestadt Hamburg - Hamburger Institut für Berufliche Bildu
+ ng (HIBB)\, Hamburg\nIncumbent: Büromöbel-Abholmarkt Müller GmbH\nAward
+ ed value: EUR 1\nAward notice: https://ted.europa.eu/en/notice/-/detail/89
+ 1325-2026
+URL:https://ted.europa.eu/en/notice/-/detail/891325-2026
+END:VEVENT
+BEGIN:VEVENT
+UID:891756-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20260701
+DTEND;VALUE=DATE:20260702
+SUMMARY:Watch for re-tender: Hamburger Institut für Berufliche Bildung (HI
+ BB): Campus Ausschläger Weg der BS 12 - Möbelausschreibung Los 6
+DESCRIPTION:Contract ends (estimate): 2026-12-31 (end date in notice)\nBuye
+ r: Freie und Hansestadt Hamburg - Hamburger Institut für Berufliche Bildu
+ ng (HIBB)\, Hamburg\nIncumbent: gärtner Büro und Wohnen GmbH\nAwarded va
+ lue: EUR 1\nAward notice: https://ted.europa.eu/en/notice/-/detail/891756-
+ 2026
+URL:https://ted.europa.eu/en/notice/-/detail/891756-2026
 END:VEVENT
 BEGIN:VEVENT
 UID:91720-2025@retender-radar
@@ -1528,6 +1517,18 @@ DESCRIPTION:Contract ends (estimate): 2027-03-15 (end date in notice)\nBuye
  ed value: EUR 603 k\nAward notice: https://ted.europa.eu/en/notice/-/detai
  l/858272-2026
 URL:https://ted.europa.eu/en/notice/-/detail/858272-2026
+END:VEVENT
+BEGIN:VEVENT
+UID:898084-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20260915
+DTEND;VALUE=DATE:20260916
+SUMMARY:Watch for re-tender: Möbel IT-Stelle Hessische Justiz
+DESCRIPTION:Contract ends (estimate): 2027-03-15 (end date in notice)\nBuye
+ r: Land Hessen\, vertreten durch das Hessische Competence Center -Beschaff
+ ungen-\, Wiesbaden\nIncumbent: Knürr GmbH\nAward notice: https://ted.euro
+ pa.eu/en/notice/-/detail/898084-2026
+URL:https://ted.europa.eu/en/notice/-/detail/898084-2026
 END:VEVENT
 BEGIN:VEVENT
 UID:737421-2026@retender-radar
@@ -2459,6 +2460,19 @@ DESCRIPTION:Contract ends (estimate): 2027-07-16 (end date in notice)\nBuye
 URL:https://ted.europa.eu/en/notice/-/detail/853833-2026
 END:VEVENT
 BEGIN:VEVENT
+UID:903296-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270116
+DTEND;VALUE=DATE:20270117
+SUMMARY:Watch for re-tender: Kulturanum neu gestimmt - Los 61 Möbel und Au
+ sstattung
+DESCRIPTION:Contract ends (estimate): 2027-07-16 (end date in notice)\nBuye
+ r: Stadtverwaltung Jena\, Jena\nIncumbent: VS Vereinigte Spezialmöbelfabr
+ iken GmbH & Co. KG\nAwarded value: EUR 436 k\nAward notice: https://ted.eu
+ ropa.eu/en/notice/-/detail/903296-2026
+URL:https://ted.europa.eu/en/notice/-/detail/903296-2026
+END:VEVENT
+BEGIN:VEVENT
 UID:156681-2026@retender-radar
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270120
@@ -2470,6 +2484,19 @@ DESCRIPTION:Contract ends (estimate): 2027-07-20 (end date in notice)\nBuye
  chen\nIncumbent: ELHA-SERVICE GmbH\nAwarded value: EUR 1\nFramework agreem
  ent\nAward notice: https://ted.europa.eu/en/notice/-/detail/156681-2026
 URL:https://ted.europa.eu/en/notice/-/detail/156681-2026
+END:VEVENT
+BEGIN:VEVENT
+UID:895577-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270120
+DTEND;VALUE=DATE:20270121
+SUMMARY:Watch for re-tender: Erstausstattung schwer entflammbarer Bettwäsc
+ he
+DESCRIPTION:Contract ends (estimate): 2027-07-20 (end date in notice)\nBuye
+ r: LVR-Klinik Bedburg-Hau\, Bedburg-Hau\nIncumbent: Greve & Co. KG\nAwarde
+ d value: EUR 436 k\nAward notice: https://ted.europa.eu/en/notice/-/detail
+ /895577-2026
+URL:https://ted.europa.eu/en/notice/-/detail/895577-2026
 END:VEVENT
 BEGIN:VEVENT
 UID:527372-2026@retender-radar
@@ -2848,6 +2875,18 @@ DESCRIPTION:Contract ends (estimate): 2027-08-19 (start + duration)\nBuyer:
  ork agreement\nAward notice: https://ted.europa.eu/en/notice/-/detail/5442
  28-2025
 URL:https://ted.europa.eu/en/notice/-/detail/544228-2025
+END:VEVENT
+BEGIN:VEVENT
+UID:898618-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270225
+DTEND;VALUE=DATE:20270226
+SUMMARY:Watch for re-tender: Universalprüfgerät
+DESCRIPTION:Contract ends (estimate): 2027-08-25 (end date in notice)\nBuye
+ r: Stadt Erlangen - Zentrale Vergabestelle\, Erlangen\nIncumbent: ZwickRoe
+ ll GmbH & Co. KG\nAwarded value: EUR 47 k\nAward notice: https://ted.europ
+ a.eu/en/notice/-/detail/898618-2026
+URL:https://ted.europa.eu/en/notice/-/detail/898618-2026
 END:VEVENT
 BEGIN:VEVENT
 UID:438727-2026@retender-radar
@@ -5435,5 +5474,19 @@ DESCRIPTION:Contract ends (estimate): 2028-06-14 (end date in notice)\nBuye
  KG\nAwarded value: EUR 145 k\nFramework agreement\nAward notice: https://t
  ed.europa.eu/en/notice/-/detail/414784-2026
 URL:https://ted.europa.eu/en/notice/-/detail/414784-2026
+END:VEVENT
+BEGIN:VEVENT
+UID:446966-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20271226
+DTEND;VALUE=DATE:20271227
+SUMMARY:Watch for re-tender: RV Unterkunftsmöbel für Bildungseinrichtunge
+ n
+DESCRIPTION:Contract ends (estimate): 2028-06-26 (start + duration)\nBuyer:
+  Generalzolldirektion Zentrale Beschaffungsstelle der Bundesfinanzverwaltu
+ ng\, Freiburg\nIncumbent: Watermann Objekteinrichtungen GmbH\nAwarded valu
+ e: EUR 1\nFramework agreement\nAward notice: https://ted.europa.eu/en/noti
+ ce/-/detail/446966-2026
+URL:https://ted.europa.eu/en/notice/-/detail/446966-2026
 END:VEVENT
 END:VCALENDAR

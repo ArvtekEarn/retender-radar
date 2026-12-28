@@ -5,19 +5,6 @@ CALSCALE:GREGORIAN
 X-WR-CALNAME:Re-tender Radar: Supporting transport services\, travel agenci
  es (Germany)
 BEGIN:VEVENT
-UID:8694-2026@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260622
-DTEND;VALUE=DATE:20260623
-SUMMARY:Watch for re-tender: 2025-36 Lager-\, Kommissionierungs- und Versan
- ddienstleistung
-DESCRIPTION:Contract ends (estimate): 2026-12-22 (start + duration)\nBuyer:
-  Berufsgenossenschaft für Gesundheitsdienst und Wohlfahrtspflege (BGW)\, 
- Hamburg\nIncumbent: IBRo Versandservice GmbH\nAwarded value: EUR 2.1 M\nAw
- ard notice: https://ted.europa.eu/en/notice/-/detail/8694-2026
-URL:https://ted.europa.eu/en/notice/-/detail/8694-2026
-END:VEVENT
-BEGIN:VEVENT
 UID:248282-2026@retender-radar
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20260701
@@ -971,6 +958,21 @@ DESCRIPTION:Contract ends (estimate): 2028-03-31 (end date in notice)\nBuye
  e Magdeburg GmbH\nFramework agreement\nAward notice: https://ted.europa.eu
  /en/notice/-/detail/700354-2024
 URL:https://ted.europa.eu/en/notice/-/detail/700354-2024
+END:VEVENT
+BEGIN:VEVENT
+UID:901629-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20271001
+DTEND;VALUE=DATE:20271002
+SUMMARY:Watch for re-tender: Anmietung von insgesamt 4 Wasserfahrzeugen mit
+  Eisbrechereigenschaft inklusive der erforderlichen Mindestbesatzungen und
+  Ersatzpersonal für die Wintersaisons 2026 / 2027 und 2027 
+DESCRIPTION:Contract ends (estimate): 2028-03-31 (end date in notice)\nBuye
+ r: Wasserstraßen- und Schifffahrtsamt Mittellandkanal / Elbe-Seitenkanal\
+ , Braunschweig\nIncumbent: Classic Charter GmbH\, WD Techniek - Willem Dor
+ resteijn\nAwarded value: EUR 0\nAward notice: https://ted.europa.eu/en/not
+ ice/-/detail/901629-2026
+URL:https://ted.europa.eu/en/notice/-/detail/901629-2026
 END:VEVENT
 BEGIN:VEVENT
 UID:126022-2025@retender-radar

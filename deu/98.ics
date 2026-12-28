@@ -589,6 +589,19 @@ DESCRIPTION:Contract ends (estimate): 2027-02-26 (end date in notice)\nBuye
 URL:https://ted.europa.eu/en/notice/-/detail/575824-2026
 END:VEVENT
 BEGIN:VEVENT
+UID:893259-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20260826
+DTEND;VALUE=DATE:20260827
+SUMMARY:Watch for re-tender: Umzugsdienstleistungen für das Finanzamt Stad
+ e
+DESCRIPTION:Contract ends (estimate): 2027-02-26 (end date in notice)\nBuye
+ r: Finanzamt Stade\, Stade\nIncumbent: Grohmann Logistik GmbH\nAwarded val
+ ue: EUR 240 k\nAward notice: https://ted.europa.eu/en/notice/-/detail/8932
+ 59-2026
+URL:https://ted.europa.eu/en/notice/-/detail/893259-2026
+END:VEVENT
+BEGIN:VEVENT
 UID:191691-2025@retender-radar
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20260828
@@ -1889,6 +1902,19 @@ DESCRIPTION:Contract ends (estimate): 2027-10-06 (start + duration)\nBuyer:
 URL:https://ted.europa.eu/en/notice/-/detail/767058-2026
 END:VEVENT
 BEGIN:VEVENT
+UID:902528-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270412
+DTEND;VALUE=DATE:20270413
+SUMMARY:Watch for re-tender: Ganztagsbetreuung für sieben Schulen in Neust
+ adt am Rübenberge
+DESCRIPTION:Contract ends (estimate): 2027-10-12 (start + duration)\nBuyer:
+  Stadt Neustadt am Rübenberge\, Neustadt am Rübenberge\nIncumbent: TSV N
+ eustadt von 1862 e.V.\nAward notice: https://ted.europa.eu/en/notice/-/det
+ ail/902528-2026
+URL:https://ted.europa.eu/en/notice/-/detail/902528-2026
+END:VEVENT
+BEGIN:VEVENT
 UID:771418-2025@retender-radar
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270424
@@ -2947,6 +2973,23 @@ DESCRIPTION:Contract ends (estimate): 2027-12-31 (end date in notice)\nBuye
  ded value: EUR 84 k\nAward notice: https://ted.europa.eu/en/notice/-/detai
  l/881817-2026
 URL:https://ted.europa.eu/en/notice/-/detail/881817-2026
+END:VEVENT
+BEGIN:VEVENT
+UID:890866-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270701
+DTEND;VALUE=DATE:20270702
+SUMMARY:Watch for re-tender: Fachgerechte/r Bergung\, Transport und Aufbewa
+ hrung von sichergestellten Leichen/-teilen bei Maßnahmen der Polizei im R
+ ahmen der Strafverfolgung
+DESCRIPTION:Contract ends (estimate): 2027-12-31 (end date in notice)\nBuye
+ r: Landesamt für innere Verwaltung M-V\, Abteilung Beschaffung/Dienstleis
+ tungen\, Schwerin\nIncumbent: Ribnitz-Damgartener Bestattungshaus Rehberg\
+ , ERTEL Beerdigungs-Institut KG\, Bestattungshaus Ehlert ZNL Trauerkultur 
+ MV GmbH\, Schweriner Bestattungshaus Mehl GmbH\, Bestattungen Scheffel\nAw
+ arded value: EUR 726 k\nFramework agreement\nAward notice: https://ted.eur
+ opa.eu/en/notice/-/detail/890866-2026
+URL:https://ted.europa.eu/en/notice/-/detail/890866-2026
 END:VEVENT
 BEGIN:VEVENT
 UID:96034-2024@retender-radar

@@ -512,6 +512,20 @@ DESCRIPTION:Contract ends (estimate): 2027-08-06 (start + duration (unit gu
 URL:https://ted.europa.eu/en/notice/-/detail/699823-2024
 END:VEVENT
 BEGIN:VEVENT
+UID:894220-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270207
+DTEND;VALUE=DATE:20270208
+SUMMARY:Watch for re-tender: Fourniture et livraison de bois de chauffage d
+ ans le cadre d'un groupement de commandes coordonné par le Département d
+ e l'Aveyron (3 lots)
+DESCRIPTION:Contract ends (estimate): 2027-08-07 (start + duration)\nBuyer:
+  DEPARTEMENT DE L'AVEYRON (CD12)\, RODEZ\nIncumbent: SYCO\, EI ETA TROUCHE
+  YVES\nAwarded value: EUR 600 k\nFramework agreement\nAward notice: https:
+ //ted.europa.eu/en/notice/-/detail/894220-2026
+URL:https://ted.europa.eu/en/notice/-/detail/894220-2026
+END:VEVENT
+BEGIN:VEVENT
 UID:629874-2026@retender-radar
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270224
@@ -630,6 +644,18 @@ DESCRIPTION:Contract ends (estimate): 2027-12-01 (start + duration)\nBuyer:
  e: EUR 420 k\nFramework agreement\nAward notice: https://ted.europa.eu/en/
  notice/-/detail/762874-2026
 URL:https://ted.europa.eu/en/notice/-/detail/762874-2026
+END:VEVENT
+BEGIN:VEVENT
+UID:900686-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270622
+DTEND;VALUE=DATE:20270623
+SUMMARY:Watch for re-tender: Achat de végétaux
+DESCRIPTION:Contract ends (estimate): 2027-12-22 (start + duration)\nBuyer:
+  Ville de Loos\, LOOS\nIncumbent: HORTI-FLANDRE SOC\, CEDPH\, LHERMITTE FR
+ ERES\, COBALYS\nAwarded value: EUR 80 k\nFramework agreement\nAward notice
+ : https://ted.europa.eu/en/notice/-/detail/900686-2026
+URL:https://ted.europa.eu/en/notice/-/detail/900686-2026
 END:VEVENT
 BEGIN:VEVENT
 UID:796295-2024@retender-radar

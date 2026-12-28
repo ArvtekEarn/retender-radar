@@ -1466,4 +1466,30 @@ DESCRIPTION:Contract ends (estimate): 2028-06-17 (start + duration)\nBuyer:
  ail/450877-2024
 URL:https://ted.europa.eu/en/notice/-/detail/450877-2024
 END:VEVENT
+BEGIN:VEVENT
+UID:380383-2024@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20271225
+DTEND;VALUE=DATE:20271226
+SUMMARY:Watch for re-tender: Monitoren\, telefoons\, headsets
+DESCRIPTION:Contract ends (estimate): 2028-06-25 (start + duration (unit gu
+ essed))\nBuyer: Stichting voor Educatie en Beroepsonderwijs Zadkine\, ROTT
+ ERDAM\nIncumbent: Socia B.V.\nAwarded value: EUR 1\nAward notice: https://
+ ted.europa.eu/en/notice/-/detail/380383-2024
+URL:https://ted.europa.eu/en/notice/-/detail/380383-2024
+END:VEVENT
+BEGIN:VEVENT
+UID:383808-2024@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20271226
+DTEND;VALUE=DATE:20271227
+SUMMARY:Watch for re-tender: Europese aanbesteding ICT-hardware en touchscr
+ eens
+DESCRIPTION:Contract ends (estimate): 2028-06-26 (start + duration (unit gu
+ essed))\nBuyer: Stichting voor Algemeen Toegankelijk Onderwijs Eindhoven e
+ .o.\, EINDHOVEN\nIncumbent: Bechtle B.V.\, Prowise\nAwarded value: EUR 4.1
+  M\nFramework agreement\nAward notice: https://ted.europa.eu/en/notice/-/d
+ etail/383808-2024
+URL:https://ted.europa.eu/en/notice/-/detail/383808-2024
+END:VEVENT
 END:VCALENDAR

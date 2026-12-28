@@ -4,60 +4,6 @@ PRODID:-//ArvtekEarn//Re-tender Radar//EN
 CALSCALE:GREGORIAN
 X-WR-CALNAME:Re-tender Radar: Office and computing machinery (France)
 BEGIN:VEVENT
-UID:74102-2026@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260622
-DTEND;VALUE=DATE:20260623
-SUMMARY:Watch for re-tender: Emission et fourniture de titres-restaurant
-DESCRIPTION:Contract ends (estimate): 2026-12-22 (start + duration)\nBuyer:
-  Communauté d'Agglomération de Vesoul (70)\, Vesoul\nIncumbent: PLUXEE F
- RANCE\nAwarded value: EUR 2.8 M\nFramework agreement\nAward notice: https:
- //ted.europa.eu/en/notice/-/detail/74102-2026
-URL:https://ted.europa.eu/en/notice/-/detail/74102-2026
-END:VEVENT
-BEGIN:VEVENT
-UID:469694-2026@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260623
-DTEND;VALUE=DATE:20260624
-SUMMARY:Watch for re-tender: Fourniture de matériels informatiques\, rése
- aux et téléphoniques liés aux postes de travail et réalisation de pres
- tations de service IT (Information Technology)
-DESCRIPTION:Contract ends (estimate): 2026-12-23 (start + duration)\nBuyer:
-  CA PORNIC AGGLO PAYS DE RETZ / COMMUNE DE PORNIC / Centre Communal d'Acti
- on Social de Pornic\, PORNIC / PORNIC / PORNIC\nIncumbent: APS SOLUTIONS I
- NFORMATIQUES\, SARL PRINTERREA\nAwarded value: EUR 2.0 M\nFramework agreem
- ent\nAward notice: https://ted.europa.eu/en/notice/-/detail/469694-2026
-URL:https://ted.europa.eu/en/notice/-/detail/469694-2026
-END:VEVENT
-BEGIN:VEVENT
-UID:7055-2026@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260623
-DTEND;VALUE=DATE:20260624
-SUMMARY:Watch for re-tender: Fourniture et livraison de petites fournitures
-  administratives
-DESCRIPTION:Contract ends (estimate): 2026-12-23 (start + duration)\nBuyer:
-  Agglomération du Gard Rhodanien (30)\, Bagnols sur Cèze\nIncumbent: LAC
- OSTE\nAwarded value: EUR 480 k\nFramework agreement\nAward notice: https:/
- /ted.europa.eu/en/notice/-/detail/7055-2026
-URL:https://ted.europa.eu/en/notice/-/detail/7055-2026
-END:VEVENT
-BEGIN:VEVENT
-UID:356632-2026@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260626
-DTEND;VALUE=DATE:20260627
-SUMMARY:Watch for re-tender: FOURNITURE DE CARTES ACCREDITIVES MULTI ENSEIG
- NES POUR L’ACHAT DE CARBURANT ET PRESTATIONS ASSOCIEES POUR LA CCI DE LY
- ON SAINT-ETIENNE ROANNE
-DESCRIPTION:Contract ends (estimate): 2026-12-26 (start + duration)\nBuyer:
-  CCI LYON METROPOLE Saint-Etienne Roanne\, LYON\nIncumbent: SAS GREENWAY\n
- Awarded value: EUR 440 k\nFramework agreement\nAward notice: https://ted.e
- uropa.eu/en/notice/-/detail/356632-2026
-URL:https://ted.europa.eu/en/notice/-/detail/356632-2026
-END:VEVENT
-BEGIN:VEVENT
 UID:228878-2024@retender-radar
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20260630
@@ -2486,6 +2432,20 @@ DESCRIPTION:Contract ends (estimate): 2027-11-21 (end date in notice)\nBuye
 URL:https://ted.europa.eu/en/notice/-/detail/713764-2024
 END:VEVENT
 BEGIN:VEVENT
+UID:902810-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270523
+DTEND;VALUE=DATE:20270524
+SUMMARY:Watch for re-tender: Acquisition de cartes accréditives et distrib
+ ution de carburants pour la Communauté d'Agglomération Privas Centre Ard
+ èche (CAPCA) et le Centre Intercommunal d'Action Sociale (CIAS
+DESCRIPTION:Contract ends (estimate): 2027-11-23 (start + duration)\nBuyer:
+  Communauté d'agglomération Privas Centre Ardèche\, Privas\nIncumbent: 
+ MOONGROUP\nAwarded value: EUR 560 k\nFramework agreement\nAward notice: ht
+ tps://ted.europa.eu/en/notice/-/detail/902810-2026
+URL:https://ted.europa.eu/en/notice/-/detail/902810-2026
+END:VEVENT
+BEGIN:VEVENT
 UID:857907-2025@retender-radar
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270524
@@ -2852,6 +2812,19 @@ DESCRIPTION:Contract ends (estimate): 2028-01-01 (start + duration)\nBuyer:
 URL:https://ted.europa.eu/en/notice/-/detail/856898-2026
 END:VEVENT
 BEGIN:VEVENT
+UID:903311-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270701
+DTEND;VALUE=DATE:20270702
+SUMMARY:Watch for re-tender: FOURNITURE ET LIVRAISON DE TITRES RESTAURANT P
+ OUR LA COMMUNE DE SAINT-CYR-EN-VAL (45590)
+DESCRIPTION:Contract ends (estimate): 2028-01-01 (start + duration)\nBuyer:
+  Ville de Saint-Cyr-en-Val\, Saint Cyr en Val\nIncumbent: SWILE\nAwarded v
+ alue: EUR 640 k\nFramework agreement\nAward notice: https://ted.europa.eu/
+ en/notice/-/detail/903311-2026
+URL:https://ted.europa.eu/en/notice/-/detail/903311-2026
+END:VEVENT
+BEGIN:VEVENT
 UID:9515-2025@retender-radar
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270701
@@ -2914,6 +2887,19 @@ DESCRIPTION:Contract ends (estimate): 2028-01-03 (start + duration)\nBuyer:
  agreement\nAward notice: https://ted.europa.eu/en/notice/-/detail/89362-20
  24
 URL:https://ted.europa.eu/en/notice/-/detail/89362-2024
+END:VEVENT
+BEGIN:VEVENT
+UID:904524-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270703
+DTEND;VALUE=DATE:20270704
+SUMMARY:Watch for re-tender: Achat et livraison de fournitures de bureau et
+  de papier reprographie
+DESCRIPTION:Contract ends (estimate): 2028-01-03 (end date in notice)\nBuye
+ r: Communauté d'agglomération Evreux Portes Normandie\, Evreux\nIncumben
+ t: FIDUCIAL BUREAUTIQUE\nAwarded value: EUR 400 k\nFramework agreement\nAw
+ ard notice: https://ted.europa.eu/en/notice/-/detail/904524-2026
+URL:https://ted.europa.eu/en/notice/-/detail/904524-2026
 END:VEVENT
 BEGIN:VEVENT
 UID:231454-2024@retender-radar
@@ -3625,5 +3611,31 @@ DESCRIPTION:Contract ends (estimate): 2028-06-17 (start + duration)\nBuyer:
  ramework agreement\nAward notice: https://ted.europa.eu/en/notice/-/detail
  /308288-2024
 URL:https://ted.europa.eu/en/notice/-/detail/308288-2024
+END:VEVENT
+BEGIN:VEVENT
+UID:460307-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20271222
+DTEND;VALUE=DATE:20271223
+SUMMARY:Watch for re-tender: Fourniture\, livraison de matériels informati
+ ques et prestations associées
+DESCRIPTION:Contract ends (estimate): 2028-06-22 (end date in notice)\nBuye
+ r: EPIC U Caminu di Ferru di a Corsica\, Bastia\nIncumbent: MFI\nAwarded v
+ alue: EUR 350 k\nFramework agreement\nAward notice: https://ted.europa.eu/
+ en/notice/-/detail/460307-2026
+URL:https://ted.europa.eu/en/notice/-/detail/460307-2026
+END:VEVENT
+BEGIN:VEVENT
+UID:740419-2024@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20271226
+DTEND;VALUE=DATE:20271227
+SUMMARY:Watch for re-tender: Fourniture d'équipements ergonomiques pour le
+  compte de la Haute Autorité de santé
+DESCRIPTION:Contract ends (estimate): 2028-06-26 (start + duration)\nBuyer:
+  Haute Autorité de Santé\, Saint denis la plaine\nIncumbent: AZERGO SAS\
+ nAwarded value: EUR 140 k\nAward notice: https://ted.europa.eu/en/notice/-
+ /detail/740419-2024
+URL:https://ted.europa.eu/en/notice/-/detail/740419-2024
 END:VEVENT
 END:VCALENDAR

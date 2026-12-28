@@ -4,19 +4,6 @@ PRODID:-//ArvtekEarn//Re-tender Radar//EN
 CALSCALE:GREGORIAN
 X-WR-CALNAME:Re-tender Radar: Chemical products (Germany)
 BEGIN:VEVENT
-UID:18964-2024@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260622
-DTEND;VALUE=DATE:20260623
-SUMMARY:Watch for re-tender: Lieferung von Flockungshilfsmitteln für KA Ge
- ldern und KA Goch
-DESCRIPTION:Contract ends (estimate): 2026-12-22 (start + duration (unit gu
- essed))\nBuyer: Niersverband\, Viersen\nIncumbent: Solenis Germany GmbH & 
- Co. KG\nFramework agreement\nAward notice: https://ted.europa.eu/en/notice
- /-/detail/18964-2024
-URL:https://ted.europa.eu/en/notice/-/detail/18964-2024
-END:VEVENT
-BEGIN:VEVENT
 UID:666656-2025@retender-radar
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20260630
@@ -2067,20 +2054,6 @@ DESCRIPTION:Contract ends (estimate): 2028-05-31 (end date in notice)\nBuye
 URL:https://ted.europa.eu/en/notice/-/detail/387947-2026
 END:VEVENT
 BEGIN:VEVENT
-UID:394270-2024@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20271212
-DTEND;VALUE=DATE:20271213
-SUMMARY:Watch for re-tender: Lieferung von technischen und wissenschaftlich
- en Gasen an das JRC Karlsruhe
-DESCRIPTION:Contract ends (estimate): 2028-06-12 (start + duration)\nBuyer:
-  Europäische Kommission\, Gemeinsame Forschungsstelle (JRC)\, Eggenstein-
- Leopoldshafen\nIncumbent: BASI SCHOBERL GMBH & CO KG\nAwarded value: EUR 4
- 00 k\nFramework agreement\nAward notice: https://ted.europa.eu/en/notice/-
- /detail/394270-2024
-URL:https://ted.europa.eu/en/notice/-/detail/394270-2024
-END:VEVENT
-BEGIN:VEVENT
 UID:709366-2024@retender-radar
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20271214
@@ -2092,5 +2065,19 @@ DESCRIPTION:Contract ends (estimate): 2028-06-14 (start + duration (unit gu
  work agreement\nAward notice: https://ted.europa.eu/en/notice/-/detail/709
  366-2024
 URL:https://ted.europa.eu/en/notice/-/detail/709366-2024
+END:VEVENT
+BEGIN:VEVENT
+UID:394177-2024@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20271225
+DTEND;VALUE=DATE:20271226
+SUMMARY:Watch for re-tender: Lieferung von technischen und wissenschaftlich
+ en Gasen an das JRC Karlsruhe
+DESCRIPTION:Contract ends (estimate): 2028-06-25 (start + duration)\nBuyer:
+  Europäische Kommission\, Gemeinsame Forschungsstelle (JRC)\, Eggenstein-
+ Leopoldshafen\nIncumbent: BASI SCHOBERL GMBH & CO KG\, AIR LIQUIDE DEUTSCH
+ LAND GMBH\nAwarded value: EUR 500 k\nFramework agreement\nAward notice: ht
+ tps://ted.europa.eu/en/notice/-/detail/394177-2024
+URL:https://ted.europa.eu/en/notice/-/detail/394177-2024
 END:VEVENT
 END:VCALENDAR

@@ -867,6 +867,19 @@ DESCRIPTION:Contract ends (estimate): 2027-12-11 (start + duration)\nBuyer:
 URL:https://ted.europa.eu/en/notice/-/detail/773696-2024
 END:VEVENT
 BEGIN:VEVENT
+UID:903424-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270622
+DTEND;VALUE=DATE:20270623
+SUMMARY:Watch for re-tender: Marché de services d'assurances - SRL Foyer d
+ e la Haute Sambre - 2027-2030/0293.
+DESCRIPTION:Contract ends (estimate): 2027-12-22 (start + duration)\nBuyer:
+  Le Foyer de la Haute Sambre SRL\, Thuin\nIncumbent: Ethias SA\nAwarded va
+ lue: EUR 84 k\nAward notice: https://ted.europa.eu/en/notice/-/detail/9034
+ 24-2026
+URL:https://ted.europa.eu/en/notice/-/detail/903424-2026
+END:VEVENT
+BEGIN:VEVENT
 UID:869987-2025@retender-radar
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270624
@@ -1219,6 +1232,19 @@ DESCRIPTION:Contract ends (estimate): 2027-12-31 (end date in notice)\nBuye
  HIAS\nAwarded value: EUR 140 k\nAward notice: https://ted.europa.eu/en/not
  ice/-/detail/855307-2026
 URL:https://ted.europa.eu/en/notice/-/detail/855307-2026
+END:VEVENT
+BEGIN:VEVENT
+UID:903107-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270701
+DTEND;VALUE=DATE:20270702
+SUMMARY:Watch for re-tender: Portefeuille d'assurance de la Zone de secours
+  DINAPHI
+DESCRIPTION:Contract ends (estimate): 2027-12-31 (end date in notice)\nBuye
+ r: Zone de Secours Dinaphi\, Beauraing\nIncumbent: ETHIAS\nAwarded value: 
+ EUR 2.1 M\nAward notice: https://ted.europa.eu/en/notice/-/detail/903107-2
+ 026
+URL:https://ted.europa.eu/en/notice/-/detail/903107-2026
 END:VEVENT
 BEGIN:VEVENT
 UID:95465-2024@retender-radar
@@ -1667,5 +1693,20 @@ DESCRIPTION:Contract ends (estimate): 2028-06-03 (start + duration)\nBuyer:
   MercurHosp ASBL\, Erpent\nIncumbent: ETHIAS\nFramework agreement\nAward n
  otice: https://ted.europa.eu/en/notice/-/detail/790480-2024
 URL:https://ted.europa.eu/en/notice/-/detail/790480-2024
+END:VEVENT
+BEGIN:VEVENT
+UID:82529-2024@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20271226
+DTEND;VALUE=DATE:20271227
+SUMMARY:Watch for re-tender: CDA 2023-006 - ACCORD-CADRE DE SERVICES (ACCOM
+ PAGNÉS DE FOURNITURES CONNEXES) AYANT POUR OBJET L’ÉMISSION\, LA DISTR
+ IBUTION ET LA GESTION DE TITRES-REPAS ET ÉCOCHÈQUES AU FORMAT ÉL
+DESCRIPTION:Contract ends (estimate): 2028-06-26 (start + duration (unit gu
+ essed))\nBuyer: Tibi - Société coopérative - Intercommunale - Entrepris
+ e publique de Gestion intégrée des Déchets\, Couillet\nIncumbent: PLUXE
+ E BELGIUM\nFramework agreement\nAward notice: https://ted.europa.eu/en/not
+ ice/-/detail/82529-2024
+URL:https://ted.europa.eu/en/notice/-/detail/82529-2024
 END:VEVENT
 END:VCALENDAR

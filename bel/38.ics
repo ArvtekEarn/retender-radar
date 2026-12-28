@@ -136,6 +136,32 @@ DESCRIPTION:Contract ends (estimate): 2027-01-29 (end date in notice)\nBuye
 URL:https://ted.europa.eu/en/notice/-/detail/836145-2026
 END:VEVENT
 BEGIN:VEVENT
+UID:894861-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20260801
+DTEND;VALUE=DATE:20260802
+SUMMARY:Watch for re-tender: Aankoop\, Levering en Installatie van Klimaatk
+ amer
+DESCRIPTION:Contract ends (estimate): 2027-02-01 (end date in notice)\nBuye
+ r: Universiteit Antwerpen\, Antwerpen\nIncumbent: ABN Cleanroom Technology
+ \nAwarded value: EUR 332 k\nAward notice: https://ted.europa.eu/en/notice/
+ -/detail/894861-2026
+URL:https://ted.europa.eu/en/notice/-/detail/894861-2026
+END:VEVENT
+BEGIN:VEVENT
+UID:904426-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20260802
+DTEND;VALUE=DATE:20260803
+SUMMARY:Watch for re-tender: Marché de fournitures relatif à l’acquisit
+ ion de deux caméras à haute vitesse
+DESCRIPTION:Contract ends (estimate): 2027-02-02 (end date in notice)\nBuye
+ r: Ministère de la Défense\, Evere\nIncumbent: C.N. Rood\nAwarded value:
+  EUR 676 k\nAward notice: https://ted.europa.eu/en/notice/-/detail/904426-
+ 2026
+URL:https://ted.europa.eu/en/notice/-/detail/904426-2026
+END:VEVENT
+BEGIN:VEVENT
 UID:872012-2026@retender-radar
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20260825
@@ -146,6 +172,20 @@ DESCRIPTION:Contract ends (estimate): 2027-02-25 (start + duration)\nBuyer:
   VIB vzw\, Gent\nIncumbent: WATERS\nAwarded value: EUR 326 k\nAward notice
  : https://ted.europa.eu/en/notice/-/detail/872012-2026
 URL:https://ted.europa.eu/en/notice/-/detail/872012-2026
+END:VEVENT
+BEGIN:VEVENT
+UID:901465-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20260914
+DTEND;VALUE=DATE:20260915
+SUMMARY:Watch for re-tender: Levering\, plaatsing en indienststelling van e
+ en gaschromatograaf-massaspectrometer voor de analyse van matig vluchtige 
+ chloorkoolwaterstoffen\, pesticiden\, hormoonverstorende stoff
+DESCRIPTION:Contract ends (estimate): 2027-03-14 (start + duration)\nBuyer:
+  Water-Link\, Antwerpen\nIncumbent: LECO Intrumente GmbH\nAwarded value: E
+ UR 359 k\nAward notice: https://ted.europa.eu/en/notice/-/detail/901465-20
+ 26
+URL:https://ted.europa.eu/en/notice/-/detail/901465-2026
 END:VEVENT
 BEGIN:VEVENT
 UID:837054-2026@retender-radar

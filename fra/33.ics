@@ -3454,4 +3454,35 @@ DESCRIPTION:Contract ends (estimate): 2028-06-20 (start + duration)\nBuyer:
  d notice: https://ted.europa.eu/en/notice/-/detail/423827-2024
 URL:https://ted.europa.eu/en/notice/-/detail/423827-2024
 END:VEVENT
+BEGIN:VEVENT
+UID:558426-2025@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20271223
+DTEND;VALUE=DATE:20271224
+SUMMARY:Watch for re-tender: GAPSCA - Dispositifs médicaux d'anesthésie r
+ éanimation et abord respiratoire (2025/2028)
+DESCRIPTION:Contract ends (estimate): 2028-06-23 (start + duration)\nBuyer:
+  Hôpitaux Civils de Colmar (68)\, Colmar\nIncumbent: AMBU\, ATOS MEDICAL\
+ , B. BRAUN MEDICAL\, BECTON DICKINSON\, COOK FRANCE\, GAMIDA\, IDM MEDICAL
+ \, INT'AIR MEDICAL\, INTERSURGICAL\, MEDLINE INTERNATIONAL FRANCE\, MEDTRO
+ NIC FRANCE\, NEXTECH MEDICAL\nFramework agreement\nAward notice: https://t
+ ed.europa.eu/en/notice/-/detail/558426-2025
+URL:https://ted.europa.eu/en/notice/-/detail/558426-2025
+END:VEVENT
+BEGIN:VEVENT
+UID:218315-2025@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20271224
+DTEND;VALUE=DATE:20271225
+SUMMARY:Watch for re-tender: FOURNITURE\, INSTALLATION ET MAINTENANCE DE SO
+ LUTIONS POUR LA CHIRURGIE
+DESCRIPTION:Contract ends (estimate): 2028-06-24 (end date in notice)\nBuye
+ r: GIP RESAH\, Paris\nIncumbent: SMITH &NEPHEW\, STRYKER France SAS\, BPCE
+  LEASE\, EUROLOCATIQUE\, Carl Zeiss Meditec France\, REALEASE MEDICAL\, CM
+ -CIC LEASING SOLUTIONS\, ABBOTT MEDICAL France\, GE Medical Systems\, MICR
+ OPORT CRM France\, BOSTON SCIENTIFIC\, INOMED MEDIZINTECHNIK GMBH\nAwarded
+  value: EUR 57 M\nFramework agreement\nAward notice: https://ted.europa.eu
+ /en/notice/-/detail/218315-2025
+URL:https://ted.europa.eu/en/notice/-/detail/218315-2025
+END:VEVENT
 END:VCALENDAR

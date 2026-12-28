@@ -5,18 +5,6 @@ CALSCALE:GREGORIAN
 X-WR-CALNAME:Re-tender Radar: Software packages and information systems (Ne
  therlands)
 BEGIN:VEVENT
-UID:521453-2026@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260624
-DTEND;VALUE=DATE:20260625
-SUMMARY:Watch for re-tender: Motivering - CORTEX
-DESCRIPTION:Contract ends (estimate): 2026-12-24 (start + duration)\nBuyer:
-  Stichting Nederlandse Wetenschappelijk Onderzoek Instituten (NWO-I)\, UTR
- ECHT\nIncumbent: ServerDirect B.V.\nAwarded value: EUR 433 k\nAward notice
- : https://ted.europa.eu/en/notice/-/detail/521453-2026
-URL:https://ted.europa.eu/en/notice/-/detail/521453-2026
-END:VEVENT
-BEGIN:VEVENT
 UID:488130-2024@retender-radar
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20260630
@@ -1633,5 +1621,17 @@ DESCRIPTION:Contract ends (estimate): 2028-06-07 (end date in notice)\nBuye
  alue: EUR 1\nAward notice: https://ted.europa.eu/en/notice/-/detail/608596
  -2026
 URL:https://ted.europa.eu/en/notice/-/detail/608596-2026
+END:VEVENT
+BEGIN:VEVENT
+UID:451027-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20271222
+DTEND;VALUE=DATE:20271223
+SUMMARY:Watch for re-tender: Leerlingvolgsysteem Taal en Rekenen
+DESCRIPTION:Contract ends (estimate): 2028-06-22 (end date in notice)\nBuye
+ r: Stichting Carmelcollege\, HENGELO\nIncumbent: Bureau voor Interculturel
+ e Evaluatie B.V.\nAwarded value: EUR 5.0 M\nAward notice: https://ted.euro
+ pa.eu/en/notice/-/detail/451027-2026
+URL:https://ted.europa.eu/en/notice/-/detail/451027-2026
 END:VEVENT
 END:VCALENDAR

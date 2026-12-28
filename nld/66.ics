@@ -2566,6 +2566,19 @@ DESCRIPTION:Contract ends (estimate): 2027-12-31 (end date in notice)\nBuye
 URL:https://ted.europa.eu/en/notice/-/detail/881017-2026
 END:VEVENT
 BEGIN:VEVENT
+UID:899042-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270701
+DTEND;VALUE=DATE:20270702
+SUMMARY:Watch for re-tender: Landelijk - Brandverzekering ProRail
+DESCRIPTION:Contract ends (estimate): 2027-12-31 (end date in notice)\nBuye
+ r: ProRail B.V.\, Utrecht\nIncumbent: RSA Nederland\, XL Insurance Company
+  SE\, AIG Europe S.A.\, Starr Europe Insurance Limited\, The Netherlands\,
+  Allianz Benelux N.V.\, Chubb European Group SE\nAwarded value: EUR 1.5 M\
+ nAward notice: https://ted.europa.eu/en/notice/-/detail/899042-2026
+URL:https://ted.europa.eu/en/notice/-/detail/899042-2026
+END:VEVENT
+BEGIN:VEVENT
 UID:10990-2025@retender-radar
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270701

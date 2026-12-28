@@ -5,19 +5,6 @@ CALSCALE:GREGORIAN
 X-WR-CALNAME:Re-tender Radar: Agriculture\, farming\, fishing and forestry 
  products (Netherlands)
 BEGIN:VEVENT
-UID:791879-2024@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260623
-DTEND;VALUE=DATE:20260624
-SUMMARY:Watch for re-tender: Nieuwe aanplant langs provinciale wegen en vaa
- rwegen
-DESCRIPTION:Contract ends (estimate): 2026-12-23 (start + duration)\nBuyer:
-  Provincie Overijssel\, ZWOLLE\nIncumbent: Grootgroener B.V.\nAwarded valu
- e: EUR 929 k\nAward notice: https://ted.europa.eu/en/notice/-/detail/79187
- 9-2024
-URL:https://ted.europa.eu/en/notice/-/detail/791879-2024
-END:VEVENT
-BEGIN:VEVENT
 UID:758875-2025@retender-radar
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20260701
@@ -393,5 +380,18 @@ DESCRIPTION:Contract ends (estimate): 2028-06-20 (start + duration (unit gu
  ases B.V.\nAwarded value: EUR 795 k\nFramework agreement\nAward notice: ht
  tps://ted.europa.eu/en/notice/-/detail/378271-2024
 URL:https://ted.europa.eu/en/notice/-/detail/378271-2024
+END:VEVENT
+BEGIN:VEVENT
+UID:468748-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20271225
+DTEND;VALUE=DATE:20271226
+SUMMARY:Watch for re-tender: Bomen & beplanting
+DESCRIPTION:Contract ends (estimate): 2028-06-25 (start + duration)\nBuyer:
+  Gemeente Almelo\, Almelo\nIncumbent: Boomkwekerij de Jong van Laarhoven B
+ .V.\, Boot & Dart Boomkwekerijen bv\, Boomkwekerij Ebben B.V.\, B.V. Boomk
+ wekerij Udenhout.\nAwarded value: EUR 750 k\nFramework agreement\nAward no
+ tice: https://ted.europa.eu/en/notice/-/detail/468748-2026
+URL:https://ted.europa.eu/en/notice/-/detail/468748-2026
 END:VEVENT
 END:VCALENDAR

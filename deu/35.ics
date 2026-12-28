@@ -5,32 +5,6 @@ CALSCALE:GREGORIAN
 X-WR-CALNAME:Re-tender Radar: Security\, fire-fighting\, police and defence
   equipment (Germany)
 BEGIN:VEVENT
-UID:710181-2026@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260623
-DTEND;VALUE=DATE:20260624
-SUMMARY:Watch for re-tender: Körperausstattung KSA modular
-DESCRIPTION:Contract ends (estimate): 2026-12-23 (start + duration)\nBuyer:
-  Zentraldienst der Polizei des Landes Brandenburg\, Zossen\nIncumbent: MK 
- Technology GmbH\nAward notice: https://ted.europa.eu/en/notice/-/detail/71
- 0181-2026
-URL:https://ted.europa.eu/en/notice/-/detail/710181-2026
-END:VEVENT
-BEGIN:VEVENT
-UID:593295-2026@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260624
-DTEND;VALUE=DATE:20260625
-SUMMARY:Watch for re-tender: Lieferung der Beladung (LOS 3) für zwei Hilfe
- leistungs-Löschgruppenfahrzeuge HLF 20 der Stadt Eutin (Freiwillige Feuer
- wehr Eutin und Freiwillige Feuerwehr Fissau-Sibbersdorf)
-DESCRIPTION:Contract ends (estimate): 2026-12-24 (start + duration)\nBuyer:
-  Stadt Eutin\, der Bürgermeister\, Eutin\nIncumbent: C.B. König Feuersch
- utz GmbH\nAwarded value: EUR 214 k\nAward notice: https://ted.europa.eu/en
- /notice/-/detail/593295-2026
-URL:https://ted.europa.eu/en/notice/-/detail/593295-2026
-END:VEVENT
-BEGIN:VEVENT
 UID:635705-2026@retender-radar
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20260630
@@ -1762,6 +1736,18 @@ DESCRIPTION:Contract ends (estimate): 2027-07-13 (end date in notice)\nBuye
 URL:https://ted.europa.eu/en/notice/-/detail/750935-2026
 END:VEVENT
 BEGIN:VEVENT
+UID:894715-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:Watch for re-tender: 6003120152-BAAINBw E2.3V TV153
+DESCRIPTION:Contract ends (estimate): 2027-07-15 (end date in notice)\nBuye
+ r: Bundesamt für Ausrüstung\, Informationstechnik und Nutzung der Bundes
+ wehr\, Koblenz\nIncumbent: Hutchinson GmbH\nAward notice: https://ted.euro
+ pa.eu/en/notice/-/detail/894715-2026
+URL:https://ted.europa.eu/en/notice/-/detail/894715-2026
+END:VEVENT
+BEGIN:VEVENT
 UID:534041-2025@retender-radar
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270116
@@ -1941,6 +1927,21 @@ DESCRIPTION:Contract ends (estimate): 2027-08-14 (end date in notice)\nBuye
  : Texport Handelsgesellschaft mbH\nAwarded value: EUR 1\nFramework agreeme
  nt\nAward notice: https://ted.europa.eu/en/notice/-/detail/524195-2026
 URL:https://ted.europa.eu/en/notice/-/detail/524195-2026
+END:VEVENT
+BEGIN:VEVENT
+UID:895800-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270218
+DTEND;VALUE=DATE:20270219
+SUMMARY:Watch for re-tender: Beladung für 8 Tragkraftspritzenfahrzeuge sow
+ ie eine Tragkraftspritze für diverse Auftraggeber in Schleswig Holstein
+DESCRIPTION:Contract ends (estimate): 2027-08-18 (start + duration)\nBuyer:
+  Gemeinde Husby / Gemeinde Böel / Gemeinde Bovenau / Gemeinde Schlotfeld 
+ / Gemeinde Schwesing / Gemeinde Güby / Gemeinde Kirchbarkau\, Hürup / S
+ üderbrarup / Osterrönfeld / Itzehoe / Viöl / Eckernförde / Schellhorn\
+ nIncumbent: Brandschutztechnik NORD GmbH & Co. KG\nAwarded value: EUR 1\nA
+ ward notice: https://ted.europa.eu/en/notice/-/detail/895800-2026
+URL:https://ted.europa.eu/en/notice/-/detail/895800-2026
 END:VEVENT
 BEGIN:VEVENT
 UID:606741-2024@retender-radar
@@ -3642,6 +3643,30 @@ DESCRIPTION:Contract ends (estimate): 2028-05-16 (end date in notice)\nBuye
  wehr\, Koblenz\nIncumbent: ArianeGroup GmbH\nAward notice: https://ted.eur
  opa.eu/en/notice/-/detail/278094-2025
 URL:https://ted.europa.eu/en/notice/-/detail/278094-2025
+END:VEVENT
+BEGIN:VEVENT
+UID:899821-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20271118
+DTEND;VALUE=DATE:20271119
+SUMMARY:Watch for re-tender: Lieferung von 26 feuerwehrtechnischen Beladung
+ en für 26 LGF für 24 Auftraggeber sowie 2 Hydraulische Rettungsgeräte W
+ EBER für 2 Auftraggeber
+DESCRIPTION:Contract ends (estimate): 2028-05-18 (start + duration)\nBuyer:
+  Stadt Bad Oldesloe / Gemeinde Süsel / Gemeinde Bordelum / Gemeinde Weste
+ rau / Gemeinde Lutzhorn / Gemeinde Schülldorf / Gemeinde Hohn / Gemeinde 
+ Langenhorn / Gemeinde Schinkel / Gemeinde Högel / Gemeinde Bark / Gemeind
+ e Högersdorf / Gemeinde Ladelund / Gemeinde Fleckeby / Gemeinde Bimöhlen
+  / Gemeinde Eggebek / Gemeinde Todenbüttel / Gemeinde Heiligenstedtenerka
+ mp / Gemeinde Aventoft / Amt Oeversee / Gemeinde Pellworm / Gemeinde Dätg
+ en / Gemeinde Großensee / Gemeinde Stolk\, Bad Oldesloe / Süsel / Bredst
+ edt / Reinfeld / Barmstedt / Osterrönfeld / Fockbek / Bredstedt / Gettorf
+  / Bredstedt / Leezen / Leezen / Niebüll / Eclernförde / Bad Bramstedt /
+  Eggebek / Hohenwestedt / Itzehoe / Niebüll / Tarp / Pellworm / Nortorf /
+  Trittau / Böklund\nIncumbent: Brandschutztechnik NORD GmbH & Co. KG\, C.
+ B. König Feuerschutz GmbH\nAwarded value: EUR 1\nAward notice: https://te
+ d.europa.eu/en/notice/-/detail/899821-2026
+URL:https://ted.europa.eu/en/notice/-/detail/899821-2026
 END:VEVENT
 BEGIN:VEVENT
 UID:334327-2024@retender-radar

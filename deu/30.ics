@@ -4,70 +4,6 @@ PRODID:-//ArvtekEarn//Re-tender Radar//EN
 CALSCALE:GREGORIAN
 X-WR-CALNAME:Re-tender Radar: Office and computing machinery (Germany)
 BEGIN:VEVENT
-UID:33147-2026@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260622
-DTEND;VALUE=DATE:20260623
-SUMMARY:Watch for re-tender: Interaktive Tafelsysteme für Rastatter Schule
- n
-DESCRIPTION:Contract ends (estimate): 2026-12-22 (start + duration)\nBuyer:
-  Stadtverwaltung Rastatt\, Rastatt\nIncumbent: Wittler Visuelle Einrichtun
- gen GmbH\, RBI RITTERSHOFER GmbH\nAwarded value: EUR 346 k\nAward notice: 
- https://ted.europa.eu/en/notice/-/detail/33147-2026
-URL:https://ted.europa.eu/en/notice/-/detail/33147-2026
-END:VEVENT
-BEGIN:VEVENT
-UID:500579-2026@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260622
-DTEND;VALUE=DATE:20260623
-SUMMARY:Watch for re-tender: Beschaffung von Notebooks für die Kreisverwal
- tung Saalekreis
-DESCRIPTION:Contract ends (estimate): 2026-12-22 (end date in notice)\nBuye
- r: Landkreis Saalekreis Domplatz 9 06217 Merseburg\, Merseburg\nIncumbent:
-  not published\nAward notice: https://ted.europa.eu/en/notice/-/detail/500
- 579-2026
-URL:https://ted.europa.eu/en/notice/-/detail/500579-2026
-END:VEVENT
-BEGIN:VEVENT
-UID:836579-2026@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260622
-DTEND;VALUE=DATE:20260623
-SUMMARY:Watch for re-tender: iPad-Ausstattung für Rastatter Schulen
-DESCRIPTION:Contract ends (estimate): 2026-12-22 (end date in notice)\nBuye
- r: Stadtverwaltung Rastatt\, Rastatt\nIncumbent: EduXpert GmbH\nAwarded va
- lue: EUR 416 k\nAward notice: https://ted.europa.eu/en/notice/-/detail/836
- 579-2026
-URL:https://ted.europa.eu/en/notice/-/detail/836579-2026
-END:VEVENT
-BEGIN:VEVENT
-UID:604258-2026@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260623
-DTEND;VALUE=DATE:20260624
-SUMMARY:Watch for re-tender: Neubau Mehrzweckgebäude in Krauschwitz Los 60
- 4 Aktive Technik
-DESCRIPTION:Contract ends (estimate): 2026-12-23 (end date in notice)\nBuye
- r: Gemeinde Krauschwitz i.d. O.L.\, Krauschwitz i.d. O.L.\nIncumbent: Saeg
- eling IT GmbH\nAward notice: https://ted.europa.eu/en/notice/-/detail/6042
- 58-2026
-URL:https://ted.europa.eu/en/notice/-/detail/604258-2026
-END:VEVENT
-BEGIN:VEVENT
-UID:457331-2024@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260627
-DTEND;VALUE=DATE:20260628
-SUMMARY:Watch for re-tender: Arbeitsplatzdrucker für die Bayerischen Finan
- zämter und Dienststellen des Landesamts für Finanzen
-DESCRIPTION:Contract ends (estimate): 2026-12-27 (start + duration)\nBuyer:
-  Zentrale Vergabestelle im Bayerischen Landesamt für Steuern\, München\n
- Incumbent: Bechtle GmbH & Co. KG IT-Systemhaus München\nFramework agreeme
- nt\nAward notice: https://ted.europa.eu/en/notice/-/detail/457331-2024
-URL:https://ted.europa.eu/en/notice/-/detail/457331-2024
-END:VEVENT
-BEGIN:VEVENT
 UID:597276-2026@retender-radar
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20260630
@@ -663,6 +599,18 @@ DESCRIPTION:Contract ends (estimate): 2027-01-14 (start + duration)\nBuyer:
  rfurt\nIncumbent: REDNET GmbH\nAwarded value: EUR 1\nFramework agreement\n
  Award notice: https://ted.europa.eu/en/notice/-/detail/37858-2025
 URL:https://ted.europa.eu/en/notice/-/detail/37858-2025
+END:VEVENT
+BEGIN:VEVENT
+UID:894015-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20260715
+DTEND;VALUE=DATE:20260716
+SUMMARY:Watch for re-tender: Beschaffung von PC-Technik
+DESCRIPTION:Contract ends (estimate): 2027-01-15 (end date in notice)\nBuye
+ r: Landkreis Spree-Neiße\, Forst (Lausitz)\nIncumbent: Bechtle GmbH\nAwar
+ ded value: EUR 264 k\nAward notice: https://ted.europa.eu/en/notice/-/deta
+ il/894015-2026
+URL:https://ted.europa.eu/en/notice/-/detail/894015-2026
 END:VEVENT
 BEGIN:VEVENT
 UID:119727-2025@retender-radar
@@ -3922,6 +3870,20 @@ DESCRIPTION:Contract ends (estimate): 2027-12-31 (end date in notice)\nBuye
 URL:https://ted.europa.eu/en/notice/-/detail/856630-2026
 END:VEVENT
 BEGIN:VEVENT
+UID:899291-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270701
+DTEND;VALUE=DATE:20270702
+SUMMARY:Watch for re-tender: Beschaffung von Recyclingpapier für die allge
+ meine Verwaltung und Schulen der Stadt Mönchengladbach\, Zeitraum 01.12.2
+ 026 - 31.12.2027
+DESCRIPTION:Contract ends (estimate): 2027-12-31 (end date in notice)\nBuye
+ r: Stadt Mönchengladbach\, Mönchengladbach\nIncumbent: OVOL Papier Deuts
+ chland GmbH\nAwarded value: EUR 189 k\nAward notice: https://ted.europa.eu
+ /en/notice/-/detail/899291-2026
+URL:https://ted.europa.eu/en/notice/-/detail/899291-2026
+END:VEVENT
+BEGIN:VEVENT
 UID:5402-2024@retender-radar
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270701
@@ -5390,5 +5352,42 @@ DESCRIPTION:Contract ends (estimate): 2028-06-17 (start + duration)\nBuyer:
  gart\nIncumbent: LANCOM Systems\nAwarded value: EUR 1\nFramework agreement
  \nAward notice: https://ted.europa.eu/en/notice/-/detail/429673-2026
 URL:https://ted.europa.eu/en/notice/-/detail/429673-2026
+END:VEVENT
+BEGIN:VEVENT
+UID:466730-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20271222
+DTEND;VALUE=DATE:20271223
+SUMMARY:Watch for re-tender: 875 Tonnen Endlospapier DIN A3
+DESCRIPTION:Contract ends (estimate): 2028-06-22 (start + duration)\nBuyer:
+  Deutsche Rentenversicherung Knappschaft-Bahn-See (KBS)\, Bochum\nIncumben
+ t: Freytag & Petersen GmbH & Co. KG\nAwarded value: EUR 1\nFramework agree
+ ment\nAward notice: https://ted.europa.eu/en/notice/-/detail/466730-2026
+URL:https://ted.europa.eu/en/notice/-/detail/466730-2026
+END:VEVENT
+BEGIN:VEVENT
+UID:461318-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20271225
+DTEND;VALUE=DATE:20271226
+SUMMARY:Watch for re-tender: RVN2026 - Rahmenvertrag NetApp Speicher 2026
+DESCRIPTION:Contract ends (estimate): 2028-06-25 (start + duration)\nBuyer:
+  Mobil ISC GmbH\, Lehrte\nIncumbent: Fsas Technologies GmbH\nAwarded value
+ : EUR 7.3 M\nFramework agreement\nAward notice: https://ted.europa.eu/en/n
+ otice/-/detail/461318-2026
+URL:https://ted.europa.eu/en/notice/-/detail/461318-2026
+END:VEVENT
+BEGIN:VEVENT
+UID:444239-2025@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20271227
+DTEND;VALUE=DATE:20271228
+SUMMARY:Watch for re-tender: Rahmenvertrag Druckerverbrauchsmaterial
+DESCRIPTION:Contract ends (estimate): 2028-06-27 (start + duration)\nBuyer:
+  ITSCare - IT-Services für den Gesundheitsmarkt GbR\, Frankfurt am Main\n
+ Incumbent: druckerfachmann.de GmbH & Co. KG\, Bechtle GmbH & Co. KG IT-Sys
+ temhaus Neckarsulm\nAwarded value: EUR 4.6 M\nFramework agreement\nAward n
+ otice: https://ted.europa.eu/en/notice/-/detail/444239-2025
+URL:https://ted.europa.eu/en/notice/-/detail/444239-2025
 END:VEVENT
 END:VCALENDAR

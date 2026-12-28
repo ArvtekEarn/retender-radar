@@ -368,6 +368,19 @@ DESCRIPTION:Contract ends (estimate): 2027-10-01 (end date in notice)\nBuye
 URL:https://ted.europa.eu/en/notice/-/detail/826942-2025
 END:VEVENT
 BEGIN:VEVENT
+UID:898775-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270409
+DTEND;VALUE=DATE:20270410
+SUMMARY:Watch for re-tender: fourniture et livraison de carburant alkylate 
+ pour les moteurs 2 et 4 temps dans les différents CEI de la DIRCO
+DESCRIPTION:Contract ends (estimate): 2027-10-09 (start + duration)\nBuyer:
+  DIR CO\, LIMOGES\nIncumbent: DEFI-MAT Jardin\nAwarded value: EUR 600 k\nF
+ ramework agreement\nAward notice: https://ted.europa.eu/en/notice/-/detail
+ /898775-2026
+URL:https://ted.europa.eu/en/notice/-/detail/898775-2026
+END:VEVENT
+BEGIN:VEVENT
 UID:537420-2026@retender-radar
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270419
@@ -393,6 +406,19 @@ DESCRIPTION:Contract ends (estimate): 2027-10-26 (start + duration)\nBuyer:
  CHE ENERGIES\nAwarded value: EUR 4.0 M\nFramework agreement\nAward notice:
   https://ted.europa.eu/en/notice/-/detail/758713-2026
 URL:https://ted.europa.eu/en/notice/-/detail/758713-2026
+END:VEVENT
+BEGIN:VEVENT
+UID:895685-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270519
+DTEND;VALUE=DATE:20270520
+SUMMARY:Watch for re-tender: Fourniture d'oxygène médical au SDIS du Calv
+ ados
+DESCRIPTION:Contract ends (estimate): 2027-11-19 (start + duration)\nBuyer:
+  SERVICE D'INCENDIE ET DE SECOURS DU CALVADOS (SDIS 14)\, CAEN\nIncumbent:
+  AIR LIQUIDE SANTE FRANCE\nAwarded value: EUR 520 k\nFramework agreement\n
+ Award notice: https://ted.europa.eu/en/notice/-/detail/895685-2026
+URL:https://ted.europa.eu/en/notice/-/detail/895685-2026
 END:VEVENT
 BEGIN:VEVENT
 UID:767344-2026@retender-radar

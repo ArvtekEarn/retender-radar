@@ -5,31 +5,6 @@ CALSCALE:GREGORIAN
 X-WR-CALNAME:Re-tender Radar: Radio\, TV\, communication equipment (Germany
  )
 BEGIN:VEVENT
-UID:297373-2026@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260622
-DTEND;VALUE=DATE:20260623
-SUMMARY:Watch for re-tender: Erneuerung der Mischpulte Antenne Brandenburg 
- im Radiohaus
-DESCRIPTION:Contract ends (estimate): 2026-12-22 (start + duration)\nBuyer:
-  Rundfunk Berlin-Brandenburg\, Potsdam\nIncumbent: audioone gmbh\nAwarded 
- value: EUR 250 k\nFramework agreement\nAward notice: https://ted.europa.eu
- /en/notice/-/detail/297373-2026
-URL:https://ted.europa.eu/en/notice/-/detail/297373-2026
-END:VEVENT
-BEGIN:VEVENT
-UID:475754-2026@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260623
-DTEND;VALUE=DATE:20260624
-SUMMARY:Watch for re-tender: Bluetoothlautsprecher mit Branding
-DESCRIPTION:Contract ends (estimate): 2026-12-23 (end date in notice)\nBuye
- r: Bundesamt für das Personal- management der Bundeswehr Team I 1.5. DezB
- eschaffung\, Köln\nIncumbent: AZ TECH SOLUTIONS GbR\nAwarded value: EUR 7
- 8 k\nAward notice: https://ted.europa.eu/en/notice/-/detail/475754-2026
-URL:https://ted.europa.eu/en/notice/-/detail/475754-2026
-END:VEVENT
-BEGIN:VEVENT
 UID:117922-2024@retender-radar
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20260701
@@ -686,6 +661,18 @@ DESCRIPTION:Contract ends (estimate): 2027-04-15 (end date in notice)\nBuye
  r: Kreis Steinburg\, Itzehoe\nIncumbent: not published\nAward notice: http
  s://ted.europa.eu/en/notice/-/detail/829315-2026
 URL:https://ted.europa.eu/en/notice/-/detail/829315-2026
+END:VEVENT
+BEGIN:VEVENT
+UID:901851-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20261024
+DTEND;VALUE=DATE:20261025
+SUMMARY:Watch for re-tender: Veranstaltungs- / Medientechnik
+DESCRIPTION:Contract ends (estimate): 2027-04-24 (end date in notice)\nBuye
+ r: Kreis Steinburg\, Itzehoe\nIncumbent: sld mediatec GmbH\nAwarded value:
+  EUR 377 k\nAward notice: https://ted.europa.eu/en/notice/-/detail/901851-
+ 2026
+URL:https://ted.europa.eu/en/notice/-/detail/901851-2026
 END:VEVENT
 BEGIN:VEVENT
 UID:638409-2025@retender-radar
@@ -2864,5 +2851,70 @@ DESCRIPTION:Contract ends (estimate): 2028-06-16 (end date in notice)\nBuye
  ndeswehr\, Bonn\nIncumbent: Strijbosch GmbH\nFramework agreement\nAward no
  tice: https://ted.europa.eu/en/notice/-/detail/169913-2024
 URL:https://ted.europa.eu/en/notice/-/detail/169913-2024
+END:VEVENT
+BEGIN:VEVENT
+UID:429542-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20271222
+DTEND;VALUE=DATE:20271223
+SUMMARY:Watch for re-tender: Switche für die sächsische Steuerverwaltung
+DESCRIPTION:Contract ends (estimate): 2028-06-22 (start + duration)\nBuyer:
+  Freistaat Sachsen\, vertreten durch den Staatsbetrieb Sächsische Informa
+ tik Dienste Landesrechenzentrum Steuern (LRZS)\, Dresden\nIncumbent: CCE-S
+ ysteme Communications- und Elektrosysteme GmbH\nAward notice: https://ted.
+ europa.eu/en/notice/-/detail/429542-2026
+URL:https://ted.europa.eu/en/notice/-/detail/429542-2026
+END:VEVENT
+BEGIN:VEVENT
+UID:434300-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20271223
+DTEND;VALUE=DATE:20271224
+SUMMARY:Watch for re-tender: Rahmenvereinbarung Passive Netzwerkkomponenten
+  - PR1060616-9787-R
+DESCRIPTION:Contract ends (estimate): 2028-06-23 (start + duration)\nBuyer:
+  Fraunhofer-Gesellschaft - Einkauf B12\, München\nIncumbent: think about 
+ IT GmbH\nAwarded value: EUR 1\nFramework agreement\nAward notice: https://
+ ted.europa.eu/en/notice/-/detail/434300-2026
+URL:https://ted.europa.eu/en/notice/-/detail/434300-2026
+END:VEVENT
+BEGIN:VEVENT
+UID:447270-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20271225
+DTEND;VALUE=DATE:20271226
+SUMMARY:Watch for re-tender: Rahmenvereinbarung Alcatel Lucent Enterprise
+DESCRIPTION:Contract ends (estimate): 2028-06-25 (start + duration)\nBuyer:
+  Land Niedersachsen vertreten durch IT.Niedersachsen FG 24 - Zentrale Verg
+ abestelle IT\, Hannover\nIncumbent: NTT Germany AG & Co KG\nAwarded value:
+  EUR 1\nFramework agreement\nAward notice: https://ted.europa.eu/en/notice
+ /-/detail/447270-2026
+URL:https://ted.europa.eu/en/notice/-/detail/447270-2026
+END:VEVENT
+BEGIN:VEVENT
+UID:400096-2024@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20271226
+DTEND;VALUE=DATE:20271227
+SUMMARY:Watch for re-tender: Funkhygieneartikeln und Audiozubehör
+DESCRIPTION:Contract ends (estimate): 2028-06-26 (start + duration (unit gu
+ essed))\nBuyer: Polizeiverwaltungsamt Logistikzentrum\, Markkleeberg\nIncu
+ mbent: SELECTRIC Telekommunikations- und Sicherheitssysteme GmbH\nFramewor
+ k agreement\nAward notice: https://ted.europa.eu/en/notice/-/detail/400096
+ -2024
+URL:https://ted.europa.eu/en/notice/-/detail/400096-2024
+END:VEVENT
+BEGIN:VEVENT
+UID:452187-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20271226
+DTEND;VALUE=DATE:20271227
+SUMMARY:Watch for re-tender: 1701-AS-Telematik
+DESCRIPTION:Contract ends (estimate): 2028-06-26 (start + duration)\nBuyer:
+  BWI GmbH\, Berlin\nIncumbent: Research Industrial Systems Engineering (RI
+ SE) Forschungs-\, Entwicklungs- und Großprojektberatung GmbH\nAwarded val
+ ue: EUR 24 M\nFramework agreement\nAward notice: https://ted.europa.eu/en/
+ notice/-/detail/452187-2026
+URL:https://ted.europa.eu/en/notice/-/detail/452187-2026
 END:VEVENT
 END:VCALENDAR

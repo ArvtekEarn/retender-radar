@@ -5,21 +5,6 @@ CALSCALE:GREGORIAN
 X-WR-CALNAME:Re-tender Radar: Hotel\, restaurant and catering services (Fra
  nce)
 BEGIN:VEVENT
-UID:834479-2025@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260621
-DTEND;VALUE=DATE:20260622
-SUMMARY:Watch for re-tender: FOURNITURE ET PORTAGE DE REPAS AUX PERSONNES 
- ÂGÉES ET/OU HANDICAPÉES POUR LE CCAS DE LA VILLE DE BOIS-COLOMBES (2 lo
- ts)
-DESCRIPTION:Contract ends (estimate): 2026-12-21 (end date in notice)\nBuye
- r: CCAS de la Ville de Bois-Colombes\, Bois-colombes\nIncumbent: SAVEURS E
- T VIE CONSEIL\, DUPONT RESTAURATION\nAwarded value: EUR 470 k\nFramework a
- greement\nAward notice: https://ted.europa.eu/en/notice/-/detail/834479-20
- 25
-URL:https://ted.europa.eu/en/notice/-/detail/834479-2025
-END:VEVENT
-BEGIN:VEVENT
 UID:34892-2026@retender-radar
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20260630
@@ -2160,6 +2145,19 @@ DESCRIPTION:Contract ends (estimate): 2027-10-01 (start + duration)\nBuyer:
 URL:https://ted.europa.eu/en/notice/-/detail/835965-2026
 END:VEVENT
 BEGIN:VEVENT
+UID:894331-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270401
+DTEND;VALUE=DATE:20270402
+SUMMARY:Watch for re-tender: LA CONFECTION ET FOURNITURE DE REPAS COMPLETS 
+ POUR L'ACTIVITE PORTAGE DE REPAS DU CCAS EN LIAISON FROIDE
+DESCRIPTION:Contract ends (estimate): 2027-10-01 (start + duration)\nBuyer:
+  CCAS de la Ville de Firminy\, Firminy\nIncumbent: LA FERME DE LAVEE - GRO
+ UPE ELITE RESTAURATION\nAwarded value: EUR 240 k\nFramework agreement\nAwa
+ rd notice: https://ted.europa.eu/en/notice/-/detail/894331-2026
+URL:https://ted.europa.eu/en/notice/-/detail/894331-2026
+END:VEVENT
+BEGIN:VEVENT
 UID:687960-2026@retender-radar
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270402
@@ -2697,6 +2695,20 @@ DESCRIPTION:Contract ends (estimate): 2028-01-01 (start + duration)\nBuyer:
 URL:https://ted.europa.eu/en/notice/-/detail/826076-2026
 END:VEVENT
 BEGIN:VEVENT
+UID:893266-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270701
+DTEND;VALUE=DATE:20270702
+SUMMARY:Watch for re-tender: Assistance technique et Fourniture de denrées
+  alimentaires pour l'Établissement public du Parc départemental de natur
+ e et loisirs d'Olhain
+DESCRIPTION:Contract ends (estimate): 2028-01-01 (start + duration)\nBuyer:
+  PARC DEPARTEMENTAL OLHAIN\, MAISNIL LES RUITZ\nIncumbent: API RESTAURATIO
+ N\nAwarded value: EUR 700 k\nFramework agreement\nAward notice: https://te
+ d.europa.eu/en/notice/-/detail/893266-2026
+URL:https://ted.europa.eu/en/notice/-/detail/893266-2026
+END:VEVENT
+BEGIN:VEVENT
 UID:5447-2025@retender-radar
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270703
@@ -3144,5 +3156,31 @@ DESCRIPTION:Contract ends (estimate): 2028-06-17 (start + duration)\nBuyer:
   EUR 381 k\nFramework agreement\nAward notice: https://ted.europa.eu/en/no
  tice/-/detail/395781-2025
 URL:https://ted.europa.eu/en/notice/-/detail/395781-2025
+END:VEVENT
+BEGIN:VEVENT
+UID:566013-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20271222
+DTEND;VALUE=DATE:20271223
+SUMMARY:Watch for re-tender: Services de Corner Café et de restauration in
+ novante type frigos connectés ou équivalents
+DESCRIPTION:Contract ends (estimate): 2028-06-22 (start + duration)\nBuyer:
+  IMMOBILIERE 3F\, Paris\nIncumbent: EL CAPITAN - POP CHEF\nAwarded value: 
+ EUR 1.1 M\nFramework agreement\nAward notice: https://ted.europa.eu/en/not
+ ice/-/detail/566013-2026
+URL:https://ted.europa.eu/en/notice/-/detail/566013-2026
+END:VEVENT
+BEGIN:VEVENT
+UID:388115-2024@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20271226
+DTEND;VALUE=DATE:20271227
+SUMMARY:Watch for re-tender: Marché de prestations de services de restaura
+ tion (scolaire et accueil de loisirs)
+DESCRIPTION:Contract ends (estimate): 2028-06-26 (start + duration)\nBuyer:
+  Commune de La Jarrie (17)\, La Jarrie\nIncumbent: API RESTAURATION SA\nAw
+ arded value: EUR 658 k\nAward notice: https://ted.europa.eu/en/notice/-/de
+ tail/388115-2024
+URL:https://ted.europa.eu/en/notice/-/detail/388115-2024
 END:VEVENT
 END:VCALENDAR

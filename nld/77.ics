@@ -4672,4 +4672,40 @@ DESCRIPTION:Contract ends (estimate): 2028-06-19 (start + duration)\nBuyer:
  /notice/-/detail/704220-2026
 URL:https://ted.europa.eu/en/notice/-/detail/704220-2026
 END:VEVENT
+BEGIN:VEVENT
+UID:387788-2024@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20271224
+DTEND;VALUE=DATE:20271225
+SUMMARY:Watch for re-tender: A08.409.2024 Groenonderhoud Leiderdorp Oost
+DESCRIPTION:Contract ends (estimate): 2028-06-24 (start + duration (unit gu
+ essed))\nBuyer: Gemeente Leiden namens gemeente Leiderdorp\, Leiden\nIncum
+ bent: Bunnik B.V.\nAwarded value: EUR 553 k\nFramework agreement\nAward no
+ tice: https://ted.europa.eu/en/notice/-/detail/387788-2024
+URL:https://ted.europa.eu/en/notice/-/detail/387788-2024
+END:VEVENT
+BEGIN:VEVENT
+UID:608296-2025@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20271226
+DTEND;VALUE=DATE:20271227
+SUMMARY:Watch for re-tender: Raamovereenkomst Onderhoud Bomen
+DESCRIPTION:Contract ends (estimate): 2028-06-26 (start + duration)\nBuyer:
+  Gemeente Nieuwegein\, Nieuwegein\nIncumbent: P. de Vries Bos- en Landscha
+ psverzorging B.V.\nAwarded value: EUR 367 k\nAward notice: https://ted.eur
+ opa.eu/en/notice/-/detail/608296-2025
+URL:https://ted.europa.eu/en/notice/-/detail/608296-2025
+END:VEVENT
+BEGIN:VEVENT
+UID:395408-2024@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20271227
+DTEND;VALUE=DATE:20271228
+SUMMARY:Watch for re-tender: Maaien bermen en sloten - gemeente Laarbeek
+DESCRIPTION:Contract ends (estimate): 2028-06-27 (start + duration (unit gu
+ essed))\nBuyer: Gemeente Laarbeek / Bizob\, Beek en Donk / Oirschot\nIncum
+ bent: Verhoeven Loonbedrijf B.V.\nAwarded value: EUR 752 k\nAward notice: 
+ https://ted.europa.eu/en/notice/-/detail/395408-2024
+URL:https://ted.europa.eu/en/notice/-/detail/395408-2024
+END:VEVENT
 END:VCALENDAR

@@ -1170,6 +1170,19 @@ DESCRIPTION:Contract ends (estimate): 2028-05-14 (start + duration (unit gu
 URL:https://ted.europa.eu/en/notice/-/detail/337178-2024
 END:VEVENT
 BEGIN:VEVENT
+UID:902362-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20271114
+DTEND;VALUE=DATE:20271115
+SUMMARY:Watch for re-tender: Aanstellen takelfirma - Bestuurlijke takelinge
+ n - Stallen van voertuigen
+DESCRIPTION:Contract ends (estimate): 2028-05-14 (end date in notice)\nBuye
+ r: Politiezone Zennevallei\, Sint-Pieters-Leeuw\nIncumbent: DEPANNAGE STEP
+ S\nAwarded value: EUR 312 k\nAward notice: https://ted.europa.eu/en/notice
+ /-/detail/902362-2026
+URL:https://ted.europa.eu/en/notice/-/detail/902362-2026
+END:VEVENT
+BEGIN:VEVENT
 UID:683012-2026@retender-radar
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20271119
@@ -1283,5 +1296,19 @@ DESCRIPTION:Contract ends (estimate): 2028-06-21 (start + duration (unit gu
  essed))\nBuyer: Ville de Charleroi\, Charleroi\nIncumbent: Relaitron SA\nA
  ward notice: https://ted.europa.eu/en/notice/-/detail/379174-2024
 URL:https://ted.europa.eu/en/notice/-/detail/379174-2024
+END:VEVENT
+BEGIN:VEVENT
+UID:486621-2024@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20271224
+DTEND;VALUE=DATE:20271225
+SUMMARY:Watch for re-tender: Marché de services de dépannages\, intervent
+ ions et maintenance en électricité de l'ensemble des sites du Forem
+DESCRIPTION:Contract ends (estimate): 2028-06-24 (start + duration (unit gu
+ essed))\nBuyer: Office Wallon de la formation professionnelle et de l'empl
+ oi\, Charleroi\nIncumbent: Mignone\, EMT\, Electronique et Mécanique PUTM
+ AN Frères\, EQUANS\nFramework agreement\nAward notice: https://ted.europa
+ .eu/en/notice/-/detail/486621-2024
+URL:https://ted.europa.eu/en/notice/-/detail/486621-2024
 END:VEVENT
 END:VCALENDAR

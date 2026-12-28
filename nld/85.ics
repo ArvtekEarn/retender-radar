@@ -1419,6 +1419,22 @@ DESCRIPTION:Contract ends (estimate): 2027-11-01 (end date in notice)\nBuye
 URL:https://ted.europa.eu/en/notice/-/detail/245945-2026
 END:VEVENT
 BEGIN:VEVENT
+UID:903554-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270503
+DTEND;VALUE=DATE:20270504
+SUMMARY:Watch for re-tender: Aankondiging afronding onderhandelingsprocedur
+ e zonder aankondiging en kennisgeving vrijwillige transparantie vooraf inz
+ ake contractering GI’s 2027 e.v.
+DESCRIPTION:Contract ends (estimate): 2027-11-03 (start + duration)\nBuyer:
+  RIGG\, GRONINGEN\nIncumbent: Stichting Jeugdbescherming Noord en Veilig T
+ huis Groningen\, Stichting Leger des Heils Jeugdbescherming & Reclassering
+ \, William Schrikker Stichting Jeugdbescherming & Jeugdreclassering\nAward
+ ed value: EUR 1\nFramework agreement\nAward notice: https://ted.europa.eu/
+ en/notice/-/detail/903554-2026
+URL:https://ted.europa.eu/en/notice/-/detail/903554-2026
+END:VEVENT
+BEGIN:VEVENT
 UID:789661-2025@retender-radar
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270511
@@ -1573,6 +1589,18 @@ DESCRIPTION:Contract ends (estimate): 2027-12-09 (start + duration)\nBuyer:
 URL:https://ted.europa.eu/en/notice/-/detail/826151-2025
 END:VEVENT
 BEGIN:VEVENT
+UID:904799-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270618
+DTEND;VALUE=DATE:20270619
+SUMMARY:Watch for re-tender: Integrale gezinszorg op basis van Value Based 
+ Healthcare
+DESCRIPTION:Contract ends (estimate): 2027-12-18 (start + duration)\nBuyer:
+  Gemeente Breda\, Breda\nIncumbent: Stichting Jeugdzorg Collectief\nAward 
+ notice: https://ted.europa.eu/en/notice/-/detail/904799-2026
+URL:https://ted.europa.eu/en/notice/-/detail/904799-2026
+END:VEVENT
+BEGIN:VEVENT
 UID:260806-2025@retender-radar
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270622
@@ -1601,6 +1629,18 @@ DESCRIPTION:Contract ends (estimate): 2027-12-22 (start + duration)\nBuyer:
  alue: EUR 150 k\nFramework agreement\nAward notice: https://ted.europa.eu/
  en/notice/-/detail/765889-2026
 URL:https://ted.europa.eu/en/notice/-/detail/765889-2026
+END:VEVENT
+BEGIN:VEVENT
+UID:904649-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270623
+DTEND;VALUE=DATE:20270624
+SUMMARY:Watch for re-tender: Tijdelijke huisvesting van statushouders
+DESCRIPTION:Contract ends (estimate): 2027-12-23 (start + duration)\nBuyer:
+  Gemeente Den Helder\, Den Helder\nIncumbent: Hotel Den Helder\nAwarded va
+ lue: EUR 1\nFramework agreement\nAward notice: https://ted.europa.eu/en/no
+ tice/-/detail/904649-2026
+URL:https://ted.europa.eu/en/notice/-/detail/904649-2026
 END:VEVENT
 BEGIN:VEVENT
 UID:12964-2024@retender-radar
@@ -2397,5 +2437,17 @@ DESCRIPTION:Contract ends (estimate): 2028-06-17 (start + duration)\nBuyer:
  UR 1.0 M\nFramework agreement\nAward notice: https://ted.europa.eu/en/noti
  ce/-/detail/430581-2026
 URL:https://ted.europa.eu/en/notice/-/detail/430581-2026
+END:VEVENT
+BEGIN:VEVENT
+UID:441612-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20271222
+DTEND;VALUE=DATE:20271223
+SUMMARY:Watch for re-tender: Inburgeringsdienstverlening
+DESCRIPTION:Contract ends (estimate): 2028-06-22 (start + duration)\nBuyer:
+  ABG-organisatie\, ALPHEN\nIncumbent: Voorwaartz\nAwarded value: EUR 2.9 M
+ \nFramework agreement\nAward notice: https://ted.europa.eu/en/notice/-/det
+ ail/441612-2026
+URL:https://ted.europa.eu/en/notice/-/detail/441612-2026
 END:VEVENT
 END:VCALENDAR

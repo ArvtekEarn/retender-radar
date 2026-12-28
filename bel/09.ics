@@ -439,6 +439,20 @@ DESCRIPTION:Contract ends (estimate): 2027-12-01 (start + duration)\nBuyer:
 URL:https://ted.europa.eu/en/notice/-/detail/874512-2026
 END:VEVENT
 BEGIN:VEVENT
+UID:890664-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270603
+DTEND;VALUE=DATE:20270604
+SUMMARY:Watch for re-tender: Accord-cadre de fournitures relatif à la livr
+ aison de propane en vrac\, au fur et à mesure de nos besoins\, avec entre
+ tien annuel des cuves\, pour une durée potentielle de 4 ans
+DESCRIPTION:Contract ends (estimate): 2027-12-03 (end date in notice)\nBuye
+ r: Vivaqua\, Bruxelles\nIncumbent: STERA - GAS\nAwarded value: EUR 394 k\n
+ Framework agreement\nAward notice: https://ted.europa.eu/en/notice/-/detai
+ l/890664-2026
+URL:https://ted.europa.eu/en/notice/-/detail/890664-2026
+END:VEVENT
+BEGIN:VEVENT
 UID:1992-2024@retender-radar
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270605

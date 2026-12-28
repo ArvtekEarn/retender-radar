@@ -4,19 +4,6 @@ PRODID:-//ArvtekEarn//Re-tender Radar//EN
 CALSCALE:GREGORIAN
 X-WR-CALNAME:Re-tender Radar: Construction work (Luxembourg)
 BEGIN:VEVENT
-UID:765538-2026@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260622
-DTEND;VALUE=DATE:20260623
-SUMMARY:Watch for re-tender: Entkernungsleistungen für die Sanierung und E
- ntwicklung des Markgrafenparks Berlin
-DESCRIPTION:Contract ends (estimate): 2026-12-22 (start + duration)\nBuyer:
-  EVP III LuxCo 3 S.à.r.l.\, LUXEMBOURG\nIncumbent: ADM Abbruch GmbH\nAwar
- ded value: EUR 1\nAward notice: https://ted.europa.eu/en/notice/-/detail/7
- 65538-2026
-URL:https://ted.europa.eu/en/notice/-/detail/765538-2026
-END:VEVENT
-BEGIN:VEVENT
 UID:860621-2026@retender-radar
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20260726

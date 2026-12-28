@@ -4,33 +4,6 @@ PRODID:-//ArvtekEarn//Re-tender Radar//EN
 CALSCALE:GREGORIAN
 X-WR-CALNAME:Re-tender Radar: IT services (France)
 BEGIN:VEVENT
-UID:255454-2026@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260623
-DTEND;VALUE=DATE:20260624
-SUMMARY:Watch for re-tender: MISSION D’ASSISTANCE À MAÎTRISE D’OUVRAG
- E POUR LA TIERCE MAINTENANCE APPLICATIVE DU SYSTÈME D’INFORMATION COMPT
- ABLE ET DES APPLICATIONS DE PAIE (SAP) DE L’ASSEMBLÉE NATIONALE : AC
-DESCRIPTION:Contract ends (estimate): 2026-12-23 (start + duration)\nBuyer:
-  ASSEMBLEE NATIONALE\, Paris\nIncumbent: ONE POINT\nAwarded value: EUR 56 
- k\nFramework agreement\nAward notice: https://ted.europa.eu/en/notice/-/de
- tail/255454-2026
-URL:https://ted.europa.eu/en/notice/-/detail/255454-2026
-END:VEVENT
-BEGIN:VEVENT
-UID:83025-2025@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260623
-DTEND;VALUE=DATE:20260624
-SUMMARY:Watch for re-tender: Acquisition et déploiement du système d'info
- rmation de gestion de la formation professionnelle.
-DESCRIPTION:Contract ends (estimate): 2026-12-23 (start + duration)\nBuyer:
-  Région Réunion\, saint-Denis cedex\nIncumbent: Société ATEXO\nAwarded
-  value: EUR 1.2 M\nFramework agreement\nAward notice: https://ted.europa.e
- u/en/notice/-/detail/83025-2025
-URL:https://ted.europa.eu/en/notice/-/detail/83025-2025
-END:VEVENT
-BEGIN:VEVENT
 UID:599682-2025@retender-radar
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20260629
@@ -3677,6 +3650,19 @@ DESCRIPTION:Contract ends (estimate): 2027-12-16 (start + duration)\nBuyer:
 URL:https://ted.europa.eu/en/notice/-/detail/885833-2026
 END:VEVENT
 BEGIN:VEVENT
+UID:893782-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270616
+DTEND;VALUE=DATE:20270617
+SUMMARY:Watch for re-tender: Accord-cadre relatif à la maintenance de serv
+ eurs virtuels permettant la mise en ligne du SIG
+DESCRIPTION:Contract ends (estimate): 2027-12-16 (start + duration)\nBuyer:
+  SIEA (01)\, BOURG-EN-BRESSE\nIncumbent: ECRITEL\nAwarded value: EUR 400 k
+ \nFramework agreement\nAward notice: https://ted.europa.eu/en/notice/-/det
+ ail/893782-2026
+URL:https://ted.europa.eu/en/notice/-/detail/893782-2026
+END:VEVENT
+BEGIN:VEVENT
 UID:80261-2024@retender-radar
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270618
@@ -3728,6 +3714,19 @@ DESCRIPTION:Contract ends (estimate): 2027-12-20 (end date in notice)\nBuye
  amework agreement\nAward notice: https://ted.europa.eu/en/notice/-/detail/
  805294-2026
 URL:https://ted.europa.eu/en/notice/-/detail/805294-2026
+END:VEVENT
+BEGIN:VEVENT
+UID:894142-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270621
+DTEND;VALUE=DATE:20270622
+SUMMARY:Watch for re-tender: Prestations logicielles relatives aux automate
+ s industriels pour SOLEIL II
+DESCRIPTION:Contract ends (estimate): 2027-12-21 (start + duration)\nBuyer:
+  SYNCHROTRON SOLEIL\, SAINT-AUBIN\nIncumbent: INGELIANCE technologies\, CO
+ DRA Ingénierie Informatique\nAwarded value: EUR 100 k\nAward notice: http
+ s://ted.europa.eu/en/notice/-/detail/894142-2026
+URL:https://ted.europa.eu/en/notice/-/detail/894142-2026
 END:VEVENT
 BEGIN:VEVENT
 UID:96177-2024@retender-radar
@@ -3980,6 +3979,43 @@ DESCRIPTION:Contract ends (estimate): 2028-01-01 (start + duration)\nBuyer:
  Awarded value: EUR 27 k\nAward notice: https://ted.europa.eu/en/notice/-/d
  etail/803561-2025
 URL:https://ted.europa.eu/en/notice/-/detail/803561-2025
+END:VEVENT
+BEGIN:VEVENT
+UID:896354-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270701
+DTEND;VALUE=DATE:20270702
+SUMMARY:Watch for re-tender: PRESTATIONS D'ASSISTANCE TECHNIQUE ET D'ACCOMP
+ AGNEMENT AU DEVELOPPEMENT
+DESCRIPTION:Contract ends (estimate): 2028-01-01 (start + duration)\nBuyer:
+  OPAC de L'OISE\, Beauvais\nIncumbent: INETUM\nAwarded value: EUR 2.9 M\nF
+ ramework agreement\nAward notice: https://ted.europa.eu/en/notice/-/detail
+ /896354-2026
+URL:https://ted.europa.eu/en/notice/-/detail/896354-2026
+END:VEVENT
+BEGIN:VEVENT
+UID:899101-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270701
+DTEND;VALUE=DATE:20270702
+SUMMARY:Watch for re-tender: Le présent marché a pour objet la fourniture
+ \, la configuration et la maintenance évolutive d'une solution de systèm
+ e de caisses et d'encaissement de l'adidas arena. Le périmètre e
+DESCRIPTION:Contract ends (estimate): 2028-01-01 (start + duration)\nBuyer:
+  S.E.C.D\, Paris\nIncumbent: DIGIFOOD\nAwarded value: EUR 230 k\nAward not
+ ice: https://ted.europa.eu/en/notice/-/detail/899101-2026
+URL:https://ted.europa.eu/en/notice/-/detail/899101-2026
+END:VEVENT
+BEGIN:VEVENT
+UID:904819-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270701
+DTEND;VALUE=DATE:20270702
+SUMMARY:Watch for re-tender: AO hébergement et infogérance du SI VISALE
+DESCRIPTION:Contract ends (estimate): 2028-01-01 (start + duration)\nBuyer:
+  APAGL\, Paris\nIncumbent: OPEN\nAwarded value: EUR 774 k\nAward notice: h
+ ttps://ted.europa.eu/en/notice/-/detail/904819-2026
+URL:https://ted.europa.eu/en/notice/-/detail/904819-2026
 END:VEVENT
 BEGIN:VEVENT
 UID:193805-2026@retender-radar
@@ -4351,6 +4387,18 @@ DESCRIPTION:Contract ends (estimate): 2028-02-16 (start + duration (unit gu
  value: EUR 333 k\nFramework agreement\nAward notice: https://ted.europa.eu
  /en/notice/-/detail/137598-2024
 URL:https://ted.europa.eu/en/notice/-/detail/137598-2024
+END:VEVENT
+BEGIN:VEVENT
+UID:899825-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270818
+DTEND;VALUE=DATE:20270819
+SUMMARY:Watch for re-tender: MAINTENANCE DU LOGICIEL FMCR
+DESCRIPTION:Contract ends (estimate): 2028-02-18 (start + duration)\nBuyer:
+  VILLE de PARIS - DFA - SDA\, PARIS\nIncumbent: CEGID\nAwarded value: EUR 
+ 496 k\nFramework agreement\nAward notice: https://ted.europa.eu/en/notice/
+ -/detail/899825-2026
+URL:https://ted.europa.eu/en/notice/-/detail/899825-2026
 END:VEVENT
 BEGIN:VEVENT
 UID:124397-2026@retender-radar
@@ -5542,5 +5590,58 @@ DESCRIPTION:Contract ends (estimate): 2028-06-18 (end date in notice)\nBuye
  UR 500 k\nFramework agreement\nAward notice: https://ted.europa.eu/en/noti
  ce/-/detail/519726-2026
 URL:https://ted.europa.eu/en/notice/-/detail/519726-2026
+END:VEVENT
+BEGIN:VEVENT
+UID:304123-2024@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20271223
+DTEND;VALUE=DATE:20271224
+SUMMARY:Watch for re-tender: Marché de prestation d?assistance de support 
+ aux postes de travail
+DESCRIPTION:Contract ends (estimate): 2028-06-23 (start + duration)\nBuyer:
+  ANSES\, Maisons-alfort cedex\nIncumbent: not published\nAwarded value: EU
+ R 1.4 M\nFramework agreement\nAward notice: https://ted.europa.eu/en/notic
+ e/-/detail/304123-2024
+URL:https://ted.europa.eu/en/notice/-/detail/304123-2024
+END:VEVENT
+BEGIN:VEVENT
+UID:454390-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20271223
+DTEND;VALUE=DATE:20271224
+SUMMARY:Watch for re-tender: Prestations de Tierce Maintenance Applicative 
+ de composants de l’Application GAIA\, intégré au système d’informat
+ ion de la Branche Famille de la Sécurité sociale
+DESCRIPTION:Contract ends (estimate): 2028-06-23 (start + duration)\nBuyer:
+  CNAF Etablissement Public\, Paris cedex 14\nIncumbent: CAPGEMINI TECHNOLO
+ GY\nAwarded value: EUR 2.5 M\nFramework agreement\nAward notice: https://t
+ ed.europa.eu/en/notice/-/detail/454390-2026
+URL:https://ted.europa.eu/en/notice/-/detail/454390-2026
+END:VEVENT
+BEGIN:VEVENT
+UID:377703-2024@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20271224
+DTEND;VALUE=DATE:20271225
+SUMMARY:Watch for re-tender: Hébergement du site internet principal de l'O
+ nisep et de sites annexes
+DESCRIPTION:Contract ends (estimate): 2028-06-24 (start + duration)\nBuyer:
+  Office national d'information sur les enseignements et les professions\, 
+ Marne-la-Vallée cedex 2\nIncumbent: not published\nFramework agreement\nA
+ ward notice: https://ted.europa.eu/en/notice/-/detail/377703-2024
+URL:https://ted.europa.eu/en/notice/-/detail/377703-2024
+END:VEVENT
+BEGIN:VEVENT
+UID:524372-2024@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20271227
+DTEND;VALUE=DATE:20271228
+SUMMARY:Watch for re-tender: Prestations Intellectuelles Informatiques (Con
+ seil et assistance technique)
+DESCRIPTION:Contract ends (estimate): 2028-06-27 (end date in notice)\nBuye
+ r: Bpifrance Assurance Export\, Maisons-alfort cedex\nIncumbent: not publi
+ shed\nAwarded value: EUR 30 M\nFramework agreement\nAward notice: https://
+ ted.europa.eu/en/notice/-/detail/524372-2024
+URL:https://ted.europa.eu/en/notice/-/detail/524372-2024
 END:VEVENT
 END:VCALENDAR

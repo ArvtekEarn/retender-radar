@@ -4,18 +4,6 @@ PRODID:-//ArvtekEarn//Re-tender Radar//EN
 CALSCALE:GREGORIAN
 X-WR-CALNAME:Re-tender Radar: Repair and maintenance services (Germany)
 BEGIN:VEVENT
-UID:624700-2026@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260621
-DTEND;VALUE=DATE:20260622
-SUMMARY:Watch for re-tender: planmäßige Instandsetzung MzB Klasse 748 Hel
- msand
-DESCRIPTION:Contract ends (estimate): 2026-12-21 (end date in notice)\nBuye
- r: Marinearsenal\, Wilhelmshaven\nIncumbent: Neue-Jadewerft GmbH\nAward no
- tice: https://ted.europa.eu/en/notice/-/detail/624700-2026
-URL:https://ted.europa.eu/en/notice/-/detail/624700-2026
-END:VEVENT
-BEGIN:VEVENT
 UID:373572-2026@retender-radar
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20260629
@@ -2629,6 +2617,18 @@ DESCRIPTION:Contract ends (estimate): 2027-03-31 (end date in notice)\nBuye
 URL:https://ted.europa.eu/en/notice/-/detail/677563-2025
 END:VEVENT
 BEGIN:VEVENT
+UID:901361-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20261001
+DTEND;VALUE=DATE:20261002
+SUMMARY:Watch for re-tender: Planmäßige Instandsetzung Einsatzgruppenvers
+ orger Kl. 702 FRANKFURT AM MAIN
+DESCRIPTION:Contract ends (estimate): 2027-03-31 (end date in notice)\nBuye
+ r: Marinearsenal Warnowwerft\, Rostock\nIncumbent: Turbo-Technik GmbH & Co
+ . KG\nAward notice: https://ted.europa.eu/en/notice/-/detail/901361-2026
+URL:https://ted.europa.eu/en/notice/-/detail/901361-2026
+END:VEVENT
+BEGIN:VEVENT
 UID:227920-2026@retender-radar
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20261001
@@ -2861,6 +2861,19 @@ DESCRIPTION:Contract ends (estimate): 2027-04-30 (end date in notice)\nBuye
 URL:https://ted.europa.eu/en/notice/-/detail/786458-2024
 END:VEVENT
 BEGIN:VEVENT
+UID:891681-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20261118
+DTEND;VALUE=DATE:20261119
+SUMMARY:Watch for re-tender: Reparatur/Instandsetzung des Fahrgastschiffes 
+ Hafencity
+DESCRIPTION:Contract ends (estimate): 2027-05-18 (start + duration)\nBuyer:
+  HADAG Seetouristik und Fährdienst AG\, Hamburg\nIncumbent: Schiffswerft 
+ von Cölln GmbH & Co. KG\nAward notice: https://ted.europa.eu/en/notice/-/
+ detail/891681-2026
+URL:https://ted.europa.eu/en/notice/-/detail/891681-2026
+END:VEVENT
+BEGIN:VEVENT
 UID:531271-2024@retender-radar
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20261127
@@ -3031,6 +3044,19 @@ DESCRIPTION:Contract ends (estimate): 2027-05-31 (end date in notice)\nBuye
  Vergabe\, Bad Nauheim\nIncumbent: SPIE GmbH\nAwarded value: EUR 17 M\nAwar
  d notice: https://ted.europa.eu/en/notice/-/detail/99677-2024
 URL:https://ted.europa.eu/en/notice/-/detail/99677-2024
+END:VEVENT
+BEGIN:VEVENT
+UID:896773-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20261201
+DTEND;VALUE=DATE:20261202
+SUMMARY:Watch for re-tender: Planmäßige Instandsetzung Einsatzgruppenvers
+ orger Kl. 702 FRANKFURT AM MAIN
+DESCRIPTION:Contract ends (estimate): 2027-06-01 (end date in notice)\nBuye
+ r: Marinearsenal Warnowwerft\, Rostock\nIncumbent: TKMS Hagenuk Marinekomm
+ unikation\nAward notice: https://ted.europa.eu/en/notice/-/detail/896773-2
+ 026
+URL:https://ted.europa.eu/en/notice/-/detail/896773-2026
 END:VEVENT
 BEGIN:VEVENT
 UID:412819-2025@retender-radar
@@ -6832,6 +6858,32 @@ DESCRIPTION:Contract ends (estimate): 2027-12-31 (end date in notice)\nBuye
 URL:https://ted.europa.eu/en/notice/-/detail/877421-2026
 END:VEVENT
 BEGIN:VEVENT
+UID:891458-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270701
+DTEND;VALUE=DATE:20270702
+SUMMARY:Watch for re-tender: Industrieunterstützung im Bereich der HIL-Bet
+ riebsstätten am KPz Leopard 2
+DESCRIPTION:Contract ends (estimate): 2027-12-31 (end date in notice)\nBuye
+ r: HIL Heeresinstandsetzungslogistik GmbH\, Bonn\nIncumbent: Rheinmetall L
+ andsysteme GmbH\nAwarded value: EUR 1\nFramework agreement\nAward notice: 
+ https://ted.europa.eu/en/notice/-/detail/891458-2026
+URL:https://ted.europa.eu/en/notice/-/detail/891458-2026
+END:VEVENT
+BEGIN:VEVENT
+UID:893670-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270701
+DTEND;VALUE=DATE:20270702
+SUMMARY:Watch for re-tender: Industrieunterstützung im Bereich der HIL-Bet
+ riebsstätten\, PzH 2000
+DESCRIPTION:Contract ends (estimate): 2027-12-31 (end date in notice)\nBuye
+ r: HIL Heeresinstandsetzungslogistik GmbH\, Bonn\nIncumbent: KNDS Deutschl
+ and GmbH & Co. KG\nAwarded value: EUR 2\nFramework agreement\nAward notice
+ : https://ted.europa.eu/en/notice/-/detail/893670-2026
+URL:https://ted.europa.eu/en/notice/-/detail/893670-2026
+END:VEVENT
+BEGIN:VEVENT
 UID:93009-2024@retender-radar
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270701
@@ -7899,6 +7951,18 @@ DESCRIPTION:Contract ends (estimate): 2028-04-30 (end date in notice)\nBuye
 URL:https://ted.europa.eu/en/notice/-/detail/71360-2026
 END:VEVENT
 BEGIN:VEVENT
+UID:899104-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20271102
+DTEND;VALUE=DATE:20271103
+SUMMARY:Watch for re-tender: Instandsetzung Fender
+DESCRIPTION:Contract ends (estimate): 2028-05-02 (end date in notice)\nBuye
+ r: Bundeswehr-Dienstleistungszentrum Wilhelmshaven\, Wilhelmshaven\nIncumb
+ ent: Heinrich Ackermann Landmaschinen-Service GmbH\nAward notice: https://
+ ted.europa.eu/en/notice/-/detail/899104-2026
+URL:https://ted.europa.eu/en/notice/-/detail/899104-2026
+END:VEVENT
+BEGIN:VEVENT
 UID:297445-2024@retender-radar
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20271107
@@ -8412,5 +8476,18 @@ DESCRIPTION:Contract ends (estimate): 2028-06-14 (end date in notice)\nBuye
  echnik GmbH&Co.KG\nFramework agreement\nAward notice: https://ted.europa.e
  u/en/notice/-/detail/440438-2024
 URL:https://ted.europa.eu/en/notice/-/detail/440438-2024
+END:VEVENT
+BEGIN:VEVENT
+UID:481447-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20271225
+DTEND;VALUE=DATE:20271226
+SUMMARY:Watch for re-tender: Hemelinger Straßentunnel in Bremen: 24-Std.-R
+ ufbereitschaft / Störungsannahme / Störungsbeseitigung
+DESCRIPTION:Contract ends (estimate): 2028-06-25 (start + duration)\nBuyer:
+  Amt für Straßen und Verkehr\, Sondervermögen Infrastruktur\, Bremen\nI
+ ncumbent: Yunex GmbH\nAwarded value: EUR 832 k\nAward notice: https://ted.
+ europa.eu/en/notice/-/detail/481447-2026
+URL:https://ted.europa.eu/en/notice/-/detail/481447-2026
 END:VEVENT
 END:VCALENDAR

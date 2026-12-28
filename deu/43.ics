@@ -4,31 +4,6 @@ PRODID:-//ArvtekEarn//Re-tender Radar//EN
 CALSCALE:GREGORIAN
 X-WR-CALNAME:Re-tender Radar: Mining and construction machinery (Germany)
 BEGIN:VEVENT
-UID:801440-2026@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260621
-DTEND;VALUE=DATE:20260622
-SUMMARY:Watch for re-tender: Beschaffung von 2 Baggern
-DESCRIPTION:Contract ends (estimate): 2026-12-21 (end date in notice)\nBuye
- r: Die Autobahn GmbH des Bundes - NL West\, Montabaur\nIncumbent: JCB VERT
- RIEB & SERVICE GMBH\nAward notice: https://ted.europa.eu/en/notice/-/detai
- l/801440-2026
-URL:https://ted.europa.eu/en/notice/-/detail/801440-2026
-END:VEVENT
-BEGIN:VEVENT
-UID:653006-2026@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260624
-DTEND;VALUE=DATE:20260625
-SUMMARY:Watch for re-tender: Beschaffung von Konditionieren
-DESCRIPTION:Contract ends (estimate): 2026-12-24 (start + duration)\nBuyer:
-  ZAW -Zweckverband Abfall- und Wertstoffsammlung für den LandkreisDarmsta
- dt und Dieburg\, Messel\nIncumbent: J. Willibald GmbH\, BR Handelsgesellsc
- haft mbH\nAwarded value: EUR 822 k\nAward notice: https://ted.europa.eu/en
- /notice/-/detail/653006-2026
-URL:https://ted.europa.eu/en/notice/-/detail/653006-2026
-END:VEVENT
-BEGIN:VEVENT
 UID:401980-2026@retender-radar
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20260630
@@ -194,6 +169,21 @@ DESCRIPTION:Contract ends (estimate): 2027-01-31 (end date in notice)\nBuye
  alue: EUR 12 M\nFramework agreement\nAward notice: https://ted.europa.eu/e
  n/notice/-/detail/547043-2026
 URL:https://ted.europa.eu/en/notice/-/detail/547043-2026
+END:VEVENT
+BEGIN:VEVENT
+UID:891373-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20260802
+DTEND;VALUE=DATE:20260803
+SUMMARY:Watch for re-tender: Modernisierung der Ausstattung im Bildungszent
+ rum Ingolstadt IZBN 71100/2 -Teil 2
+DESCRIPTION:Contract ends (estimate): 2027-02-02 (end date in notice)\nBuye
+ r: Handwerkskammer für München und Oberbayern\, München\nIncumbent: Ins
+ ide Computer GmbH\, META Handelsgesellschaft mbH\, ELEMENTA Helmut Engelha
+ rdt\, Lucas-Nuelle GmbH\, Neimcke GmbH & Co KG\, Ernst Mendel GmbH\, Fa. F
+ riedrich Dorner GmbH\nAwarded value: EUR 151 k\nAward notice: https://ted.
+ europa.eu/en/notice/-/detail/891373-2026
+URL:https://ted.europa.eu/en/notice/-/detail/891373-2026
 END:VEVENT
 BEGIN:VEVENT
 UID:541637-2026@retender-radar
@@ -493,6 +483,18 @@ DESCRIPTION:Contract ends (estimate): 2027-05-31 (end date in notice)\nBuye
  r: Stadt Leipzig\, Leipzig\nIncumbent: Zeppelin Baumaschinen GmbH\nAward n
  otice: https://ted.europa.eu/en/notice/-/detail/741059-2026
 URL:https://ted.europa.eu/en/notice/-/detail/741059-2026
+END:VEVENT
+BEGIN:VEVENT
+UID:896456-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20261201
+DTEND;VALUE=DATE:20261202
+SUMMARY:Watch for re-tender: Beschaffung eines Mobilbagger 11 to
+DESCRIPTION:Contract ends (estimate): 2027-05-31 (end date in notice)\nBuye
+ r: Regierungspräsidium Freiburg\, Abt. 5\, Landesbetrieb Gewässer\, Frei
+ burg\nIncumbent: Kohrmann Baumaschinen GmbH\nAward notice: https://ted.eur
+ opa.eu/en/notice/-/detail/896456-2026
+URL:https://ted.europa.eu/en/notice/-/detail/896456-2026
 END:VEVENT
 BEGIN:VEVENT
 UID:343204-2026@retender-radar

@@ -5,17 +5,6 @@ CALSCALE:GREGORIAN
 X-WR-CALNAME:Re-tender Radar: Construction structures and materials (German
  y)
 BEGIN:VEVENT
-UID:469606-2026@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260622
-DTEND;VALUE=DATE:20260623
-SUMMARY:Watch for re-tender: Fahrradboxen für Haltestellen
-DESCRIPTION:Contract ends (estimate): 2026-12-22 (end date in notice)\nBuye
- r: Stadt Bottrop\, Bottrop\nIncumbent: SITEC GmbH\nAwarded value: EUR 178 
- k\nAward notice: https://ted.europa.eu/en/notice/-/detail/469606-2026
-URL:https://ted.europa.eu/en/notice/-/detail/469606-2026
-END:VEVENT
-BEGIN:VEVENT
 UID:48385-2026@retender-radar
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20260630
@@ -1596,6 +1585,18 @@ DESCRIPTION:Contract ends (estimate): 2027-08-01 (end date in notice)\nBuye
 URL:https://ted.europa.eu/en/notice/-/detail/253451-2026
 END:VEVENT
 BEGIN:VEVENT
+UID:904129-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270202
+SUMMARY:Watch for re-tender: Emergency Modular Boilerhouses (e-MBH)
+DESCRIPTION:Contract ends (estimate): 2027-08-01 (start + duration)\nBuyer:
+  Deutsche Gesellschaft für Internationale Zusammenarbeit (GIZ) GmbH\, Esc
+ hborn\nIncumbent: LLC KOMENERGOSERVICE\nAward notice: https://ted.europa.e
+ u/en/notice/-/detail/904129-2026
+URL:https://ted.europa.eu/en/notice/-/detail/904129-2026
+END:VEVENT
+BEGIN:VEVENT
 UID:596356-2025@retender-radar
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270204
@@ -1607,6 +1608,18 @@ DESCRIPTION:Contract ends (estimate): 2027-08-04 (start + duration)\nBuyer:
  se GmbH - Division IFE Automatic Door Systems\nAward notice: https://ted.e
  uropa.eu/en/notice/-/detail/596356-2025
 URL:https://ted.europa.eu/en/notice/-/detail/596356-2025
+END:VEVENT
+BEGIN:VEVENT
+UID:904409-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270204
+DTEND;VALUE=DATE:20270205
+SUMMARY:Watch for re-tender: Stationary Modular Boilerhouses (s-MBH)
+DESCRIPTION:Contract ends (estimate): 2027-08-04 (start + duration)\nBuyer:
+  Deutsche Gesellschaft für Internationale Zusammenarbeit (GIZ) GmbH\, Esc
+ hborn\nIncumbent: LLC KOMENERGOSERVICE\, Viessmann LLC\, UKRENERGOPROM\nAw
+ ard notice: https://ted.europa.eu/en/notice/-/detail/904409-2026
+URL:https://ted.europa.eu/en/notice/-/detail/904409-2026
 END:VEVENT
 BEGIN:VEVENT
 UID:370324-2025@retender-radar
@@ -1656,6 +1669,18 @@ DESCRIPTION:Contract ends (estimate): 2027-08-24 (start + duration)\nBuyer:
  d value: EUR 430 k\nAward notice: https://ted.europa.eu/en/notice/-/detail
  /717084-2025
 URL:https://ted.europa.eu/en/notice/-/detail/717084-2025
+END:VEVENT
+BEGIN:VEVENT
+UID:895307-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270302
+DTEND;VALUE=DATE:20270303
+SUMMARY:Watch for re-tender: Ausschreibung 6: Abschluss-Cladding K21-22 ÜH
+ 4
+DESCRIPTION:Contract ends (estimate): 2027-08-30 (end date in notice)\nBuye
+ r: EnBW Energie Baden-Württemberg AG\, Karlsruhe\nIncumbent: Uhlig Wel-Co
+ r GmbH\nAward notice: https://ted.europa.eu/en/notice/-/detail/895307-2026
+URL:https://ted.europa.eu/en/notice/-/detail/895307-2026
 END:VEVENT
 BEGIN:VEVENT
 UID:462699-2026@retender-radar
@@ -2053,6 +2078,19 @@ DESCRIPTION:Contract ends (estimate): 2027-12-16 (end date in notice)\nBuye
 URL:https://ted.europa.eu/en/notice/-/detail/283697-2026
 END:VEVENT
 BEGIN:VEVENT
+UID:896053-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270621
+DTEND;VALUE=DATE:20270622
+SUMMARY:Watch for re-tender: Lieferung und Zuschnitt von Spanplatten für d
+ ie Justizvollzugsarbeitsverwaltung des Landes Niedersachsen
+DESCRIPTION:Contract ends (estimate): 2027-12-21 (start + duration)\nBuyer:
+  Justizvollzugsarbeitsverwaltung des Landes Niedersachsen\, Celle\nIncumbe
+ nt: Holz-Tusche GmbH & Co. KG\nAwarded value: EUR 220 k\nFramework agreeme
+ nt\nAward notice: https://ted.europa.eu/en/notice/-/detail/896053-2026
+URL:https://ted.europa.eu/en/notice/-/detail/896053-2026
+END:VEVENT
+BEGIN:VEVENT
 UID:863556-2025@retender-radar
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270623
@@ -2441,6 +2479,19 @@ DESCRIPTION:Contract ends (estimate): 2027-12-31 (end date in notice)\nBuye
  . KG\nAwarded value: EUR 1.5 M\nAward notice: https://ted.europa.eu/en/not
  ice/-/detail/87518-2026
 URL:https://ted.europa.eu/en/notice/-/detail/87518-2026
+END:VEVENT
+BEGIN:VEVENT
+UID:896699-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270701
+DTEND;VALUE=DATE:20270702
+SUMMARY:Watch for re-tender: Rahmenvereinbarung zur Lieferung von PE-Rohr i
+ n 2027\, Rohrnetz und Hauanschluss
+DESCRIPTION:Contract ends (estimate): 2027-12-31 (end date in notice)\nBuye
+ r: Oldenburgisch-Ostfriesischer Wasserverband\, Brake\nIncumbent: Muffenro
+ hr Tiefbauhandel GmbH\nAward notice: https://ted.europa.eu/en/notice/-/det
+ ail/896699-2026
+URL:https://ted.europa.eu/en/notice/-/detail/896699-2026
 END:VEVENT
 BEGIN:VEVENT
 UID:9403-2025@retender-radar

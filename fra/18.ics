@@ -4,33 +4,6 @@ PRODID:-//ArvtekEarn//Re-tender Radar//EN
 CALSCALE:GREGORIAN
 X-WR-CALNAME:Re-tender Radar: Clothing\, footwear and accessories (France)
 BEGIN:VEVENT
-UID:7138-2026@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260623
-DTEND;VALUE=DATE:20260624
-SUMMARY:Watch for re-tender: Acquisition de sacs en plastique 2025 à 2029-
- .
-DESCRIPTION:Contract ends (estimate): 2026-12-23 (start + duration)\nBuyer:
-  Métropole du Grand Nancy\, NANCY Cedex\nIncumbent: SOC EXTRUSION DU POLY
- ETHYLENE A.BARBIER\, SCHWEITZER\nAwarded value: EUR 4.9 M\nFramework agree
- ment\nAward notice: https://ted.europa.eu/en/notice/-/detail/7138-2026
-URL:https://ted.europa.eu/en/notice/-/detail/7138-2026
-END:VEVENT
-BEGIN:VEVENT
-UID:280411-2026@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260624
-DTEND;VALUE=DATE:20260625
-SUMMARY:Watch for re-tender: Fourniture de sous-vêtements d'intervention p
- our les services départementaux d'incendie et de secours des Yvelines (78
- )\, de Seine et Marne (77)\, de l'Essonne (91) et du Val d'Oise
-DESCRIPTION:Contract ends (estimate): 2026-12-24 (start + duration)\nBuyer:
-  Service départemental d'incendie et de secours des Yvelines\, Versailles
- \nIncumbent: CHATARD\nAwarded value: EUR 5.0 M\nFramework agreement\nAward
-  notice: https://ted.europa.eu/en/notice/-/detail/280411-2026
-URL:https://ted.europa.eu/en/notice/-/detail/280411-2026
-END:VEVENT
-BEGIN:VEVENT
 UID:100540-2026@retender-radar
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20260701
@@ -1292,5 +1265,19 @@ DESCRIPTION:Contract ends (estimate): 2028-06-12 (start + duration)\nBuyer:
  ded value: EUR 58 k\nFramework agreement\nAward notice: https://ted.europa
  .eu/en/notice/-/detail/353793-2024
 URL:https://ted.europa.eu/en/notice/-/detail/353793-2024
+END:VEVENT
+BEGIN:VEVENT
+UID:700926-2025@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20271225
+DTEND;VALUE=DATE:20271226
+SUMMARY:Watch for re-tender: Prestation de recyclage et de confection d'eff
+ ets militaires (tours de cou) à base de laine et de polyester recyclé
+DESCRIPTION:Contract ends (estimate): 2028-06-25 (start + duration)\nBuyer:
+  Greffe du tribunal administratif de Versailles\, Versailles\nIncumbent: g
+ roupement UTEXBEL / DAGOBAIRE / SMB BORD COTE / ABILIS\nAwarded value: EUR
+  2.5 M\nFramework agreement\nAward notice: https://ted.europa.eu/en/notice
+ /-/detail/700926-2025
+URL:https://ted.europa.eu/en/notice/-/detail/700926-2025
 END:VEVENT
 END:VCALENDAR

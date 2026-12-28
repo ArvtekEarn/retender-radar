@@ -3211,6 +3211,18 @@ DESCRIPTION:Contract ends (estimate): 2027-05-07 (end date in notice)\nBuye
 URL:https://ted.europa.eu/en/notice/-/detail/159122-2026
 END:VEVENT
 BEGIN:VEVENT
+UID:896094-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20261107
+DTEND;VALUE=DATE:20261108
+SUMMARY:Watch for re-tender: Gemeentenieuws
+DESCRIPTION:Contract ends (estimate): 2027-05-07 (start + duration)\nBuyer:
+  Gemeente Vlaardingen\, Vlaardingen\nIncumbent: Rodi West Media B.V.\nAwar
+ ded value: EUR 220 k\nFramework agreement\nAward notice: https://ted.europ
+ a.eu/en/notice/-/detail/896094-2026
+URL:https://ted.europa.eu/en/notice/-/detail/896094-2026
+END:VEVENT
+BEGIN:VEVENT
 UID:350938-2025@retender-radar
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20261115
@@ -4368,6 +4380,19 @@ DESCRIPTION:Contract ends (estimate): 2027-07-01 (start + duration)\nBuyer:
 URL:https://ted.europa.eu/en/notice/-/detail/749990-2026
 END:VEVENT
 BEGIN:VEVENT
+UID:894955-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:Watch for re-tender: Gemeente Ermelo Projectleider Bestaanszekerhei
+ d
+DESCRIPTION:Contract ends (estimate): 2027-07-01 (end date in notice)\nBuye
+ r: Inkoopsamenwerking Noord Veluwe (ISNV)\, Ermelo\nIncumbent: Debbie Jonk
+ er Advies & Projecten\nAwarded value: EUR 150 k\nAward notice: https://ted
+ .europa.eu/en/notice/-/detail/894955-2026
+URL:https://ted.europa.eu/en/notice/-/detail/894955-2026
+END:VEVENT
+BEGIN:VEVENT
 UID:447500-2025@retender-radar
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270103
@@ -4641,6 +4666,18 @@ DESCRIPTION:Contract ends (estimate): 2027-07-31 (end date in notice)\nBuye
  bent: Unlimited Productions B.V.\nAwarded value: EUR 5.6 M\nFramework agre
  ement\nAward notice: https://ted.europa.eu/en/notice/-/detail/660910-2025
 URL:https://ted.europa.eu/en/notice/-/detail/660910-2025
+END:VEVENT
+BEGIN:VEVENT
+UID:898769-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
+SUMMARY:Watch for re-tender: Gemeente Ermelo Adviseur Woonwagenzaken
+DESCRIPTION:Contract ends (estimate): 2027-07-31 (end date in notice)\nBuye
+ r: Inkoopsamenwerking Noord Veluwe (ISNV)\, Ermelo\nIncumbent: Kenonz Over
+ heid B.V.\nAwarded value: EUR 17 k\nAward notice: https://ted.europa.eu/en
+ /notice/-/detail/898769-2026
+URL:https://ted.europa.eu/en/notice/-/detail/898769-2026
 END:VEVENT
 BEGIN:VEVENT
 UID:514117-2025@retender-radar
@@ -5355,6 +5392,18 @@ DESCRIPTION:Contract ends (estimate): 2027-09-30 (end date in notice)\nBuye
 URL:https://ted.europa.eu/en/notice/-/detail/8378-2024
 END:VEVENT
 BEGIN:VEVENT
+UID:895576-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270330
+DTEND;VALUE=DATE:20270331
+SUMMARY:Watch for re-tender: Meerinzicht Kwartiermaker Contactcentrum
+DESCRIPTION:Contract ends (estimate): 2027-09-30 (end date in notice)\nBuye
+ r: Inkoopsamenwerking Noord Veluwe (ISNV)\, Ermelo\nIncumbent: Kenonz Over
+ heid B.V.\nAwarded value: EUR 184 k\nAward notice: https://ted.europa.eu/e
+ n/notice/-/detail/895576-2026
+URL:https://ted.europa.eu/en/notice/-/detail/895576-2026
+END:VEVENT
+BEGIN:VEVENT
 UID:624578-2024@retender-radar
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270401
@@ -5503,6 +5552,17 @@ DESCRIPTION:Contract ends (estimate): 2027-10-09 (end date in notice)\nBuye
  ic\, ICQ Groep B.V.\nAward notice: https://ted.europa.eu/en/notice/-/detai
  l/801145-2026
 URL:https://ted.europa.eu/en/notice/-/detail/801145-2026
+END:VEVENT
+BEGIN:VEVENT
+UID:902113-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270409
+DTEND;VALUE=DATE:20270410
+SUMMARY:Watch for re-tender: Communication & Adoption manager
+DESCRIPTION:Contract ends (estimate): 2027-10-09 (end date in notice)\nBuye
+ r: Technische Universiteit Eindhoven\, Eindhoven\nIncumbent: Peoplesrepubl
+ ic\nAward notice: https://ted.europa.eu/en/notice/-/detail/902113-2026
+URL:https://ted.europa.eu/en/notice/-/detail/902113-2026
 END:VEVENT
 BEGIN:VEVENT
 UID:639821-2024@retender-radar
@@ -7178,6 +7238,43 @@ DESCRIPTION:Contract ends (estimate): 2027-12-31 (end date in notice)\nBuye
  nd (RVO)\, Den Haag\nIncumbent: Indicia B.V.\nAwarded value: EUR 360 k\nAw
  ard notice: https://ted.europa.eu/en/notice/-/detail/877276-2026
 URL:https://ted.europa.eu/en/notice/-/detail/877276-2026
+END:VEVENT
+BEGIN:VEVENT
+UID:896392-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270701
+DTEND;VALUE=DATE:20270702
+SUMMARY:Watch for re-tender: Meerinzicht Technisch projectleider onderwijsh
+ uisvesting
+DESCRIPTION:Contract ends (estimate): 2027-12-31 (end date in notice)\nBuye
+ r: Inkoopsamenwerking Noord Veluwe (ISNV)\, Ermelo\nIncumbent: not publish
+ ed\nAward notice: https://ted.europa.eu/en/notice/-/detail/896392-2026
+URL:https://ted.europa.eu/en/notice/-/detail/896392-2026
+END:VEVENT
+BEGIN:VEVENT
+UID:897647-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270701
+DTEND;VALUE=DATE:20270702
+SUMMARY:Watch for re-tender: Uitvoering Programma 'Doortrappen'
+DESCRIPTION:Contract ends (estimate): 2027-12-31 (end date in notice)\nBuye
+ r: Provincie Gelderland\, Arnhem\nIncumbent: DTV Consultants B.V.\nAwarded
+  value: EUR 2.0 M\nFramework agreement\nAward notice: https://ted.europa.e
+ u/en/notice/-/detail/897647-2026
+URL:https://ted.europa.eu/en/notice/-/detail/897647-2026
+END:VEVENT
+BEGIN:VEVENT
+UID:898159-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270701
+DTEND;VALUE=DATE:20270702
+SUMMARY:Watch for re-tender: Meerinzicht Senior Adviseur Business Continuit
+ y Management (BCM)
+DESCRIPTION:Contract ends (estimate): 2027-12-31 (end date in notice)\nBuye
+ r: Inkoopsamenwerking Noord Veluwe (ISNV)\, Ermelo\nIncumbent: ITP Groep\n
+ Awarded value: EUR 281 k\nAward notice: https://ted.europa.eu/en/notice/-/
+ detail/898159-2026
+URL:https://ted.europa.eu/en/notice/-/detail/898159-2026
 END:VEVENT
 BEGIN:VEVENT
 UID:93309-2024@retender-radar
@@ -9051,6 +9148,18 @@ DESCRIPTION:Contract ends (estimate): 2028-04-01 (end date in notice)\nBuye
 URL:https://ted.europa.eu/en/notice/-/detail/551284-2024
 END:VEVENT
 BEGIN:VEVENT
+UID:896712-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20271001
+DTEND;VALUE=DATE:20271002
+SUMMARY:Watch for re-tender: Meerinzicht Projectleider BRP
+DESCRIPTION:Contract ends (estimate): 2028-04-01 (end date in notice)\nBuye
+ r: Inkoopsamenwerking Noord Veluwe (ISNV)\, Ermelo\nIncumbent: De Transpar
+ ante Broker B.V.\nAwarded value: EUR 235 k\nAward notice: https://ted.euro
+ pa.eu/en/notice/-/detail/896712-2026
+URL:https://ted.europa.eu/en/notice/-/detail/896712-2026
+END:VEVENT
+BEGIN:VEVENT
 UID:97353-2026@retender-radar
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20271001
@@ -10109,5 +10218,155 @@ DESCRIPTION:Contract ends (estimate): 2028-06-19 (start + duration (unit gu
  lue: EUR 1\nFramework agreement\nAward notice: https://ted.europa.eu/en/no
  tice/-/detail/385997-2024
 URL:https://ted.europa.eu/en/notice/-/detail/385997-2024
+END:VEVENT
+BEGIN:VEVENT
+UID:375792-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20271222
+DTEND;VALUE=DATE:20271223
+SUMMARY:Watch for re-tender: Verkeersbesluiten
+DESCRIPTION:Contract ends (estimate): 2028-06-22 (end date in notice)\nBuye
+ r: Gemeente Rotterdam\, Rotterdam\nIncumbent: Mobycon B.V.\nAwarded value:
+  EUR 300 k\nFramework agreement\nAward notice: https://ted.europa.eu/en/no
+ tice/-/detail/375792-2026
+URL:https://ted.europa.eu/en/notice/-/detail/375792-2026
+END:VEVENT
+BEGIN:VEVENT
+UID:429387-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20271222
+DTEND;VALUE=DATE:20271223
+SUMMARY:Watch for re-tender: Werving en inhuur financieel personeel
+DESCRIPTION:Contract ends (estimate): 2028-06-22 (start + duration)\nBuyer:
+  Gemeente Wageningen\, Wageningen\nIncumbent: The Trainee Company B.V.\, C
+ entric Netherlands B.V.\, JE Consultancy B.V.\nAwarded value: EUR 1.6 M\nF
+ ramework agreement\nAward notice: https://ted.europa.eu/en/notice/-/detail
+ /429387-2026
+URL:https://ted.europa.eu/en/notice/-/detail/429387-2026
+END:VEVENT
+BEGIN:VEVENT
+UID:437451-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20271223
+DTEND;VALUE=DATE:20271224
+SUMMARY:Watch for re-tender: Beveiligingsdiensten
+DESCRIPTION:Contract ends (estimate): 2028-06-23 (start + duration)\nBuyer:
+  Centraal Bureau Rijvaardigheidsbewijzen\, RIJSWIJK\nIncumbent: G4S Securi
+ ty Services B.V.\nAwarded value: EUR 24 M\nAward notice: https://ted.europ
+ a.eu/en/notice/-/detail/437451-2026
+URL:https://ted.europa.eu/en/notice/-/detail/437451-2026
+END:VEVENT
+BEGIN:VEVENT
+UID:450001-2024@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20271225
+DTEND;VALUE=DATE:20271226
+SUMMARY:Watch for re-tender: Attracting and Sourcing of candidates – acti
+ ve candidates (marketing plans and publishing) and passive candidates (can
+ didate search)
+DESCRIPTION:Contract ends (estimate): 2028-06-25 (start + duration)\nBuyer:
+  European Medicines Agency\, MED - European Medicines Agency / Agency for 
+ Support for BEREC (BEREC Office) / Circular Bio-based Europe Joint Underta
+ king / Clean Aviation Joint Undertaking / Community Plant Variety Office /
+  ECB - European Central Bank / Eurojust / European Banking Authority / Eur
+ opean Border and Coast Guard Agency (FRONTEX) / European Centre for Diseas
+ e Prevention and Control / European Centre for the Development of Vocation
+ al Training (CEDEFOP) / European Chemicals Agency / European Environment A
+ gency (EEA) / European Fisheries Control Agency (EFCA) / European Food Saf
+ ety Authority / European Institute of Innovation and Technology / European
+  Insurance and Occupational Pensions Authority / European Labour Authority
+  (ELA) / European Monitoring Centre for Drugs and Drug Addiction / Europea
+ n Police Office / European Securities and Markets Authority / European Tra
+ ining Foundation (ETF) / European Union Agency for Cybersecurity (ENISA) /
+  European Union Agency for the Cooperation of Energy Regulators / European
+  Union Agency for the Operational Management of Large-Scale IT Systems in 
+ the Area of Freedom\, Security and Justice (eu-LISA) / European Union Agen
+ cy for the Space Programme / European Union Aviation Safety Agency / Europ
+ ean Union Satellite Centre / F4E - Fusion for Energy Joint Undertaking / I
+ nnovative Health Initiative Joint Undertaking (IHI JU) / Single Resolution
+  Board (SRB)\, Amsterdam / Riga / Brussels / Brussels / Angers / Frankfurt
+  / The Hague / Paris / Warsaw / Solna / Thessaloniki / Helsinki / Copenhag
+ en / Vigo / Parma / Budapest / Frankfurt / Bratislava / Lisbon / The Hague
+  / Paris / Torino / Athens / Ljubljana / Tallinn / Prague / Cologne / Torr
+ ejón de Ardoz / Barcelona / Brussels / Brussels\nIncumbent: THE BOSTON CO
+ NSULTING GROUP\nAwarded value: EUR 16 M\nFramework agreement\nAward notice
+ : https://ted.europa.eu/en/notice/-/detail/450001-2024
+URL:https://ted.europa.eu/en/notice/-/detail/450001-2024
+END:VEVENT
+BEGIN:VEVENT
+UID:457449-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20271225
+DTEND;VALUE=DATE:20271226
+SUMMARY:Watch for re-tender: Inhuur Projectleider Realisatie en Beheer Nieu
+ w Reijerwaard
+DESCRIPTION:Contract ends (estimate): 2028-06-25 (start + duration)\nBuyer:
+  Gemeenschappelijke Regeling Nieuw Reijerwaard\, RIDDERKERK\nIncumbent: Pr
+ o-Sent Interim Management B.V.\nAwarded value: EUR 248 k\nAward notice: ht
+ tps://ted.europa.eu/en/notice/-/detail/457449-2026
+URL:https://ted.europa.eu/en/notice/-/detail/457449-2026
+END:VEVENT
+BEGIN:VEVENT
+UID:494197-2024@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20271227
+DTEND;VALUE=DATE:20271228
+SUMMARY:Watch for re-tender: Tijdelijke beschikbaarstelling van Professiona
+ ls ten behoeve van ICTU
+DESCRIPTION:Contract ends (estimate): 2028-06-27 (start + duration)\nBuyer:
+  Stichting ICTU\, Den Haag\nIncumbent: Hero\, FlexValue B.V.\, HintTech B.
+ V.\, De Staffing Groep Nederland B.V. h.o.d.n. Circle8\, HeadFirst B.V.\nA
+ warded value: EUR 548 M\nFramework agreement\nAward notice: https://ted.eu
+ ropa.eu/en/notice/-/detail/494197-2024
+URL:https://ted.europa.eu/en/notice/-/detail/494197-2024
+END:VEVENT
+BEGIN:VEVENT
+UID:603631-2024@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20271227
+DTEND;VALUE=DATE:20271228
+SUMMARY:Watch for re-tender: 10600093640 - OM - Deelprojectleider
+DESCRIPTION:Contract ends (estimate): 2028-06-27 (start + duration (unit gu
+ essed))\nBuyer: Ministerie van Justitie en Veiligheid\, Den Haag\nIncumben
+ t: Twynstra Gudde Holding B.V. ALLEN OPDRACHTEN!\nAwarded value: EUR 47 k\
+ nAward notice: https://ted.europa.eu/en/notice/-/detail/603631-2024
+URL:https://ted.europa.eu/en/notice/-/detail/603631-2024
+END:VEVENT
+BEGIN:VEVENT
+UID:397248-2024@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20271228
+DTEND;VALUE=DATE:20271229
+SUMMARY:Watch for re-tender: Inhuur Jeugdconsulenten
+DESCRIPTION:Contract ends (estimate): 2028-06-28 (start + duration (unit gu
+ essed))\nBuyer: Gemeente Bunnik\, ODIJK\nIncumbent: Maandag Interim Profes
+ sionals B.V.\, Wyzer Interim B.V.\, Daan B.V.\nAwarded value: EUR 1.8 M\nF
+ ramework agreement\nAward notice: https://ted.europa.eu/en/notice/-/detail
+ /397248-2024
+URL:https://ted.europa.eu/en/notice/-/detail/397248-2024
+END:VEVENT
+BEGIN:VEVENT
+UID:434124-2024@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20271228
+DTEND;VALUE=DATE:20271229
+SUMMARY:Watch for re-tender: Beveiligingsdiensten
+DESCRIPTION:Contract ends (estimate): 2028-06-28 (start + duration)\nBuyer:
+  Stichting Openbaar Voortgezet Onderwijs Utrecht\, Utrecht\nIncumbent: Tri
+ gion Beveiliging B.V.\nAwarded value: EUR 537 k\nFramework agreement\nAwar
+ d notice: https://ted.europa.eu/en/notice/-/detail/434124-2024
+URL:https://ted.europa.eu/en/notice/-/detail/434124-2024
+END:VEVENT
+BEGIN:VEVENT
+UID:435975-2024@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20271228
+DTEND;VALUE=DATE:20271229
+SUMMARY:Watch for re-tender: Accountantsdiensten
+DESCRIPTION:Contract ends (estimate): 2028-06-28 (start + duration)\nBuyer:
+  Autoriteit Persoonsgegevens\, 's-Gravenhage\nIncumbent: Ernst & Young Acc
+ ountants LLP\nAwarded value: EUR 1.2 M\nAward notice: https://ted.europa.e
+ u/en/notice/-/detail/435975-2024
+URL:https://ted.europa.eu/en/notice/-/detail/435975-2024
 END:VEVENT
 END:VCALENDAR

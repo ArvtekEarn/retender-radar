@@ -5,19 +5,6 @@ CALSCALE:GREGORIAN
 X-WR-CALNAME:Re-tender Radar: Software packages and information systems (Fr
  ance)
 BEGIN:VEVENT
-UID:39801-2025@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260626
-DTEND;VALUE=DATE:20260627
-SUMMARY:Watch for re-tender: réalisation de prestations de services liées
-  à l'usage du logiciel de transfusion.
-DESCRIPTION:Contract ends (estimate): 2026-12-26 (start + duration)\nBuyer:
-  Etablissement Français du Sang\, La plaine Saint-Denis Cedex\nIncumbent:
-  INLOG\, APPLIUM\nAwarded value: EUR 30 M\nFramework agreement\nAward noti
- ce: https://ted.europa.eu/en/notice/-/detail/39801-2025
-URL:https://ted.europa.eu/en/notice/-/detail/39801-2025
-END:VEVENT
-BEGIN:VEVENT
 UID:796724-2024@retender-radar
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20260701
@@ -561,6 +548,20 @@ DESCRIPTION:Contract ends (estimate): 2027-11-03 (start + duration)\nBuyer:
 URL:https://ted.europa.eu/en/notice/-/detail/832305-2026
 END:VEVENT
 BEGIN:VEVENT
+UID:892164-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270609
+DTEND;VALUE=DATE:20270610
+SUMMARY:Watch for re-tender: ACQUISITION ET MISES A JOUR DE LOGICIELS DIVER
+ S
+DESCRIPTION:Contract ends (estimate): 2027-12-09 (start + duration)\nBuyer:
+  Euro-Métropole de Metz / Euro-metropole de METZ\, Metz / Metz\nIncumbent
+ : SHI INTERNATIONAL SAS\, SCC FRANCE\, MEDIACOM SYSTEME DISTRIBUTION\nAwar
+ ded value: EUR 400 k\nFramework agreement\nAward notice: https://ted.europ
+ a.eu/en/notice/-/detail/892164-2026
+URL:https://ted.europa.eu/en/notice/-/detail/892164-2026
+END:VEVENT
+BEGIN:VEVENT
 UID:860520-2025@retender-radar
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270617
@@ -585,6 +586,19 @@ DESCRIPTION:Contract ends (estimate): 2027-12-19 (start + duration (unit gu
   BUSINESS MANAGEMENT\nAwarded value: EUR 249 k\nAward notice: https://ted.
  europa.eu/en/notice/-/detail/8699-2025
 URL:https://ted.europa.eu/en/notice/-/detail/8699-2025
+END:VEVENT
+BEGIN:VEVENT
+UID:899533-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270621
+DTEND;VALUE=DATE:20270622
+SUMMARY:Watch for re-tender: Fourniture de logiciels et de licences informa
+ tiques.
+DESCRIPTION:Contract ends (estimate): 2027-12-21 (start + duration)\nBuyer:
+  Département des Landes\, Mont de Marsan\nIncumbent: SCC FRANCE\nAwarded 
+ value: EUR 6.9 M\nFramework agreement\nAward notice: https://ted.europa.eu
+ /en/notice/-/detail/899533-2026
+URL:https://ted.europa.eu/en/notice/-/detail/899533-2026
 END:VEVENT
 BEGIN:VEVENT
 UID:623-2026@retender-radar
@@ -665,6 +679,19 @@ DESCRIPTION:Contract ends (estimate): 2028-01-01 (start + duration)\nBuyer:
  warded value: EUR 159 k\nAward notice: https://ted.europa.eu/en/notice/-/d
  etail/3064-2025
 URL:https://ted.europa.eu/en/notice/-/detail/3064-2025
+END:VEVENT
+BEGIN:VEVENT
+UID:896026-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270701
+DTEND;VALUE=DATE:20270702
+SUMMARY:Watch for re-tender: Acquisition de licences de logiciels\, abonnem
+ ents et maintenances associées
+DESCRIPTION:Contract ends (estimate): 2028-01-01 (start + duration)\nBuyer:
+  Conseil départemental du Cantal\, Aurillac\nIncumbent: SCC FRANCE\nAward
+ ed value: EUR 1.5 M\nFramework agreement\nAward notice: https://ted.europa
+ .eu/en/notice/-/detail/896026-2026
+URL:https://ted.europa.eu/en/notice/-/detail/896026-2026
 END:VEVENT
 BEGIN:VEVENT
 UID:95185-2024@retender-radar
@@ -889,5 +916,45 @@ DESCRIPTION:Contract ends (estimate): 2028-05-31 (end date in notice)\nBuye
  ENSE\nAwarded value: EUR 183 k\nAward notice: https://ted.europa.eu/en/not
  ice/-/detail/311012-2024
 URL:https://ted.europa.eu/en/notice/-/detail/311012-2024
+END:VEVENT
+BEGIN:VEVENT
+UID:406434-2024@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20271225
+DTEND;VALUE=DATE:20271226
+SUMMARY:Watch for re-tender: Prestation de distribution et déploiement de 
+ Solutions Digitales liées à des usages médicaux et soignants\, et autre
+ s prestations de support et maintenance associées.
+DESCRIPTION:Contract ends (estimate): 2028-06-25 (end date in notice)\nBuye
+ r: GCS UniHA\, Lyon\nIncumbent: COMPUTACENTER FRANCE\nAwarded value: EUR 5
+ 00 M\nFramework agreement\nAward notice: https://ted.europa.eu/en/notice/-
+ /detail/406434-2024
+URL:https://ted.europa.eu/en/notice/-/detail/406434-2024
+END:VEVENT
+BEGIN:VEVENT
+UID:529561-2025@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20271225
+DTEND;VALUE=DATE:20271226
+SUMMARY:Watch for re-tender: Le marché public a été passé selon la proc
+ édure des appels d'offres ouverts
+DESCRIPTION:Contract ends (estimate): 2028-06-25 (start + duration)\nBuyer:
+  Mairie de Suresnes\, Suresnes\nIncumbent: ECONOCOM\nFramework agreement\n
+ Award notice: https://ted.europa.eu/en/notice/-/detail/529561-2025
+URL:https://ted.europa.eu/en/notice/-/detail/529561-2025
+END:VEVENT
+BEGIN:VEVENT
+UID:556433-2024@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20271225
+DTEND;VALUE=DATE:20271226
+SUMMARY:Watch for re-tender: Progiciels de gestion financière et de gestio
+ n des ressources humaines pour collectivités. Acquisition\, maintenance e
+ t prestations
+DESCRIPTION:Contract ends (estimate): 2028-06-25 (start + duration)\nBuyer:
+  SOLURIS (17)\, Saintes\nIncumbent: AFI\nAwarded value: EUR 10 M\nFramewor
+ k agreement\nAward notice: https://ted.europa.eu/en/notice/-/detail/556433
+ -2024
+URL:https://ted.europa.eu/en/notice/-/detail/556433-2024
 END:VEVENT
 END:VCALENDAR

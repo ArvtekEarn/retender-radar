@@ -112,6 +112,20 @@ DESCRIPTION:Contract ends (estimate): 2027-11-07 (end date in notice)\nBuye
 URL:https://ted.europa.eu/en/notice/-/detail/698279-2024
 END:VEVENT
 BEGIN:VEVENT
+UID:898186-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270615
+DTEND;VALUE=DATE:20270616
+SUMMARY:Watch for re-tender: FOURNITURE DE LIVRES SUR SUPPORT PAPIER POUR L
+ ’ULIÈGE LIBRARY
+DESCRIPTION:Contract ends (estimate): 2027-12-15 (end date in notice)\nBuye
+ r: Université de Liège\, Liège\nIncumbent: LIBRAIRIE ERASMUS\, Casalini
+  Libri S.p.A.\, Starkmann Books Limited\nAwarded value: EUR 10 M\nFramewor
+ k agreement\nAward notice: https://ted.europa.eu/en/notice/-/detail/898186
+ -2026
+URL:https://ted.europa.eu/en/notice/-/detail/898186-2026
+END:VEVENT
+BEGIN:VEVENT
 UID:58561-2024@retender-radar
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270701

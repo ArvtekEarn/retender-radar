@@ -306,6 +306,19 @@ DESCRIPTION:Contract ends (estimate): 2027-10-10 (start + duration)\nBuyer:
 URL:https://ted.europa.eu/en/notice/-/detail/560851-2026
 END:VEVENT
 BEGIN:VEVENT
+UID:891269-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270425
+DTEND;VALUE=DATE:20270426
+SUMMARY:Watch for re-tender: 2026-0626 Lieferung von Blumenampeln und Blume
+ nsäulen für das Stadtgebiet Duisburg
+DESCRIPTION:Contract ends (estimate): 2027-10-25 (end date in notice)\nBuye
+ r: Wirtschaftsbetriebe Duisburg - AöR\, Duisburg\nIncumbent: Entree Vert 
+ Holland\, Flower and Shower GmbH\nAwarded value: EUR 337 k\nAward notice: 
+ https://ted.europa.eu/en/notice/-/detail/891269-2026
+URL:https://ted.europa.eu/en/notice/-/detail/891269-2026
+END:VEVENT
+BEGIN:VEVENT
 UID:733273-2025@retender-radar
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270501

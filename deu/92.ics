@@ -5,19 +5,6 @@ CALSCALE:GREGORIAN
 X-WR-CALNAME:Re-tender Radar: Recreational\, cultural and sporting services
   (Germany)
 BEGIN:VEVENT
-UID:641129-2025@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260624
-DTEND;VALUE=DATE:20260625
-SUMMARY:Watch for re-tender: DFM Neugestaltung des Ausstellungsbereichs "Bu
- ndesliga"
-DESCRIPTION:Contract ends (estimate): 2026-12-24 (start + duration)\nBuyer:
-  DFB-Stiftung Deutsches Fußballmuseum gGmbH\, Dortmund\nIncumbent: NeoNex
- t Berlin GmbH\nAwarded value: EUR 365 k\nAward notice: https://ted.europa.
- eu/en/notice/-/detail/641129-2025
-URL:https://ted.europa.eu/en/notice/-/detail/641129-2025
-END:VEVENT
-BEGIN:VEVENT
 UID:402823-2025@retender-radar
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20260701

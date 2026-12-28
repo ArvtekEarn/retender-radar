@@ -201,6 +201,19 @@ DESCRIPTION:Contract ends (estimate): 2027-10-31 (end date in notice)\nBuye
 URL:https://ted.europa.eu/en/notice/-/detail/769309-2025
 END:VEVENT
 BEGIN:VEVENT
+UID:896306-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270505
+DTEND;VALUE=DATE:20270506
+SUMMARY:Watch for re-tender: Inspectie\, onderhoud en levering van binnensp
+ ortmaterialen
+DESCRIPTION:Contract ends (estimate): 2027-11-05 (start + duration)\nBuyer:
+  Gemeente Hardenberg\, Hardenberg\nIncumbent: Janssen-Fritsen B.V.\nAwarde
+ d value: EUR 1\nFramework agreement\nAward notice: https://ted.europa.eu/e
+ n/notice/-/detail/896306-2026
+URL:https://ted.europa.eu/en/notice/-/detail/896306-2026
+END:VEVENT
+BEGIN:VEVENT
 UID:819535-2025@retender-radar
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270608

@@ -532,6 +532,19 @@ DESCRIPTION:Contract ends (estimate): 2027-11-02 (start + duration)\nBuyer:
 URL:https://ted.europa.eu/en/notice/-/detail/748534-2026
 END:VEVENT
 BEGIN:VEVENT
+UID:894032-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270527
+DTEND;VALUE=DATE:20270528
+SUMMARY:Watch for re-tender: MARCHE D'EXTENSION ET MAINTENANCE DU SYSTÈME 
+ DE VIDEOPROTECTION
+DESCRIPTION:Contract ends (estimate): 2027-11-27 (start + duration)\nBuyer:
+  Ville Moulins\, Moulins\nIncumbent: CEME\nAwarded value: EUR 300 k\nFrame
+ work agreement\nAward notice: https://ted.europa.eu/en/notice/-/detail/894
+ 032-2026
+URL:https://ted.europa.eu/en/notice/-/detail/894032-2026
+END:VEVENT
+BEGIN:VEVENT
 UID:865179-2025@retender-radar
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270605
@@ -557,6 +570,19 @@ DESCRIPTION:Contract ends (estimate): 2027-12-09 (start + duration)\nBuyer:
  TE D'AZUR\, AITEC EVOLUTION\nAwarded value: EUR 600 k\nFramework agreement
  \nAward notice: https://ted.europa.eu/en/notice/-/detail/864039-2026
 URL:https://ted.europa.eu/en/notice/-/detail/864039-2026
+END:VEVENT
+BEGIN:VEVENT
+UID:899891-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270618
+DTEND;VALUE=DATE:20270619
+SUMMARY:Watch for re-tender: Fourniture\, pose et maintenance de la signal
+ étique interne et externe des bâtiments du Département de Vaucluse
+DESCRIPTION:Contract ends (estimate): 2027-12-18 (start + duration)\nBuyer:
+  Département de Vaucluse\, Avignon cedex 9\nIncumbent: ENSEIGNES RICHIER\
+ nAwarded value: EUR 120 k\nFramework agreement\nAward notice: https://ted.
+ europa.eu/en/notice/-/detail/899891-2026
+URL:https://ted.europa.eu/en/notice/-/detail/899891-2026
 END:VEVENT
 BEGIN:VEVENT
 UID:105826-2026@retender-radar
@@ -741,5 +767,19 @@ DESCRIPTION:Contract ends (estimate): 2028-06-17 (start + duration (unit gu
  : EUR 423 k\nAward notice: https://ted.europa.eu/en/notice/-/detail/271201
  -2024
 URL:https://ted.europa.eu/en/notice/-/detail/271201-2024
+END:VEVENT
+BEGIN:VEVENT
+UID:878232-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20271222
+DTEND;VALUE=DATE:20271223
+SUMMARY:Watch for re-tender: Marché de fourniture d'équipement et de pres
+ tations de maintenance pour le projet REXALAB
+DESCRIPTION:Contract ends (estimate): 2028-06-22 (end date in notice)\nBuye
+ r: PARM MARTINIQUE\, le Lamentin\nIncumbent: C. GERHARDT FRANCE\, Thermo E
+ lectron Sas\, Bioteam Caraibes\, Analogic Solutions\, PHARM-ALLIANCE\nAwar
+ ded value: EUR 220 k\nAward notice: https://ted.europa.eu/en/notice/-/deta
+ il/878232-2026
+URL:https://ted.europa.eu/en/notice/-/detail/878232-2026
 END:VEVENT
 END:VCALENDAR

@@ -4,18 +4,6 @@ PRODID:-//ArvtekEarn//Re-tender Radar//EN
 CALSCALE:GREGORIAN
 X-WR-CALNAME:Re-tender Radar: Agricultural machinery (France)
 BEGIN:VEVENT
-UID:587294-2026@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260624
-DTEND;VALUE=DATE:20260625
-SUMMARY:Watch for re-tender: Achat d'un broyeur lent bi-rotor d'occasion
-DESCRIPTION:Contract ends (estimate): 2026-12-24 (start + duration)\nBuyer:
-  Syndicat Mixte Artois Valorisation\, Tilloy-lès-mofflaines\nIncumbent: S
- AS D'HANTSCH\nAwarded value: EUR 390 k\nAward notice: https://ted.europa.e
- u/en/notice/-/detail/587294-2026
-URL:https://ted.europa.eu/en/notice/-/detail/587294-2026
-END:VEVENT
-BEGIN:VEVENT
 UID:37489-2026@retender-radar
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20260629

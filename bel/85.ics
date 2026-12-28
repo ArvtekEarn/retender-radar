@@ -146,4 +146,20 @@ DESCRIPTION:Contract ends (estimate): 2028-03-22 (start + duration)\nBuyer:
  otice/-/detail/212810-2024
 URL:https://ted.europa.eu/en/notice/-/detail/212810-2024
 END:VEVENT
+BEGIN:VEVENT
+UID:462930-2024@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20271227
+DTEND;VALUE=DATE:20271228
+SUMMARY:Watch for re-tender: DNA Extraction and Whole Genome Sequencing Ser
+ vices for Pathogenic Micro-organisms OJ/2023/ECDC/26282
+DESCRIPTION:Contract ends (estimate): 2028-06-27 (start + duration)\nBuyer:
+  European Centre for Disease Prevention and Control / European Commission\
+ , DG HERA - European Health Emergency Preparedness and Response Authority\
+ , Solna / Brussels\nIncumbent: EUROFINS GENOMICS EUROPE PHARMA AND DIAGNOS
+ TICS PRODUCTS & SERVICES SANGER PCR GMBH\nAwarded value: EUR 35 M\nFramewo
+ rk agreement\nAward notice: https://ted.europa.eu/en/notice/-/detail/46293
+ 0-2024
+URL:https://ted.europa.eu/en/notice/-/detail/462930-2024
+END:VEVENT
 END:VCALENDAR

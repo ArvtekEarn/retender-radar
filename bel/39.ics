@@ -5,33 +5,6 @@ CALSCALE:GREGORIAN
 X-WR-CALNAME:Re-tender Radar: Furniture and furnishings\, cleaning products
   (Belgium)
 BEGIN:VEVENT
-UID:454198-2026@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260626
-DTEND;VALUE=DATE:20260627
-SUMMARY:Watch for re-tender: W5224B – Nieuwbouw onderwijsgebouw Bargiekaa
- i – Gebouw 851-20 – Bargiekaai 23\, 9000 Gent / Perceel 15A: Vaste uit
- rusting – Leveren en plaatsen auditoriumstoelen / Bestek TD/117561
-DESCRIPTION:Contract ends (estimate): 2026-12-26 (start + duration)\nBuyer:
-  Katholieke Universiteit te Leuven\, Leuven\nIncumbent: Novalux Products n
- v\nAwarded value: EUR 443 k\nAward notice: https://ted.europa.eu/en/notice
- /-/detail/454198-2026
-URL:https://ted.europa.eu/en/notice/-/detail/454198-2026
-END:VEVENT
-BEGIN:VEVENT
-UID:481699-2026@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260627
-DTEND;VALUE=DATE:20260628
-SUMMARY:Watch for re-tender: Fourniture et installation d’agencement scé
- nographique du Carré Janson de Tournai
-DESCRIPTION:Contract ends (estimate): 2026-12-27 (end date in notice)\nBuye
- r: Ville de Tournai\, TOURNAI\nIncumbent: DELTA PRODUCTION\nAwarded value:
-  EUR 673 k\nAward notice: https://ted.europa.eu/en/notice/-/detail/481699-
- 2026
-URL:https://ted.europa.eu/en/notice/-/detail/481699-2026
-END:VEVENT
-BEGIN:VEVENT
 UID:686456-2026@retender-radar
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20260701
@@ -320,7 +293,7 @@ SUMMARY:Watch for re-tender: Marché de fournitures pour une l’installati
  on d’équipements de laboratoires analytiques
 DESCRIPTION:Contract ends (estimate): 2027-11-10 (start + duration)\nBuyer:
   EU Biotech Campus Asbl\, CHARLEROI\nIncumbent: ANALIS\nAwarded value: EUR
-  1.1 M\nAward notice: https://ted.europa.eu/en/notice/-/detail/710987-2025
+  1.3 M\nAward notice: https://ted.europa.eu/en/notice/-/detail/710987-2025
 URL:https://ted.europa.eu/en/notice/-/detail/710987-2025
 END:VEVENT
 BEGIN:VEVENT
@@ -703,5 +676,19 @@ DESCRIPTION:Contract ends (estimate): 2028-06-17 (start + duration (unit gu
  essed))\nBuyer: Fleurus\, Fleurus\nIncumbent: Buro Light\nFramework agreem
  ent\nAward notice: https://ted.europa.eu/en/notice/-/detail/431485-2024
 URL:https://ted.europa.eu/en/notice/-/detail/431485-2024
+END:VEVENT
+BEGIN:VEVENT
+UID:581075-2024@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20271228
+DTEND;VALUE=DATE:20271229
+SUMMARY:Watch for re-tender: Marché de fournitures à commandes pluriannue
+ lle de custom packs stériles à usage unique pour le service de coronarog
+ raphie
+DESCRIPTION:Contract ends (estimate): 2028-06-28 (start + duration)\nBuyer:
+  Asbl Santé et Prévoyance\, Clinique Saint Luc Bouge\, Bouge\nIncumbent:
+  Medica Europe BV\nAwarded value: EUR 103 k\nAward notice: https://ted.eur
+ opa.eu/en/notice/-/detail/581075-2024
+URL:https://ted.europa.eu/en/notice/-/detail/581075-2024
 END:VEVENT
 END:VCALENDAR

@@ -4,121 +4,6 @@ PRODID:-//ArvtekEarn//Re-tender Radar//EN
 CALSCALE:GREGORIAN
 X-WR-CALNAME:Re-tender Radar: IT services (Germany)
 BEGIN:VEVENT
-UID:41330-2025@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260621
-DTEND;VALUE=DATE:20260622
-SUMMARY:Watch for re-tender: AzweiO - MobilitätsApp - App auf's Rad (Angeb
- otsphase)
-DESCRIPTION:Contract ends (estimate): 2026-12-21 (start + duration)\nBuyer:
-  AzweiO kommunale AöR\, Ottersberg\nIncumbent: highQ Computerlösungen Gm
- bH\nAward notice: https://ted.europa.eu/en/notice/-/detail/41330-2025
-URL:https://ted.europa.eu/en/notice/-/detail/41330-2025
-END:VEVENT
-BEGIN:VEVENT
-UID:10491-2026@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260622
-DTEND;VALUE=DATE:20260623
-SUMMARY:Watch for re-tender: Digitalstrategie
-DESCRIPTION:Contract ends (estimate): 2026-12-22 (start + duration)\nBuyer:
-  Bayerische Versorgungskammer\, München\nIncumbent: Horváth & Partner Gm
- bH\nAwarded value: EUR 1\nAward notice: https://ted.europa.eu/en/notice/-/
- detail/10491-2026
-URL:https://ted.europa.eu/en/notice/-/detail/10491-2026
-END:VEVENT
-BEGIN:VEVENT
-UID:116391-2026@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260622
-DTEND;VALUE=DATE:20260623
-SUMMARY:Watch for re-tender: Beratung zur Digitalisierung und Automatisieru
- ng von Verwaltungsprozessen
-DESCRIPTION:Contract ends (estimate): 2026-12-22 (start + duration)\nBuyer:
-  Universität Hamburg\, Hamburg\nIncumbent: KPMG AG Wirtschaftsprüfungsge
- sellschaft\nAwarded value: EUR 1.0 M\nFramework agreement\nAward notice: h
- ttps://ted.europa.eu/en/notice/-/detail/116391-2026
-URL:https://ted.europa.eu/en/notice/-/detail/116391-2026
-END:VEVENT
-BEGIN:VEVENT
-UID:36272-2026@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260622
-DTEND;VALUE=DATE:20260623
-SUMMARY:Watch for re-tender: DR Incident-Response Schulungen On-Demand
-DESCRIPTION:Contract ends (estimate): 2026-12-22 (start + duration)\nBuyer:
-  Landesamt für Ausbildung\, Fortbildung und Personalangelegenheiten der P
- olizei NRW\, Selm\nIncumbent: Escal Institute of Advanced Technologies\, I
- nc. D/B/A SANS Institute\nAward notice: https://ted.europa.eu/en/notice/-/
- detail/36272-2026
-URL:https://ted.europa.eu/en/notice/-/detail/36272-2026
-END:VEVENT
-BEGIN:VEVENT
-UID:22788-2024@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260623
-DTEND;VALUE=DATE:20260624
-SUMMARY:Watch for re-tender: Vergabe für die Beschaffung der Dienstleistun
- g zur Integration und Einführung des SAP S/4HANA (S/4HANA Core)
-DESCRIPTION:Contract ends (estimate): 2026-12-23 (start + duration (unit gu
- essed))\nBuyer: Stadtwerke Bielefeld GmbH\, Bielefeld\nIncumbent: Pricewat
- erhouseCoopers GmbH WPG\nAward notice: https://ted.europa.eu/en/notice/-/d
- etail/22788-2024
-URL:https://ted.europa.eu/en/notice/-/detail/22788-2024
-END:VEVENT
-BEGIN:VEVENT
-UID:484538-2025@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260623
-DTEND;VALUE=DATE:20260624
-SUMMARY:Watch for re-tender: Entwicklung von Prüfmethoden und -Kriterien f
- ür KI-Systeme
-DESCRIPTION:Contract ends (estimate): 2026-12-23 (start + duration)\nBuyer:
-  Bundesrepublik Deutschland\, vertreten durch das Bundesministerium des In
- nern und für Heimat\, vertreten durch das Beschaffungsamt des BMI\, Bonn\
- nIncumbent: PricewaterhouseCoopers GmbH WPG\nAwarded value: EUR 2.0 M\nFra
- mework agreement\nAward notice: https://ted.europa.eu/en/notice/-/detail/4
- 84538-2025
-URL:https://ted.europa.eu/en/notice/-/detail/484538-2025
-END:VEVENT
-BEGIN:VEVENT
-UID:93-2025@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260624
-DTEND;VALUE=DATE:20260625
-SUMMARY:Watch for re-tender: indikative Angebote - Beschaffung eines CRM-Sy
- stems
-DESCRIPTION:Contract ends (estimate): 2026-12-24 (start + duration)\nBuyer:
-  Landwirtschaftliche Rentenbank\, Frankfurt am Main\nIncumbent: ajco solut
- ions GmbH\nAwarded value: EUR 0\nAward notice: https://ted.europa.eu/en/no
- tice/-/detail/93-2025
-URL:https://ted.europa.eu/en/notice/-/detail/93-2025
-END:VEVENT
-BEGIN:VEVENT
-UID:33621-2024@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260627
-DTEND;VALUE=DATE:20260628
-SUMMARY:Watch for re-tender: Bereitstellung von D&B DUNS-Datensätze
-DESCRIPTION:Contract ends (estimate): 2026-12-27 (end date in notice)\nBuye
- r: Deutsches Zentrum für Luft- und Raumfahrt e.V.\, Köln\nIncumbent: not
-  published\nAward notice: https://ted.europa.eu/en/notice/-/detail/33621-2
- 024
-URL:https://ted.europa.eu/en/notice/-/detail/33621-2024
-END:VEVENT
-BEGIN:VEVENT
-UID:8164-2024@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260627
-DTEND;VALUE=DATE:20260628
-SUMMARY:Watch for re-tender: Projekt 615: NIST Validator (NIVal)
-DESCRIPTION:Contract ends (estimate): 2026-12-27 (start + duration (unit gu
- essed))\nBuyer: Bundesamt für Sicherheit in der Informationstechnik\, Bon
- n\nIncumbent: IDLoop GmbH\nAwarded value: EUR 381 k\nAward notice: https:/
- /ted.europa.eu/en/notice/-/detail/8164-2024
-URL:https://ted.europa.eu/en/notice/-/detail/8164-2024
-END:VEVENT
-BEGIN:VEVENT
 UID:598756-2026@retender-radar
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20260628
@@ -4070,6 +3955,20 @@ DESCRIPTION:Contract ends (estimate): 2027-04-30 (end date in notice)\nBuye
  ellschaft für Straßenanalyse mbH\nAward notice: https://ted.europa.eu/en
  /notice/-/detail/813681-2026
 URL:https://ted.europa.eu/en/notice/-/detail/813681-2026
+END:VEVENT
+BEGIN:VEVENT
+UID:897638-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20261102
+DTEND;VALUE=DATE:20261103
+SUMMARY:Watch for re-tender: Vergabe eines Vertrags für die Entwicklung un
+ d Erprobung eines datengetriebenen Energiemana-gementsystems für ein vern
+ etztes Gewerbe- oder Industrieareal
+DESCRIPTION:Contract ends (estimate): 2027-05-02 (start + duration)\nBuyer:
+  Deutsche Energie-Agentur GmbH (dena)\, Berlin\nIncumbent: Fraunhofer-Gese
+ llschaft zur Förderung der angewandten Forschung e. V.\nAward notice: htt
+ ps://ted.europa.eu/en/notice/-/detail/897638-2026
+URL:https://ted.europa.eu/en/notice/-/detail/897638-2026
 END:VEVENT
 BEGIN:VEVENT
 UID:294312-2025@retender-radar
@@ -9136,6 +9035,31 @@ DESCRIPTION:Contract ends (estimate): 2027-12-01 (start + duration)\nBuyer:
 URL:https://ted.europa.eu/en/notice/-/detail/889109-2026
 END:VEVENT
 BEGIN:VEVENT
+UID:894280-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270601
+DTEND;VALUE=DATE:20270602
+SUMMARY:Watch for re-tender: IT-Dienstleistungen im Kontext GitLab
+DESCRIPTION:Contract ends (estimate): 2027-12-01 (start + duration)\nBuyer:
+  Bundesrepublik Deutschland\, vertreten durch das Bundesministerium des In
+ nern\, vertreten durch das Beschaffungsamt des BMI\, Bonn\nIncumbent: SVA 
+ System Vertrieb Alexander GmbH\nAwarded value: EUR 1\nFramework agreement\
+ nAward notice: https://ted.europa.eu/en/notice/-/detail/894280-2026
+URL:https://ted.europa.eu/en/notice/-/detail/894280-2026
+END:VEVENT
+BEGIN:VEVENT
+UID:897497-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270601
+DTEND;VALUE=DATE:20270602
+SUMMARY:Watch for re-tender: Wartungsvertrag Filebasierte Produktion
+DESCRIPTION:Contract ends (estimate): 2027-12-01 (start + duration)\nBuyer:
+  Rundfunk Berlin-Brandenburg\, Potsdam\nIncumbent: Qvest GmbH\nAwarded val
+ ue: EUR 128 k\nFramework agreement\nAward notice: https://ted.europa.eu/en
+ /notice/-/detail/897497-2026
+URL:https://ted.europa.eu/en/notice/-/detail/897497-2026
+END:VEVENT
+BEGIN:VEVENT
 UID:823144-2025@retender-radar
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270602
@@ -9444,6 +9368,19 @@ DESCRIPTION:Contract ends (estimate): 2027-12-15 (start + duration)\nBuyer:
  echnologies GmbH\nAwarded value: EUR 10 M\nFramework agreement\nAward noti
  ce: https://ted.europa.eu/en/notice/-/detail/840960-2025
 URL:https://ted.europa.eu/en/notice/-/detail/840960-2025
+END:VEVENT
+BEGIN:VEVENT
+UID:892925-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270615
+DTEND;VALUE=DATE:20270616
+SUMMARY:Watch for re-tender: Beschaffung von Betriebsdienstleistungen für 
+ Content Management Systeme Portale in drei Losen
+DESCRIPTION:Contract ends (estimate): 2027-12-15 (start + duration)\nBuyer:
+  Land Hessen\, vertreten durch die Hessische Zentrale für Datenverarbeitu
+ ng\, Wiesbaden\nIncumbent: Dr. Wiescher und Partner\nFramework agreement\n
+ Award notice: https://ted.europa.eu/en/notice/-/detail/892925-2026
+URL:https://ted.europa.eu/en/notice/-/detail/892925-2026
 END:VEVENT
 BEGIN:VEVENT
 UID:23462-2025@retender-radar
@@ -9816,6 +9753,19 @@ DESCRIPTION:Contract ends (estimate): 2027-12-21 (end date in notice)\nBuye
 URL:https://ted.europa.eu/en/notice/-/detail/761999-2023
 END:VEVENT
 BEGIN:VEVENT
+UID:897410-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270621
+DTEND;VALUE=DATE:20270622
+SUMMARY:Watch for re-tender: Agenturleistungen für Content-Erstellung im C
+ orporate Newsroom inklusive Produktion
+DESCRIPTION:Contract ends (estimate): 2027-12-21 (start + duration)\nBuyer:
+  HOWOGE Wohnungsbaugesellschaft mbH\, Berlin\nIncumbent: Raufeld Medien Gm
+ bH\nAwarded value: EUR 774 k\nAward notice: https://ted.europa.eu/en/notic
+ e/-/detail/897410-2026
+URL:https://ted.europa.eu/en/notice/-/detail/897410-2026
+END:VEVENT
+BEGIN:VEVENT
 UID:55843-2026@retender-radar
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270622
@@ -9853,6 +9803,19 @@ DESCRIPTION:Contract ends (estimate): 2027-12-22 (start + duration)\nBuyer:
  gart\nIncumbent: PwC GmbH WPG\nAwarded value: EUR 3\nFramework agreement\n
  Award notice: https://ted.europa.eu/en/notice/-/detail/861675-2025
 URL:https://ted.europa.eu/en/notice/-/detail/861675-2025
+END:VEVENT
+BEGIN:VEVENT
+UID:899956-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270622
+DTEND;VALUE=DATE:20270623
+SUMMARY:Watch for re-tender: Bekanntmachung Verlängerung SUSE Linux Enterp
+ rise Subscription
+DESCRIPTION:Contract ends (estimate): 2027-12-22 (start + duration)\nBuyer:
+  Investitionsbank Berlin\, Berlin\nIncumbent: Camptocamp Germany GmbH\nAwa
+ rded value: EUR 75 k\nAward notice: https://ted.europa.eu/en/notice/-/deta
+ il/899956-2026
+URL:https://ted.europa.eu/en/notice/-/detail/899956-2026
 END:VEVENT
 BEGIN:VEVENT
 UID:103942-2025@retender-radar
@@ -11699,6 +11662,32 @@ DESCRIPTION:Contract ends (estimate): 2027-12-31 (end date in notice)\nBuye
  r: Bundesdruckerei GmbH\, Berlin\nIncumbent: Netlight Consulting GmbH\nAwa
  rd notice: https://ted.europa.eu/en/notice/-/detail/885364-2026
 URL:https://ted.europa.eu/en/notice/-/detail/885364-2026
+END:VEVENT
+BEGIN:VEVENT
+UID:891665-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270701
+DTEND;VALUE=DATE:20270702
+SUMMARY:Watch for re-tender: Beschaffung einer Software für die KI-gestüt
+ zte Gutachtenerstellung im medizinischen Fachbereich Behandlungsfehler
+DESCRIPTION:Contract ends (estimate): 2027-12-31 (end date in notice)\nBuye
+ r: Medizinischer Dienst Nordrhein\, Düsseldorf\nIncumbent: not published\
+ nAward notice: https://ted.europa.eu/en/notice/-/detail/891665-2026
+URL:https://ted.europa.eu/en/notice/-/detail/891665-2026
+END:VEVENT
+BEGIN:VEVENT
+UID:892298-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270701
+DTEND;VALUE=DATE:20270702
+SUMMARY:Watch for re-tender: Softwareconsulting DigiT1DMaster - Weiterentwi
+ cklung und Wartung
+DESCRIPTION:Contract ends (estimate): 2027-12-31 (end date in notice)\nBuye
+ r: Helmholtz Zentrum München Deutsches Forschungszentrum für Gesundheit 
+ und Umwelt (GmbH)\, Neuherberg\nIncumbent: InterFace AG\nAwarded value: EU
+ R 1\nFramework agreement\nAward notice: https://ted.europa.eu/en/notice/-/
+ detail/892298-2026
+URL:https://ted.europa.eu/en/notice/-/detail/892298-2026
 END:VEVENT
 BEGIN:VEVENT
 UID:89240-2025@retender-radar
@@ -15627,5 +15616,143 @@ DESCRIPTION:Contract ends (estimate): 2028-06-18 (start + duration)\nBuyer:
  ünchen\nIncumbent: IDV AG\nAwarded value: EUR 1\nAward notice: https://te
  d.europa.eu/en/notice/-/detail/469268-2024
 URL:https://ted.europa.eu/en/notice/-/detail/469268-2024
+END:VEVENT
+BEGIN:VEVENT
+UID:428762-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20271222
+DTEND;VALUE=DATE:20271223
+SUMMARY:Watch for re-tender: ELSTER Architekturbüro
+DESCRIPTION:Contract ends (estimate): 2028-06-22 (start + duration)\nBuyer:
+  Freistaat Bayern vertreten durch das Bayerische Landesamt für Steuern - 
+ Zentrale Vergabestelle -\, München\nIncumbent: pico engineering GmbH\nFra
+ mework agreement\nAward notice: https://ted.europa.eu/en/notice/-/detail/4
+ 28762-2026
+URL:https://ted.europa.eu/en/notice/-/detail/428762-2026
+END:VEVENT
+BEGIN:VEVENT
+UID:437491-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20271222
+DTEND;VALUE=DATE:20271223
+SUMMARY:Watch for re-tender: Rahmenvereinbarung Dienstleistung Entra Extern
+ al ID
+DESCRIPTION:Contract ends (estimate): 2028-06-22 (start + duration)\nBuyer:
+  Verwaltungs-Berufsgenossenschaft (VBG) - Hauptverwaltung Hamburg\, Hambur
+ g\nIncumbent: Objektkultur Software GmbH\nAwarded value: EUR 533 k\nFramew
+ ork agreement\nAward notice: https://ted.europa.eu/en/notice/-/detail/4374
+ 91-2026
+URL:https://ted.europa.eu/en/notice/-/detail/437491-2026
+END:VEVENT
+BEGIN:VEVENT
+UID:582125-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20271222
+DTEND;VALUE=DATE:20271223
+SUMMARY:Watch for re-tender: 81322863 - Rahmenvereinbarung (RV) Durchführu
+ ng von IT-Prüfungen zur Abdeckung von Kapazitätsspitzen bzw. zur Nutzung
+  externen Know-Hows für die Stabstelle Revision
+DESCRIPTION:Contract ends (estimate): 2028-06-22 (start + duration)\nBuyer:
+  Deutsche Gesellschaft für Internationale Zusammenarbeit (GIZ) GmbH\, Esc
+ hborn\nIncumbent: Deloitte\nFramework agreement\nAward notice: https://ted
+ .europa.eu/en/notice/-/detail/582125-2026
+URL:https://ted.europa.eu/en/notice/-/detail/582125-2026
+END:VEVENT
+BEGIN:VEVENT
+UID:59378-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20271222
+DTEND;VALUE=DATE:20271223
+SUMMARY:Watch for re-tender: Altlastenfreistellungsmanagement (AFM): Neupro
+ grammierung AFM
+DESCRIPTION:Contract ends (estimate): 2028-06-22 (start + duration)\nBuyer:
+  Staatsbetrieb Sächsische Informatik Dienste\, Radebeul\nIncumbent: Beak 
+ Consultants GmbH\nAward notice: https://ted.europa.eu/en/notice/-/detail/5
+ 9378-2026
+URL:https://ted.europa.eu/en/notice/-/detail/59378-2026
+END:VEVENT
+BEGIN:VEVENT
+UID:406893-2025@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20271223
+DTEND;VALUE=DATE:20271224
+SUMMARY:Watch for re-tender: Implementierung eines webbasierten Controlling
+ -Tools
+DESCRIPTION:Contract ends (estimate): 2028-06-23 (start + duration)\nBuyer:
+  Landeshauptstadt Düsseldorf\, Der Oberbürgermeister\, Amt für Recht\, 
+ Vergabe und Versicherungen\, Zentrale Vergabestelle\, Düsseldorf\nIncumbe
+ nt: Kausal Oy\nAwarded value: EUR 0\nAward notice: https://ted.europa.eu/e
+ n/notice/-/detail/406893-2025
+URL:https://ted.europa.eu/en/notice/-/detail/406893-2025
+END:VEVENT
+BEGIN:VEVENT
+UID:410460-2025@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20271224
+DTEND;VALUE=DATE:20271225
+SUMMARY:Watch for re-tender: Ausschr. ZN Fahrgastzählungen Regiobuslinien
+DESCRIPTION:Contract ends (estimate): 2028-06-24 (start + duration)\nBuyer:
+  NVBW - Nahverkehrsgesellschaft Baden-Württemberg mbH\, Stuttgart\nIncumb
+ ent: SENTIDE GmbH\nAwarded value: EUR 315 k\nAward notice: https://ted.eur
+ opa.eu/en/notice/-/detail/410460-2025
+URL:https://ted.europa.eu/en/notice/-/detail/410460-2025
+END:VEVENT
+BEGIN:VEVENT
+UID:396774-2024@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20271225
+DTEND;VALUE=DATE:20271226
+SUMMARY:Watch for re-tender: Rahmenvereinbarung IT-Unterstützung (SW-Entwi
+ cklung und IT-Architektur)
+DESCRIPTION:Contract ends (estimate): 2028-06-25 (start + duration (unit gu
+ essed))\nBuyer: Deutsche Rentenversicherung Bund Betriebswirtschaftlicher 
+ Service\, Berlin\nIncumbent: PASS IT-Consulting Dipl.-Inf. G. Rienecker Gm
+ bH & Co KG\, ARS Computer und Consulting GmbH\, IBM Deutschland GmbH\, T-S
+ ystems International GmbH\, Etengo (Deutschland) AG\, Capgemini Deutschlan
+ d GmbH\, Accenture GmbH\, adesso SE\, EY GmbH & Co. KG Wirtschaftsprüfung
+ sgesellschaft\, Windhoff Software Services GmbH\, Deloitte Consulting GmbH
+ \, cronn GmbH\nFramework agreement\nAward notice: https://ted.europa.eu/en
+ /notice/-/detail/396774-2024
+URL:https://ted.europa.eu/en/notice/-/detail/396774-2024
+END:VEVENT
+BEGIN:VEVENT
+UID:509255-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20271226
+DTEND;VALUE=DATE:20271227
+SUMMARY:Watch for re-tender: SaaS-Lösung zur Verwaltung von Bildern (Proje
+ kt BBk Mediapool)
+DESCRIPTION:Contract ends (estimate): 2028-06-26 (start + duration)\nBuyer:
+  Deutsche Bundesbank\, Zentralbereich Beschaffungen\, Frankfurt am Main\nI
+ ncumbent: cokuna communication\nAward notice: https://ted.europa.eu/en/not
+ ice/-/detail/509255-2026
+URL:https://ted.europa.eu/en/notice/-/detail/509255-2026
+END:VEVENT
+BEGIN:VEVENT
+UID:520224-2025@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20271227
+DTEND;VALUE=DATE:20271228
+SUMMARY:Watch for re-tender: Wartung von Imprivata-Lizenzen
+DESCRIPTION:Contract ends (estimate): 2028-06-27 (end date in notice)\nBuye
+ r: Gesundheit Nord gGmbH\, Bremen\nIncumbent: SVA System Vertrieb Alexande
+ r GmbH\nAwarded value: EUR 301 k\nAward notice: https://ted.europa.eu/en/n
+ otice/-/detail/520224-2025
+URL:https://ted.europa.eu/en/notice/-/detail/520224-2025
+END:VEVENT
+BEGIN:VEVENT
+UID:445682-2024@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20271228
+DTEND;VALUE=DATE:20271229
+SUMMARY:Watch for re-tender: Auftragsbekanntmachung - Erstellung und Einfü
+ hrung eines Gesamtsystems für das Haushalts-\, Kassen- und Rechnungswesen
+  inkl. Systemservice "HKR 2.0"
+DESCRIPTION:Contract ends (estimate): 2028-06-28 (start + duration (unit gu
+ essed))\nBuyer: Land Mecklenburg-Vorpommern\, vertreten durch das Finanzmi
+ nisterium\, dieses vertreten durch die Direktorin des Landesamtes für Fin
+ anzen Mecklenburg-Vorpommern\, Schwerin\nIncumbent: T-Systems Internationa
+ l GmbH\nAward notice: https://ted.europa.eu/en/notice/-/detail/445682-2024
+URL:https://ted.europa.eu/en/notice/-/detail/445682-2024
 END:VEVENT
 END:VCALENDAR

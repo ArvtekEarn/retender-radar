@@ -141,6 +141,20 @@ DESCRIPTION:Contract ends (estimate): 2027-01-19 (end date in notice)\nBuye
 URL:https://ted.europa.eu/en/notice/-/detail/164617-2025
 END:VEVENT
 BEGIN:VEVENT
+UID:901726-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20260722
+DTEND;VALUE=DATE:20260723
+SUMMARY:Watch for re-tender: Herstellung und Lieferung von klebegebundenen 
+ FiLBY-Broschüren für die Jahrgangsstufen 2 bis 4
+DESCRIPTION:Contract ends (estimate): 2027-01-22 (end date in notice)\nBuye
+ r: Bayerisches Staatsministerium für Unterricht und Kultus\, München\nIn
+ cumbent: Bonifatius GmbH\, FIRMENGRUPPE APPL Holding GmbH & Co. KG\nAwarde
+ d value: EUR 1\nAward notice: https://ted.europa.eu/en/notice/-/detail/901
+ 726-2026
+URL:https://ted.europa.eu/en/notice/-/detail/901726-2026
+END:VEVENT
+BEGIN:VEVENT
 UID:81940-2025@retender-radar
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20260727
@@ -1125,5 +1139,21 @@ DESCRIPTION:Contract ends (estimate): 2028-06-09 (start + duration)\nBuyer:
  ourc-e GmbH\nAwarded value: EUR 512 k\nFramework agreement\nAward notice: 
  https://ted.europa.eu/en/notice/-/detail/464511-2026
 URL:https://ted.europa.eu/en/notice/-/detail/464511-2026
+END:VEVENT
+BEGIN:VEVENT
+UID:514760-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20271228
+DTEND;VALUE=DATE:20271229
+SUMMARY:Watch for re-tender: Lieferung von Schulbüchern/Arbeitsheften im S
+ chuljahr 2026/27 und 2027/28 sowie optionaler Verlängerung der Rahmenvere
+ inbarung für die Schuljahre 2028/2029 und 2029/2030
+DESCRIPTION:Contract ends (estimate): 2028-06-28 (end date in notice)\nBuye
+ r: Landkreis Dahme-Spreewald\, Lübben\nIncumbent: Schulbuchexpress - Berl
+ in e.K.\, Schlütsch'sche Buchhandlung e.K.\, Buchhandlung Folgner GmbH\, 
+ KiBuLa GmbH\, Hoormann Lehrmittel e.K.\nAwarded value: EUR 1.4 M\nFramewor
+ k agreement\nAward notice: https://ted.europa.eu/en/notice/-/detail/514760
+ -2026
+URL:https://ted.europa.eu/en/notice/-/detail/514760-2026
 END:VEVENT
 END:VCALENDAR

@@ -272,4 +272,17 @@ DESCRIPTION:Contract ends (estimate): 2028-06-03 (start + duration (unit gu
  96-2024
 URL:https://ted.europa.eu/en/notice/-/detail/295496-2024
 END:VEVENT
+BEGIN:VEVENT
+UID:191812-2024@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20271224
+DTEND;VALUE=DATE:20271225
+SUMMARY:Watch for re-tender: Raamovereenkomst voor extern call- en/of conta
+ ct center
+DESCRIPTION:Contract ends (estimate): 2028-06-24 (start + duration (unit gu
+ essed))\nBuyer: Sint-Trudo Ziekenhuis VZW\, Sint-Truiden\nIncumbent: WEnga
+ ge NV\nAwarded value: EUR 130 k\nFramework agreement\nAward notice: https:
+ //ted.europa.eu/en/notice/-/detail/191812-2024
+URL:https://ted.europa.eu/en/notice/-/detail/191812-2024
+END:VEVENT
 END:VCALENDAR

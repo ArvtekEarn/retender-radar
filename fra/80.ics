@@ -4,19 +4,6 @@ PRODID:-//ArvtekEarn//Re-tender Radar//EN
 CALSCALE:GREGORIAN
 X-WR-CALNAME:Re-tender Radar: Education and training services (France)
 BEGIN:VEVENT
-UID:869449-2025@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260622
-DTEND;VALUE=DATE:20260623
-SUMMARY:Watch for re-tender: Assistance de LAHO Formation - CCI Hauts-de-Fr
- ance - dans l'accompagnement des apprentis en situation d'handicap
-DESCRIPTION:Contract ends (estimate): 2026-12-22 (start + duration)\nBuyer:
-  CHAMBRE DE COMMERCE ET D'INDUSTRIE DE REGION HAUTS-DE-FRANCE\, Lille\nInc
- umbent: CFA RELAIS AVENIR PRO\nAwarded value: EUR 217 k\nFramework agreeme
- nt\nAward notice: https://ted.europa.eu/en/notice/-/detail/869449-2025
-URL:https://ted.europa.eu/en/notice/-/detail/869449-2025
-END:VEVENT
-BEGIN:VEVENT
 UID:112757-2026@retender-radar
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20260701
@@ -996,6 +983,21 @@ DESCRIPTION:Contract ends (estimate): 2027-11-27 (start + duration)\nBuyer:
 URL:https://ted.europa.eu/en/notice/-/detail/807495-2026
 END:VEVENT
 BEGIN:VEVENT
+UID:890293-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270607
+DTEND;VALUE=DATE:20270608
+SUMMARY:Watch for re-tender: Assistance pour la conception et l'animation d
+ u Cycle Supérieur de la transition écologique (Cycle S)
+DESCRIPTION:Contract ends (estimate): 2027-12-07 (start + duration)\nBuyer:
+  Ministères de la Transition écologique\, l'Aménagement du territoire\,
+  des Transports\, de la Ville et du Logement - Secrétariat général\, La
+  Défense cedex\nIncumbent: Algoé SAS\nAwarded value: EUR 800 k\nFramewor
+ k agreement\nAward notice: https://ted.europa.eu/en/notice/-/detail/890293
+ -2026
+URL:https://ted.europa.eu/en/notice/-/detail/890293-2026
+END:VEVENT
+BEGIN:VEVENT
 UID:852298-2025@retender-radar
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270609
@@ -1569,5 +1571,43 @@ DESCRIPTION:Contract ends (estimate): 2028-06-17 (start + duration)\nBuyer:
  SCHMITT Events\nAwarded value: EUR 1.7 M\nAward notice: https://ted.europa
  .eu/en/notice/-/detail/490616-2024
 URL:https://ted.europa.eu/en/notice/-/detail/490616-2024
+END:VEVENT
+BEGIN:VEVENT
+UID:415982-2025@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20271224
+DTEND;VALUE=DATE:20271225
+SUMMARY:Watch for re-tender: Programme qualifiant PS Doubs 2025
+DESCRIPTION:Contract ends (estimate): 2028-06-24 (start + duration)\nBuyer:
+  Conseil régional Bourgogne Franche Comté\, Besancon\nIncumbent: MAISON 
+ FAMILIALE RURALE DE VERCEL\nAwarded value: EUR 241 k\nFramework agreement\
+ nAward notice: https://ted.europa.eu/en/notice/-/detail/415982-2025
+URL:https://ted.europa.eu/en/notice/-/detail/415982-2025
+END:VEVENT
+BEGIN:VEVENT
+UID:477858-2024@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20271225
+DTEND;VALUE=DATE:20271226
+SUMMARY:Watch for re-tender: AOO
+DESCRIPTION:Contract ends (estimate): 2028-06-25 (start + duration)\nBuyer:
+  Ministère de l'économie des finances de la souveraineté industrielle e
+ t numérique\, Paris\nIncumbent: ARRC\, Excellens formation\nAwarded value
+ : EUR 280 k\nFramework agreement\nAward notice: https://ted.europa.eu/en/n
+ otice/-/detail/477858-2024
+URL:https://ted.europa.eu/en/notice/-/detail/477858-2024
+END:VEVENT
+BEGIN:VEVENT
+UID:455861-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20271226
+DTEND;VALUE=DATE:20271227
+SUMMARY:Watch for re-tender: Prestations d'animation\, d'accompagnement et 
+ de coaching au profit des agents de l'Agence du Service Civique
+DESCRIPTION:Contract ends (estimate): 2028-06-26 (start + duration)\nBuyer:
+  Agence du Service Civique\, Paris\nIncumbent: OPTA-S\nAwarded value: EUR 
+ 100 k\nFramework agreement\nAward notice: https://ted.europa.eu/en/notice/
+ -/detail/455861-2026
+URL:https://ted.europa.eu/en/notice/-/detail/455861-2026
 END:VEVENT
 END:VCALENDAR

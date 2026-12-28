@@ -5,31 +5,6 @@ CALSCALE:GREGORIAN
 X-WR-CALNAME:Re-tender Radar: Agricultural\, forestry\, horticultural servi
  ces (Germany)
 BEGIN:VEVENT
-UID:34195-2025@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260623
-DTEND;VALUE=DATE:20260624
-SUMMARY:Watch for re-tender: SM Stavenhagen\, SM Demmin
-DESCRIPTION:Contract ends (estimate): 2026-12-23 (start + duration)\nBuyer:
-  Straßenbauamt Neustrelitz\, Neustrelitz\nIncumbent: Forst- und Baumdiens
- t GmbH Martens\nAwarded value: EUR 394 k\nAward notice: https://ted.europa
- .eu/en/notice/-/detail/34195-2025
-URL:https://ted.europa.eu/en/notice/-/detail/34195-2025
-END:VEVENT
-BEGIN:VEVENT
-UID:832849-2025@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260623
-DTEND;VALUE=DATE:20260624
-SUMMARY:Watch for re-tender: Holzernte Forstamt Sandhof 2026
-DESCRIPTION:Contract ends (estimate): 2026-12-23 (end date in notice)\nBuye
- r: Landesforstanstalt Mecklenburg-Vorpommern\, Malchin\nIncumbent: Forstbe
- trieb Gebr. Arndt GbR\, Forstunternehmen M. Schröder\, Forst und Garten M
- V\nAwarded value: EUR 620 k\nFramework agreement\nAward notice: https://te
- d.europa.eu/en/notice/-/detail/832849-2025
-URL:https://ted.europa.eu/en/notice/-/detail/832849-2025
-END:VEVENT
-BEGIN:VEVENT
 UID:165853-2026@retender-radar
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20260630
@@ -3108,6 +3083,18 @@ DESCRIPTION:Contract ends (estimate): 2027-04-02 (end date in notice)\nBuye
 URL:https://ted.europa.eu/en/notice/-/detail/848971-2026
 END:VEVENT
 BEGIN:VEVENT
+UID:892339-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20261005
+DTEND;VALUE=DATE:20261006
+SUMMARY:Watch for re-tender: Stadtbezirk IV - Regelkontrollen an Bäumen in
+  Straßen und GA/KSP
+DESCRIPTION:Contract ends (estimate): 2027-04-05 (start + duration)\nBuyer:
+  Grün und Gruga\, Essen\nIncumbent: Arbor surveyor GmbH\, Arboria GalaBau
+  GmbH\nAward notice: https://ted.europa.eu/en/notice/-/detail/892339-2026
+URL:https://ted.europa.eu/en/notice/-/detail/892339-2026
+END:VEVENT
+BEGIN:VEVENT
 UID:154656-2025@retender-radar
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20261014
@@ -5247,6 +5234,20 @@ DESCRIPTION:Contract ends (estimate): 2027-10-22 (start + duration)\nBuyer:
 URL:https://ted.europa.eu/en/notice/-/detail/295028-2025
 END:VEVENT
 BEGIN:VEVENT
+UID:890193-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270425
+DTEND;VALUE=DATE:20270426
+SUMMARY:Watch for re-tender: Gestaltung von 13 Schauen in der Blumenhalle d
+ er Landesgartenschau 2027 Wittenberge
+DESCRIPTION:Contract ends (estimate): 2027-10-25 (end date in notice)\nBuye
+ r: Landesgartenschau 2027 Wittenberge gGmbH\, Wittenberge\nIncumbent: Flor
+ alakzent Marchand&Marchand GbR\, Creativ\, Zinnober Blumen GmbH & Co.KG\, 
+ Hohenvier Blumenfarm\nAwarded value: EUR 330 k\nAward notice: https://ted.
+ europa.eu/en/notice/-/detail/890193-2026
+URL:https://ted.europa.eu/en/notice/-/detail/890193-2026
+END:VEVENT
+BEGIN:VEVENT
 UID:20735-2026@retender-radar
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270429
@@ -6078,6 +6079,19 @@ DESCRIPTION:Contract ends (estimate): 2027-12-15 (end date in notice)\nBuye
   Leipzig\nIncumbent: ST GrünBau GmbH\nAwarded value: EUR 471 k\nAward not
  ice: https://ted.europa.eu/en/notice/-/detail/813106-2026
 URL:https://ted.europa.eu/en/notice/-/detail/813106-2026
+END:VEVENT
+BEGIN:VEVENT
+UID:898457-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270615
+DTEND;VALUE=DATE:20270616
+SUMMARY:Watch for re-tender: Garten- und Baumpflegearbeiten für das Landes
+ funkhaus Niedersachsen
+DESCRIPTION:Contract ends (estimate): 2027-12-15 (start + duration)\nBuyer:
+  Norddeutscher Rundfunk\, Hamburg\nIncumbent: Garten- und Landschaftsbau K
+ retschmer GmbH\nAward notice: https://ted.europa.eu/en/notice/-/detail/898
+ 457-2026
+URL:https://ted.europa.eu/en/notice/-/detail/898457-2026
 END:VEVENT
 BEGIN:VEVENT
 UID:134162-2026@retender-radar
@@ -7490,6 +7504,51 @@ DESCRIPTION:Contract ends (estimate): 2027-12-31 (end date in notice)\nBuye
 URL:https://ted.europa.eu/en/notice/-/detail/885770-2026
 END:VEVENT
 BEGIN:VEVENT
+UID:897891-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270701
+DTEND;VALUE=DATE:20270702
+SUMMARY:Watch for re-tender: Pflege Außenanlagen für diverse Liegenschaft
+ en in Schleswig-Holstein
+DESCRIPTION:Contract ends (estimate): 2027-12-31 (end date in notice)\nBuye
+ r: Land Schleswig-Holstein vertreten durch die Gebäudemanagement Schleswi
+ g-Holstein AöR\, Kiel\nIncumbent: GrünWert Hanse GmbH\, Gartenio-Bockel 
+ GmbH\, MAVOX Team GmbH\, Siegfried Bromberg oHG\, Grünwert Kiel Landschaf
+ tspflege GmbH&Co.KG\nAwarded value: EUR 1\nAward notice: https://ted.europ
+ a.eu/en/notice/-/detail/897891-2026
+URL:https://ted.europa.eu/en/notice/-/detail/897891-2026
+END:VEVENT
+BEGIN:VEVENT
+UID:898312-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270701
+DTEND;VALUE=DATE:20270702
+SUMMARY:Watch for re-tender: Langholzbereitstellung mit Kurzholz am Forstam
+ t Bad Dürkheim im Geschäftsjahr 2027
+DESCRIPTION:Contract ends (estimate): 2027-12-31 (end date in notice)\nBuye
+ r: Forstamt Bad Dürkheim\, Bad Dürkheim\nIncumbent: Forstbetrieb Udo Sar
+ toris\, Marc Fuhr Forstdienstleistungen\, Forstbetrieb Dominik Matheis\, F
+ a.Bernd Stoller\, Steinmüller GbR\nAwarded value: EUR 197 k\nFramework ag
+ reement\nAward notice: https://ted.europa.eu/en/notice/-/detail/898312-202
+ 6
+URL:https://ted.europa.eu/en/notice/-/detail/898312-2026
+END:VEVENT
+BEGIN:VEVENT
+UID:899924-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270701
+DTEND;VALUE=DATE:20270702
+SUMMARY:Watch for re-tender: Grünflächenpflege für diverse Förderschule
+ n ab dem 01.01.2027
+DESCRIPTION:Contract ends (estimate): 2027-12-31 (end date in notice)\nBuye
+ r: LVR-Dezernat Gebäude- und Liegenschaftsmanagement\, Umwelt\, Energie\,
+  Bauen für Menschen GmbH\, Köln\nIncumbent: Konstragema GmbH\, Apleona P
+ roperty Services GmbH\, GaLa Bau I.Jensch\, Inh. C.-H.Meuwissen\, Nara-Ser
+ vices e.K.\nAward notice: https://ted.europa.eu/en/notice/-/detail/899924-
+ 2026
+URL:https://ted.europa.eu/en/notice/-/detail/899924-2026
+END:VEVENT
+BEGIN:VEVENT
 UID:95227-2026@retender-radar
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270701
@@ -7573,6 +7632,19 @@ DESCRIPTION:Contract ends (estimate): 2028-01-31 (end date in notice)\nBuye
  rded value: EUR 80 k\nAward notice: https://ted.europa.eu/en/notice/-/deta
  il/533703-2024
 URL:https://ted.europa.eu/en/notice/-/detail/533703-2024
+END:VEVENT
+BEGIN:VEVENT
+UID:891594-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270731
+DTEND;VALUE=DATE:20270801
+SUMMARY:Watch for re-tender: Stadtbezirk IV - Kronenpflege an Bäumen in St
+ raßen und GA/KSP 2027 (Rahmenvertrag)
+DESCRIPTION:Contract ends (estimate): 2028-01-31 (end date in notice)\nBuye
+ r: Grün und Gruga\, Essen\nIncumbent: not published\nAwarded value: EUR 2
+ \nFramework agreement\nAward notice: https://ted.europa.eu/en/notice/-/det
+ ail/891594-2026
+URL:https://ted.europa.eu/en/notice/-/detail/891594-2026
 END:VEVENT
 BEGIN:VEVENT
 UID:79593-2025@retender-radar

@@ -5,59 +5,6 @@ CALSCALE:GREGORIAN
 X-WR-CALNAME:Re-tender Radar: Construction structures and materials (France
  )
 BEGIN:VEVENT
-UID:393370-2026@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260621
-DTEND;VALUE=DATE:20260622
-SUMMARY:Watch for re-tender: FOURNITURE DE PRODUITS EN METAL ET QUINCAILLER
- IE - LOT ECHELLES\, ESCABEAUX ET ECHAFAUDAGES
-DESCRIPTION:Contract ends (estimate): 2026-12-21 (start + duration)\nBuyer:
-  Ville de Grande-Synthe\, Grande-Synthe\nIncumbent: AU FORUM DU BATIMENT\n
- Awarded value: EUR 9 k\nFramework agreement\nAward notice: https://ted.eur
- opa.eu/en/notice/-/detail/393370-2026
-URL:https://ted.europa.eu/en/notice/-/detail/393370-2026
-END:VEVENT
-BEGIN:VEVENT
-UID:724370-2025@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260621
-DTEND;VALUE=DATE:20260622
-SUMMARY:Watch for re-tender: Accord Cadre multi attributaires - Travaux d'e
- ntretien et de réparation en plomberie\, sanitaire et chauffage
-DESCRIPTION:Contract ends (estimate): 2026-12-21 (start + duration)\nBuyer:
-  MOSELIS\, Metz\nIncumbent: SCHUMANN PLUS\, CHALEUR SERVICE\, PLOMBIER DU 
- QUARTIER\, SOCIETE NOUVELLE MEA ET MERTZ\, IDEAL CONCEPT MAINTENANCE\nAwar
- ded value: EUR 3.0 M\nAward notice: https://ted.europa.eu/en/notice/-/deta
- il/724370-2025
-URL:https://ted.europa.eu/en/notice/-/detail/724370-2025
-END:VEVENT
-BEGIN:VEVENT
-UID:6976-2026@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260623
-DTEND;VALUE=DATE:20260624
-SUMMARY:Watch for re-tender: ACHAT DE REVETEMENTS DE SOL ET PRODUITS DE MIS
- E EN OeUVRE
-DESCRIPTION:Contract ends (estimate): 2026-12-23 (start + duration)\nBuyer:
-  Limoges Habitat\, LIMOGES CEDEX 1\nIncumbent: NUANCE UNIKALO\, COULEUR DE
-  TOLLENS\nAwarded value: EUR 272 k\nFramework agreement\nAward notice: htt
- ps://ted.europa.eu/en/notice/-/detail/6976-2026
-URL:https://ted.europa.eu/en/notice/-/detail/6976-2026
-END:VEVENT
-BEGIN:VEVENT
-UID:487018-2025@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260624
-DTEND;VALUE=DATE:20260625
-SUMMARY:Watch for re-tender: Fourniture de conteneurs aériens pour la coll
- ecte sélective des déchets ménagers et assimilés
-DESCRIPTION:Contract ends (estimate): 2026-12-24 (start + duration)\nBuyer:
-  Pays Voironnais\, Voiron Cedex\nIncumbent: Collectal\nAwarded value: EUR 
- 346 k\nFramework agreement\nAward notice: https://ted.europa.eu/en/notice/
- -/detail/487018-2025
-URL:https://ted.europa.eu/en/notice/-/detail/487018-2025
-END:VEVENT
-BEGIN:VEVENT
 UID:455192-2026@retender-radar
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20260630
@@ -2783,6 +2730,18 @@ DESCRIPTION:Contract ends (estimate): 2027-11-02 (start + duration)\nBuyer:
 URL:https://ted.europa.eu/en/notice/-/detail/764849-2026
 END:VEVENT
 BEGIN:VEVENT
+UID:893311-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270502
+DTEND;VALUE=DATE:20270503
+SUMMARY:Watch for re-tender: GN26D01 - FOURNITURES D'ABRIS BACS BIODECHETS
+DESCRIPTION:Contract ends (estimate): 2027-11-02 (start + duration)\nBuyer:
+  Communauté d'agglomération du Grand Narbonne\, Narbonne\nIncumbent: ECO
+ NOX\nAwarded value: EUR 480 k\nFramework agreement\nAward notice: https://
+ ted.europa.eu/en/notice/-/detail/893311-2026
+URL:https://ted.europa.eu/en/notice/-/detail/893311-2026
+END:VEVENT
+BEGIN:VEVENT
 UID:829865-2026@retender-radar
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270503
@@ -2982,6 +2941,19 @@ DESCRIPTION:Contract ends (estimate): 2027-12-16 (start + duration)\nBuyer:
 URL:https://ted.europa.eu/en/notice/-/detail/838471-2026
 END:VEVENT
 BEGIN:VEVENT
+UID:890614-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270618
+DTEND;VALUE=DATE:20270619
+SUMMARY:Watch for re-tender: FOURNITURE DE BACS ROULANTS ET PRESTATIONS ANN
+ EXES POUR LA COLLECTE EN PORTE A PORTE DES DECHETS MENAGERS ET ASSIMILES
+DESCRIPTION:Contract ends (estimate): 2027-12-18 (start + duration)\nBuyer:
+  CA2BM - Communauté d'Agglomération des deux Baies en Montreuillois\, Mo
+ ntreuil\nIncumbent: SULO FRANCE\nAwarded value: EUR 1.2 M\nFramework agree
+ ment\nAward notice: https://ted.europa.eu/en/notice/-/detail/890614-2026
+URL:https://ted.europa.eu/en/notice/-/detail/890614-2026
+END:VEVENT
+BEGIN:VEVENT
 UID:119282-2024@retender-radar
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270621
@@ -2994,6 +2966,19 @@ DESCRIPTION:Contract ends (estimate): 2027-12-21 (start + duration)\nBuyer:
  ramework agreement\nAward notice: https://ted.europa.eu/en/notice/-/detail
  /119282-2024
 URL:https://ted.europa.eu/en/notice/-/detail/119282-2024
+END:VEVENT
+BEGIN:VEVENT
+UID:893787-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270621
+DTEND;VALUE=DATE:20270622
+SUMMARY:Watch for re-tender: Installation et maintenance des automatismes d
+ e fermetures pour les bâtiments de l'EPT Paris Est Marne et Bois
+DESCRIPTION:Contract ends (estimate): 2027-12-21 (start + duration)\nBuyer:
+  EPT 10 Paris Est Marne et Bois\, JOINVILLE LE PONT\nIncumbent: AVA\nAward
+ ed value: EUR 300 k\nFramework agreement\nAward notice: https://ted.europa
+ .eu/en/notice/-/detail/893787-2026
+URL:https://ted.europa.eu/en/notice/-/detail/893787-2026
 END:VEVENT
 BEGIN:VEVENT
 UID:870702-2025@retender-radar
@@ -3186,6 +3171,31 @@ DESCRIPTION:Contract ends (estimate): 2027-12-31 (end date in notice)\nBuye
 URL:https://ted.europa.eu/en/notice/-/detail/810335-2026
 END:VEVENT
 BEGIN:VEVENT
+UID:890486-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270701
+DTEND;VALUE=DATE:20270702
+SUMMARY:Watch for re-tender: Fourniture de colonnes aériennes
+DESCRIPTION:Contract ends (estimate): 2027-12-31 (end date in notice)\nBuye
+ r: SICTOM MARSAN\, Saint Perdon\nIncumbent: SULO FRANCE SAS\nAwarded value
+ : EUR 1.5 M\nFramework agreement\nAward notice: https://ted.europa.eu/en/n
+ otice/-/detail/890486-2026
+URL:https://ted.europa.eu/en/notice/-/detail/890486-2026
+END:VEVENT
+BEGIN:VEVENT
+UID:898013-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270701
+DTEND;VALUE=DATE:20270702
+SUMMARY:Watch for re-tender: ACQUISITION DE MATERIAUX\, OUTILLAGES ET FOURN
+ ITURES DIVERSES POUR EST ENSEMBLE HABITAT_LOT 3 PLOMBERIE/CHAUFFAGE
+DESCRIPTION:Contract ends (estimate): 2027-12-31 (end date in notice)\nBuye
+ r: EST ENSEMBLE HABITAT\, Montreuil\nIncumbent: DISTRIBUTION SANITAIRE CHA
+ UFFAGE\nAwarded value: EUR 540 k\nFramework agreement\nAward notice: https
+ ://ted.europa.eu/en/notice/-/detail/898013-2026
+URL:https://ted.europa.eu/en/notice/-/detail/898013-2026
+END:VEVENT
+BEGIN:VEVENT
 UID:135422-2025@retender-radar
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270701
@@ -3197,6 +3207,20 @@ DESCRIPTION:Contract ends (estimate): 2028-01-01 (start + duration)\nBuyer:
  teliers de Reims\nFramework agreement\nAward notice: https://ted.europa.eu
  /en/notice/-/detail/135422-2025
 URL:https://ted.europa.eu/en/notice/-/detail/135422-2025
+END:VEVENT
+BEGIN:VEVENT
+UID:899578-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270701
+DTEND;VALUE=DATE:20270702
+SUMMARY:Watch for re-tender: Accord-cadre de fourniture de bacs de collecte
+ \, de pièces détachées et accessoires destinés aux collectes de déche
+ ts en porte à porte
+DESCRIPTION:Contract ends (estimate): 2028-01-01 (start + duration)\nBuyer:
+  SAINT-LOUIS Agglomération\, Saint-Louis\nIncumbent: SULO FRANCE\nAwarded
+  value: EUR 900 k\nFramework agreement\nAward notice: https://ted.europa.e
+ u/en/notice/-/detail/899578-2026
+URL:https://ted.europa.eu/en/notice/-/detail/899578-2026
 END:VEVENT
 BEGIN:VEVENT
 UID:777990-2026@retender-radar
@@ -3695,6 +3719,20 @@ DESCRIPTION:Contract ends (estimate): 2028-03-31 (end date in notice)\nBuye
 URL:https://ted.europa.eu/en/notice/-/detail/295699-2024
 END:VEVENT
 BEGIN:VEVENT
+UID:896012-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20271001
+DTEND;VALUE=DATE:20271002
+SUMMARY:Watch for re-tender: Fourniture et installation d'un ensemble de b
+ âtiments modulaires 3D en bois de quatre classes à usage d'école matern
+ elle\, de restaurant scolaire et d'accueil périscolaire
+DESCRIPTION:Contract ends (estimate): 2028-03-31 (end date in notice)\nBuye
+ r: CC PAYS ROCHOIS\, La Roche Sur Foron\nIncumbent: MADERA\nAwarded value:
+  EUR 4.0 M\nAward notice: https://ted.europa.eu/en/notice/-/detail/896012-
+ 2026
+URL:https://ted.europa.eu/en/notice/-/detail/896012-2026
+END:VEVENT
+BEGIN:VEVENT
 UID:226579-2024@retender-radar
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20271001
@@ -4160,5 +4198,29 @@ DESCRIPTION:Contract ends (estimate): 2028-06-20 (start + duration)\nBuyer:
   EUR 1.7 M\nFramework agreement\nAward notice: https://ted.europa.eu/en/no
  tice/-/detail/434110-2024
 URL:https://ted.europa.eu/en/notice/-/detail/434110-2024
+END:VEVENT
+BEGIN:VEVENT
+UID:732891-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20271222
+DTEND;VALUE=DATE:20271223
+SUMMARY:Watch for re-tender: FOURNITURE DE QUINCAILLERIE
+DESCRIPTION:Contract ends (estimate): 2028-06-22 (start + duration)\nBuyer:
+  MAIRIE CHARENTON LE PONT\, Charenton-le-Pont\nIncumbent: LEGALLAIS\nAward
+ ed value: EUR 400 k\nFramework agreement\nAward notice: https://ted.europa
+ .eu/en/notice/-/detail/732891-2026
+URL:https://ted.europa.eu/en/notice/-/detail/732891-2026
+END:VEVENT
+BEGIN:VEVENT
+UID:396971-2024@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20271226
+DTEND;VALUE=DATE:20271227
+SUMMARY:Watch for re-tender: FOURNITURE DE BETON MOBILE/TP DIVERS CHANTIERS
+DESCRIPTION:Contract ends (estimate): 2028-06-26 (start + duration)\nBuyer:
+  Ville de Grande-Synthe\, Grande-Synthe\nIncumbent: SARL DAMBRICOURT\nAwar
+ ded value: EUR 800 k\nFramework agreement\nAward notice: https://ted.europ
+ a.eu/en/notice/-/detail/396971-2024
+URL:https://ted.europa.eu/en/notice/-/detail/396971-2024
 END:VEVENT
 END:VCALENDAR

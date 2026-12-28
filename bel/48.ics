@@ -576,4 +576,15 @@ DESCRIPTION:Contract ends (estimate): 2028-06-03 (start + duration (unit gu
  /ted.europa.eu/en/notice/-/detail/551680-2024
 URL:https://ted.europa.eu/en/notice/-/detail/551680-2024
 END:VEVENT
+BEGIN:VEVENT
+UID:405707-2024@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20271226
+DTEND;VALUE=DATE:20271227
+SUMMARY:Watch for re-tender: Licences Arcsys
+DESCRIPTION:Contract ends (estimate): 2028-06-26 (start + duration (unit gu
+ essed))\nBuyer: Smals\, Sint-Gillis\nIncumbent: Infotel\nFramework agreeme
+ nt\nAward notice: https://ted.europa.eu/en/notice/-/detail/405707-2024
+URL:https://ted.europa.eu/en/notice/-/detail/405707-2024
+END:VEVENT
 END:VCALENDAR

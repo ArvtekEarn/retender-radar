@@ -811,6 +811,18 @@ DESCRIPTION:Contract ends (estimate): 2027-04-15 (start + duration)\nBuyer:
 URL:https://ted.europa.eu/en/notice/-/detail/470926-2025
 END:VEVENT
 BEGIN:VEVENT
+UID:896914-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20261016
+DTEND;VALUE=DATE:20261017
+SUMMARY:Watch for re-tender: Assainissement du site Petite Foxhalle / Champ
+  des oiseaux à Herstal
+DESCRIPTION:Contract ends (estimate): 2027-04-16 (start + duration)\nBuyer:
+  SPAQuE\, Liège\nIncumbent: SARPI Remediation\nAwarded value: EUR 487 k\n
+ Award notice: https://ted.europa.eu/en/notice/-/detail/896914-2026
+URL:https://ted.europa.eu/en/notice/-/detail/896914-2026
+END:VEVENT
+BEGIN:VEVENT
 UID:330892-2026@retender-radar
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20261030
@@ -1612,6 +1624,32 @@ DESCRIPTION:Contract ends (estimate): 2027-12-17 (start + duration)\nBuyer:
 URL:https://ted.europa.eu/en/notice/-/detail/884480-2026
 END:VEVENT
 BEGIN:VEVENT
+UID:891056-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270617
+DTEND;VALUE=DATE:20270618
+SUMMARY:Watch for re-tender: Omzetting Europese bodemrichtlijn naar Vlaams 
+ beleid focus parameters\, normering en monitoring
+DESCRIPTION:Contract ends (estimate): 2027-12-17 (start + duration)\nBuyer:
+  Openbare Vlaamse Afvalstoffenmaatschappij\, Mechelen\nIncumbent: ARCADIS 
+ BELGIUM\nAwarded value: EUR 330 k\nAward notice: https://ted.europa.eu/en/
+ notice/-/detail/891056-2026
+URL:https://ted.europa.eu/en/notice/-/detail/891056-2026
+END:VEVENT
+BEGIN:VEVENT
+UID:900964-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270622
+DTEND;VALUE=DATE:20270623
+SUMMARY:Watch for re-tender: Schoonhouden van diverse gemeentelijke gebouwe
+ n in Knokke-Heist (01.02.2027 tem 31.1.2028 - 2de herhaling)
+DESCRIPTION:Contract ends (estimate): 2027-12-22 (start + duration)\nBuyer:
+  Gemeentebestuur Knokke-Heist\, Knokke-Heist\nIncumbent: ISS FACILITY SERV
+ ICES\nAwarded value: EUR 688 k\nAward notice: https://ted.europa.eu/en/not
+ ice/-/detail/900964-2026
+URL:https://ted.europa.eu/en/notice/-/detail/900964-2026
+END:VEVENT
+BEGIN:VEVENT
 UID:328489-2025@retender-radar
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270624
@@ -2130,6 +2168,20 @@ DESCRIPTION:Contract ends (estimate): 2028-01-01 (start + duration (unit gu
  essed))\nBuyer: SPF Justice\, Bruxelles\nIncumbent: Vanheede\, Renewi Belg
  ium NV\nAward notice: https://ted.europa.eu/en/notice/-/detail/765633-2023
 URL:https://ted.europa.eu/en/notice/-/detail/765633-2023
+END:VEVENT
+BEGIN:VEVENT
+UID:898286-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270701
+DTEND;VALUE=DATE:20270702
+SUMMARY:Watch for re-tender: Marché public relatif aux services hivernaux 
+ dans les quartiers militaires de la Défense - Plateau de FLORENNES (du 1/
+ 01/2027 au 31/12/2027)
+DESCRIPTION:Contract ends (estimate): 2028-01-01 (start + duration)\nBuyer:
+  Ministère de la Défense\, Evere\nIncumbent: GUY LOSSEAU FERME DU CHATEA
+ U\nAwarded value: EUR 98 k\nAward notice: https://ted.europa.eu/en/notice/
+ -/detail/898286-2026
+URL:https://ted.europa.eu/en/notice/-/detail/898286-2026
 END:VEVENT
 BEGIN:VEVENT
 UID:91171-2024@retender-radar
@@ -2844,5 +2896,61 @@ DESCRIPTION:Contract ends (estimate): 2028-06-20 (start + duration (unit gu
  amework agreement\nAward notice: https://ted.europa.eu/en/notice/-/detail/
  351645-2024
 URL:https://ted.europa.eu/en/notice/-/detail/351645-2024
+END:VEVENT
+BEGIN:VEVENT
+UID:583083-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20271225
+DTEND;VALUE=DATE:20271226
+SUMMARY:Watch for re-tender: Reinigen van rioolkolken Kortenberg - Tremelo 
+ - Turnhout
+DESCRIPTION:Contract ends (estimate): 2028-06-25 (start + duration)\nBuyer:
+  Aquafin NV\, Aartselaar\nIncumbent: ABOG NV\, WILLER BVBA\, Brosens aanne
+ mingen bvba\nAwarded value: EUR 404 k\nFramework agreement\nAward notice: 
+ https://ted.europa.eu/en/notice/-/detail/583083-2026
+URL:https://ted.europa.eu/en/notice/-/detail/583083-2026
+END:VEVENT
+BEGIN:VEVENT
+UID:394453-2024@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20271227
+DTEND;VALUE=DATE:20271228
+SUMMARY:Watch for re-tender: 2024-025 - ACCORD-CADRE DE SERVICES AYANT POUR
+  OBJET LE DÉPÔT\, L’ACQUISITION ET LE RECYCLAGE DES DÉCHETS DE PLASTI
+ QUES DURS EN MÉLANGE COLLECTÉS PAR TIBI AU SEIN DES RECYPARCS OU 
+DESCRIPTION:Contract ends (estimate): 2028-06-27 (start + duration (unit gu
+ essed))\nBuyer: Tibi - Société coopérative - Intercommunale - Entrepris
+ e publique de Gestion intégrée des Déchets\, Couillet\nIncumbent: BRUCO
+  SUD SA\, RENEWI BELGIUM SA\, VEOLIA ENVIRONMENTAL SERVICES WALLONIE SA\nF
+ ramework agreement\nAward notice: https://ted.europa.eu/en/notice/-/detail
+ /394453-2024
+URL:https://ted.europa.eu/en/notice/-/detail/394453-2024
+END:VEVENT
+BEGIN:VEVENT
+UID:418938-2024@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20271227
+DTEND;VALUE=DATE:20271228
+SUMMARY:Watch for re-tender: Schoonmaak gebouwen inclusief laboratoria JRC 
+ Geel
+DESCRIPTION:Contract ends (estimate): 2028-06-27 (start + duration)\nBuyer:
+  Europese Commissie\, Directoraat-generaal GCO - Gemeenschappelijk Centrum
+  voor Onderzoek\, Geel\nIncumbent: LAURENTY SA\nAwarded value: EUR 2.2 M\n
+ Award notice: https://ted.europa.eu/en/notice/-/detail/418938-2024
+URL:https://ted.europa.eu/en/notice/-/detail/418938-2024
+END:VEVENT
+BEGIN:VEVENT
+UID:708203-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20271228
+DTEND;VALUE=DATE:20271229
+SUMMARY:Watch for re-tender: Accord-cadre pluriannuel pour les prestations 
+ de traitement et de protection contre les animaux nuisibles dans les bâti
+ ments de l’Université de Liège – Campus de Liège\, d’Arlon et
+DESCRIPTION:Contract ends (estimate): 2028-06-28 (end date in notice)\nBuye
+ r: Université de Liège\, Liège\nIncumbent: AM CONTROL bv\, ANTICIMEX\nA
+ warded value: EUR 370 k\nFramework agreement\nAward notice: https://ted.eu
+ ropa.eu/en/notice/-/detail/708203-2026
+URL:https://ted.europa.eu/en/notice/-/detail/708203-2026
 END:VEVENT
 END:VCALENDAR

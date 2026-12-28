@@ -545,4 +545,16 @@ DESCRIPTION:Contract ends (estimate): 2028-06-05 (start + duration (unit gu
   https://ted.europa.eu/en/notice/-/detail/336916-2024
 URL:https://ted.europa.eu/en/notice/-/detail/336916-2024
 END:VEVENT
+BEGIN:VEVENT
+UID:520478-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20271225
+DTEND;VALUE=DATE:20271226
+SUMMARY:Watch for re-tender: Busvervoer VOMEO en Promes
+DESCRIPTION:Contract ends (estimate): 2028-06-25 (start + duration)\nBuyer:
+  Stad en Esch\, MEPPEL\nIncumbent: LTG Tour B.V.\nAwarded value: EUR 1.5 M
+ \nFramework agreement\nAward notice: https://ted.europa.eu/en/notice/-/det
+ ail/520478-2026
+URL:https://ted.europa.eu/en/notice/-/detail/520478-2026
+END:VEVENT
 END:VCALENDAR

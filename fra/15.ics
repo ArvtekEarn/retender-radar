@@ -4,21 +4,6 @@ PRODID:-//ArvtekEarn//Re-tender Radar//EN
 CALSCALE:GREGORIAN
 X-WR-CALNAME:Re-tender Radar: Food\, beverages and tobacco (France)
 BEGIN:VEVENT
-UID:184919-2026@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260622
-DTEND;VALUE=DATE:20260623
-SUMMARY:Watch for re-tender: Accord cadre mono-attributaire à bons de comm
- ande pour la Fourniture en denrées alimentaires aux adhérents du groupem
- ent CODARUN\, visant une alimentation durable- Relance lots 111
-DESCRIPTION:Contract ends (estimate): 2026-12-22 (start + duration)\nBuyer:
-  Conseil Régional de la Réunion\, Saint denis messag cedex 9\nIncumbent:
-  REUNION PELAGIQUE\, SOCIETE INDUSTRIELLE DU NORD\nAwarded value: EUR 84\n
- Framework agreement\nAward notice: https://ted.europa.eu/en/notice/-/detai
- l/184919-2026
-URL:https://ted.europa.eu/en/notice/-/detail/184919-2026
-END:VEVENT
-BEGIN:VEVENT
 UID:47804-2026@retender-radar
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20260629
@@ -2606,6 +2591,34 @@ DESCRIPTION:Contract ends (estimate): 2027-12-18 (start + duration)\nBuyer:
 URL:https://ted.europa.eu/en/notice/-/detail/229762-2025
 END:VEVENT
 BEGIN:VEVENT
+UID:901484-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270621
+DTEND;VALUE=DATE:20270622
+SUMMARY:Watch for re-tender: FOURNITURE ET LIVRAISON DE PRODUITS ALIMENTAIR
+ ES POUR LA CUISINE DES SAVEURS A NEVERS (17 LOTS)
+DESCRIPTION:Contract ends (estimate): 2027-12-21 (start + duration)\nBuyer:
+  SYNDICAT MIXTE OUVERT POUR LA RESTAURATION COLLECTIVE\, NEVERS\nIncumbent
+ : SARL ETS AUSSERT\, MAG PRIM\, POMONA\, IMPERY VOLAILLES\, SYSCO FRANCE S
+ AS\, GUILMOT-GAUDAIS\, SOCIETE BERNARD\, AU PANIER DES AMOGNES\, PAVIOLA\,
+  G.B.N.\, BOULANGERIE KIERNICKI\, MATTIM\nAwarded value: EUR 4.0 M\nAward 
+ notice: https://ted.europa.eu/en/notice/-/detail/901484-2026
+URL:https://ted.europa.eu/en/notice/-/detail/901484-2026
+END:VEVENT
+BEGIN:VEVENT
+UID:903481-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270621
+DTEND;VALUE=DATE:20270622
+SUMMARY:Watch for re-tender: Fourniture de pain frais bio et viennoiseries 
+ fraîches bio pour la Caisse des Ecoles du 20ème arrondissement de Paris.
+DESCRIPTION:Contract ends (estimate): 2027-12-21 (start + duration)\nBuyer:
+  Caisse des Ecoles du 20ème arrondissement de Paris\, Paris\nIncumbent: G
+ ANIX\nAwarded value: EUR 1.6 M\nFramework agreement\nAward notice: https:/
+ /ted.europa.eu/en/notice/-/detail/903481-2026
+URL:https://ted.europa.eu/en/notice/-/detail/903481-2026
+END:VEVENT
+BEGIN:VEVENT
 UID:324197-2024@retender-radar
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270624
@@ -2828,6 +2841,22 @@ DESCRIPTION:Contract ends (estimate): 2027-12-31 (end date in notice)\nBuye
 URL:https://ted.europa.eu/en/notice/-/detail/885420-2026
 END:VEVENT
 BEGIN:VEVENT
+UID:891299-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270701
+DTEND;VALUE=DATE:20270702
+SUMMARY:Watch for re-tender: GROUPEMENT DE COMMANDES - FOURNITURE DE DENREE
+ S ALIMENTAIRES
+DESCRIPTION:Contract ends (estimate): 2027-12-31 (end date in notice)\nBuye
+ r: VILLE DE LANDERNEAU\, LANDERNEAU\nIncumbent: PRO A PRO\, MORVAN VIANDES
+ \, SOCIETE DE DISTRIBUTION AVICOLE\, ASLG DISTRIBUTION - ASKEL\, SO BREIZH
+ \, LE ROY MURIBANE\, LE SAINT\, BIOCOOP RESTAURATION\, LA FERME DE KER AR 
+ BELEG\, TOP ATLANTIQUE\, CANEVET\, BOULANGERIES DE L'IROISE\nAwarded value
+ : EUR 2.4 M\nFramework agreement\nAward notice: https://ted.europa.eu/en/n
+ otice/-/detail/891299-2026
+URL:https://ted.europa.eu/en/notice/-/detail/891299-2026
+END:VEVENT
+BEGIN:VEVENT
 UID:54610-2026@retender-radar
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270701
@@ -2910,6 +2939,21 @@ DESCRIPTION:Contract ends (estimate): 2028-01-01 (start + duration)\nBuyer:
  ET VIE\nAwarded value: EUR 600 k\nAward notice: https://ted.europa.eu/en/n
  otice/-/detail/887326-2026
 URL:https://ted.europa.eu/en/notice/-/detail/887326-2026
+END:VEVENT
+BEGIN:VEVENT
+UID:900364-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270701
+DTEND;VALUE=DATE:20270702
+SUMMARY:Watch for re-tender: FOURNITURE DE DENREES ALIMENTAIRES DESTINEES A
+ UX CUISINES ET UNITES CENTRALES DE PRODUCTION ALIMENTAIRE ET AU SERVICE FE
+ TES ET CEREMONIES DE LA VILLE DE CACHAN ET A LA COLONIE DE 
+DESCRIPTION:Contract ends (estimate): 2028-01-01 (start + duration)\nBuyer:
+  Ville de Cachan / CCAS\, Cachan / Cachan\nIncumbent: LA NORMANDIE A PARIS
+ \, ETS LUCIEN\, SOCIETE DE DISTRIBUTION AVICOLE\, SODILIB\, CERCLE VERT\, 
+ FRESCA\nAwarded value: EUR 5.2 M\nFramework agreement\nAward notice: https
+ ://ted.europa.eu/en/notice/-/detail/900364-2026
+URL:https://ted.europa.eu/en/notice/-/detail/900364-2026
 END:VEVENT
 BEGIN:VEVENT
 UID:96506-2026@retender-radar
@@ -3581,5 +3625,31 @@ DESCRIPTION:Contract ends (estimate): 2028-06-18 (start + duration)\nBuyer:
   cedex 08\nIncumbent: LA SURIENNE\nAwarded value: EUR 1\nFramework agreeme
  nt\nAward notice: https://ted.europa.eu/en/notice/-/detail/45132-2025
 URL:https://ted.europa.eu/en/notice/-/detail/45132-2025
+END:VEVENT
+BEGIN:VEVENT
+UID:482407-2024@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20271226
+DTEND;VALUE=DATE:20271227
+SUMMARY:Watch for re-tender: Achat de denrées et de produits alimentaires 
+ pour les besoins de la cuisine centrale
+DESCRIPTION:Contract ends (estimate): 2028-06-26 (start + duration)\nBuyer:
+  Ville de Villecresnes\, Villecresnes\nIncumbent: TRANSGOURMET\nAwarded va
+ lue: EUR 2.4 M\nFramework agreement\nAward notice: https://ted.europa.eu/e
+ n/notice/-/detail/482407-2024
+URL:https://ted.europa.eu/en/notice/-/detail/482407-2024
+END:VEVENT
+BEGIN:VEVENT
+UID:429232-2025@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20271227
+DTEND;VALUE=DATE:20271228
+SUMMARY:Watch for re-tender: Fourniture et livraison de repas en liaison ch
+ aude pour la restauration scolaire 2025-2028
+DESCRIPTION:Contract ends (estimate): 2028-06-27 (start + duration)\nBuyer:
+  DRUELLE BALSAC\, Druelle balsac\nIncumbent: NOS INVITES TRAITEUR\nAwarded
+  value: EUR 530 k\nFramework agreement\nAward notice: https://ted.europa.e
+ u/en/notice/-/detail/429232-2025
+URL:https://ted.europa.eu/en/notice/-/detail/429232-2025
 END:VEVENT
 END:VCALENDAR

@@ -361,6 +361,19 @@ DESCRIPTION:Contract ends (estimate): 2027-11-22 (end date in notice)\nBuye
 URL:https://ted.europa.eu/en/notice/-/detail/821406-2026
 END:VEVENT
 BEGIN:VEVENT
+UID:892783-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270527
+DTEND;VALUE=DATE:20270528
+SUMMARY:Watch for re-tender: Locations diverses dans le cadre de l'aire de 
+ noël
+DESCRIPTION:Contract ends (estimate): 2027-11-27 (start + duration)\nBuyer:
+  Commune de Carqueiranne (83)\, Carqueiranne\nIncumbent: COLORS PRODUCTION
+ \, VAR CHAPITOT\, PRESTIGE EVENEMENTS\nAwarded value: EUR 135 k\nAward not
+ ice: https://ted.europa.eu/en/notice/-/detail/892783-2026
+URL:https://ted.europa.eu/en/notice/-/detail/892783-2026
+END:VEVENT
+BEGIN:VEVENT
 UID:865144-2026@retender-radar
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270701
@@ -566,5 +579,20 @@ DESCRIPTION:Contract ends (estimate): 2028-06-15 (start + duration)\nBuyer:
   agreement\nAward notice: https://ted.europa.eu/en/notice/-/detail/414230-
  2024
 URL:https://ted.europa.eu/en/notice/-/detail/414230-2024
+END:VEVENT
+BEGIN:VEVENT
+UID:417919-2025@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20271224
+DTEND;VALUE=DATE:20271225
+SUMMARY:Watch for re-tender: Accord-cadre pour la fourniture de plants d'ar
+ bres et d'arbustes et de matériaux de paillage pour la création de haies
+  sur le territoire du Syndicat Grand Lieu Estuaire
+DESCRIPTION:Contract ends (estimate): 2028-06-24 (start + duration)\nBuyer:
+  Syndicat Grand Lieu Estuaire\, Saint Philbert de Grand Lieu\nIncumbent: G
+ raine de Bocage\, La Pep'Apie\, VALDEFIS\nAwarded value: EUR 246 k\nFramew
+ ork agreement\nAward notice: https://ted.europa.eu/en/notice/-/detail/4179
+ 19-2025
+URL:https://ted.europa.eu/en/notice/-/detail/417919-2025
 END:VEVENT
 END:VCALENDAR

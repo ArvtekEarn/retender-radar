@@ -5,34 +5,6 @@ CALSCALE:GREGORIAN
 X-WR-CALNAME:Re-tender Radar: Other community\, social and personal service
  s (France)
 BEGIN:VEVENT
-UID:41631-2026@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260622
-DTEND;VALUE=DATE:20260623
-SUMMARY:Watch for re-tender: Nettoyage d'équipements d'intervention et d'a
- rticles textiles divers
-DESCRIPTION:Contract ends (estimate): 2026-12-22 (start + duration)\nBuyer:
-  SDIS 35\, Rennes\nIncumbent: UTOPI L'HERMITAGE\nAwarded value: EUR 900 k\
- nFramework agreement\nAward notice: https://ted.europa.eu/en/notice/-/deta
- il/41631-2026
-URL:https://ted.europa.eu/en/notice/-/detail/41631-2026
-END:VEVENT
-BEGIN:VEVENT
-UID:77105-2026@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260622
-DTEND;VALUE=DATE:20260623
-SUMMARY:Watch for re-tender: Missions d'accompagnement et d'assistance pour
-  le portage de courses et de personnes en réponse aux besoins ponctuels l
- iés à l'indisponibilité des équipements de levage sur le pat
-DESCRIPTION:Contract ends (estimate): 2026-12-22 (start + duration)\nBuyer:
-  Seine-Saint-Denis habitat\, Bobigny\nIncumbent: SAMV\, Association Servic
- es Perso\, Maison Jardin Services\, Ai-LADOMIFA\, Association Energie\nAwa
- rded value: EUR 8.7 M\nFramework agreement\nAward notice: https://ted.euro
- pa.eu/en/notice/-/detail/77105-2026
-URL:https://ted.europa.eu/en/notice/-/detail/77105-2026
-END:VEVENT
-BEGIN:VEVENT
 UID:256881-2026@retender-radar
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20260630
@@ -968,6 +940,19 @@ DESCRIPTION:Contract ends (estimate): 2028-01-01 (start + duration)\nBuyer:
 URL:https://ted.europa.eu/en/notice/-/detail/845137-2026
 END:VEVENT
 BEGIN:VEVENT
+UID:901426-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270701
+DTEND;VALUE=DATE:20270702
+SUMMARY:Watch for re-tender: Exploitation du parc de stationnement P+R GARE
+  OUEST à Saint-Louis
+DESCRIPTION:Contract ends (estimate): 2028-01-01 (start + duration)\nBuyer:
+  SAINT-LOUIS Agglomération\, Saint-Louis\nIncumbent: FACILITY PARK\nAward
+ ed value: EUR 749 k\nAward notice: https://ted.europa.eu/en/notice/-/detai
+ l/901426-2026
+URL:https://ted.europa.eu/en/notice/-/detail/901426-2026
+END:VEVENT
+BEGIN:VEVENT
 UID:442518-2025@retender-radar
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270707
@@ -1312,5 +1297,35 @@ DESCRIPTION:Contract ends (estimate): 2028-06-17 (start + duration)\nBuyer:
  ramework agreement\nAward notice: https://ted.europa.eu/en/notice/-/detail
  /364656-2024
 URL:https://ted.europa.eu/en/notice/-/detail/364656-2024
+END:VEVENT
+BEGIN:VEVENT
+UID:437191-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20271222
+DTEND;VALUE=DATE:20271223
+SUMMARY:Watch for re-tender: Accord-cadre à bons de commande pour des pres
+ tations de déménagement pour l’ensemble du patrimoine de Plurial Novil
+ ia
+DESCRIPTION:Contract ends (estimate): 2028-06-22 (start + duration)\nBuyer:
+  PLURIAL NOVILIA\, REIMS CEDEX\nIncumbent: JEP\, ALP Déménagement\nAward
+ ed value: EUR 105 k\nFramework agreement\nAward notice: https://ted.europa
+ .eu/en/notice/-/detail/437191-2026
+URL:https://ted.europa.eu/en/notice/-/detail/437191-2026
+END:VEVENT
+BEGIN:VEVENT
+UID:420062-2024@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20271223
+DTEND;VALUE=DATE:20271224
+SUMMARY:Watch for re-tender: Animation et mise en oeuvre du programme d'éd
+ ucation à l'environnement et au développement durable sur la Métropole 
+ Aix-Marseille Provence (3 lots)
+DESCRIPTION:Contract ends (estimate): 2028-06-23 (end date in notice)\nBuye
+ r: METROPOLE AIX MARSEILLE PROVENCE\, MARSEILLE\nIncumbent: Centre Permane
+ nt d'Initiatives pour l'Environnement (CPIE)\, Atelier Bleu Centre d'Initi
+ atives pour l'Environnement (CPIE) Côte Provençale\nAwarded value: EUR 1
+ .7 M\nFramework agreement\nAward notice: https://ted.europa.eu/en/notice/-
+ /detail/420062-2024
+URL:https://ted.europa.eu/en/notice/-/detail/420062-2024
 END:VEVENT
 END:VCALENDAR

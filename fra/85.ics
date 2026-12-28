@@ -4,34 +4,6 @@ PRODID:-//ArvtekEarn//Re-tender Radar//EN
 CALSCALE:GREGORIAN
 X-WR-CALNAME:Re-tender Radar: Health and social work services (France)
 BEGIN:VEVENT
-UID:1704-2026@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260621
-DTEND;VALUE=DATE:20260622
-SUMMARY:Watch for re-tender: Emission et distribution de titres Chèques Em
- ploi Service Universel (CESU) - APA et PCH
-DESCRIPTION:Contract ends (estimate): 2026-12-21 (end date in notice)\nBuye
- r: Département du Puy-de-Dôme\, Clermont-Ferrand\nIncumbent: DOMISERVE\n
- Awarded value: EUR 36 M\nFramework agreement\nAward notice: https://ted.eu
- ropa.eu/en/notice/-/detail/1704-2026
-URL:https://ted.europa.eu/en/notice/-/detail/1704-2026
-END:VEVENT
-BEGIN:VEVENT
-UID:10943-2026@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260626
-DTEND;VALUE=DATE:20260627
-SUMMARY:Watch for re-tender: Supervision et analyse des pratiques en soutie
- n aux professionnels médico-sociaux du Département et du Centre Départe
- mental de l'Enfance de l'Aube - Relance des lots 07\, 14 et 20-
-DESCRIPTION:Contract ends (estimate): 2026-12-26 (start + duration)\nBuyer:
-  Département de l'Aube\, TROYES\nIncumbent: TONIC PLUS GROUPE SYNERGIE PR
- O\, M GILBERT OLIVIER\, CLH CONSULTANTS\nAwarded value: EUR 405 k\nFramewo
- rk agreement\nAward notice: https://ted.europa.eu/en/notice/-/detail/10943
- -2026
-URL:https://ted.europa.eu/en/notice/-/detail/10943-2026
-END:VEVENT
-BEGIN:VEVENT
 UID:76500-2026@retender-radar
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20260630
@@ -1667,6 +1639,20 @@ DESCRIPTION:Contract ends (estimate): 2027-12-14 (end date in notice)\nBuye
 URL:https://ted.europa.eu/en/notice/-/detail/794253-2026
 END:VEVENT
 BEGIN:VEVENT
+UID:898604-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270615
+DTEND;VALUE=DATE:20270616
+SUMMARY:Watch for re-tender: Analyses microbiologiques pour les autocontrô
+ les en restauration dans les lycées de la Région Bourgogne Franche-Comt
+ é
+DESCRIPTION:Contract ends (estimate): 2027-12-15 (start + duration)\nBuyer:
+  Région Bourgogne Franche-Comté\, Besancon\nIncumbent: ldco\nAwarded val
+ ue: EUR 2.2 M\nAward notice: https://ted.europa.eu/en/notice/-/detail/8986
+ 04-2026
+URL:https://ted.europa.eu/en/notice/-/detail/898604-2026
+END:VEVENT
+BEGIN:VEVENT
 UID:176567-2025@retender-radar
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270616
@@ -1910,6 +1896,20 @@ DESCRIPTION:Contract ends (estimate): 2028-01-01 (start + duration)\nBuyer:
  T A L INITIATIVE ECONOMIQUE\nAwarded value: EUR 520 k\nFramework agreement
  \nAward notice: https://ted.europa.eu/en/notice/-/detail/881966-2026
 URL:https://ted.europa.eu/en/notice/-/detail/881966-2026
+END:VEVENT
+BEGIN:VEVENT
+UID:904296-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270701
+DTEND;VALUE=DATE:20270702
+SUMMARY:Watch for re-tender: PRESTATION DE MEDIATION\, DE TRANQUILLITE PUBL
+ IQUE ET RESIDENTIELLE SUR LES QUARTIERS POLITIQUE DE LA VILLE PISCINE ET S
+ AINT JULIEN DE LA VILLE DE PETIT-QUEVILLY
+DESCRIPTION:Contract ends (estimate): 2028-01-01 (start + duration)\nBuyer:
+  Mairie de Petit-Quevilly\, Petit-Quevilly\nIncumbent: MEDIACTION EXPERTIS
+ ES\nAwarded value: EUR 186 k\nAward notice: https://ted.europa.eu/en/notic
+ e/-/detail/904296-2026
+URL:https://ted.europa.eu/en/notice/-/detail/904296-2026
 END:VEVENT
 BEGIN:VEVENT
 UID:824661-2026@retender-radar

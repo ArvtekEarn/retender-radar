@@ -5,33 +5,6 @@ CALSCALE:GREGORIAN
 X-WR-CALNAME:Re-tender Radar: Agricultural\, forestry\, horticultural servi
  ces (France)
 BEGIN:VEVENT
-UID:113819-2026@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260624
-DTEND;VALUE=DATE:20260625
-SUMMARY:Watch for re-tender: Création et entretien des espaces verts sur l
- e territoire de la CCPO.
-DESCRIPTION:Contract ends (estimate): 2026-12-24 (start + duration)\nBuyer:
-  Cté Cnes du Pays de l'Ozon\, Saint Symphorien d'Ozon\nIncumbent: GREEN S
- TYLE\, SARL ROBERT FREDERIC\nAwarded value: EUR 5.9 M\nFramework agreement
- \nAward notice: https://ted.europa.eu/en/notice/-/detail/113819-2026
-URL:https://ted.europa.eu/en/notice/-/detail/113819-2026
-END:VEVENT
-BEGIN:VEVENT
-UID:50162-2026@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260624
-DTEND;VALUE=DATE:20260625
-SUMMARY:Watch for re-tender: Prestations de services d'élagage et de taill
- e de platanes
-DESCRIPTION:Contract ends (estimate): 2026-12-24 (start + duration)\nBuyer:
-  Mairie de Cannes / Communauté d'Agglomération Cannes Pays de Lérins\, 
- Cannes / Cannes\nIncumbent: Groupement CLM ENVIRONNEMENT/SNPE/AZUR JARDINS
- \nAwarded value: EUR 25 k\nFramework agreement\nAward notice: https://ted.
- europa.eu/en/notice/-/detail/50162-2026
-URL:https://ted.europa.eu/en/notice/-/detail/50162-2026
-END:VEVENT
-BEGIN:VEVENT
 UID:302709-2026@retender-radar
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20260628
@@ -3419,6 +3392,19 @@ DESCRIPTION:Contract ends (estimate): 2027-12-02 (start + duration)\nBuyer:
 URL:https://ted.europa.eu/en/notice/-/detail/843193-2026
 END:VEVENT
 BEGIN:VEVENT
+UID:900931-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270608
+DTEND;VALUE=DATE:20270609
+SUMMARY:Watch for re-tender: Entretien du patrimoine arboré du territoire 
+ de la communauté de communes de Lacq-Orthez
+DESCRIPTION:Contract ends (estimate): 2027-12-08 (start + duration)\nBuyer:
+  Communauté de Communes de Lacq-Orthez\, MOURENX\nIncumbent: CLAVE\nFrame
+ work agreement\nAward notice: https://ted.europa.eu/en/notice/-/detail/900
+ 931-2026
+URL:https://ted.europa.eu/en/notice/-/detail/900931-2026
+END:VEVENT
+BEGIN:VEVENT
 UID:871731-2026@retender-radar
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270614
@@ -3431,6 +3417,18 @@ DESCRIPTION:Contract ends (estimate): 2027-12-14 (start + duration)\nBuyer:
  arded value: EUR 1.4 M\nFramework agreement\nAward notice: https://ted.eur
  opa.eu/en/notice/-/detail/871731-2026
 URL:https://ted.europa.eu/en/notice/-/detail/871731-2026
+END:VEVENT
+BEGIN:VEVENT
+UID:901650-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270616
+DTEND;VALUE=DATE:20270617
+SUMMARY:Watch for re-tender: PRESTATIONS D’ENTRETIEN DES ESPACES-VERTS
+DESCRIPTION:Contract ends (estimate): 2027-12-16 (start + duration)\nBuyer:
+  Ville de Bourg-en-Bresse\, BOURG-EN-BRESSE\nIncumbent: ASS DEP AMIS ENFAN
+ TS INADAPTES\, TERIDEAL TARVEL\nAwarded value: EUR 375 k\nFramework agreem
+ ent\nAward notice: https://ted.europa.eu/en/notice/-/detail/901650-2026
+URL:https://ted.europa.eu/en/notice/-/detail/901650-2026
 END:VEVENT
 BEGIN:VEVENT
 UID:52770-2025@retender-radar
@@ -3722,6 +3720,20 @@ DESCRIPTION:Contract ends (estimate): 2028-01-01 (start + duration)\nBuyer:
  ue: EUR 144 k\nAward notice: https://ted.europa.eu/en/notice/-/detail/7271
  80-2024
 URL:https://ted.europa.eu/en/notice/-/detail/727180-2024
+END:VEVENT
+BEGIN:VEVENT
+UID:897316-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270701
+DTEND;VALUE=DATE:20270702
+SUMMARY:Watch for re-tender: Accord-cadre mono-attributaire pour les presta
+ tions de fauchage des zones rustiques de la Ville de Port-Jérôme-sur-Sei
+ ne.
+DESCRIPTION:Contract ends (estimate): 2028-01-01 (start + duration)\nBuyer:
+  Ville de Port-Jérôme-sur-Seine\, PORT-JEROME-SUR-SEINE\nIncumbent: TERI
+ DEAL NORMANDIE\nAwarded value: EUR 320 k\nFramework agreement\nAward notic
+ e: https://ted.europa.eu/en/notice/-/detail/897316-2026
+URL:https://ted.europa.eu/en/notice/-/detail/897316-2026
 END:VEVENT
 BEGIN:VEVENT
 UID:51463-2025@retender-radar
@@ -4826,5 +4838,47 @@ DESCRIPTION:Contract ends (estimate): 2028-06-18 (end date in notice)\nBuye
  value: EUR 593 k\nAward notice: https://ted.europa.eu/en/notice/-/detail/5
  17325-2025
 URL:https://ted.europa.eu/en/notice/-/detail/517325-2025
+END:VEVENT
+BEGIN:VEVENT
+UID:432881-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20271222
+DTEND;VALUE=DATE:20271223
+SUMMARY:Watch for re-tender: ENTRETIEN DES DÉPENDANCES VERTES DES ABORDS D
+ E LA VOIE D’EAU POUR LE CANAL DES DEUX MERS
+DESCRIPTION:Contract ends (estimate): 2028-06-22 (start + duration)\nBuyer:
+  Voies navigables de France\, Toulouse\nIncumbent: SOINS MODERNES DES ARBR
+ ES\, SARL - ARF\, BELBEOC'H\nAwarded value: EUR 2.4 M\nFramework agreement
+ \nAward notice: https://ted.europa.eu/en/notice/-/detail/432881-2026
+URL:https://ted.europa.eu/en/notice/-/detail/432881-2026
+END:VEVENT
+BEGIN:VEVENT
+UID:377712-2024@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20271224
+DTEND;VALUE=DATE:20271225
+SUMMARY:Watch for re-tender: Prestations de services et d'entretien dans le
+ s forêts départementales de la Loire
+DESCRIPTION:Contract ends (estimate): 2028-06-24 (start + duration (unit gu
+ essed))\nBuyer: Département de la Loire\, Saint-Etienne\nIncumbent: AU CA
+ RRE VERT\, JUTHIER PERE & FILS\, Chambon Paysage TP\, CHARTIER CREATION\nA
+ warded value: EUR 207 k\nFramework agreement\nAward notice: https://ted.eu
+ ropa.eu/en/notice/-/detail/377712-2024
+URL:https://ted.europa.eu/en/notice/-/detail/377712-2024
+END:VEVENT
+BEGIN:VEVENT
+UID:746208-2024@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20271227
+DTEND;VALUE=DATE:20271228
+SUMMARY:Watch for re-tender: Prestations de lutte contre les espèces exoti
+ ques envahissantes aquatiques sur les voies d'eau de l'Unité Territoriale
+  d'Itinéraire Escaut-St Quentin de la Direction territoriale 
+DESCRIPTION:Contract ends (estimate): 2028-06-27 (start + duration)\nBuyer:
+  Voies Navigables de France\, Lille\nIncumbent: S.A.S. TERIDEAL\, CURAGES 
+ DRAGAGES ET SYSTEMES\, FORETS ET PAYSAGES\, HYDRAM S.A.S.\nAwarded value: 
+ EUR 1.8 M\nFramework agreement\nAward notice: https://ted.europa.eu/en/not
+ ice/-/detail/746208-2024
+URL:https://ted.europa.eu/en/notice/-/detail/746208-2024
 END:VEVENT
 END:VCALENDAR

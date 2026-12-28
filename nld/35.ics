@@ -304,4 +304,16 @@ DESCRIPTION:Contract ends (estimate): 2028-05-28 (start + duration)\nBuyer:
  europa.eu/en/notice/-/detail/369101-2026
 URL:https://ted.europa.eu/en/notice/-/detail/369101-2026
 END:VEVENT
+BEGIN:VEVENT
+UID:467493-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20271226
+DTEND;VALUE=DATE:20271227
+SUMMARY:Watch for re-tender: Ensceneringsmiddelen brandweer
+DESCRIPTION:Contract ends (estimate): 2028-06-26 (start + duration)\nBuyer:
+  Veiligheidsregio Noord Holland Noord\, ALKMAAR\nIncumbent: Unique Service
+ s\nAwarded value: EUR 1\nFramework agreement\nAward notice: https://ted.eu
+ ropa.eu/en/notice/-/detail/467493-2026
+URL:https://ted.europa.eu/en/notice/-/detail/467493-2026
+END:VEVENT
 END:VCALENDAR

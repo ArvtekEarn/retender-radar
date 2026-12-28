@@ -5,20 +5,6 @@ CALSCALE:GREGORIAN
 X-WR-CALNAME:Re-tender Radar: Recreational\, cultural and sporting services
   (France)
 BEGIN:VEVENT
-UID:401126-2026@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260624
-DTEND;VALUE=DATE:20260625
-SUMMARY:Watch for re-tender: 2025_063- Réalisation d'études sur la biodiv
- ersité de l'île de Ré
-DESCRIPTION:Contract ends (estimate): 2026-12-24 (start + duration)\nBuyer:
-  COMMUNAUTE DE COMMUNES ILE DE RE\, SAINT MARTIN DE RE\nIncumbent: OUEST A
- MENAGEMENT\, MACROMIA\, AUSTRAL INGENIERIE ET ENVIRONNEMENT\, ALFA-ENVIRON
- NEMENT\, FISH PASS\, SCIMABIO Interface\, ARGALY\nAwarded value: EUR 149 k
- \nAward notice: https://ted.europa.eu/en/notice/-/detail/401126-2026
-URL:https://ted.europa.eu/en/notice/-/detail/401126-2026
-END:VEVENT
-BEGIN:VEVENT
 UID:51702-2026@retender-radar
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20260629

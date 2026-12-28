@@ -217,4 +217,18 @@ DESCRIPTION:Contract ends (estimate): 2028-05-27 (start + duration)\nBuyer:
  .eu/en/notice/-/detail/402238-2026
 URL:https://ted.europa.eu/en/notice/-/detail/402238-2026
 END:VEVENT
+BEGIN:VEVENT
+UID:456933-2024@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20271223
+DTEND;VALUE=DATE:20271224
+SUMMARY:Watch for re-tender: Station paging et récepteurs de radiomessager
+ ie alphanumérique
+DESCRIPTION:Contract ends (estimate): 2028-06-23 (start + duration)\nBuyer:
+  Commission européenne\, OIL - Office Infrastructures et Logistique à Lu
+ xembourg\, Luxembourg\nIncumbent: ConnectCom S.A.R.L.\nAwarded value: EUR 
+ 157 k\nFramework agreement\nAward notice: https://ted.europa.eu/en/notice/
+ -/detail/456933-2024
+URL:https://ted.europa.eu/en/notice/-/detail/456933-2024
+END:VEVENT
 END:VCALENDAR

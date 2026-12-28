@@ -5,32 +5,6 @@ CALSCALE:GREGORIAN
 X-WR-CALNAME:Re-tender Radar: Business services: law\, marketing\, consulti
  ng\, recruitment\, printing\, security (Belgium)
 BEGIN:VEVENT
-UID:2058-2024@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260622
-DTEND;VALUE=DATE:20260623
-SUMMARY:Watch for re-tender: Raamovereenkomst voor wervingscampagne en arbe
- idsmarktcommunicatie voor het talent center van het Ziekenhuis Oost-Limbur
- g
-DESCRIPTION:Contract ends (estimate): 2026-12-22 (start + duration (unit gu
- essed))\nBuyer: Ziekenhuis Oost-Limburg\, Genk\nIncumbent: Jakobus & Corne
- el nv\nAwarded value: EUR 324 k\nFramework agreement\nAward notice: https:
- //ted.europa.eu/en/notice/-/detail/2058-2024
-URL:https://ted.europa.eu/en/notice/-/detail/2058-2024
-END:VEVENT
-BEGIN:VEVENT
-UID:420132-2025@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260623
-DTEND;VALUE=DATE:20260624
-SUMMARY:Watch for re-tender: Ontwerpstudie Masterplan EDR
-DESCRIPTION:Contract ends (estimate): 2026-12-23 (end date in notice)\nBuye
- r: Haven van Antwerpen-Brugge\, NV van publiek recht\, Antwerpen\nIncumben
- t: Sweco BV\nAwarded value: EUR 2.7 M\nAward notice: https://ted.europa.eu
- /en/notice/-/detail/420132-2025
-URL:https://ted.europa.eu/en/notice/-/detail/420132-2025
-END:VEVENT
-BEGIN:VEVENT
 UID:560422-2026@retender-radar
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20260629
@@ -1597,6 +1571,19 @@ DESCRIPTION:Contract ends (estimate): 2027-12-07 (start + duration (unit gu
  cumbent: KPMG Advisory bv\nAward notice: https://ted.europa.eu/en/notice/-
  /detail/55341-2024
 URL:https://ted.europa.eu/en/notice/-/detail/55341-2024
+END:VEVENT
+BEGIN:VEVENT
+UID:903086-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270607
+DTEND;VALUE=DATE:20270608
+SUMMARY:Watch for re-tender: Study of the Cyber Solidarity Act
+DESCRIPTION:Contract ends (estimate): 2027-12-07 (start + duration)\nBuyer:
+  European Commission\, DG CNECT - Communications Networks\, Content and Te
+ chnology\, Brussels\nIncumbent: VISIONARY ANALYTIC\, CAPGEMINI NEDERLAND B
+ V\nAwarded value: EUR 224 k\nAward notice: https://ted.europa.eu/en/notice
+ /-/detail/903086-2026
+URL:https://ted.europa.eu/en/notice/-/detail/903086-2026
 END:VEVENT
 BEGIN:VEVENT
 UID:7851-2025@retender-radar
@@ -3392,5 +3379,80 @@ DESCRIPTION:Contract ends (estimate): 2028-06-17 (start + duration (unit gu
   du Roman Pais\, Nivelles / Monstreux\nIncumbent: not published\nAward not
  ice: https://ted.europa.eu/en/notice/-/detail/83650-2024
 URL:https://ted.europa.eu/en/notice/-/detail/83650-2024
+END:VEVENT
+BEGIN:VEVENT
+UID:901813-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20271221
+DTEND;VALUE=DATE:20271222
+SUMMARY:Watch for re-tender: STUDY ON CROSS-BORDER PROTECTED AREAS (2025CE1
+ 60AT119)
+DESCRIPTION:Contract ends (estimate): 2028-06-21 (start + duration)\nBuyer:
+  European Commission\, DG REGIO - Regional and Urban Policy\, Brussels\nIn
+ cumbent: PPMI Group\, UAB\, UNIVERSITY OF STRATHCLYDE\nAwarded value: EUR 
+ 384 k\nAward notice: https://ted.europa.eu/en/notice/-/detail/901813-2026
+URL:https://ted.europa.eu/en/notice/-/detail/901813-2026
+END:VEVENT
+BEGIN:VEVENT
+UID:452209-2024@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20271223
+DTEND;VALUE=DATE:20271224
+SUMMARY:Watch for re-tender: Appel à demandes de participation - Marché P
+ ublic Conjoint Recouvrement de dettes pour les hôpitaux HUB
+DESCRIPTION:Contract ends (estimate): 2028-06-23 (end date in notice)\nBuye
+ r: CUB Hôpital Erasme\, Anderlecht\nIncumbent: VENTURIS\nFramework agreem
+ ent\nAward notice: https://ted.europa.eu/en/notice/-/detail/452209-2024
+URL:https://ted.europa.eu/en/notice/-/detail/452209-2024
+END:VEVENT
+BEGIN:VEVENT
+UID:450564-2024@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20271224
+DTEND;VALUE=DATE:20271225
+SUMMARY:Watch for re-tender: Interinstitutional fwc for the put at disposal
+  of agency staff for Brussels and Geel
+DESCRIPTION:Contract ends (estimate): 2028-06-24 (start + duration)\nBuyer:
+  EUROPEAN COMMISSION\, BRUSSELS\nIncumbent: Randstad Belgium NV\, AIB NV\n
+ Awarded value: EUR 204 M\nFramework agreement\nAward notice: https://ted.e
+ uropa.eu/en/notice/-/detail/450564-2024
+URL:https://ted.europa.eu/en/notice/-/detail/450564-2024
+END:VEVENT
+BEGIN:VEVENT
+UID:450001-2024@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20271225
+DTEND;VALUE=DATE:20271226
+SUMMARY:Watch for re-tender: Attracting and Sourcing of candidates – acti
+ ve candidates (marketing plans and publishing) and passive candidates (can
+ didate search)
+DESCRIPTION:Contract ends (estimate): 2028-06-25 (start + duration)\nBuyer:
+  European Medicines Agency\, MED - European Medicines Agency / Agency for 
+ Support for BEREC (BEREC Office) / Circular Bio-based Europe Joint Underta
+ king / Clean Aviation Joint Undertaking / Community Plant Variety Office /
+  ECB - European Central Bank / Eurojust / European Banking Authority / Eur
+ opean Border and Coast Guard Agency (FRONTEX) / European Centre for Diseas
+ e Prevention and Control / European Centre for the Development of Vocation
+ al Training (CEDEFOP) / European Chemicals Agency / European Environment A
+ gency (EEA) / European Fisheries Control Agency (EFCA) / European Food Saf
+ ety Authority / European Institute of Innovation and Technology / European
+  Insurance and Occupational Pensions Authority / European Labour Authority
+  (ELA) / European Monitoring Centre for Drugs and Drug Addiction / Europea
+ n Police Office / European Securities and Markets Authority / European Tra
+ ining Foundation (ETF) / European Union Agency for Cybersecurity (ENISA) /
+  European Union Agency for the Cooperation of Energy Regulators / European
+  Union Agency for the Operational Management of Large-Scale IT Systems in 
+ the Area of Freedom\, Security and Justice (eu-LISA) / European Union Agen
+ cy for the Space Programme / European Union Aviation Safety Agency / Europ
+ ean Union Satellite Centre / F4E - Fusion for Energy Joint Undertaking / I
+ nnovative Health Initiative Joint Undertaking (IHI JU) / Single Resolution
+  Board (SRB)\, Amsterdam / Riga / Brussels / Brussels / Angers / Frankfurt
+  / The Hague / Paris / Warsaw / Solna / Thessaloniki / Helsinki / Copenhag
+ en / Vigo / Parma / Budapest / Frankfurt / Bratislava / Lisbon / The Hague
+  / Paris / Torino / Athens / Ljubljana / Tallinn / Prague / Cologne / Torr
+ ejón de Ardoz / Barcelona / Brussels / Brussels\nIncumbent: THE BOSTON CO
+ NSULTING GROUP\nAwarded value: EUR 16 M\nFramework agreement\nAward notice
+ : https://ted.europa.eu/en/notice/-/detail/450001-2024
+URL:https://ted.europa.eu/en/notice/-/detail/450001-2024
 END:VEVENT
 END:VCALENDAR

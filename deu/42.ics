@@ -4,45 +4,6 @@ PRODID:-//ArvtekEarn//Re-tender Radar//EN
 CALSCALE:GREGORIAN
 X-WR-CALNAME:Re-tender Radar: Industrial machinery (Germany)
 BEGIN:VEVENT
-UID:551247-2026@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260621
-DTEND;VALUE=DATE:20260622
-SUMMARY:Watch for re-tender: Dreh-Fräszentrum
-DESCRIPTION:Contract ends (estimate): 2026-12-21 (end date in notice)\nBuye
- r: Helmholtz-Zentrum hereon GmbH\, Geesthacht\nIncumbent: DMG MORI Techniu
- m Europe GmbH\nAwarded value: EUR 355 k\nAward notice: https://ted.europa.
- eu/en/notice/-/detail/551247-2026
-URL:https://ted.europa.eu/en/notice/-/detail/551247-2026
-END:VEVENT
-BEGIN:VEVENT
-UID:431397-2026@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260622
-DTEND;VALUE=DATE:20260623
-SUMMARY:Watch for re-tender: Lieferung\, Installation und Inbetriebnahme ei
- ner Plattenaufteilsäge einschliesslich Abbau und Abnahme der vorhandenen 
- Maschine
-DESCRIPTION:Contract ends (estimate): 2026-12-22 (start + duration)\nBuyer:
-  Justizvollzugsanstalt Werl\, Werl\nIncumbent: HOMAG GmbH\nAwarded value: 
- EUR 198 k\nAward notice: https://ted.europa.eu/en/notice/-/detail/431397-2
- 026
-URL:https://ted.europa.eu/en/notice/-/detail/431397-2026
-END:VEVENT
-BEGIN:VEVENT
-UID:506390-2026@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260625
-DTEND;VALUE=DATE:20260626
-SUMMARY:Watch for re-tender: SWC SU3200 Upgrade - SPM & SC2 BEoL (IPMS-CNT0
- 2.1) - PR881098 -2480-P
-DESCRIPTION:Contract ends (estimate): 2026-12-25 (end date in notice)\nBuye
- r: Fraunhofer-Gesellschaft - Einkauf B12\, München\nIncumbent: Screen SPE
-  Germany GmbH\nAward notice: https://ted.europa.eu/en/notice/-/detail/5063
- 90-2026
-URL:https://ted.europa.eu/en/notice/-/detail/506390-2026
-END:VEVENT
-BEGIN:VEVENT
 UID:249288-2026@retender-radar
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20260630
@@ -805,6 +766,18 @@ DESCRIPTION:Contract ends (estimate): 2027-03-18 (start + duration)\nBuyer:
 URL:https://ted.europa.eu/en/notice/-/detail/193960-2026
 END:VEVENT
 BEGIN:VEVENT
+UID:899973-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20260918
+DTEND;VALUE=DATE:20260919
+SUMMARY:Watch for re-tender: Water pumps
+DESCRIPTION:Contract ends (estimate): 2027-03-18 (start + duration)\nBuyer:
+  Deutsche Gesellschaft für Internationale Zusammenarbeit (GIZ) GmbH\, Esc
+ hborn\nIncumbent: ENERTEX SAS\, Franklin Electric Europa GmbH\nAward notic
+ e: https://ted.europa.eu/en/notice/-/detail/899973-2026
+URL:https://ted.europa.eu/en/notice/-/detail/899973-2026
+END:VEVENT
+BEGIN:VEVENT
 UID:780674-2025@retender-radar
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20260919
@@ -1445,6 +1418,19 @@ DESCRIPTION:Contract ends (estimate): 2027-06-21 (end date in notice)\nBuye
 URL:https://ted.europa.eu/en/notice/-/detail/816035-2026
 END:VEVENT
 BEGIN:VEVENT
+UID:898872-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20261225
+DTEND;VALUE=DATE:20261226
+SUMMARY:Watch for re-tender: Beschaffung eines 5-Achs-CNC-Bearbeitungszentr
+ ums DMU 40 PRO
+DESCRIPTION:Contract ends (estimate): 2027-06-25 (start + duration)\nBuyer:
+  INM – Leibniz-Institut für Neue Materialien gGmbH\, Saarbrücken\nIncu
+ mbent: DMG MORI Technium Europe GmbH\nAwarded value: EUR 286 k\nAward noti
+ ce: https://ted.europa.eu/en/notice/-/detail/898872-2026
+URL:https://ted.europa.eu/en/notice/-/detail/898872-2026
+END:VEVENT
+BEGIN:VEVENT
 UID:601524-2026@retender-radar
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20261228
@@ -1713,6 +1699,18 @@ DESCRIPTION:Contract ends (estimate): 2027-07-31 (end date in notice)\nBuye
  \nIncumbent: VEOLIA WTS Germany GmbH\nAwarded value: EUR 199 k\nAward noti
  ce: https://ted.europa.eu/en/notice/-/detail/871533-2026
 URL:https://ted.europa.eu/en/notice/-/detail/871533-2026
+END:VEVENT
+BEGIN:VEVENT
+UID:890476-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
+SUMMARY:Watch for re-tender: Erneuerung einer Aufzugsanlage am U-Bahnhof Vi
+ ehofer Platz in Essen
+DESCRIPTION:Contract ends (estimate): 2027-07-31 (end date in notice)\nBuye
+ r: Ruhrbahn GmbH\, Essen\nIncumbent: not published\nAward notice: https://
+ ted.europa.eu/en/notice/-/detail/890476-2026
+URL:https://ted.europa.eu/en/notice/-/detail/890476-2026
 END:VEVENT
 BEGIN:VEVENT
 UID:875379-2026@retender-radar
@@ -2792,6 +2790,19 @@ DESCRIPTION:Contract ends (estimate): 2028-04-02 (start + duration)\nBuyer:
 URL:https://ted.europa.eu/en/notice/-/detail/231762-2026
 END:VEVENT
 BEGIN:VEVENT
+UID:900658-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20271011
+DTEND;VALUE=DATE:20271012
+SUMMARY:Watch for re-tender: Armaturengruppen (DN 600) inkl. Ausführungspl
+ anung (mosaHYc)
+DESCRIPTION:Contract ends (estimate): 2028-04-11 (start + duration)\nBuyer:
+  Creos Deutschland Wasserstoff GmbH\, Homburg\nIncumbent: Prego Services G
+ mbH\nAwarded value: EUR 2.2 M\nAward notice: https://ted.europa.eu/en/noti
+ ce/-/detail/900658-2026
+URL:https://ted.europa.eu/en/notice/-/detail/900658-2026
+END:VEVENT
+BEGIN:VEVENT
 UID:295860-2026@retender-radar
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20271027
@@ -2937,5 +2948,17 @@ DESCRIPTION:Contract ends (estimate): 2028-06-03 (start + duration (unit gu
  ul Herkt GmbH\nAward notice: https://ted.europa.eu/en/notice/-/detail/3391
  40-2024
 URL:https://ted.europa.eu/en/notice/-/detail/339140-2024
+END:VEVENT
+BEGIN:VEVENT
+UID:432819-2024@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20271225
+DTEND;VALUE=DATE:20271226
+SUMMARY:Watch for re-tender: Einzelblatt-Drucksystem
+DESCRIPTION:Contract ends (estimate): 2028-06-25 (start + duration (unit gu
+ essed))\nBuyer: Freistaat Thüringen vertreten durch das Thüringer Landes
+ rechenzentrum\, Erfurt\nIncumbent: not published\nAward notice: https://te
+ d.europa.eu/en/notice/-/detail/432819-2024
+URL:https://ted.europa.eu/en/notice/-/detail/432819-2024
 END:VEVENT
 END:VCALENDAR

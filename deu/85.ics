@@ -4,19 +4,6 @@ PRODID:-//ArvtekEarn//Re-tender Radar//EN
 CALSCALE:GREGORIAN
 X-WR-CALNAME:Re-tender Radar: Health and social work services (Germany)
 BEGIN:VEVENT
-UID:643376-2026@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260626
-DTEND;VALUE=DATE:20260627
-SUMMARY:Watch for re-tender: Interimsweise Erbringung von Laborleistungen f
- ür das ukb (VB)
-DESCRIPTION:Contract ends (estimate): 2026-12-26 (start + duration)\nBuyer:
-  BG Klinikum Unfallkrankenhaus Berlin gGmbH\, Berlin\nIncumbent: Labor Ber
- lin - Charité Vivantes Services GmbH\nAward notice: https://ted.europa.eu
- /en/notice/-/detail/643376-2026
-URL:https://ted.europa.eu/en/notice/-/detail/643376-2026
-END:VEVENT
-BEGIN:VEVENT
 UID:126810-2025@retender-radar
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20260701
@@ -4536,6 +4523,20 @@ DESCRIPTION:Contract ends (estimate): 2028-04-30 (end date in notice)\nBuye
 URL:https://ted.europa.eu/en/notice/-/detail/69281-2026
 END:VEVENT
 BEGIN:VEVENT
+UID:900682-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20271030
+DTEND;VALUE=DATE:20271031
+SUMMARY:Watch for re-tender: Maßnahme zur Aktivierung und beruflichen Eing
+ liederung von erwerbsfähigen Leistungsberechtigen nach § 16 Abs. 1 SGB I
+ I i. V. m. § 45 Abs. 1 Satz 1 SGB III
+DESCRIPTION:Contract ends (estimate): 2028-04-30 (end date in notice)\nBuye
+ r: Stadtverwaltung Jena\, Jena\nIncumbent: Grone-Bildungszentren Thüringe
+ n und Sachsen GmbH -gemeinnützig-\nAwarded value: EUR 1.2 M\nAward notice
+ : https://ted.europa.eu/en/notice/-/detail/900682-2026
+URL:https://ted.europa.eu/en/notice/-/detail/900682-2026
+END:VEVENT
+BEGIN:VEVENT
 UID:320141-2026@retender-radar
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20271101
@@ -4734,5 +4735,17 @@ DESCRIPTION:Contract ends (estimate): 2028-06-16 (end date in notice)\nBuye
  furt/Main\nIncumbent: Heinrich Kimmle Stiftung\nAward notice: https://ted.
  europa.eu/en/notice/-/detail/147058-2026
 URL:https://ted.europa.eu/en/notice/-/detail/147058-2026
+END:VEVENT
+BEGIN:VEVENT
+UID:490194-2024@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20271228
+DTEND;VALUE=DATE:20271229
+SUMMARY:Watch for re-tender: Stationsersetzende gynäkologische Operationen
+DESCRIPTION:Contract ends (estimate): 2028-06-28 (start + duration)\nBuyer:
+  Techniker Krankenkasse\, Hamburg\nIncumbent: mic.ma.mainz MVZ\nAwarded va
+ lue: EUR 1\nAward notice: https://ted.europa.eu/en/notice/-/detail/490194-
+ 2024
+URL:https://ted.europa.eu/en/notice/-/detail/490194-2024
 END:VEVENT
 END:VCALENDAR

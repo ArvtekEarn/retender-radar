@@ -4,20 +4,6 @@ PRODID:-//ArvtekEarn//Re-tender Radar//EN
 CALSCALE:GREGORIAN
 X-WR-CALNAME:Re-tender Radar: Transport services (Germany)
 BEGIN:VEVENT
-UID:793772-2024@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260622
-DTEND;VALUE=DATE:20260623
-SUMMARY:Watch for re-tender: 94198/50054 RV Drohneninspektion von Bauwerken
-  und Haltungen zur optischen Vorkontrolle auf verschiedenen Liegenschaften
-  der Berliner Wasserbetriebe in Berlin und Brandenburg
-DESCRIPTION:Contract ends (estimate): 2026-12-22 (end date in notice)\nBuye
- r: Berliner Wasserbetriebe\, Berlin\nIncumbent: Drohneninspektionen-Brande
- s\nFramework agreement\nAward notice: https://ted.europa.eu/en/notice/-/de
- tail/793772-2024
-URL:https://ted.europa.eu/en/notice/-/detail/793772-2024
-END:VEVENT
-BEGIN:VEVENT
 UID:141835-2026@retender-radar
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20260701
@@ -1485,6 +1471,19 @@ DESCRIPTION:Contract ends (estimate): 2027-06-30 (end date in notice)\nBuye
 URL:https://ted.europa.eu/en/notice/-/detail/768634-2025
 END:VEVENT
 BEGIN:VEVENT
+UID:900958-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20261230
+DTEND;VALUE=DATE:20261231
+SUMMARY:Watch for re-tender: Traktion KS Lehrte-Berlin Bereitschaftslok 202
+ 7
+DESCRIPTION:Contract ends (estimate): 2027-06-30 (end date in notice)\nBuye
+ r: DB InfraGO AG – Geschäftsbereich Fahrweg (Bukr 16)\, Frankfurt Main\
+ nIncumbent: WFL Wedler Franz Logistik - GmbH & Co. KG\nAwarded value: EUR 
+ 1\nAward notice: https://ted.europa.eu/en/notice/-/detail/900958-2026
+URL:https://ted.europa.eu/en/notice/-/detail/900958-2026
+END:VEVENT
+BEGIN:VEVENT
 UID:334633-2025@retender-radar
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270101
@@ -2444,6 +2443,20 @@ DESCRIPTION:Contract ends (estimate): 2027-07-30 (end date in notice)\nBuye
  r: Verwaltungsgemeinschaft Bergen\, Bergen\nIncumbent: Alpenland-Reisen\nA
  ward notice: https://ted.europa.eu/en/notice/-/detail/761913-2026
 URL:https://ted.europa.eu/en/notice/-/detail/761913-2026
+END:VEVENT
+BEGIN:VEVENT
+UID:896446-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270130
+DTEND;VALUE=DATE:20270131
+SUMMARY:Watch for re-tender: Busfahrten zu Nebenunterrichtsstätten
+DESCRIPTION:Contract ends (estimate): 2027-07-30 (end date in notice)\nBuye
+ r: Landeshauptstadt München \, Referat für Bildung und Sport\, GL 2.3 - 
+ Vergabestelle 10\, München\nIncumbent: Busunternehmen Michael Zizler\, Ro
+ ttmayer GmbH Busunternehmen\, Kistler Bustouristik GmbH\, Busservice Hans 
+ G. Erhart GmbH\nAward notice: https://ted.europa.eu/en/notice/-/detail/896
+ 446-2026
+URL:https://ted.europa.eu/en/notice/-/detail/896446-2026
 END:VEVENT
 BEGIN:VEVENT
 UID:262505-2024@retender-radar
@@ -5556,5 +5569,197 @@ DESCRIPTION:Contract ends (estimate): 2028-06-18 (start + duration (unit gu
  \nIncumbent: Verkehrsunternehmen Victor Arnold e.K.\nAwarded value: EUR 7.
  1 M\nAward notice: https://ted.europa.eu/en/notice/-/detail/388656-2024
 URL:https://ted.europa.eu/en/notice/-/detail/388656-2024
+END:VEVENT
+BEGIN:VEVENT
+UID:509565-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20271223
+DTEND;VALUE=DATE:20271224
+SUMMARY:Watch for re-tender: Ausschreibung zur individuellen Schülerbeför
+ derung
+DESCRIPTION:Contract ends (estimate): 2028-06-23 (end date in notice)\nBuye
+ r: Landkreis Rostock\, Bad Doberan\nIncumbent: Mietwagen Maxi GbR\, Fahrse
+ rvice Lars Reinhardt\, Taxibetrieb Mike Hill\, Personen- & Krankentranspor
+ t Möller\, Taxi-Ruf Rostock e.K.\, Taxi Pentzien\nAwarded value: EUR 1.3 
+ M\nAward notice: https://ted.europa.eu/en/notice/-/detail/509565-2026
+URL:https://ted.europa.eu/en/notice/-/detail/509565-2026
+END:VEVENT
+BEGIN:VEVENT
+UID:517153-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20271223
+DTEND;VALUE=DATE:20271224
+SUMMARY:Watch for re-tender: Ausschreibung der individuellen Schülerbeför
+ derung
+DESCRIPTION:Contract ends (estimate): 2028-06-23 (end date in notice)\nBuye
+ r: Landkreis Rostock\, Bad Doberan\nIncumbent: Taxi-Ruf Rostock e.K.\, Med
+ iCall Fahrdienst GmbH\, Mietwagen Maxi GbR\nAwarded value: EUR 998 k\nAwar
+ d notice: https://ted.europa.eu/en/notice/-/detail/517153-2026
+URL:https://ted.europa.eu/en/notice/-/detail/517153-2026
+END:VEVENT
+BEGIN:VEVENT
+UID:829289-2025@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20271223
+DTEND;VALUE=DATE:20271224
+SUMMARY:Watch for re-tender: Ausschreibung der individuellen Schülerbeför
+ derung im Landkreis Rostock
+DESCRIPTION:Contract ends (estimate): 2028-06-23 (end date in notice)\nBuye
+ r: Landkreis Rostock\, Bad Doberan\nIncumbent: DRK Bad Doberan e.V.\, Taxi
+  Pentzien\, Taxibetrieb Martin Engelmann\, Patientenfahrdienst Anke Dworac
+ ek e.K.\, Mietwagen Maxi GbR\, Taxi\, Mietwagen & Kurierdienst Drobniecke 
+ GbR\, Bernd Czarnitzki\, Johanniter-Unfall-Hilfe e.V.\, ASB Bad Doberan e.
+ V.\nAwarded value: EUR 6.7 M\nAward notice: https://ted.europa.eu/en/notic
+ e/-/detail/829289-2025
+URL:https://ted.europa.eu/en/notice/-/detail/829289-2025
+END:VEVENT
+BEGIN:VEVENT
+UID:846317-2025@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20271223
+DTEND;VALUE=DATE:20271224
+SUMMARY:Watch for re-tender: Ausschreibung zur individuellen Schülerbeför
+ derung
+DESCRIPTION:Contract ends (estimate): 2028-06-23 (end date in notice)\nBuye
+ r: Landkreis Rostock\, Bad Doberan\nIncumbent: DRK Güstrow e.V.\, Beckman
+ n Transport\, Vineta Rollicare GmbH\, Personenbeförderung Maibaum\, Fahrs
+ ervice Lars Reinhardt\, Krankentransfer Leisten\, Schulbusse Sonnenschein 
+ GmbH & Co. KG\, Bernd Czarnitzki\nAwarded value: EUR 5.1 M\nAward notice: 
+ https://ted.europa.eu/en/notice/-/detail/846317-2025
+URL:https://ted.europa.eu/en/notice/-/detail/846317-2025
+END:VEVENT
+BEGIN:VEVENT
+UID:274474-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20271226
+DTEND;VALUE=DATE:20271227
+SUMMARY:Watch for re-tender: Logistik- und Transportdienstleistungen für E
+ xponate technisches Kulturgut Los 1 und Los2
+DESCRIPTION:Contract ends (estimate): 2028-06-26 (start + duration)\nBuyer:
+  Deutsches Museum von Meisterwerken der Naturwissenschaft und Technik (Ad
+ öR)\, München\nIncumbent: F. Stamm GmbH\nAwarded value: EUR 213 k\nAward
+  notice: https://ted.europa.eu/en/notice/-/detail/274474-2026
+URL:https://ted.europa.eu/en/notice/-/detail/274474-2026
+END:VEVENT
+BEGIN:VEVENT
+UID:277400-2025@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20271228
+DTEND;VALUE=DATE:20271229
+SUMMARY:Watch for re-tender: Schülerspezialbeförderung 14-25 Schulen im L
+ andkreis Oder-Spree
+DESCRIPTION:Contract ends (estimate): 2028-06-28 (end date in notice)\nBuye
+ r: Landkreis Märkisch-Oderland / Amt für Digitalisierung\, Organisation 
+ und Personal / Fachdienst Organisation/Zentrale Vergabestelle\, Seelow\nIn
+ cumbent: Taxi & Mietwagen Manfred Kühn\, Fahrteam - Berlin\, Newlands\, T
+ axi & Mietwagen M. Gülke\, Kaiser-Taxi-Busunternehmen\, Taxi / Mietwagen 
+ & Krankentransporte Kühn\, promobil tours\, DRK-KV MOL-Ost.e.V\, Kfz-\, K
+ arosserie- und Taxidienst Zander\, Taxi & Mietwagen Torsten Kirsch\, Deuts
+ ches Rotes Kreuz Kreisverband Märkisch-Oder-Havel-Spree e.V.\, Taxi-& Mie
+ twagen Dorothea Kühn\nAwarded value: EUR 13 M\nAward notice: https://ted.
+ europa.eu/en/notice/-/detail/277400-2025
+URL:https://ted.europa.eu/en/notice/-/detail/277400-2025
+END:VEVENT
+BEGIN:VEVENT
+UID:368641-2024@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20271228
+DTEND;VALUE=DATE:20271229
+SUMMARY:Watch for re-tender: Schülerspezialbeförderung zur Regenbogenschu
+ le - 2 Lose
+DESCRIPTION:Contract ends (estimate): 2028-06-28 (end date in notice)\nBuye
+ r: Landkreis Oberhavel\, Oranienburg\nIncumbent: not published\nAward noti
+ ce: https://ted.europa.eu/en/notice/-/detail/368641-2024
+URL:https://ted.europa.eu/en/notice/-/detail/368641-2024
+END:VEVENT
+BEGIN:VEVENT
+UID:400367-2024@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20271228
+DTEND;VALUE=DATE:20271229
+SUMMARY:Watch for re-tender: Schülerbeförderung zur Lindenschule und Marg
+ eriten-Schule
+DESCRIPTION:Contract ends (estimate): 2028-06-28 (end date in notice)\nBuye
+ r: Landkreis Oberhavel\, Oranienburg\nIncumbent: JEWA Taxi & Reisedienst G
+ mbH\nAward notice: https://ted.europa.eu/en/notice/-/detail/400367-2024
+URL:https://ted.europa.eu/en/notice/-/detail/400367-2024
+END:VEVENT
+BEGIN:VEVENT
+UID:406395-2024@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20271228
+DTEND;VALUE=DATE:20271229
+SUMMARY:Watch for re-tender: Schülerspezialbeförderung zur Regine-Hildebr
+ andt-Gesamtschule
+DESCRIPTION:Contract ends (estimate): 2028-06-28 (end date in notice)\nBuye
+ r: Landkreis Oberhavel\, Oranienburg\nIncumbent: Dobrick-Paeschke-GbR\nAwa
+ rd notice: https://ted.europa.eu/en/notice/-/detail/406395-2024
+URL:https://ted.europa.eu/en/notice/-/detail/406395-2024
+END:VEVENT
+BEGIN:VEVENT
+UID:434753-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20271228
+DTEND;VALUE=DATE:20271229
+SUMMARY:Watch for re-tender: Freigestellter Schülerverkehr für Schülerin
+ nen und Schüler des Landkreises Potsdam-Mittelmark
+DESCRIPTION:Contract ends (estimate): 2028-06-28 (end date in notice)\nBuye
+ r: Landkreis Potsdam-Mittelmark\, Bad Belzig\nIncumbent: Deutsches Rotes K
+ reuz Kreisverband Brandenburg an der Havel e.V.\, Fahrservice S. Kortschla
+ g GmbH\, Johanniter-Unfall-Hilfe e.V.\nAward notice: https://ted.europa.eu
+ /en/notice/-/detail/434753-2026
+URL:https://ted.europa.eu/en/notice/-/detail/434753-2026
+END:VEVENT
+BEGIN:VEVENT
+UID:442999-2024@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20271228
+DTEND;VALUE=DATE:20271229
+SUMMARY:Watch for re-tender: Schülerbeförderung zur EXIN-Oberschule und E
+ XIN-Förderschule in Zehdenick - 3 Lose
+DESCRIPTION:Contract ends (estimate): 2028-06-28 (end date in notice)\nBuye
+ r: Landkreis Oberhavel\, Oranienburg\nIncumbent: DRK-Kreisverband OPR e. V
+ .\nAward notice: https://ted.europa.eu/en/notice/-/detail/442999-2024
+URL:https://ted.europa.eu/en/notice/-/detail/442999-2024
+END:VEVENT
+BEGIN:VEVENT
+UID:479308-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20271228
+DTEND;VALUE=DATE:20271229
+SUMMARY:Watch for re-tender: Freigestellter Schülerspezialverkehr für Sch
+ ülerinnen und Schüler des Landkreises Potsdam-Mittelmark
+DESCRIPTION:Contract ends (estimate): 2028-06-28 (end date in notice)\nBuye
+ r: Landkreis Potsdam-Mittelmark\, Bad Belzig\nIncumbent: DRK Kreisverband 
+ Brandenburg an der Havel e.V.\, Fahrservice S. Kortschlag GmbH\, Johannite
+ r-Unfall-Hilfe e.V. PMF\nAward notice: https://ted.europa.eu/en/notice/-/d
+ etail/479308-2026
+URL:https://ted.europa.eu/en/notice/-/detail/479308-2026
+END:VEVENT
+BEGIN:VEVENT
+UID:529848-2024@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20271228
+DTEND;VALUE=DATE:20271229
+SUMMARY:Watch for re-tender: Schülerspezialbeförderung zur Regenbogenschu
+ le - 2 Lose
+DESCRIPTION:Contract ends (estimate): 2028-06-28 (end date in notice)\nBuye
+ r: Landkreis Oberhavel\, Oranienburg\nIncumbent: Ihr freundlicher Stadt & 
+ Land Fahrdienst Tino Voigt\, Fahrdienst Andreas Schulz\nAwarded value: EUR
+  1.5 M\nAward notice: https://ted.europa.eu/en/notice/-/detail/529848-2024
+URL:https://ted.europa.eu/en/notice/-/detail/529848-2024
+END:VEVENT
+BEGIN:VEVENT
+UID:541732-2024@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20271228
+DTEND;VALUE=DATE:20271229
+SUMMARY:Watch for re-tender: Schülerspezialbeförderung zur Toulouse-Lautr
+ ec-Schule und zur Reinfelder-Schule
+DESCRIPTION:Contract ends (estimate): 2028-06-28 (end date in notice)\nBuye
+ r: Landkreis Oberhavel\, Oranienburg\nIncumbent: Dobrick-Paeschke-GbR\nAwa
+ rded value: EUR 272 k\nAward notice: https://ted.europa.eu/en/notice/-/det
+ ail/541732-2024
+URL:https://ted.europa.eu/en/notice/-/detail/541732-2024
 END:VEVENT
 END:VCALENDAR

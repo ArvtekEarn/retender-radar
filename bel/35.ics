@@ -5,20 +5,6 @@ CALSCALE:GREGORIAN
 X-WR-CALNAME:Re-tender Radar: Security\, fire-fighting\, police and defence
   equipment (Belgium)
 BEGIN:VEVENT
-UID:47736-2024@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260622
-DTEND;VALUE=DATE:20260623
-SUMMARY:Watch for re-tender: Marché public relatif à l’acquisition d'un
-  système TACAN (TACtical Air Navigation) fixe pour la base aérienne de K
- leine-Brogel (10 W Tac)\, y compris sa conception (conception et d
-DESCRIPTION:Contract ends (estimate): 2026-12-22 (start + duration (unit gu
- essed))\nBuyer: Ministère de la Défense\, Evere\nIncumbent: Indra Air Tr
- affic Inc.\nAward notice: https://ted.europa.eu/en/notice/-/detail/47736-2
- 024
-URL:https://ted.europa.eu/en/notice/-/detail/47736-2024
-END:VEVENT
-BEGIN:VEVENT
 UID:268157-2024@retender-radar
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20260701

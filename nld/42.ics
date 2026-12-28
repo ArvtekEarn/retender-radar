@@ -329,6 +329,21 @@ DESCRIPTION:Contract ends (estimate): 2027-12-19 (start + duration)\nBuyer:
 URL:https://ted.europa.eu/en/notice/-/detail/863500-2025
 END:VEVENT
 BEGIN:VEVENT
+UID:891788-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270621
+DTEND;VALUE=DATE:20270622
+SUMMARY:Watch for re-tender: NL-Petten: De levering en installatie van luch
+ tbehandelingskasten\, ter vervanging van de bestaande kasten in de gebouwe
+ n 308 en 309.
+DESCRIPTION:Contract ends (estimate): 2027-12-21 (start + duration)\nBuyer:
+  Europese Commissie\, Directoraat-generaal GCO - Gemeenschappelijk Centrum
+  voor Onderzoek\, Petten\nIncumbent: van Dorp installaties Zoetermeer bv\n
+ Awarded value: EUR 698 k\nAward notice: https://ted.europa.eu/en/notice/-/
+ detail/891788-2026
+URL:https://ted.europa.eu/en/notice/-/detail/891788-2026
+END:VEVENT
+BEGIN:VEVENT
 UID:62012-2024@retender-radar
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270701
@@ -600,5 +615,30 @@ DESCRIPTION:Contract ends (estimate): 2028-06-21 (start + duration)\nBuyer:
  ld Valves B.V.\nAwarded value: EUR 238 k\nAward notice: https://ted.europa
  .eu/en/notice/-/detail/553518-2024
 URL:https://ted.europa.eu/en/notice/-/detail/553518-2024
+END:VEVENT
+BEGIN:VEVENT
+UID:433686-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20271223
+DTEND;VALUE=DATE:20271224
+SUMMARY:Watch for re-tender: Litho Mask Aligner system
+DESCRIPTION:Contract ends (estimate): 2028-06-23 (start + duration)\nBuyer:
+  Nederlandse Organisatie voor toegepast-natuurwetenschappelijk onderzoek T
+ NO\, Den Haag\nIncumbent: EV Group Europe & Asia/Pacific GmbH\nAwarded val
+ ue: EUR 680 k\nAward notice: https://ted.europa.eu/en/notice/-/detail/4336
+ 86-2026
+URL:https://ted.europa.eu/en/notice/-/detail/433686-2026
+END:VEVENT
+BEGIN:VEVENT
+UID:468107-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20271226
+DTEND;VALUE=DATE:20271227
+SUMMARY:Watch for re-tender: Metal/Backend Plating Au system (TNO09)
+DESCRIPTION:Contract ends (estimate): 2028-06-26 (start + duration)\nBuyer:
+  Nederlandse Organisatie voor toegepast-natuurwetenschappelijk onderzoek T
+ NO\, Den Haag\nIncumbent: RENA Technologies GmbH\nAwarded value: EUR 1.3 M
+ \nAward notice: https://ted.europa.eu/en/notice/-/detail/468107-2026
+URL:https://ted.europa.eu/en/notice/-/detail/468107-2026
 END:VEVENT
 END:VCALENDAR

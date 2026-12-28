@@ -4,30 +4,6 @@ PRODID:-//ArvtekEarn//Re-tender Radar//EN
 CALSCALE:GREGORIAN
 X-WR-CALNAME:Re-tender Radar: Transport equipment (Netherlands)
 BEGIN:VEVENT
-UID:128199-2026@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260621
-DTEND;VALUE=DATE:20260622
-SUMMARY:Watch for re-tender: Armaturen Openbare Verlichting
-DESCRIPTION:Contract ends (estimate): 2026-12-21 (start + duration)\nBuyer:
-  Gemeente Pekela\, Oude Pekela\nIncumbent: Industria Technical Lighting B.
- V.\, Signify Netherlands B.V.\, Orange Lighting B.V.\nAwarded value: EUR 3
- 44 k\nAward notice: https://ted.europa.eu/en/notice/-/detail/128199-2026
-URL:https://ted.europa.eu/en/notice/-/detail/128199-2026
-END:VEVENT
-BEGIN:VEVENT
-UID:356856-2026@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260624
-DTEND;VALUE=DATE:20260625
-SUMMARY:Watch for re-tender: Levering huisvuilwagen (achterlader)
-DESCRIPTION:Contract ends (estimate): 2026-12-24 (start + duration)\nBuyer:
-  Gemeente Waalwijk\, Waalwijk\nIncumbent: Haller Benelux B.V.\nAwarded val
- ue: EUR 1\nAward notice: https://ted.europa.eu/en/notice/-/detail/356856-2
- 026
-URL:https://ted.europa.eu/en/notice/-/detail/356856-2026
-END:VEVENT
-BEGIN:VEVENT
 UID:492038-2025@retender-radar
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20260630
@@ -2667,5 +2643,18 @@ DESCRIPTION:Contract ends (estimate): 2028-06-17 (start + duration (unit gu
  ielers B.V.\nAwarded value: EUR 650 k\nFramework agreement\nAward notice: 
  https://ted.europa.eu/en/notice/-/detail/365510-2024
 URL:https://ted.europa.eu/en/notice/-/detail/365510-2024
+END:VEVENT
+BEGIN:VEVENT
+UID:395980-2024@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20271228
+DTEND;VALUE=DATE:20271229
+SUMMARY:Watch for re-tender: Gemeente De Bilt - Verwijderen\, leveren en pl
+ aatsen ondergrondse containers
+DESCRIPTION:Contract ends (estimate): 2028-06-28 (start + duration (unit gu
+ essed))\nBuyer: Gemeente De Bilt\, BILTHOVEN\nIncumbent: De Staalmeesters 
+ Toelevering B.V.\nAwarded value: EUR 492 k\nFramework agreement\nAward not
+ ice: https://ted.europa.eu/en/notice/-/detail/395980-2024
+URL:https://ted.europa.eu/en/notice/-/detail/395980-2024
 END:VEVENT
 END:VCALENDAR

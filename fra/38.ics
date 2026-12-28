@@ -5,81 +5,6 @@ CALSCALE:GREGORIAN
 X-WR-CALNAME:Re-tender Radar: Laboratory\, optical and precision equipment 
  (France)
 BEGIN:VEVENT
-UID:522608-2026@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260622
-DTEND;VALUE=DATE:20260623
-SUMMARY:Watch for re-tender: Fourniture d’un système de transfert d’é
- chantillons cryogénique et sous vide pour la ligne de lumière LUCIA de S
- OLEIL II
-DESCRIPTION:Contract ends (estimate): 2026-12-22 (start + duration)\nBuyer:
-  SYNCHROTRON SOLEIL\, SAINT-AUBIN\nIncumbent: Leica Microsystemes SAS\nAwa
- rded value: EUR 209 k\nAward notice: https://ted.europa.eu/en/notice/-/det
- ail/522608-2026
-URL:https://ted.europa.eu/en/notice/-/detail/522608-2026
-END:VEVENT
-BEGIN:VEVENT
-UID:12410-2026@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260623
-DTEND;VALUE=DATE:20260624
-SUMMARY:Watch for re-tender: Acquisition\, livraison et installation d’un
-  cryostat à circuit fermé d'hélium au sein de l’institut Langevin
-DESCRIPTION:Contract ends (estimate): 2026-12-23 (start + duration)\nBuyer:
-  CNRS DELEGATION PARIS-CENTRE\, Paris\nIncumbent: QNITY\nAwarded value: EU
- R 203 k\nAward notice: https://ted.europa.eu/en/notice/-/detail/12410-2026
-URL:https://ted.europa.eu/en/notice/-/detail/12410-2026
-END:VEVENT
-BEGIN:VEVENT
-UID:595986-2026@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260623
-DTEND;VALUE=DATE:20260624
-SUMMARY:Watch for re-tender: Appareil de diffraction des rayons X robotisé
-  pour l'analyse des contraintes résiduelles
-DESCRIPTION:Contract ends (estimate): 2026-12-23 (start + duration)\nBuyer:
-  AMT\, Paris\nIncumbent: MRX - MESURES RAYONS X\nAwarded value: EUR 214 k\
- nAward notice: https://ted.europa.eu/en/notice/-/detail/595986-2026
-URL:https://ted.europa.eu/en/notice/-/detail/595986-2026
-END:VEVENT
-BEGIN:VEVENT
-UID:773562-2026@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260623
-DTEND;VALUE=DATE:20260624
-SUMMARY:Watch for re-tender: Modernisation et maintenance des systèmes SCI
- EX de la plateforme PRISMM
-DESCRIPTION:Contract ends (estimate): 2026-12-23 (start + duration)\nBuyer:
-  UNIVERSITE DE CAEN NORMANDIE\, caen\nIncumbent: SCIEX\nAwarded value: EUR
-  370 k\nAward notice: https://ted.europa.eu/en/notice/-/detail/773562-2026
-URL:https://ted.europa.eu/en/notice/-/detail/773562-2026
-END:VEVENT
-BEGIN:VEVENT
-UID:773761-2026@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260623
-DTEND;VALUE=DATE:20260624
-SUMMARY:Watch for re-tender: Acquisition d’un appareil de PCR quantitativ
- e pour le dosage de biomarqueurs
-DESCRIPTION:Contract ends (estimate): 2026-12-23 (start + duration)\nBuyer:
-  UNIVERSITE DE CAEN NORMANDIE\, CAEN\nIncumbent: OLINK\nAwarded value: EUR
-  168 k\nAward notice: https://ted.europa.eu/en/notice/-/detail/773761-2026
-URL:https://ted.europa.eu/en/notice/-/detail/773761-2026
-END:VEVENT
-BEGIN:VEVENT
-UID:218913-2025@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260625
-DTEND;VALUE=DATE:20260626
-SUMMARY:Watch for re-tender: Achat d'un portique 3D dans le cadre du projet
-  mecasnow
-DESCRIPTION:Contract ends (estimate): 2026-12-25 (start + duration)\nBuyer:
-  Université Grenoble Alpes\, Saint Martin d'Hères\nIncumbent: CFM Schill
- er GmbH\nAwarded value: EUR 186 k\nAward notice: https://ted.europa.eu/en/
- notice/-/detail/218913-2025
-URL:https://ted.europa.eu/en/notice/-/detail/218913-2025
-END:VEVENT
-BEGIN:VEVENT
 UID:335979-2026@retender-radar
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20260628
@@ -725,6 +650,18 @@ DESCRIPTION:Contract ends (estimate): 2027-03-18 (start + duration)\nBuyer:
 URL:https://ted.europa.eu/en/notice/-/detail/193206-2026
 END:VEVENT
 BEGIN:VEVENT
+UID:902639-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20260918
+DTEND;VALUE=DATE:20260919
+SUMMARY:Watch for re-tender: 2026_NEGO_un système intégré Py-GC- MS_CRC
+DESCRIPTION:Contract ends (estimate): 2027-03-18 (start + duration)\nBuyer:
+  CNRS DELEGATION PARIS-CENTRE\, Paris\nIncumbent: THERMO ELECTRON SAS\nAwa
+ rded value: EUR 114 k\nAward notice: https://ted.europa.eu/en/notice/-/det
+ ail/902639-2026
+URL:https://ted.europa.eu/en/notice/-/detail/902639-2026
+END:VEVENT
+BEGIN:VEVENT
 UID:660385-2026@retender-radar
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20260922
@@ -847,6 +784,19 @@ DESCRIPTION:Contract ends (estimate): 2027-04-08 (start + duration)\nBuyer:
  nAwarded value: EUR 342 k\nAward notice: https://ted.europa.eu/en/notice/-
  /detail/320918-2025
 URL:https://ted.europa.eu/en/notice/-/detail/320918-2025
+END:VEVENT
+BEGIN:VEVENT
+UID:891008-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20261011
+DTEND;VALUE=DATE:20261012
+SUMMARY:Watch for re-tender: Acquisition d’un synthétiseur automatisé d
+ e peptides
+DESCRIPTION:Contract ends (estimate): 2027-04-11 (start + duration)\nBuyer:
+  CNRS Délégation Centre Limousin Poitou Charente\, ORLEANS CEDEX 2\nIncu
+ mbent: GYROS PROTEIN TECHNOLOGIES\nAwarded value: EUR 153 k\nAward notice:
+  https://ted.europa.eu/en/notice/-/detail/891008-2026
+URL:https://ted.europa.eu/en/notice/-/detail/891008-2026
 END:VEVENT
 BEGIN:VEVENT
 UID:707918-2026@retender-radar
@@ -1494,6 +1444,19 @@ DESCRIPTION:Contract ends (estimate): 2027-07-21 (start + duration)\nBuyer:
  alue: EUR 12 M\nFramework agreement\nAward notice: https://ted.europa.eu/e
  n/notice/-/detail/703576-2026
 URL:https://ted.europa.eu/en/notice/-/detail/703576-2026
+END:VEVENT
+BEGIN:VEVENT
+UID:902959-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270121
+DTEND;VALUE=DATE:20270122
+SUMMARY:Watch for re-tender: Acquisition d'une machine de fraisage et prest
+ ations associées dans le domaine de la micro-électronique au profit de l
+ 'Institut de Recherche Criminelle de la Gendarmerie Nationale
+DESCRIPTION:Contract ends (estimate): 2027-07-21 (start + duration)\nBuyer:
+  COMSOPGN\, LE BLANC\nIncumbent: JOHN P. KUMMER SAS\nAwarded value: EUR 39
+ 2 k\nAward notice: https://ted.europa.eu/en/notice/-/detail/902959-2026
+URL:https://ted.europa.eu/en/notice/-/detail/902959-2026
 END:VEVENT
 BEGIN:VEVENT
 UID:524798-2026@retender-radar

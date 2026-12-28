@@ -464,4 +464,16 @@ DESCRIPTION:Contract ends (estimate): 2028-06-03 (start + duration)\nBuyer:
  l/432958-2026
 URL:https://ted.europa.eu/en/notice/-/detail/432958-2026
 END:VEVENT
+BEGIN:VEVENT
+UID:448148-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20271223
+DTEND;VALUE=DATE:20271224
+SUMMARY:Watch for re-tender: Auto wet bench systems
+DESCRIPTION:Contract ends (estimate): 2028-06-23 (start + duration)\nBuyer:
+  Nederlandse Organisatie voor toegepast-natuurwetenschappelijk onderzoek T
+ NO\, Den Haag\nIncumbent: AP&S International GmbH\nAwarded value: EUR 4.7 
+ M\nAward notice: https://ted.europa.eu/en/notice/-/detail/448148-2026
+URL:https://ted.europa.eu/en/notice/-/detail/448148-2026
+END:VEVENT
 END:VCALENDAR

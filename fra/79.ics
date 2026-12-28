@@ -5,101 +5,6 @@ CALSCALE:GREGORIAN
 X-WR-CALNAME:Re-tender Radar: Business services: law\, marketing\, consulti
  ng\, recruitment\, printing\, security (France)
 BEGIN:VEVENT
-UID:44538-2026@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260621
-DTEND;VALUE=DATE:20260622
-SUMMARY:Watch for re-tender: Accompagnement à l'instruction du Chèque San
- té et Hotline
-DESCRIPTION:Contract ends (estimate): 2026-12-21 (start + duration)\nBuyer:
-  Département de la Réunion\, Saint-Denis\nIncumbent: DOCAPOST APPLICAM\n
- Awarded value: EUR 10 M\nAward notice: https://ted.europa.eu/en/notice/-/d
- etail/44538-2026
-URL:https://ted.europa.eu/en/notice/-/detail/44538-2026
-END:VEVENT
-BEGIN:VEVENT
-UID:135148-2026@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260622
-DTEND;VALUE=DATE:20260623
-SUMMARY:Watch for re-tender: Assistance à maîtrise d'ouvrage portant sur 
- des prestations de conseil et d'expertise juridique en lien avec le suivi 
- et le renouvellement des concessions des aéroports\, les avena
-DESCRIPTION:Contract ends (estimate): 2026-12-22 (start + duration)\nBuyer:
-  Ministère chargé des transports - DGAC -\, Paris cedex 15\nIncumbent: T
- HOME HEITZMANN\nAwarded value: EUR 1.4 M\nFramework agreement\nAward notic
- e: https://ted.europa.eu/en/notice/-/detail/135148-2026
-URL:https://ted.europa.eu/en/notice/-/detail/135148-2026
-END:VEVENT
-BEGIN:VEVENT
-UID:252985-2026@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260622
-DTEND;VALUE=DATE:20260623
-SUMMARY:Watch for re-tender: Assistance à maîtrise d'ouvrage portant sur 
- des prestations de conseil et d'expertise juridique en lien avec le suivi 
- et le renouvellement des concessions des aéroports\, les avena
-DESCRIPTION:Contract ends (estimate): 2026-12-22 (start + duration)\nBuyer:
-  Ministère chargé des transports - DGAC -\, Paris cedex 15\nIncumbent: G
- ide Loyrette Nouel\, LPA Law\, THOME HEITZMANN\nAwarded value: EUR 6.0 M\n
- Framework agreement\nAward notice: https://ted.europa.eu/en/notice/-/detai
- l/252985-2026
-URL:https://ted.europa.eu/en/notice/-/detail/252985-2026
-END:VEVENT
-BEGIN:VEVENT
-UID:865769-2025@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260623
-DTEND;VALUE=DATE:20260624
-SUMMARY:Watch for re-tender: Accord cadre avec émission de bons de command
- e d'impression\, de mise sous pli\, d'envoi des avis d'échéance et de fo
- urniture du papier et des enveloppes afférents Années 2026 2027 
-DESCRIPTION:Contract ends (estimate): 2026-12-23 (start + duration)\nBuyer:
-  VENDEE HABITAT\, LA ROCHE SUR YON CEDEX\nIncumbent: EDOKIAL (DOXALLIA)\nA
- warded value: EUR 1.2 M\nFramework agreement\nAward notice: https://ted.eu
- ropa.eu/en/notice/-/detail/865769-2025
-URL:https://ted.europa.eu/en/notice/-/detail/865769-2025
-END:VEVENT
-BEGIN:VEVENT
-UID:444939-2026@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260625
-DTEND;VALUE=DATE:20260626
-SUMMARY:Watch for re-tender: Mission d'assistance pour l'organisation des 
- élections des représentants des locataires 2026 pour le compte de CLESEN
- CE
-DESCRIPTION:Contract ends (estimate): 2026-12-25 (start + duration)\nBuyer:
-  CLESENCE\, Saint Quentin\nIncumbent: PARAGON BPS\nAwarded value: EUR 207 
- k\nAward notice: https://ted.europa.eu/en/notice/-/detail/444939-2026
-URL:https://ted.europa.eu/en/notice/-/detail/444939-2026
-END:VEVENT
-BEGIN:VEVENT
-UID:457846-2026@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260625
-DTEND;VALUE=DATE:20260626
-SUMMARY:Watch for re-tender: Acompagnement individualisé des salariés de 
- l'INC dans le cadre de la mise en liquidation de l'établissement
-DESCRIPTION:Contract ends (estimate): 2026-12-25 (start + duration)\nBuyer:
-  Le Liquidateur de l'Institut National de la Consommation\, Malakoff\nIncu
- mbent: ALIXIO MOBILITE\nAwarded value: EUR 180 k\nFramework agreement\nAwa
- rd notice: https://ted.europa.eu/en/notice/-/detail/457846-2026
-URL:https://ted.europa.eu/en/notice/-/detail/457846-2026
-END:VEVENT
-BEGIN:VEVENT
-UID:90942-2026@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260626
-DTEND;VALUE=DATE:20260627
-SUMMARY:Watch for re-tender: Prestation complémentaire d’un centre de re
- lation client
-DESCRIPTION:Contract ends (estimate): 2026-12-26 (start + duration)\nBuyer:
-  SA d'HLM Aiguillon Construction (35)\, Rennes\nIncumbent: TELEPERFORMANCE
-  FRANCE\nAwarded value: EUR 800 k\nFramework agreement\nAward notice: http
- s://ted.europa.eu/en/notice/-/detail/90942-2026
-URL:https://ted.europa.eu/en/notice/-/detail/90942-2026
-END:VEVENT
-BEGIN:VEVENT
 UID:704324-2024@retender-radar
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20260628
@@ -3066,6 +2971,20 @@ DESCRIPTION:Contract ends (estimate): 2027-02-20 (start + duration)\nBuyer:
  warded value: EUR 70 k\nAward notice: https://ted.europa.eu/en/notice/-/de
  tail/8701-2026
 URL:https://ted.europa.eu/en/notice/-/detail/8701-2026
+END:VEVENT
+BEGIN:VEVENT
+UID:902795-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20260822
+DTEND;VALUE=DATE:20260823
+SUMMARY:Watch for re-tender: 2026A0293 Conception\, réalisation\, aménage
+ ment\, montage et démontage du stand du Département des Alpes-Maritimes 
+ à l’occasion du Salon International de l'Intelligence Artificielle
+DESCRIPTION:Contract ends (estimate): 2027-02-22 (start + duration)\nBuyer:
+  CD des A-M - Secrétariat Général\, NICE CEDEX 3\nIncumbent: EG PIXEO\n
+ Awarded value: EUR 300 k\nFramework agreement\nAward notice: https://ted.e
+ uropa.eu/en/notice/-/detail/902795-2026
+URL:https://ted.europa.eu/en/notice/-/detail/902795-2026
 END:VEVENT
 BEGIN:VEVENT
 UID:125412-2026@retender-radar
@@ -7403,6 +7322,19 @@ DESCRIPTION:Contract ends (estimate): 2027-07-16 (start + duration)\nBuyer:
 URL:https://ted.europa.eu/en/notice/-/detail/520176-2026
 END:VEVENT
 BEGIN:VEVENT
+UID:899002-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270116
+DTEND;VALUE=DATE:20270117
+SUMMARY:Watch for re-tender: SPORTS - ACHAT ESPACES PUBLICITAIRES ET BILLET
+ TERIE - SAS HYÈRES TOULON VAR BASKET - SAISON 2026/2027
+DESCRIPTION:Contract ends (estimate): 2027-07-16 (start + duration)\nBuyer:
+  Commune d'Hyères\, HYERES\nIncumbent: SAS HYERES TOULON VAR BASKET\nAwar
+ ded value: EUR 85 k\nAward notice: https://ted.europa.eu/en/notice/-/detai
+ l/899002-2026
+URL:https://ted.europa.eu/en/notice/-/detail/899002-2026
+END:VEVENT
+BEGIN:VEVENT
 UID:707470-2026@retender-radar
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270117
@@ -7981,6 +7913,19 @@ DESCRIPTION:Contract ends (estimate): 2027-08-04 (start + duration)\nBuyer:
  value: EUR 30 k\nFramework agreement\nAward notice: https://ted.europa.eu/
  en/notice/-/detail/548101-2026
 URL:https://ted.europa.eu/en/notice/-/detail/548101-2026
+END:VEVENT
+BEGIN:VEVENT
+UID:899387-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270204
+DTEND;VALUE=DATE:20270205
+SUMMARY:Watch for re-tender: Actualisation du Bilan des Emissions de Gaz à
+  Effet de Serre de la Région Normandie (Bilan carbone de la Région Norma
+ ndie)
+DESCRIPTION:Contract ends (estimate): 2027-08-04 (start + duration)\nBuyer:
+  REGION NORMANDIE\, Caen\nIncumbent: OUIACT\nAwarded value: EUR 21 k\nAwar
+ d notice: https://ted.europa.eu/en/notice/-/detail/899387-2026
+URL:https://ted.europa.eu/en/notice/-/detail/899387-2026
 END:VEVENT
 BEGIN:VEVENT
 UID:555011-2026@retender-radar
@@ -8617,6 +8562,19 @@ DESCRIPTION:Contract ends (estimate): 2027-09-01 (start + duration)\nBuyer:
  ded value: EUR 700 k\nFramework agreement\nAward notice: https://ted.europ
  a.eu/en/notice/-/detail/788057-2026
 URL:https://ted.europa.eu/en/notice/-/detail/788057-2026
+END:VEVENT
+BEGIN:VEVENT
+UID:891464-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270301
+DTEND;VALUE=DATE:20270302
+SUMMARY:Watch for re-tender: PRESTATIONS D’ANIMATIONS CULTURELLES\, ARTIS
+ TIQUES ET LUDIQUES
+DESCRIPTION:Contract ends (estimate): 2027-09-01 (start + duration)\nBuyer:
+  RESAH\, PARIS\nIncumbent: HELLO ART UP\, ONZE PLUS\, LUDINNOV\nAwarded va
+ lue: EUR 2.2 M\nFramework agreement\nAward notice: https://ted.europa.eu/e
+ n/notice/-/detail/891464-2026
+URL:https://ted.europa.eu/en/notice/-/detail/891464-2026
 END:VEVENT
 BEGIN:VEVENT
 UID:582997-2024@retender-radar
@@ -10753,6 +10711,19 @@ DESCRIPTION:Contract ends (estimate): 2027-11-30 (start + duration)\nBuyer:
 URL:https://ted.europa.eu/en/notice/-/detail/854275-2026
 END:VEVENT
 BEGIN:VEVENT
+UID:901617-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270530
+DTEND;VALUE=DATE:20270531
+SUMMARY:Watch for re-tender: IMPRESSION\, FAÇONNAGE ET FABRICATION DE SUPP
+ ORTS DE COMMUNICATION
+DESCRIPTION:Contract ends (estimate): 2027-11-30 (start + duration)\nBuyer:
+  VILLE DE SAINTE-MAXIME\, Sainte-Maxime\nIncumbent: LYSEANNE\nAwarded valu
+ e: EUR 141 k\nFramework agreement\nAward notice: https://ted.europa.eu/en/
+ notice/-/detail/901617-2026
+URL:https://ted.europa.eu/en/notice/-/detail/901617-2026
+END:VEVENT
+BEGIN:VEVENT
 UID:528261-2026@retender-radar
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270601
@@ -11046,6 +11017,21 @@ DESCRIPTION:Contract ends (estimate): 2027-12-08 (start + duration)\nBuyer:
 URL:https://ted.europa.eu/en/notice/-/detail/878690-2026
 END:VEVENT
 BEGIN:VEVENT
+UID:896471-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270609
+DTEND;VALUE=DATE:20270610
+SUMMARY:Watch for re-tender: MISE EN OEUVRE DE L'INSTRUCTION DE DEMANDES D'
+ AIDES FINANCIERES A DESTINATION DE PARTICULIERS\, D'ENTREPRISES OU D'ASSOC
+ IATIONS POUR LE COMPTE DE LA REGION ILE-DE-FRANCE
+DESCRIPTION:Contract ends (estimate): 2027-12-09 (start + duration)\nBuyer:
+  Région Ile de France\, SAINT-OUEN-SUR-SEINE\nIncumbent: DISTRIBUTION SER
+ VICES INDUSTRIELS\, DOCAPOSTE BPO\, ERNST ET YOUNG ADVISORY\nAwarded value
+ : EUR 24 M\nFramework agreement\nAward notice: https://ted.europa.eu/en/no
+ tice/-/detail/896471-2026
+URL:https://ted.europa.eu/en/notice/-/detail/896471-2026
+END:VEVENT
+BEGIN:VEVENT
 UID:723896-2026@retender-radar
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270610
@@ -11125,6 +11111,20 @@ DESCRIPTION:Contract ends (estimate): 2027-12-14 (end date in notice)\nBuye
 URL:https://ted.europa.eu/en/notice/-/detail/22073-2026
 END:VEVENT
 BEGIN:VEVENT
+UID:896904-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270614
+DTEND;VALUE=DATE:20270615
+SUMMARY:Watch for re-tender: Accord-cadre de maquettage\, d'impression\, de
+  mise sous pli\, d'affranchissement et d'envoi de courriers en nombre dans
+  le cadre du cycle de cotisations du CNOMK
+DESCRIPTION:Contract ends (estimate): 2027-12-14 (start + duration)\nBuyer:
+  CNOMK\, Paris\nIncumbent: NUMEN SERVICES\nAwarded value: EUR 1.0 M\nFrame
+ work agreement\nAward notice: https://ted.europa.eu/en/notice/-/detail/896
+ 904-2026
+URL:https://ted.europa.eu/en/notice/-/detail/896904-2026
+END:VEVENT
+BEGIN:VEVENT
 UID:860445-2026@retender-radar
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270615
@@ -11150,6 +11150,18 @@ DESCRIPTION:Contract ends (estimate): 2027-12-16 (start + duration)\nBuyer:
  nAwarded value: EUR 796 k\nFramework agreement\nAward notice: https://ted.
  europa.eu/en/notice/-/detail/883200-2026
 URL:https://ted.europa.eu/en/notice/-/detail/883200-2026
+END:VEVENT
+BEGIN:VEVENT
+UID:904274-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270616
+DTEND;VALUE=DATE:20270617
+SUMMARY:Watch for re-tender: Systèmes d'alarmes incendie et anti-intrusion
+DESCRIPTION:Contract ends (estimate): 2027-12-16 (start + duration)\nBuyer:
+  Commune de Pontault-Combault\, PONTAULT-COMBAULT Cedex\nIncumbent: A.L. S
+ ECURITE\nAwarded value: EUR 436 k\nFramework agreement\nAward notice: http
+ s://ted.europa.eu/en/notice/-/detail/904274-2026
+URL:https://ted.europa.eu/en/notice/-/detail/904274-2026
 END:VEVENT
 BEGIN:VEVENT
 UID:884900-2026@retender-radar
@@ -11217,6 +11229,19 @@ DESCRIPTION:Contract ends (estimate): 2027-12-22 (start + duration)\nBuyer:
   EUR 630 k\nFramework agreement\nAward notice: https://ted.europa.eu/en/no
  tice/-/detail/856798-2025
 URL:https://ted.europa.eu/en/notice/-/detail/856798-2025
+END:VEVENT
+BEGIN:VEVENT
+UID:895696-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270622
+DTEND;VALUE=DATE:20270623
+SUMMARY:Watch for re-tender: Prestations de sécurité\, gardiennage et sur
+ veillance de locaux et de manifestations diverses
+DESCRIPTION:Contract ends (estimate): 2027-12-22 (start + duration)\nBuyer:
+  Ville de Nevers\, Nevers\nIncumbent: SECURITAS FRANCE SARL\nAwarded value
+ : EUR 1.2 M\nFramework agreement\nAward notice: https://ted.europa.eu/en/n
+ otice/-/detail/895696-2026
+URL:https://ted.europa.eu/en/notice/-/detail/895696-2026
 END:VEVENT
 BEGIN:VEVENT
 UID:466229-2026@retender-radar
@@ -12108,6 +12133,33 @@ DESCRIPTION:Contract ends (estimate): 2028-01-01 (start + duration)\nBuyer:
  arded value: EUR 42 k\nAward notice: https://ted.europa.eu/en/notice/-/det
  ail/877338-2026
 URL:https://ted.europa.eu/en/notice/-/detail/877338-2026
+END:VEVENT
+BEGIN:VEVENT
+UID:893492-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270701
+DTEND;VALUE=DATE:20270702
+SUMMARY:Watch for re-tender: Théâtre en Rond de la Ville de Sassenage : P
+ restations et direction techniques / Régie générale / Gestion des contr
+ ats et des paies des intervenants / Prestations annexes
+DESCRIPTION:Contract ends (estimate): 2028-01-01 (start + duration)\nBuyer:
+  Commune de Sassenage\, Sassenage\nIncumbent: l entrepot du spectacle\nAwa
+ rded value: EUR 350 k\nAward notice: https://ted.europa.eu/en/notice/-/det
+ ail/893492-2026
+URL:https://ted.europa.eu/en/notice/-/detail/893492-2026
+END:VEVENT
+BEGIN:VEVENT
+UID:897760-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270701
+DTEND;VALUE=DATE:20270702
+SUMMARY:Watch for re-tender: Impressions et reproductions de divers support
+ s de communication de SAINT-LOUIS Agglomération
+DESCRIPTION:Contract ends (estimate): 2028-01-01 (start + duration)\nBuyer:
+  SAINT-LOUIS Agglomération\, Saint-Louis\nIncumbent: OTT IMPRIMEURS\nAwar
+ ded value: EUR 400 k\nFramework agreement\nAward notice: https://ted.europ
+ a.eu/en/notice/-/detail/897760-2026
+URL:https://ted.europa.eu/en/notice/-/detail/897760-2026
 END:VEVENT
 BEGIN:VEVENT
 UID:9169-2025@retender-radar
@@ -15377,5 +15429,219 @@ DESCRIPTION:Contract ends (estimate): 2028-06-20 (start + duration)\nBuyer:
   SYNALAF\, Paris\nIncumbent: IPSOS\nAwarded value: EUR 99 k\nAward notice:
   https://ted.europa.eu/en/notice/-/detail/417651-2025
 URL:https://ted.europa.eu/en/notice/-/detail/417651-2025
+END:VEVENT
+BEGIN:VEVENT
+UID:570845-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20271222
+DTEND;VALUE=DATE:20271223
+SUMMARY:Watch for re-tender: Accord-cadre multi-attributaires pour des pres
+ tations de conseil en propriété industrielle pour la protection des inno
+ vations
+DESCRIPTION:Contract ends (estimate): 2028-06-22 (start + duration)\nBuyer:
+  INSTITUT CURIE\, PARIS\nIncumbent: Plasseraud IP\, Casalonga\, NOVAGRAAF 
+ TECHNOLOGIES\, Grosset-Fournier et Demachy\, CABINET BECKER et ASSOCIES\, 
+ IPAZ\, CABINET LAVOIX\, CABINET VIDON BREVETS ET STRATEGIES\nAwarded value
+ : EUR 5.4 M\nFramework agreement\nAward notice: https://ted.europa.eu/en/n
+ otice/-/detail/570845-2026
+URL:https://ted.europa.eu/en/notice/-/detail/570845-2026
+END:VEVENT
+BEGIN:VEVENT
+UID:500016-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20271223
+DTEND;VALUE=DATE:20271224
+SUMMARY:Watch for re-tender: Accord-cadre à bons de commande de gestion de
+ s procédures de consultation du public par voie numérique ou papier\, d
+ ’affichage légal d’avis et d’insertions d’annonces légales dans 
+DESCRIPTION:Contract ends (estimate): 2028-06-23 (start + duration)\nBuyer:
+  VILLE de PARIS - DFA - SDA\, PARIS\nIncumbent: PUBLILEGAL\nAwarded value:
+  EUR 3.7 M\nFramework agreement\nAward notice: https://ted.europa.eu/en/no
+ tice/-/detail/500016-2026
+URL:https://ted.europa.eu/en/notice/-/detail/500016-2026
+END:VEVENT
+BEGIN:VEVENT
+UID:902966-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20271223
+DTEND;VALUE=DATE:20271224
+SUMMARY:Watch for re-tender: REALISATION D'UNE ORTHOPHOTOGRAPHIE HIVER\, D'
+ UN LEVER LIDAR ET D'UN PHOTOMAILLAGE 3D SUR LE TERRITOIRE DE LA METROPOLE 
+ DE LYON
+DESCRIPTION:Contract ends (estimate): 2028-06-23 (start + duration)\nBuyer:
+  CRAIG - Centre Régional Auvergne-Rhône-Alpes de l Information Géograph
+ ique\, Clermont-Ferrand Cedex 2\nIncumbent: ATGT Géomètre Expert - SA SC
+ OP\nAwarded value: EUR 189 k\nAward notice: https://ted.europa.eu/en/notic
+ e/-/detail/902966-2026
+URL:https://ted.europa.eu/en/notice/-/detail/902966-2026
+END:VEVENT
+BEGIN:VEVENT
+UID:24372-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20271224
+DTEND;VALUE=DATE:20271225
+SUMMARY:Watch for re-tender: Réalisation d'une enquête statistique sur l'
+ utilisation des produits phytopharmaceutiques lors de la campagne cultural
+ e 2026
+DESCRIPTION:Contract ends (estimate): 2028-06-24 (start + duration)\nBuyer:
+  Ministère de l'Agriculture\, de l'Agro-alimentaire et de la Souverainet
+ é alimentaire\, Paris 07 sp\nIncumbent: ADquation études Marketing - SAS
+ \nAwarded value: EUR 1.4 M\nAward notice: https://ted.europa.eu/en/notice/
+ -/detail/24372-2026
+URL:https://ted.europa.eu/en/notice/-/detail/24372-2026
+END:VEVENT
+BEGIN:VEVENT
+UID:580590-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20271224
+DTEND;VALUE=DATE:20271225
+SUMMARY:Watch for re-tender: Mission d’assistance technique pour l’inst
+ ruction des demandes de subvention et le contrôle de service fait des op
+ érations financées par le fonds de solidarité de l’Union européen
+DESCRIPTION:Contract ends (estimate): 2028-06-24 (end date in notice)\nBuye
+ r: Préfecture de Mayotte\, Mamoudzou\nIncumbent: ESPELIA SAS\nAwarded val
+ ue: EUR 450 k\nFramework agreement\nAward notice: https://ted.europa.eu/en
+ /notice/-/detail/580590-2026
+URL:https://ted.europa.eu/en/notice/-/detail/580590-2026
+END:VEVENT
+BEGIN:VEVENT
+UID:2346-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20271225
+DTEND;VALUE=DATE:20271226
+SUMMARY:Watch for re-tender: Collecte de l'enquête Mobilité des personnes
+  (EMP) 2026
+DESCRIPTION:Contract ends (estimate): 2028-06-25 (start + duration)\nBuyer:
+  Commissariat général au développement durable\, La defense\nIncumbent:
+  IPSOS\nAwarded value: EUR 1.3 M\nAward notice: https://ted.europa.eu/en/n
+ otice/-/detail/2346-2026
+URL:https://ted.europa.eu/en/notice/-/detail/2346-2026
+END:VEVENT
+BEGIN:VEVENT
+UID:450001-2024@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20271225
+DTEND;VALUE=DATE:20271226
+SUMMARY:Watch for re-tender: Attracting and Sourcing of candidates – acti
+ ve candidates (marketing plans and publishing) and passive candidates (can
+ didate search)
+DESCRIPTION:Contract ends (estimate): 2028-06-25 (start + duration)\nBuyer:
+  European Medicines Agency\, MED - European Medicines Agency / Agency for 
+ Support for BEREC (BEREC Office) / Circular Bio-based Europe Joint Underta
+ king / Clean Aviation Joint Undertaking / Community Plant Variety Office /
+  ECB - European Central Bank / Eurojust / European Banking Authority / Eur
+ opean Border and Coast Guard Agency (FRONTEX) / European Centre for Diseas
+ e Prevention and Control / European Centre for the Development of Vocation
+ al Training (CEDEFOP) / European Chemicals Agency / European Environment A
+ gency (EEA) / European Fisheries Control Agency (EFCA) / European Food Saf
+ ety Authority / European Institute of Innovation and Technology / European
+  Insurance and Occupational Pensions Authority / European Labour Authority
+  (ELA) / European Monitoring Centre for Drugs and Drug Addiction / Europea
+ n Police Office / European Securities and Markets Authority / European Tra
+ ining Foundation (ETF) / European Union Agency for Cybersecurity (ENISA) /
+  European Union Agency for the Cooperation of Energy Regulators / European
+  Union Agency for the Operational Management of Large-Scale IT Systems in 
+ the Area of Freedom\, Security and Justice (eu-LISA) / European Union Agen
+ cy for the Space Programme / European Union Aviation Safety Agency / Europ
+ ean Union Satellite Centre / F4E - Fusion for Energy Joint Undertaking / I
+ nnovative Health Initiative Joint Undertaking (IHI JU) / Single Resolution
+  Board (SRB)\, Amsterdam / Riga / Brussels / Brussels / Angers / Frankfurt
+  / The Hague / Paris / Warsaw / Solna / Thessaloniki / Helsinki / Copenhag
+ en / Vigo / Parma / Budapest / Frankfurt / Bratislava / Lisbon / The Hague
+  / Paris / Torino / Athens / Ljubljana / Tallinn / Prague / Cologne / Torr
+ ejón de Ardoz / Barcelona / Brussels / Brussels\nIncumbent: THE BOSTON CO
+ NSULTING GROUP\nAwarded value: EUR 16 M\nFramework agreement\nAward notice
+ : https://ted.europa.eu/en/notice/-/detail/450001-2024
+URL:https://ted.europa.eu/en/notice/-/detail/450001-2024
+END:VEVENT
+BEGIN:VEVENT
+UID:160739-2025@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20271226
+DTEND;VALUE=DATE:20271227
+SUMMARY:Watch for re-tender: Réalisation de prestations d'évaluations des
+  projets : « Promotion de l'égalité filles-garçons lors des temps pér
+ iscolaires et extrascolaires »\, pour le ministère de l'éducation n
+DESCRIPTION:Contract ends (estimate): 2028-06-26 (start + duration)\nBuyer:
+  Ministère de l'éducation nationale- Secrétariat général - Sous-direc
+ tion des achats pour la Direction de la jeunesse\, de l'éducation populai
+ re et de la vie associative - Institut National de la Jeunesse et de l'Edu
+ cation Populaire\, Paris cedex 15\nIncumbent: Education et Territoires\, E
+ VAL-LAB\, PLURICITE SARL (mandataire) et EMOHA SARL (co-traitant)\, Labora
+ toire d'évaluation des politiques publiques et des innovations (LEPPI)\nA
+ warded value: EUR 295 k\nAward notice: https://ted.europa.eu/en/notice/-/d
+ etail/160739-2025
+URL:https://ted.europa.eu/en/notice/-/detail/160739-2025
+END:VEVENT
+BEGIN:VEVENT
+UID:404574-2024@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20271226
+DTEND;VALUE=DATE:20271227
+SUMMARY:Watch for re-tender: Assistance à maitrise d'ouvrage pour la gesti
+ on des services publics de l'eau et l'assainissement\, pour la gestion des
+  eaux pluviales urbaines et pour la GEMAPI
+DESCRIPTION:Contract ends (estimate): 2028-06-26 (start + duration)\nBuyer:
+  MACONNAIS BEAUJOLAIS AGGLOMERATION\, MACON\nIncumbent: GROUPEMENT TILIA /
+  ALTEREO / PARTENAIRE FINANCES LOCALES / CABINET PHILIPPE PETIT\nAwarded v
+ alue: EUR 900 k\nFramework agreement\nAward notice: https://ted.europa.eu/
+ en/notice/-/detail/404574-2024
+URL:https://ted.europa.eu/en/notice/-/detail/404574-2024
+END:VEVENT
+BEGIN:VEVENT
+UID:437827-2024@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20271226
+DTEND;VALUE=DATE:20271227
+SUMMARY:Watch for re-tender: Strategic\, digital\, production and training 
+ communications services
+DESCRIPTION:Contract ends (estimate): 2028-06-26 (end date in notice)\nBuye
+ r: European Banking Authority\, EBA - European Banking Authority\, Paris\n
+ Incumbent: MARCO DE COMMUNICACION S.A.\, INDEPENDENT PICTURES LIMITED\, Re
+ stless (Europe) BV\nAwarded value: EUR 1.2 M\nFramework agreement\nAward n
+ otice: https://ted.europa.eu/en/notice/-/detail/437827-2024
+URL:https://ted.europa.eu/en/notice/-/detail/437827-2024
+END:VEVENT
+BEGIN:VEVENT
+UID:402067-2024@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20271227
+DTEND;VALUE=DATE:20271228
+SUMMARY:Watch for re-tender: Réalisation et livraison de travaux d'impress
+ ion offset\, d'impression numérique et de supports de communication visue
+ ls ou évènementiels pour l'ensemble de l'établissement VNF
+DESCRIPTION:Contract ends (estimate): 2028-06-27 (end date in notice)\nBuye
+ r: VOIES NAVIGABLES DE FRANCE\, BETHUNE CEDEX\nIncumbent: SARL HECHTER\, T
+ ATANKA BUSINESS IMPACT\, AD CONCEPT\, REPROCOLOR\, SAS CAMELEON / PICTO TO
+ ULOUSE\nAwarded value: EUR 1.2 M\nFramework agreement\nAward notice: https
+ ://ted.europa.eu/en/notice/-/detail/402067-2024
+URL:https://ted.europa.eu/en/notice/-/detail/402067-2024
+END:VEVENT
+BEGIN:VEVENT
+UID:425333-2025@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20271227
+DTEND;VALUE=DATE:20271228
+SUMMARY:Watch for re-tender: Gestion administrative et financière du pôle
+  de compétitivité SAFE
+DESCRIPTION:Contract ends (estimate): 2028-06-27 (start + duration)\nBuyer:
+  PEGASE\, Aix-en-provence\nIncumbent: Axess Développement\nAwarded value:
+  EUR 418 k\nFramework agreement\nAward notice: https://ted.europa.eu/en/no
+ tice/-/detail/425333-2025
+URL:https://ted.europa.eu/en/notice/-/detail/425333-2025
+END:VEVENT
+BEGIN:VEVENT
+UID:515394-2024@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20271228
+DTEND;VALUE=DATE:20271229
+SUMMARY:Watch for re-tender: MARCHE DE SERVICES "PRESTATIONS DE GESTION ADM
+ INISTRATIVE ET DE MISE A DISPOSITION DE PERSONNEL INTERIMAIRE POUR LA SPL 
+ LE VOYAGE A NANTES"
+DESCRIPTION:Contract ends (estimate): 2028-06-28 (start + duration)\nBuyer:
+  Société publique locale Le Voyage à Nantes\, Nantes\nIncumbent: STAFFM
+ ATCH FRANCE 11\, ADECCO FRANCE\nAwarded value: EUR 1.9 M\nFramework agreem
+ ent\nAward notice: https://ted.europa.eu/en/notice/-/detail/515394-2024
+URL:https://ted.europa.eu/en/notice/-/detail/515394-2024
 END:VEVENT
 END:VCALENDAR

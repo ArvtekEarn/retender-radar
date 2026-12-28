@@ -4,59 +4,6 @@ PRODID:-//ArvtekEarn//Re-tender Radar//EN
 CALSCALE:GREGORIAN
 X-WR-CALNAME:Re-tender Radar: Transport equipment (France)
 BEGIN:VEVENT
-UID:318519-2025@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260621
-DTEND;VALUE=DATE:20260622
-SUMMARY:Watch for re-tender: Fournitures de véhicules et d'équipements po
- ur la gestion des déchets du SIDEVAM
-DESCRIPTION:Contract ends (estimate): 2026-12-21 (start + duration)\nBuyer:
-  SIDEVAM (976)\, Dzoumogné\nIncumbent: Maintenance Industrielle Mahoraise
- \nAwarded value: EUR 2.0 M\nFramework agreement\nAward notice: https://ted
- .europa.eu/en/notice/-/detail/318519-2025
-URL:https://ted.europa.eu/en/notice/-/detail/318519-2025
-END:VEVENT
-BEGIN:VEVENT
-UID:853964-2026@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260623
-DTEND;VALUE=DATE:20260624
-SUMMARY:Watch for re-tender: Achat et livraison de véhicules techniques po
- ur la CASA
-DESCRIPTION:Contract ends (estimate): 2026-12-23 (start + duration)\nBuyer:
-  Agglomération Sophia Antipolis\, Sophia Antipolis cedex\nIncumbent: IRID
- E FRANCE\, AZUR TRUCKS DISTRIBUTION\, MANJOT ENVIRONNEMENT\, AZUR LCV\, RE
- NAULT RETAIL GROUPE CANNES\nAwarded value: EUR 14 M\nFramework agreement\n
- Award notice: https://ted.europa.eu/en/notice/-/detail/853964-2026
-URL:https://ted.europa.eu/en/notice/-/detail/853964-2026
-END:VEVENT
-BEGIN:VEVENT
-UID:569263-2025@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260624
-DTEND;VALUE=DATE:20260625
-SUMMARY:Watch for re-tender: FOURNITURE ET POSE DE CLOTURES ET PORTAILS POU
- R GRAND CALAIS TERRES ET MERS
-DESCRIPTION:Contract ends (estimate): 2026-12-24 (start + duration)\nBuyer:
-  GRAND CALAIS\, TERRES ET MERS\, Calais\nIncumbent: CESBRON TP\nAwarded va
- lue: EUR 2.0 M\nFramework agreement\nAward notice: https://ted.europa.eu/e
- n/notice/-/detail/569263-2025
-URL:https://ted.europa.eu/en/notice/-/detail/569263-2025
-END:VEVENT
-BEGIN:VEVENT
-UID:425992-2025@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260625
-DTEND;VALUE=DATE:20260626
-SUMMARY:Watch for re-tender: Réfection de pontons (L/M et N/O) au Port de 
- Plaisance d'Arcachon
-DESCRIPTION:Contract ends (estimate): 2026-12-25 (start + duration)\nBuyer:
-  Port d'Arcachon\, ARCACHON Cedex\nIncumbent: METALU INDUSTRIES INTERNATIO
- NAL\nAwarded value: EUR 67 k\nAward notice: https://ted.europa.eu/en/notic
- e/-/detail/425992-2025
-URL:https://ted.europa.eu/en/notice/-/detail/425992-2025
-END:VEVENT
-BEGIN:VEVENT
 UID:873-2026@retender-radar
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20260629
@@ -1329,6 +1276,21 @@ DESCRIPTION:Contract ends (estimate): 2027-03-11 (start + duration)\nBuyer:
 URL:https://ted.europa.eu/en/notice/-/detail/199853-2026
 END:VEVENT
 BEGIN:VEVENT
+UID:897744-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20260912
+DTEND;VALUE=DATE:20260913
+SUMMARY:Watch for re-tender: Location de courte durée de véhicules techni
+ ques de différentes capacités pour la Communauté d’Agglomération Sop
+ hia Antipolis – 10 lots
+DESCRIPTION:Contract ends (estimate): 2027-03-12 (start + duration)\nBuyer:
+  Communauté d'Agglomération Sophia Antipolis\, Sophia Antipolis Cedex\nI
+ ncumbent: Expert Location Services SAS\, Service Assistance Maintenance Lo
+ cation\nAwarded value: EUR 2.8 M\nFramework agreement\nAward notice: https
+ ://ted.europa.eu/en/notice/-/detail/897744-2026
+URL:https://ted.europa.eu/en/notice/-/detail/897744-2026
+END:VEVENT
+BEGIN:VEVENT
 UID:219708-2026@retender-radar
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20260913
@@ -1550,6 +1512,19 @@ DESCRIPTION:Contract ends (estimate): 2027-03-25 (start + duration)\nBuyer:
  MAT SYSTEM\nAwarded value: EUR 287 k\nAward notice: https://ted.europa.eu/
  en/notice/-/detail/381117-2026
 URL:https://ted.europa.eu/en/notice/-/detail/381117-2026
+END:VEVENT
+BEGIN:VEVENT
+UID:904048-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20260925
+DTEND;VALUE=DATE:20260926
+SUMMARY:Watch for re-tender: ACQUISITION DE VEHICULES NEUFS ET D'OCCASION
+DESCRIPTION:Contract ends (estimate): 2027-03-25 (end date in notice)\nBuye
+ r: Ville d'Eysines\, EYSINES\nIncumbent: BPM PRO - ETOILE 33\, DEAL PRO AU
+ TOMOBILES\, SOVIA - SUD OUEST VEHICULES INDUSTRIELS AUTOMOBILES\nAwarded v
+ alue: EUR 285 k\nAward notice: https://ted.europa.eu/en/notice/-/detail/90
+ 4048-2026
+URL:https://ted.europa.eu/en/notice/-/detail/904048-2026
 END:VEVENT
 BEGIN:VEVENT
 UID:767286-2026@retender-radar
@@ -3427,6 +3402,19 @@ DESCRIPTION:Contract ends (estimate): 2027-07-31 (start + duration)\nBuyer:
 URL:https://ted.europa.eu/en/notice/-/detail/653656-2026
 END:VEVENT
 BEGIN:VEVENT
+UID:903752-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
+SUMMARY:Watch for re-tender: Fourniture de pièces détachées de véhicule
+ s légers (inférieur ou égal à 3.5 tonnes)
+DESCRIPTION:Contract ends (estimate): 2027-07-31 (start + duration)\nBuyer:
+  Conseil Départemental des Yvelines\, Versailles\nIncumbent: LOIR SAS - E
+ ts VA FIV\nAwarded value: EUR 480 k\nFramework agreement\nAward notice: ht
+ tps://ted.europa.eu/en/notice/-/detail/903752-2026
+URL:https://ted.europa.eu/en/notice/-/detail/903752-2026
+END:VEVENT
+BEGIN:VEVENT
 UID:503674-2026@retender-radar
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270201
@@ -3826,6 +3814,18 @@ DESCRIPTION:Contract ends (estimate): 2027-09-04 (start + duration)\nBuyer:
  umbent: SPHEREA TEST & SERVICES\nAwarded value: EUR 713 k\nAward notice: h
  ttps://ted.europa.eu/en/notice/-/detail/212586-2024
 URL:https://ted.europa.eu/en/notice/-/detail/212586-2024
+END:VEVENT
+BEGIN:VEVENT
+UID:896942-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270304
+DTEND;VALUE=DATE:20270305
+SUMMARY:Watch for re-tender: Acquisition d'une balayeuse de voirie neuve
+DESCRIPTION:Contract ends (estimate): 2027-09-04 (start + duration)\nBuyer:
+  Ville de Saint-Brieuc\, SAINT-BRIEUC\nIncumbent: LEMONNIER\nAwarded value
+ : EUR 219 k\nAward notice: https://ted.europa.eu/en/notice/-/detail/896942
+ -2026
+URL:https://ted.europa.eu/en/notice/-/detail/896942-2026
 END:VEVENT
 BEGIN:VEVENT
 UID:591572-2025@retender-radar
@@ -4757,6 +4757,20 @@ DESCRIPTION:Contract ends (estimate): 2027-11-10 (start + duration)\nBuyer:
 URL:https://ted.europa.eu/en/notice/-/detail/792391-2026
 END:VEVENT
 BEGIN:VEVENT
+UID:899953-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270510
+DTEND;VALUE=DATE:20270511
+SUMMARY:Watch for re-tender: ACQUISITION DE VEHICULES NEUFS POUR LES SERVIC
+ ES TECHNIQUES ET LES AUTRES SERVICES DE LA VILLE DE BAIE-MAHAULT CONSECUTI
+ VE A LA DECLARATION SANS SUITE DE L'ENSEMBLE DES LOTS
+DESCRIPTION:Contract ends (estimate): 2027-11-10 (start + duration)\nBuyer:
+  Ville de Baie-Mahault (971)\, Baie-Mahault\nIncumbent: SODIMAT\, LOCA BTP
+ \nAwarded value: EUR 275 k\nAward notice: https://ted.europa.eu/en/notice/
+ -/detail/899953-2026
+URL:https://ted.europa.eu/en/notice/-/detail/899953-2026
+END:VEVENT
+BEGIN:VEVENT
 UID:758169-2025@retender-radar
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270512
@@ -5245,6 +5259,19 @@ DESCRIPTION:Contract ends (estimate): 2027-12-15 (start + duration)\nBuyer:
 URL:https://ted.europa.eu/en/notice/-/detail/889455-2026
 END:VEVENT
 BEGIN:VEVENT
+UID:891757-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270617
+DTEND;VALUE=DATE:20270618
+SUMMARY:Watch for re-tender: Fourniture et livraison de fondants routiers d
+ estinés à l’entretien hivernal des routes gérées par la DiR NORD
+DESCRIPTION:Contract ends (estimate): 2027-12-17 (start + duration)\nBuyer:
+  Direction Interdépartementale des Routes Nord\, LILLE\nIncumbent: ROCK S
+ AS\nAwarded value: EUR 3.3 M\nFramework agreement\nAward notice: https://t
+ ed.europa.eu/en/notice/-/detail/891757-2026
+URL:https://ted.europa.eu/en/notice/-/detail/891757-2026
+END:VEVENT
+BEGIN:VEVENT
 UID:112751-2024@retender-radar
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270618
@@ -5286,6 +5313,19 @@ DESCRIPTION:Contract ends (estimate): 2027-12-18 (start + duration)\nBuyer:
 URL:https://ted.europa.eu/en/notice/-/detail/847863-2025
 END:VEVENT
 BEGIN:VEVENT
+UID:899182-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270618
+DTEND;VALUE=DATE:20270619
+SUMMARY:Watch for re-tender: Acquisition d'un camion mobile touristique pou
+ r l'Office de Tourisme du Pays de Dreux
+DESCRIPTION:Contract ends (estimate): 2027-12-18 (start + duration)\nBuyer:
+  CA du Pays de Dreux\, Dreux\nIncumbent: EUROMAG (JAUBERT GAYET)\nAwarded 
+ value: EUR 85 k\nAward notice: https://ted.europa.eu/en/notice/-/detail/89
+ 9182-2026
+URL:https://ted.europa.eu/en/notice/-/detail/899182-2026
+END:VEVENT
+BEGIN:VEVENT
 UID:411595-2024@retender-radar
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270619
@@ -5313,6 +5353,18 @@ DESCRIPTION:Contract ends (estimate): 2027-12-19 (start + duration)\nBuyer:
  ANAYI VE TICARET LIMITED SIRKETI\nAwarded value: EUR 176 k\nAward notice: 
  https://ted.europa.eu/en/notice/-/detail/48418-2026
 URL:https://ted.europa.eu/en/notice/-/detail/48418-2026
+END:VEVENT
+BEGIN:VEVENT
+UID:891424-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270621
+DTEND;VALUE=DATE:20270622
+SUMMARY:Watch for re-tender: Fourniture d'une balayeuse de piste automotric
+ e
+DESCRIPTION:Contract ends (estimate): 2027-12-21 (start + duration)\nBuyer:
+  SAC-SPM\, Saint Pierre\nIncumbent: Louis HARDY SAS\nAwarded value: EUR 66
+ 5 k\nAward notice: https://ted.europa.eu/en/notice/-/detail/891424-2026
+URL:https://ted.europa.eu/en/notice/-/detail/891424-2026
 END:VEVENT
 BEGIN:VEVENT
 UID:31247-2026@retender-radar
@@ -7018,5 +7070,58 @@ DESCRIPTION:Contract ends (estimate): 2028-06-13 (start + duration (unit gu
  HE COMTE SIGNAUX\, SODILOR\nAwarded value: EUR 2.6 M\nFramework agreement\
  nAward notice: https://ted.europa.eu/en/notice/-/detail/370630-2024
 URL:https://ted.europa.eu/en/notice/-/detail/370630-2024
+END:VEVENT
+BEGIN:VEVENT
+UID:470481-2025@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20271223
+DTEND;VALUE=DATE:20271224
+SUMMARY:Watch for re-tender: Location d'engins mécaniques de chantier - Lo
+ ts 1 et 2
+DESCRIPTION:Contract ends (estimate): 2028-06-23 (start + duration)\nBuyer:
+  Département de l'Eure\, ÉVREUX\nIncumbent: SAS CIMME MANUTENTION\, M-LO
+ C\nAwarded value: EUR 127 k\nAward notice: https://ted.europa.eu/en/notice
+ /-/detail/470481-2025
+URL:https://ted.europa.eu/en/notice/-/detail/470481-2025
+END:VEVENT
+BEGIN:VEVENT
+UID:404214-2024@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20271225
+DTEND;VALUE=DATE:20271226
+SUMMARY:Watch for re-tender: Accord cadre de fournitures de bacs de collect
+ e
+DESCRIPTION:Contract ends (estimate): 2028-06-25 (start + duration)\nBuyer:
+  Communauté de Communes de la Castagniccia Casinca\, VESCOVATO\nIncumbent
+ : FM DEVELOPPEMENT\nAwarded value: EUR 600 k\nFramework agreement\nAward n
+ otice: https://ted.europa.eu/en/notice/-/detail/404214-2024
+URL:https://ted.europa.eu/en/notice/-/detail/404214-2024
+END:VEVENT
+BEGIN:VEVENT
+UID:425823-2025@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20271225
+DTEND;VALUE=DATE:20271226
+SUMMARY:Watch for re-tender: Fourniture de pièces détachées et accessoir
+ es de deux roues motorisés
+DESCRIPTION:Contract ends (estimate): 2028-06-25 (start + duration)\nBuyer:
+  VILLE DE PARIS - DFA - SDA\, Paris\nIncumbent: YAMAHA MOTOR EUROPE NV\nAw
+ arded value: EUR 150 k\nFramework agreement\nAward notice: https://ted.eur
+ opa.eu/en/notice/-/detail/425823-2025
+URL:https://ted.europa.eu/en/notice/-/detail/425823-2025
+END:VEVENT
+BEGIN:VEVENT
+UID:463881-2024@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20271226
+DTEND;VALUE=DATE:20271227
+SUMMARY:Watch for re-tender: Fourniture de pneumatiques et prestations de s
+ ervices annexes pour les besoins du Service Départemental d'Incendie et d
+ e Secours du Morbihan.
+DESCRIPTION:Contract ends (estimate): 2028-06-26 (start + duration (unit gu
+ essed))\nBuyer: SDIS 56\, Vannes\nIncumbent: SAS AURAY PNEUMATIQUES\nAward
+ ed value: EUR 600 k\nFramework agreement\nAward notice: https://ted.europa
+ .eu/en/notice/-/detail/463881-2024
+URL:https://ted.europa.eu/en/notice/-/detail/463881-2024
 END:VEVENT
 END:VCALENDAR

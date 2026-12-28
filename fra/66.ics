@@ -4,32 +4,6 @@ PRODID:-//ArvtekEarn//Re-tender Radar//EN
 CALSCALE:GREGORIAN
 X-WR-CALNAME:Re-tender Radar: Financial and insurance services (France)
 BEGIN:VEVENT
-UID:864942-2025@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260622
-DTEND;VALUE=DATE:20260623
-SUMMARY:Watch for re-tender: Acquisition de titres-restaurant 100% dématé
- rialisés pour les agents du Département de la Côte-d'Or
-DESCRIPTION:Contract ends (estimate): 2026-12-22 (start + duration)\nBuyer:
-  Conseil Départemental de Côte d'Or (21)\, Dijon Cedex\nIncumbent: Pluxe
- e France\nAwarded value: EUR 14 M\nFramework agreement\nAward notice: http
- s://ted.europa.eu/en/notice/-/detail/864942-2025
-URL:https://ted.europa.eu/en/notice/-/detail/864942-2025
-END:VEVENT
-BEGIN:VEVENT
-UID:94408-2026@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260623
-DTEND;VALUE=DATE:20260624
-SUMMARY:Watch for re-tender: Accord-cadre à bons de commande pour la fourn
- iture\, la gestion et la livraison de titres-restaurants
-DESCRIPTION:Contract ends (estimate): 2026-12-23 (start + duration)\nBuyer:
-  Commune de Cambo-les-Bains\, CAMBO LES BAINS\nIncumbent: LUNCHR / SWILE\n
- Awarded value: EUR 214 k\nFramework agreement\nAward notice: https://ted.e
- uropa.eu/en/notice/-/detail/94408-2026
-URL:https://ted.europa.eu/en/notice/-/detail/94408-2026
-END:VEVENT
-BEGIN:VEVENT
 UID:77856-2026@retender-radar
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20260629
@@ -2269,6 +2243,18 @@ DESCRIPTION:Contract ends (estimate): 2027-11-06 (start + duration)\nBuyer:
 URL:https://ted.europa.eu/en/notice/-/detail/779383-2025
 END:VEVENT
 BEGIN:VEVENT
+UID:901893-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270510
+DTEND;VALUE=DATE:20270511
+SUMMARY:Watch for re-tender: EMISSION\, FOURNITURE ET LIVRAISON DE TITRES R
+ ESTAURANT POUR LE SDIS DU CALVADOS
+DESCRIPTION:Contract ends (estimate): 2027-11-10 (start + duration)\nBuyer:
+  SDIS 14\, CAEN\nIncumbent: SWILE\nAwarded value: EUR 1.2 M\nFramework agr
+ eement\nAward notice: https://ted.europa.eu/en/notice/-/detail/901893-2026
+URL:https://ted.europa.eu/en/notice/-/detail/901893-2026
+END:VEVENT
+BEGIN:VEVENT
 UID:439747-2024@retender-radar
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270518
@@ -2502,6 +2488,18 @@ DESCRIPTION:Contract ends (estimate): 2027-12-11 (start + duration)\nBuyer:
 URL:https://ted.europa.eu/en/notice/-/detail/84106-2024
 END:VEVENT
 BEGIN:VEVENT
+UID:904679-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270611
+DTEND;VALUE=DATE:20270612
+SUMMARY:Watch for re-tender: Assurance des prestations statutaires-.
+DESCRIPTION:Contract ends (estimate): 2027-12-11 (start + duration)\nBuyer:
+  Commune de Villers-Cotterets\, VILLERS-COTTERETS\nIncumbent: SOFAXIS\nAwa
+ rded value: EUR 760 k\nFramework agreement\nAward notice: https://ted.euro
+ pa.eu/en/notice/-/detail/904679-2026
+URL:https://ted.europa.eu/en/notice/-/detail/904679-2026
+END:VEVENT
+BEGIN:VEVENT
 UID:717605-2026@retender-radar
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270615
@@ -2512,6 +2510,19 @@ DESCRIPTION:Contract ends (estimate): 2027-12-15 (start + duration)\nBuyer:
  EUR 900 k\nFramework agreement\nAward notice: https://ted.europa.eu/en/not
  ice/-/detail/717605-2026
 URL:https://ted.europa.eu/en/notice/-/detail/717605-2026
+END:VEVENT
+BEGIN:VEVENT
+UID:893109-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270617
+DTEND;VALUE=DATE:20270618
+SUMMARY:Watch for re-tender: Fourniture de cartes achat et de prestations a
+ ssociées pour les agents de l'Anact.
+DESCRIPTION:Contract ends (estimate): 2027-12-17 (start + duration)\nBuyer:
+  Anact\, Lyon cedex 06\nIncumbent: MOONGROUP\nAwarded value: EUR 500 k\nFr
+ amework agreement\nAward notice: https://ted.europa.eu/en/notice/-/detail/
+ 893109-2026
+URL:https://ted.europa.eu/en/notice/-/detail/893109-2026
 END:VEVENT
 BEGIN:VEVENT
 UID:792575-2024@retender-radar
@@ -2528,6 +2539,20 @@ DESCRIPTION:Contract ends (estimate): 2027-12-18 (start + duration)\nBuyer:
 URL:https://ted.europa.eu/en/notice/-/detail/792575-2024
 END:VEVENT
 BEGIN:VEVENT
+UID:892188-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270618
+DTEND;VALUE=DATE:20270619
+SUMMARY:Watch for re-tender: Assurance statutaire destiné à garantir tout
+  ou partie des risques financiers supportés par la collectivité au titre
+  des obligations statutaires applicables aux agents de la colle
+DESCRIPTION:Contract ends (estimate): 2027-12-18 (start + duration)\nBuyer:
+  Atlantic'eau\, NANTES Cedex 4\nIncumbent: GOUPAMA RENNES\, CIGAC\nAwarded
+  value: EUR 160 k\nAward notice: https://ted.europa.eu/en/notice/-/detail/
+ 892188-2026
+URL:https://ted.europa.eu/en/notice/-/detail/892188-2026
+END:VEVENT
+BEGIN:VEVENT
 UID:787594-2024@retender-radar
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270619
@@ -2539,6 +2564,19 @@ DESCRIPTION:Contract ends (estimate): 2027-12-19 (start + duration (unit gu
  ded value: EUR 154 k\nAward notice: https://ted.europa.eu/en/notice/-/deta
  il/787594-2024
 URL:https://ted.europa.eu/en/notice/-/detail/787594-2024
+END:VEVENT
+BEGIN:VEVENT
+UID:897207-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270620
+DTEND;VALUE=DATE:20270621
+SUMMARY:Watch for re-tender: Marché d'émission\, fourniture\, livraison e
+ t suivi de gestion de titres restaurant pour le personnel de l'ANGDM
+DESCRIPTION:Contract ends (estimate): 2027-12-20 (end date in notice)\nBuye
+ r: ANGDM\, PARIS 19EME ARRONDISSEMENT\nIncumbent: PLUXEE FRANCE\nAwarded v
+ alue: EUR 1.4 M\nFramework agreement\nAward notice: https://ted.europa.eu/
+ en/notice/-/detail/897207-2026
+URL:https://ted.europa.eu/en/notice/-/detail/897207-2026
 END:VEVENT
 BEGIN:VEVENT
 UID:769172-2026@retender-radar
@@ -2553,6 +2591,32 @@ DESCRIPTION:Contract ends (estimate): 2027-12-21 (start + duration)\nBuyer:
  \nAwarded value: EUR 31 M\nFramework agreement\nAward notice: https://ted.
  europa.eu/en/notice/-/detail/769172-2026
 URL:https://ted.europa.eu/en/notice/-/detail/769172-2026
+END:VEVENT
+BEGIN:VEVENT
+UID:892821-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270621
+DTEND;VALUE=DATE:20270622
+SUMMARY:Watch for re-tender: Prestation d'Assurances Responsabilité Civile
+  Hospitalière et Protection Juridique du CH de RIOM
+DESCRIPTION:Contract ends (estimate): 2027-12-21 (start + duration)\nBuyer:
+  CHU de Clermont-Ferrand\, Clermont-Ferrand\nIncumbent: RELYENS MUTUAL INS
+ URANCE\nAwarded value: EUR 857 k\nAward notice: https://ted.europa.eu/en/n
+ otice/-/detail/892821-2026
+URL:https://ted.europa.eu/en/notice/-/detail/892821-2026
+END:VEVENT
+BEGIN:VEVENT
+UID:894114-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270621
+DTEND;VALUE=DATE:20270622
+SUMMARY:Watch for re-tender: Prêts bonifiés au profit des personnels de l
+ 'Institut Mines-Télécom
+DESCRIPTION:Contract ends (estimate): 2027-12-21 (start + duration)\nBuyer:
+  Institut Mines-Telecom\, Palaiseau\nIncumbent: CRESERFI\, Banque Françai
+ se Mutualiste\nAwarded value: EUR 128 k\nFramework agreement\nAward notice
+ : https://ted.europa.eu/en/notice/-/detail/894114-2026
+URL:https://ted.europa.eu/en/notice/-/detail/894114-2026
 END:VEVENT
 BEGIN:VEVENT
 UID:33913-2025@retender-radar
@@ -4166,6 +4230,20 @@ DESCRIPTION:Contract ends (estimate): 2028-01-01 (start + duration)\nBuyer:
 URL:https://ted.europa.eu/en/notice/-/detail/886881-2026
 END:VEVENT
 BEGIN:VEVENT
+UID:898591-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270701
+DTEND;VALUE=DATE:20270702
+SUMMARY:Watch for re-tender: Prestation assurance pour les besoins de la Vi
+ lle d'Ajaccio &amp\;quot\;responsabilité civile et risques annexes&amp\;q
+ uot\;
+DESCRIPTION:Contract ends (estimate): 2028-01-01 (start + duration)\nBuyer:
+  Ville d'Ajaccio\, Ajaccio\nIncumbent: SMACL ASSURANCES\nAwarded value: EU
+ R 172 k\nAward notice: https://ted.europa.eu/en/notice/-/detail/898591-202
+ 6
+URL:https://ted.europa.eu/en/notice/-/detail/898591-2026
+END:VEVENT
+BEGIN:VEVENT
 UID:95389-2024@retender-radar
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270701
@@ -4795,5 +4873,32 @@ DESCRIPTION:Contract ends (estimate): 2028-06-21 (start + duration)\nBuyer:
   SWILE\nAwarded value: EUR 600 k\nFramework agreement\nAward notice: https
  ://ted.europa.eu/en/notice/-/detail/409298-2024
 URL:https://ted.europa.eu/en/notice/-/detail/409298-2024
+END:VEVENT
+BEGIN:VEVENT
+UID:443369-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20271222
+DTEND;VALUE=DATE:20271223
+SUMMARY:Watch for re-tender: Assurance Dommages Ouvrage (DO) /Constructeur 
+ Non Réalisateur (CNR) pour les opérations d’un montant inférieur à 1
+ 8 000 000 € TTC
+DESCRIPTION:Contract ends (estimate): 2028-06-22 (start + duration)\nBuyer:
+  Conseil Départemental des Bouches du Rhône\, Marseille\nIncumbent: SMAB
+ TP\nAwarded value: EUR 1.0 M\nFramework agreement\nAward notice: https://t
+ ed.europa.eu/en/notice/-/detail/443369-2026
+URL:https://ted.europa.eu/en/notice/-/detail/443369-2026
+END:VEVENT
+BEGIN:VEVENT
+UID:464895-2024@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20271227
+DTEND;VALUE=DATE:20271228
+SUMMARY:Watch for re-tender: Fourniture et Livraison de Titres Restaurants 
+ pour les Agents de la Communauté de Communes Des Savanes
+DESCRIPTION:Contract ends (estimate): 2028-06-27 (start + duration)\nBuyer:
+  Communauté des communes des Savanes (973)\, Kourou\nIncumbent: UP COOP\n
+ Awarded value: EUR 620 k\nFramework agreement\nAward notice: https://ted.e
+ uropa.eu/en/notice/-/detail/464895-2024
+URL:https://ted.europa.eu/en/notice/-/detail/464895-2024
 END:VEVENT
 END:VCALENDAR

@@ -843,4 +843,17 @@ DESCRIPTION:Contract ends (estimate): 2028-06-15 (end date in notice)\nBuye
  642521-2026
 URL:https://ted.europa.eu/en/notice/-/detail/642521-2026
 END:VEVENT
+BEGIN:VEVENT
+UID:439984-2024@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20271225
+DTEND;VALUE=DATE:20271226
+SUMMARY:Watch for re-tender: Omgevingsmanagement
+DESCRIPTION:Contract ends (estimate): 2028-06-25 (start + duration)\nBuyer:
+  gemeente Westland\, Naaldwijk\nIncumbent: HaskoningDHV Nederland B.V.\, D
+ e Omgevingsmanager B.V.\, Gebiedsmanagers B.V.\, Bureau Buhrs B.V.\nAwarde
+ d value: EUR 6.3 M\nFramework agreement\nAward notice: https://ted.europa.
+ eu/en/notice/-/detail/439984-2024
+URL:https://ted.europa.eu/en/notice/-/detail/439984-2024
+END:VEVENT
 END:VCALENDAR

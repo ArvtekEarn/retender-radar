@@ -5,20 +5,6 @@ CALSCALE:GREGORIAN
 X-WR-CALNAME:Re-tender Radar: Medical equipment and pharmaceuticals (Belgiu
  m)
 BEGIN:VEVENT
-UID:445248-2026@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260625
-DTEND;VALUE=DATE:20260626
-SUMMARY:Watch for re-tender: Fourniture\, installation et maintenance d'une
-  IRM 3T pour le service d'imagerie médicale des cliniques universitaires 
- saint-Luc
-DESCRIPTION:Contract ends (estimate): 2026-12-25 (start + duration)\nBuyer:
-  Cliniques universitaires Saint Luc\, Bruxelles\nIncumbent: SIEMENS HEALTH
- CARE\nAwarded value: EUR 2.3 M\nAward notice: https://ted.europa.eu/en/not
- ice/-/detail/445248-2026
-URL:https://ted.europa.eu/en/notice/-/detail/445248-2026
-END:VEVENT
-BEGIN:VEVENT
 UID:20361-2026@retender-radar
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20260701
@@ -322,6 +308,19 @@ DESCRIPTION:Contract ends (estimate): 2027-02-26 (start + duration)\nBuyer:
   Universiteit Gent\, Gent\nIncumbent: Cortest UK\nAwarded value: EUR 371 k
  \nAward notice: https://ted.europa.eu/en/notice/-/detail/673427-2026
 URL:https://ted.europa.eu/en/notice/-/detail/673427-2026
+END:VEVENT
+BEGIN:VEVENT
+UID:898141-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20260826
+DTEND;VALUE=DATE:20260827
+SUMMARY:Watch for re-tender: Fourniture de produits de biologie moléculair
+ e\, kits d'extraction/purification ADN (lot 2)
+DESCRIPTION:Contract ends (estimate): 2027-02-26 (end date in notice)\nBuye
+ r: Université de Liège\, Liège\nIncumbent: FISHER SCIENTIFIC srl\nAward
+ ed value: EUR 439 k\nFramework agreement\nAward notice: https://ted.europa
+ .eu/en/notice/-/detail/898141-2026
+URL:https://ted.europa.eu/en/notice/-/detail/898141-2026
 END:VEVENT
 BEGIN:VEVENT
 UID:219863-2026@retender-radar
@@ -2355,5 +2354,31 @@ DESCRIPTION:Contract ends (estimate): 2028-06-19 (start + duration (unit gu
  nFramework agreement\nAward notice: https://ted.europa.eu/en/notice/-/deta
  il/384781-2024
 URL:https://ted.europa.eu/en/notice/-/detail/384781-2024
+END:VEVENT
+BEGIN:VEVENT
+UID:397203-2024@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20271226
+DTEND;VALUE=DATE:20271227
+SUMMARY:Watch for re-tender: Spécialités pharmaceutiques à base d'inflix
+ imab IV
+DESCRIPTION:Contract ends (estimate): 2028-06-26 (start + duration (unit gu
+ essed))\nBuyer: Association iris-Achats\, Saint-Gilles\\Sint-Gillis\nIncum
+ bent: Biogen NV/SA\nAwarded value: EUR 2.1 M\nAward notice: https://ted.eu
+ ropa.eu/en/notice/-/detail/397203-2024
+URL:https://ted.europa.eu/en/notice/-/detail/397203-2024
+END:VEVENT
+BEGIN:VEVENT
+UID:90907-2025@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20271228
+DTEND;VALUE=DATE:20271229
+SUMMARY:Watch for re-tender: Fournitures de seringues NACL\, d’aiguilles 
+ pour stylos insuline et seringues insuline
+DESCRIPTION:Contract ends (estimate): 2028-06-28 (start + duration)\nBuyer:
+  MercurHosp ASBL\, Erpent\nIncumbent: Balmung Medical Handel GmbH\, GD Med
+ ical Belgium B.V.\, Medeco NV\nAwarded value: EUR 784 k\nAward notice: htt
+ ps://ted.europa.eu/en/notice/-/detail/90907-2025
+URL:https://ted.europa.eu/en/notice/-/detail/90907-2025
 END:VEVENT
 END:VCALENDAR

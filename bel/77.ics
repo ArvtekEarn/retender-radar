@@ -5,18 +5,6 @@ CALSCALE:GREGORIAN
 X-WR-CALNAME:Re-tender Radar: Agricultural\, forestry\, horticultural servi
  ces (Belgium)
 BEGIN:VEVENT
-UID:354475-2026@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260625
-DTEND;VALUE=DATE:20260626
-SUMMARY:Watch for re-tender: Groenonderhoud 2026 in 5 percelen
-DESCRIPTION:Contract ends (estimate): 2026-12-25 (end date in notice)\nBuye
- r: Gemeente Assenede\, Assenede\nIncumbent: Dolmans Landscaping Brabant B.
- V.\, WERKERS in aanneming\, J. VAN LEUGENHAEGE\nAwarded value: EUR 867 k\n
- Award notice: https://ted.europa.eu/en/notice/-/detail/354475-2026
-URL:https://ted.europa.eu/en/notice/-/detail/354475-2026
-END:VEVENT
-BEGIN:VEVENT
 UID:133847-2025@retender-radar
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20260701
@@ -398,6 +386,19 @@ DESCRIPTION:Contract ends (estimate): 2027-04-30 (end date in notice)\nBuye
  R 828 k\nAward notice: https://ted.europa.eu/en/notice/-/detail/549179-202
  6
 URL:https://ted.europa.eu/en/notice/-/detail/549179-2026
+END:VEVENT
+BEGIN:VEVENT
+UID:895058-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20261030
+DTEND;VALUE=DATE:20261031
+SUMMARY:Watch for re-tender: Leveren en plaatsen van een begrazingsraster i
+ n het Pijnven (Nationaal Park Bosland)
+DESCRIPTION:Contract ends (estimate): 2027-04-30 (end date in notice)\nBuye
+ r: Agentschap voor Natuur en Bos\, Brussel\nIncumbent: HEYLEN NATUUR- & GR
+ OENBEDRIJF\nAwarded value: EUR 226 k\nAward notice: https://ted.europa.eu/
+ en/notice/-/detail/895058-2026
+URL:https://ted.europa.eu/en/notice/-/detail/895058-2026
 END:VEVENT
 BEGIN:VEVENT
 UID:315620-2026@retender-radar
@@ -895,6 +896,17 @@ DESCRIPTION:Contract ends (estimate): 2027-12-10 (start + duration)\nBuyer:
   3.2 M\nFramework agreement\nAward notice: https://ted.europa.eu/en/notice
  /-/detail/873225-2026
 URL:https://ted.europa.eu/en/notice/-/detail/873225-2026
+END:VEVENT
+BEGIN:VEVENT
+UID:902312-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270626
+DTEND;VALUE=DATE:20270627
+SUMMARY:Watch for re-tender: TD. Onderhoud openbaar groen 2026-2029
+DESCRIPTION:Contract ends (estimate): 2027-12-26 (end date in notice)\nBuye
+ r: Stad Blankenberge\, Blankenberge\nIncumbent: DEMGRO\nAwarded value: EUR
+  658 k\nAward notice: https://ted.europa.eu/en/notice/-/detail/902312-2026
+URL:https://ted.europa.eu/en/notice/-/detail/902312-2026
 END:VEVENT
 BEGIN:VEVENT
 UID:564025-2025@retender-radar

@@ -903,6 +903,19 @@ DESCRIPTION:Contract ends (estimate): 2028-01-01 (end date in notice)\nBuye
 URL:https://ted.europa.eu/en/notice/-/detail/549636-2024
 END:VEVENT
 BEGIN:VEVENT
+UID:903570-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270701
+DTEND;VALUE=DATE:20270702
+SUMMARY:Watch for re-tender: Overbruggingsovereenkomst levering aardgas WBD
+  (na faillissement TWEE30)
+DESCRIPTION:Contract ends (estimate): 2028-01-01 (end date in notice)\nBuye
+ r: Waterschap Brabantse Delta / Waterschap De Dommel\, Breda / Boxtel\nInc
+ umbent: Greenchoice Zakelijk N.V.\nAwarded value: EUR 411 k\nAward notice:
+  https://ted.europa.eu/en/notice/-/detail/903570-2026
+URL:https://ted.europa.eu/en/notice/-/detail/903570-2026
+END:VEVENT
+BEGIN:VEVENT
 UID:75344-2024@retender-radar
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270731
@@ -1094,5 +1107,18 @@ DESCRIPTION:Contract ends (estimate): 2028-06-08 (start + duration)\nBuyer:
  ed value: EUR 300 k\nFramework agreement\nAward notice: https://ted.europa
  .eu/en/notice/-/detail/397943-2026
 URL:https://ted.europa.eu/en/notice/-/detail/397943-2026
+END:VEVENT
+BEGIN:VEVENT
+UID:500143-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20271225
+DTEND;VALUE=DATE:20271226
+SUMMARY:Watch for re-tender: Europose aanbesteding gas en stroom - GGD regi
+ o Utrecht
+DESCRIPTION:Contract ends (estimate): 2028-06-25 (start + duration)\nBuyer:
+  GGD regio Utrecht\, ZEIST\nIncumbent: VanHelder B.V.\nAwarded value: EUR 
+ 800 k\nFramework agreement\nAward notice: https://ted.europa.eu/en/notice/
+ -/detail/500143-2026
+URL:https://ted.europa.eu/en/notice/-/detail/500143-2026
 END:VEVENT
 END:VCALENDAR

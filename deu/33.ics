@@ -5,50 +5,6 @@ CALSCALE:GREGORIAN
 X-WR-CALNAME:Re-tender Radar: Medical equipment and pharmaceuticals (German
  y)
 BEGIN:VEVENT
-UID:52610-2026@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260623
-DTEND;VALUE=DATE:20260624
-SUMMARY:Watch for re-tender: NEO-MRT
-DESCRIPTION:Contract ends (estimate): 2026-12-23 (start + duration)\nBuyer:
-  Klinikum Oldenburg\, Oldenburg\nIncumbent: Neoscan Solutions GmbH\nAwarde
- d value: EUR 1.0 M\nAward notice: https://ted.europa.eu/en/notice/-/detail
- /52610-2026
-URL:https://ted.europa.eu/en/notice/-/detail/52610-2026
-END:VEVENT
-BEGIN:VEVENT
-UID:583052-2024@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260625
-DTEND;VALUE=DATE:20260626
-SUMMARY:Watch for re-tender: Implantate Traumatologie
-DESCRIPTION:Contract ends (estimate): 2026-12-25 (start + duration)\nBuyer:
-  EK-UNICO GmbH / ANregiomed gKU AöR / Robert-Koch-Krankenhaus Apolda GmbH
-  / Klinikum der Universität München AöR / Apotheke - Städtisches Klini
- kum Braunschweig / Naemi-Wilke-Stift Guben / Universitätsklinikum Erlange
- n / Märkische Kliniken GmbH / Thüringen-Kliniken Georgius Agricola GmbH 
- / Evangelisches Klinikum Niederrhein gGmbH / Klinikum und Seniorenzentrum 
- Itzehoe / Klinikum Darmstadt GmbH / Carl-Thiem-Klinikum Cottbus / Städtis
- ches Klinikum Dresden / Gesundheit Nord gGmbH Klinikverbund Bremen / Unive
- rsitätsmedizin der Johannes Gutenberg-Universität Mainz / Universitätsk
- linikum des Saarlandes AöR / Universitätsklinikum Ulm AöR / Universitä
- tsklinikum Carl Gustav Carus Dresden / Universitätsklinikum Bonn AöR / U
- niversitätsklinikum Tübingen AöR / Universitätsklinikum Aachen AöR / 
- Universitätsklinikum Düsseldorf AöR / Universitätsklinikum Köln AöR 
- / Universitätsklinikum Essen AöR / Universitätsklinikum Heidelberg AöR
-  / Universitätsklinikum Freiburg AöR / Universitätsklinikum Frankfurt A
- öR\, Münster / Ansbach / Apolda / München / Braunschweig / Guben / Erla
- ngen / Lüdenscheid / Saalfeld/Saale / Duisburg / Itzehoe / Darmstadt / Co
- ttbus / Dresden / Bremen / Mainz / Homburg / Ulm / Dresden / Bonn / Tübin
- gen / Aachen / Düsseldorf / Köln / Essen / Heidlberg / Freiburg / Frankf
- urt am Main\nIncumbent: aap Implantate AG\, Arthrex GmbH\, Marquard Axomed
-  GmbH\, Innovations-Medical GmbH\, Medartis GmbH\, Smith & Nephew GmbH\, S
- tryker GmbH & Co. KG\, Zimmer Biomet Deutschland GmbH\, Medicon eG\nFramew
- ork agreement\nAward notice: https://ted.europa.eu/en/notice/-/detail/5830
- 52-2024
-URL:https://ted.europa.eu/en/notice/-/detail/583052-2024
-END:VEVENT
-BEGIN:VEVENT
 UID:437621-2026@retender-radar
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20260630
@@ -1470,6 +1426,17 @@ DESCRIPTION:Contract ends (estimate): 2027-02-26 (end date in notice)\nBuye
  r: Universitätsklinikum Düsseldorf\, Düsseldorf\nIncumbent: not publish
  ed\nAward notice: https://ted.europa.eu/en/notice/-/detail/804628-2026
 URL:https://ted.europa.eu/en/notice/-/detail/804628-2026
+END:VEVENT
+BEGIN:VEVENT
+UID:891212-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20260826
+DTEND;VALUE=DATE:20260827
+SUMMARY:Watch for re-tender: Medizinische Geräte 2 - Neubau CARDDIAB
+DESCRIPTION:Contract ends (estimate): 2027-02-26 (end date in notice)\nBuye
+ r: Universitätsklinikum Düsseldorf\, Düsseldorf\nIncumbent: not publish
+ ed\nAward notice: https://ted.europa.eu/en/notice/-/detail/891212-2026
+URL:https://ted.europa.eu/en/notice/-/detail/891212-2026
 END:VEVENT
 BEGIN:VEVENT
 UID:247595-2025@retender-radar
@@ -3001,6 +2968,30 @@ DESCRIPTION:Contract ends (estimate): 2027-06-17 (start + duration)\nBuyer:
   Labs GmbH\nFramework agreement\nAward notice: https://ted.europa.eu/en/no
  tice/-/detail/467735-2025
 URL:https://ted.europa.eu/en/notice/-/detail/467735-2025
+END:VEVENT
+BEGIN:VEVENT
+UID:893397-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20261217
+DTEND;VALUE=DATE:20261218
+SUMMARY:Watch for re-tender: Reinigungs- und Desinfektionsautomaten
+DESCRIPTION:Contract ends (estimate): 2027-06-17 (start + duration)\nBuyer:
+  Universitätsklinikum Jena\, Jena\nIncumbent: SteelcoBelimed GmbH\nAward 
+ notice: https://ted.europa.eu/en/notice/-/detail/893397-2026
+URL:https://ted.europa.eu/en/notice/-/detail/893397-2026
+END:VEVENT
+BEGIN:VEVENT
+UID:890812-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20261221
+DTEND;VALUE=DATE:20261222
+SUMMARY:Watch for re-tender: DFG Großgerät Koordinatenmessgerät mit Tomo
+ grafieeinrichtung - Mikrofocus- Computertomograf
+DESCRIPTION:Contract ends (estimate): 2027-06-21 (start + duration)\nBuyer:
+  Rheinland-Pfälzische Technische Universität Kaiserslautern-Landau\, Kai
+ serslautern\nIncumbent: diondo GmbH\nAwarded value: EUR 510 k\nAward notic
+ e: https://ted.europa.eu/en/notice/-/detail/890812-2026
+URL:https://ted.europa.eu/en/notice/-/detail/890812-2026
 END:VEVENT
 BEGIN:VEVENT
 UID:436836-2026@retender-radar
@@ -4878,6 +4869,42 @@ DESCRIPTION:Contract ends (estimate): 2027-12-11 (start + duration)\nBuyer:
 URL:https://ted.europa.eu/en/notice/-/detail/888606-2026
 END:VEVENT
 BEGIN:VEVENT
+UID:890072-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270611
+DTEND;VALUE=DATE:20270612
+SUMMARY:Watch for re-tender: Lieferung von Padcev
+DESCRIPTION:Contract ends (estimate): 2027-12-11 (start + duration)\nBuyer:
+  clinicpartner eG\, Gelsenkirchen\nIncumbent: Astellas Pharma GmbH\nAwarde
+ d value: EUR 1\nFramework agreement\nAward notice: https://ted.europa.eu/e
+ n/notice/-/detail/890072-2026
+URL:https://ted.europa.eu/en/notice/-/detail/890072-2026
+END:VEVENT
+BEGIN:VEVENT
+UID:892699-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270611
+DTEND;VALUE=DATE:20270612
+SUMMARY:Watch for re-tender: Lieferung von Enhertu
+DESCRIPTION:Contract ends (estimate): 2027-12-11 (start + duration)\nBuyer:
+  clinicpartner eG\, Gelsenkirchen\nIncumbent: Daiichi Sankyo Deutschland G
+ mbH\nAwarded value: EUR 1\nFramework agreement\nAward notice: https://ted.
+ europa.eu/en/notice/-/detail/892699-2026
+URL:https://ted.europa.eu/en/notice/-/detail/892699-2026
+END:VEVENT
+BEGIN:VEVENT
+UID:894020-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270611
+DTEND;VALUE=DATE:20270612
+SUMMARY:Watch for re-tender: Lieferung von VYLOY
+DESCRIPTION:Contract ends (estimate): 2027-12-11 (start + duration)\nBuyer:
+  clinicpartner eG\, Gelsenkirchen\nIncumbent: Astellas Pharma GmbH\nAwarde
+ d value: EUR 1\nFramework agreement\nAward notice: https://ted.europa.eu/e
+ n/notice/-/detail/894020-2026
+URL:https://ted.europa.eu/en/notice/-/detail/894020-2026
+END:VEVENT
+BEGIN:VEVENT
 UID:628961-2024@retender-radar
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270612
@@ -4916,6 +4943,18 @@ DESCRIPTION:Contract ends (estimate): 2027-12-12 (start + duration)\nBuyer:
 URL:https://ted.europa.eu/en/notice/-/detail/845039-2025
 END:VEVENT
 BEGIN:VEVENT
+UID:893985-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270614
+DTEND;VALUE=DATE:20270615
+SUMMARY:Watch for re-tender: Lieferung von Keytruda
+DESCRIPTION:Contract ends (estimate): 2027-12-14 (start + duration)\nBuyer:
+  clinicpartner eG\, Gelsenkirchen\nIncumbent: MSD Sharp & Dohme GmbH\nAwar
+ ded value: EUR 1\nFramework agreement\nAward notice: https://ted.europa.eu
+ /en/notice/-/detail/893985-2026
+URL:https://ted.europa.eu/en/notice/-/detail/893985-2026
+END:VEVENT
+BEGIN:VEVENT
 UID:99956-2024@retender-radar
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270614
@@ -4927,6 +4966,30 @@ DESCRIPTION:Contract ends (estimate): 2027-12-14 (end date in notice)\nBuye
  lished\nFramework agreement\nAward notice: https://ted.europa.eu/en/notice
  /-/detail/99956-2024
 URL:https://ted.europa.eu/en/notice/-/detail/99956-2024
+END:VEVENT
+BEGIN:VEVENT
+UID:893516-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270615
+DTEND;VALUE=DATE:20270616
+SUMMARY:Watch for re-tender: Lieferung von Yervoy
+DESCRIPTION:Contract ends (estimate): 2027-12-15 (start + duration)\nBuyer:
+  clinicpartner eG\, Gelsenkirchen\nIncumbent: Bristol-Myers Squibb GmbH & 
+ Co. KGaA\nAwarded value: EUR 1\nFramework agreement\nAward notice: https:/
+ /ted.europa.eu/en/notice/-/detail/893516-2026
+URL:https://ted.europa.eu/en/notice/-/detail/893516-2026
+END:VEVENT
+BEGIN:VEVENT
+UID:894274-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270615
+DTEND;VALUE=DATE:20270616
+SUMMARY:Watch for re-tender: Lieferung von Opdivo
+DESCRIPTION:Contract ends (estimate): 2027-12-15 (start + duration)\nBuyer:
+  clinicpartner eG\, Gelsenkirchen\nIncumbent: Bristol-Myers Squibb GmbH & 
+ Co. KGaA\nAwarded value: EUR 1\nFramework agreement\nAward notice: https:/
+ /ted.europa.eu/en/notice/-/detail/894274-2026
+URL:https://ted.europa.eu/en/notice/-/detail/894274-2026
 END:VEVENT
 BEGIN:VEVENT
 UID:33868-2025@retender-radar
@@ -4951,6 +5014,30 @@ DESCRIPTION:Contract ends (estimate): 2027-12-16 (start + duration)\nBuyer:
  B Service GmbH\, hestomed+helbig\nAwarded value: EUR 1.1 M\nFramework agre
  ement\nAward notice: https://ted.europa.eu/en/notice/-/detail/770312-2024
 URL:https://ted.europa.eu/en/notice/-/detail/770312-2024
+END:VEVENT
+BEGIN:VEVENT
+UID:893122-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270618
+DTEND;VALUE=DATE:20270619
+SUMMARY:Watch for re-tender: Lieferung von Polivy
+DESCRIPTION:Contract ends (estimate): 2027-12-18 (start + duration)\nBuyer:
+  clinicpartner eG\, Gelsenkirchen\nIncumbent: Roche Pharma AG\nAwarded val
+ ue: EUR 1\nFramework agreement\nAward notice: https://ted.europa.eu/en/not
+ ice/-/detail/893122-2026
+URL:https://ted.europa.eu/en/notice/-/detail/893122-2026
+END:VEVENT
+BEGIN:VEVENT
+UID:893587-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270618
+DTEND;VALUE=DATE:20270619
+SUMMARY:Watch for re-tender: Lieferung von Tecentriq
+DESCRIPTION:Contract ends (estimate): 2027-12-18 (start + duration)\nBuyer:
+  clinicpartner eG\, Gelsenkirchen\nIncumbent: Roche Pharma AG\nAwarded val
+ ue: EUR 1\nFramework agreement\nAward notice: https://ted.europa.eu/en/not
+ ice/-/detail/893587-2026
+URL:https://ted.europa.eu/en/notice/-/detail/893587-2026
 END:VEVENT
 BEGIN:VEVENT
 UID:341969-2026@retender-radar
@@ -5025,6 +5112,30 @@ DESCRIPTION:Contract ends (estimate): 2027-12-20 (start + duration)\nBuyer:
  H\nAwarded value: EUR 449 k\nAward notice: https://ted.europa.eu/en/notice
  /-/detail/34211-2025
 URL:https://ted.europa.eu/en/notice/-/detail/34211-2025
+END:VEVENT
+BEGIN:VEVENT
+UID:892765-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270621
+DTEND;VALUE=DATE:20270622
+SUMMARY:Watch for re-tender: Lieferung von Trodelvy
+DESCRIPTION:Contract ends (estimate): 2027-12-21 (start + duration)\nBuyer:
+  clinicpartner eG\, Gelsenkirchen\nIncumbent: Gilead Sciences GmbH\nAwarde
+ d value: EUR 1\nFramework agreement\nAward notice: https://ted.europa.eu/e
+ n/notice/-/detail/892765-2026
+URL:https://ted.europa.eu/en/notice/-/detail/892765-2026
+END:VEVENT
+BEGIN:VEVENT
+UID:893053-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270621
+DTEND;VALUE=DATE:20270622
+SUMMARY:Watch for re-tender: Lieferung von Imfinzi
+DESCRIPTION:Contract ends (estimate): 2027-12-21 (start + duration)\nBuyer:
+  clinicpartner eG\, Gelsenkirchen\nIncumbent: AstraZeneca GmbH\nAwarded va
+ lue: EUR 1\nFramework agreement\nAward notice: https://ted.europa.eu/en/no
+ tice/-/detail/893053-2026
+URL:https://ted.europa.eu/en/notice/-/detail/893053-2026
 END:VEVENT
 BEGIN:VEVENT
 UID:859281-2025@retender-radar
@@ -5504,8 +5615,9 @@ SUMMARY:Watch for re-tender: Vergaben von Arzneimitteln und apothekenüblic
  hen Produkten zum 01.01.2027 und 01.07.2027
 DESCRIPTION:Contract ends (estimate): 2027-12-31 (end date in notice)\nBuye
  r: PBMG eG\, Hamburg\nIncumbent: Abacus Medicine AS\, Merck Healthcare Ger
- many GmbH\, UCB Pharma GmbH\, ASTELLAS PHARMA GMBH GERMANY\nFramework agre
- ement\nAward notice: https://ted.europa.eu/en/notice/-/detail/722835-2026
+ many GmbH\, UCB Pharma GmbH\, ASTELLAS PHARMA GMBH GERMANY\, FERRING Arzne
+ imittel GmbH\nFramework agreement\nAward notice: https://ted.europa.eu/en/
+ notice/-/detail/722835-2026
 URL:https://ted.europa.eu/en/notice/-/detail/722835-2026
 END:VEVENT
 BEGIN:VEVENT
@@ -7219,5 +7331,107 @@ DESCRIPTION:Contract ends (estimate): 2028-06-10 (end date in notice)\nBuye
  s\nAwarded value: EUR 3.8 M\nFramework agreement\nAward notice: https://te
  d.europa.eu/en/notice/-/detail/450138-2025
 URL:https://ted.europa.eu/en/notice/-/detail/450138-2025
+END:VEVENT
+BEGIN:VEVENT
+UID:414579-2025@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20271224
+DTEND;VALUE=DATE:20271225
+SUMMARY:Watch for re-tender: Beatmungs- und Narkosegeräte
+DESCRIPTION:Contract ends (estimate): 2028-06-24 (start + duration)\nBuyer:
+  EK-UNICO GmbH / ELBLANDKLINIKEN Stiftung u. Co.KG / Donau-Ries Kliniken u
+ nd Seniorenheime gKU / Klinikum Dortmund gGmbH / Robert-Koch-Krankenhaus A
+ polda GmbH / Universitätsklinikum Magdeburg A. ö. R. / St. Josefs-Hospit
+ al Wiesbaden GmbH / Naemi-Wilke-Stift Guben / Klinikum Darmstadt GmbH / Kl
+ inikum und Seniorenzentrum Itzehoe / Städtisches Klinikum Dresden / Elbe-
+ Elster-Klinikum GmbH / Klinikum Bayreuth GmbH / Oberlausitz-Kliniken gGmbH
+  / Märkische Kliniken GmbH / Barmherzige Brüder Trier gGmbH - BBT / Para
+ celsus-Kliniken Deutschland GmbH & Co. KGaA / Herz- und Diabeteszentrum No
+ rdrhein-Westfalen Universitätsklinik der Ruhr-Universität Bochum / Katho
+ lisches Marienkrankenhaus Hamburg gGmbH / Stiftung kreuznacher diakonie / 
+ COLLM KLINIK OSCHATZ / Klinikum der Universität München AöR / Klinikum 
+ Ingolstadt GmbH / Caritas Gesundheit Berlin gGmbH / Universitätsklinikum 
+ Augsburg A.d.ö.R. / Medizinische Universität Lausitz - Carl Thiem Körpe
+ rschaft des öffentlichen Rechts / Kreiskrankenhaus Freiberg gGmbh / Unive
+ rsitätsmedizin der Johannes Gutenberg-Universität Mainz / Universitätsk
+ linikum Carl Gustav Carus Dresden / Universitätsklinikum Aachen AöR / Un
+ iversitätsklinikum Essen AöR / Universitätsklinikum Münster AöR / San
+ a Kliniken AG / Universitätsmedizin Greifswald - Körperschaft des öffen
+ tlichen Rechts / Varisano Kliniken Frankfurt-Main-Taunus GmbH\, Münster /
+  Meißen / Donauwörth / Dortmund / Apolda / Magdeburg / Wiesbaden / Guben
+  / Darmstadt / Itzehoe / Dresden / Finsterwalde / Bayreuth / Bautzen / Lü
+ denscheid / Koblenz / Bad essen / Bad Oyenhausen / Hamburg / Bad Kreuznach
+  / Oschatz / München / Ingolstadt / Berlin / Augsburg / Cottbus / Freiber
+ g / Mainz / Dresden / Aachen / Essen / Münster / Ismaning / Greifswald / 
+ Frankfurt\nIncumbent: Dräger Medical Deutschland GmbH\, Fritz Stephan Gmb
+ H Medizintechnik\, Getinge Deutschland GmbH\, GE Medical Systems Informati
+ on Technologies GmbH\nAwarded value: EUR 0\nFramework agreement\nAward not
+ ice: https://ted.europa.eu/en/notice/-/detail/414579-2025
+URL:https://ted.europa.eu/en/notice/-/detail/414579-2025
+END:VEVENT
+BEGIN:VEVENT
+UID:605308-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20271224
+DTEND;VALUE=DATE:20271225
+SUMMARY:Watch for re-tender: Einkauf von Steckbeckenspülern - Auftragsverg
+ abe
+DESCRIPTION:Contract ends (estimate): 2028-06-24 (start + duration)\nBuyer:
+  Vertragseinrichtungen der Prospitalia GmbH\, Ulm\, Ulm\nIncumbent: MEIKO 
+ Deutschland GmbH\, Arjo Deutschland GmbH\nAwarded value: EUR 9\nFramework 
+ agreement\nAward notice: https://ted.europa.eu/en/notice/-/detail/605308-2
+ 026
+URL:https://ted.europa.eu/en/notice/-/detail/605308-2026
+END:VEVENT
+BEGIN:VEVENT
+UID:498502-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20271225
+DTEND;VALUE=DATE:20271226
+SUMMARY:Watch for re-tender: Vergabeverfahren OP-Roboter der Thüringen Kli
+ niken „Georgius Agricola“ GmbH
+DESCRIPTION:Contract ends (estimate): 2028-06-25 (start + duration)\nBuyer:
+  Thüringen-Kliniken "Georgius Agricola" GmbH\, Saalfeld/Saale\nIncumbent:
+  Intuitive Surgical Deutschland GmbH\nAwarded value: EUR 12 M\nAward notic
+ e: https://ted.europa.eu/en/notice/-/detail/498502-2026
+URL:https://ted.europa.eu/en/notice/-/detail/498502-2026
+END:VEVENT
+BEGIN:VEVENT
+UID:447020-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20271226
+DTEND;VALUE=DATE:20271227
+SUMMARY:Watch for re-tender: Sonden & Drainagen
+DESCRIPTION:Contract ends (estimate): 2028-06-26 (start + duration)\nBuyer:
+  EK-UNICO GmbH / Universitätsmedizin der Johannes Gutenberg-Universität 
+ Mainz AöR / Diakoniekrankenhaus Naemi-Wilke-Guben gGmbH / Evangelisches K
+ linikum Niederrhein gGmbH / Universitätsklinikum Ulm AöR / Universitäts
+ klinikum Aachen AöR / TUM Universitätsklinikum / Universitätsklinikum d
+ es Saarlandes AöR / Universitätsmedizin Rostock rechtsfähige Teilkörpe
+ rschaft der Universität Rostock / Universitätsklinikum Carl Gustav Carus
+  Dresden AöR / Universitätsklinikum Essen AöR / Klinikum der Universit
+ ät München AöR / Pro Klinik Holding GmbH / Universitätsmedizin Greifsw
+ ald - Körperschaft des öffentlichen Rechts / BG Kliniken - Klinikverbund
+  der gesetzlichen Unfallversicherung gGmbH / BG Klinik Ludwigshafen und T
+ übingen gGmbH - Betriebsstätte Ludwigshafen / BG Klinik Ludwigshafen und
+  Tübingen gGmbH - Betriebsstätte Tübingen / BG Klinikum Bergmannstrost 
+ Halle gGmbH / BG Klinikum Duisburg gGmbH / BG Klinikum Hamburg gGmbH / BG 
+ Unfallklinik Frankfurt am Main gGmbH / BG Unfallklinik Murnau gGmbH / BG U
+ niversitätsklinikum Bergmannsheil Bochum gGmbH / BG Klinikum Unfallkranke
+ nhaus Berlin / Klinikum Darmstadt GmbH / Klinikum und Seniorenzentrum Itze
+ hoe / Robert-Koch-Krankenhaus Apolda GmbH / Universitätsklinikum Frankfur
+ t AöR / Klinikum Ingolstadt GmbH\, Münster / Mainz / Guben / Duisburg / 
+ Ulm / Aachen / München / Homburg / Rostock / Dresden / Essen / München /
+  Neuruppin / Greifswald / Charlottenburg / Ludwigshafen am Rhein / Tübing
+ en / Halle (Saale) / Duisburg / Hamburg / Frankfurt am Main / Murnau am St
+ affelsee / Bochum / Berlin / Darmstadt / Itzehoe / Apolda / Frankfurt am M
+ ain / Ingolstadt\nIncumbent: P.J. Dahlhausen & Co. GmbH\, preOx.RS GmbH\, 
+ Vygon GmbH & Co KG\, Danone Deutschland GmbH\, Fresenius Kabi Deutschland 
+ GmbH\, KREIENBAUM Neoscience GmbH\, pfm medical GmbH\, TCB-Technology Cons
+ ult Berlin GmbH\, Medline International Germany GmbH\, Primed Halberstadt 
+ Medizintechnik GmbH\, ewimed GmbH\, Intersurgical Beatmungsprodukte GmbH\n
+ Awarded value: EUR 0\nFramework agreement\nAward notice: https://ted.europ
+ a.eu/en/notice/-/detail/447020-2026
+URL:https://ted.europa.eu/en/notice/-/detail/447020-2026
 END:VEVENT
 END:VCALENDAR

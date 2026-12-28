@@ -4,90 +4,6 @@ PRODID:-//ArvtekEarn//Re-tender Radar//EN
 CALSCALE:GREGORIAN
 X-WR-CALNAME:Re-tender Radar: Repair and maintenance services (France)
 BEGIN:VEVENT
-UID:280567-2026@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260622
-DTEND;VALUE=DATE:20260623
-SUMMARY:Watch for re-tender: Accord-cadre à bons de commande pour la maint
- enance des équipements pompe à chaleur\, chaudières\, VMC gaz et rempla
- cement des chaudières sur la patrimoine de Partélios Habitat
-DESCRIPTION:Contract ends (estimate): 2026-12-22 (end date in notice)\nBuye
- r: PARTELIOS HABITAT\, SAINT-CONTEST\nIncumbent: ADEMS\nAwarded value: EUR
-  7.5 M\nFramework agreement\nAward notice: https://ted.europa.eu/en/notice
- /-/detail/280567-2026
-URL:https://ted.europa.eu/en/notice/-/detail/280567-2026
-END:VEVENT
-BEGIN:VEVENT
-UID:25945-2026@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260623
-DTEND;VALUE=DATE:20260624
-SUMMARY:Watch for re-tender: Maintenance préventive et corrective des syst
- èmes de sécurité incendie (SSI)\, des équipements de désenfumage et d
- es asservissements associés
-DESCRIPTION:Contract ends (estimate): 2026-12-23 (start + duration)\nBuyer:
-  CHU Normandie Caen pour le GHT Normandie Centre\, Caen cedex 9\nIncumbent
- : SIEMENS\, CHUBB\, EIFFAGE ENERGIE CLEVIA NORMANDIE\nAwarded value: EUR 2
- .2 M\nFramework agreement\nAward notice: https://ted.europa.eu/en/notice/-
- /detail/25945-2026
-URL:https://ted.europa.eu/en/notice/-/detail/25945-2026
-END:VEVENT
-BEGIN:VEVENT
-UID:55266-2026@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260623
-DTEND;VALUE=DATE:20260624
-SUMMARY:Watch for re-tender: Exploitation des installations thermiques et f
- rigorifiques
-DESCRIPTION:Contract ends (estimate): 2026-12-23 (start + duration)\nBuyer:
-  HAGANIS\, Metz Cedex 02\nIncumbent: ENGIE ENERGIE SERVICES - ENGIE SOLUTI
- ONS\nAwarded value: EUR 368 k\nAward notice: https://ted.europa.eu/en/noti
- ce/-/detail/55266-2026
-URL:https://ted.europa.eu/en/notice/-/detail/55266-2026
-END:VEVENT
-BEGIN:VEVENT
-UID:870374-2025@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260623
-DTEND;VALUE=DATE:20260624
-SUMMARY:Watch for re-tender: Marchés de services de dépannage des contrô
- les d'accès\, des systèmes d'interphonie\, des antennes et des réseaux 
- de télévision sur le patrimoine d'INOLYA
-DESCRIPTION:Contract ends (estimate): 2026-12-23 (start + duration)\nBuyer:
-  INOLYA\, Caen\nIncumbent: DALIGAULT ELECTRICITE\nFramework agreement\nAwa
- rd notice: https://ted.europa.eu/en/notice/-/detail/870374-2025
-URL:https://ted.europa.eu/en/notice/-/detail/870374-2025
-END:VEVENT
-BEGIN:VEVENT
-UID:869734-2025@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260624
-DTEND;VALUE=DATE:20260625
-SUMMARY:Watch for re-tender: Maintenance et entretien des ascenseurs\, él
- évateurs pour personnes à mobilité réduite\, monte-charges et platefor
- mes élévatrices des sites départementaux de Maine-et-Loire (collège
-DESCRIPTION:Contract ends (estimate): 2026-12-24 (start + duration)\nBuyer:
-  DEPARTEMENT DU MAINE ET LOIRE\, ANGERS\nIncumbent: OTIS\nAwarded value: E
- UR 954 k\nFramework agreement\nAward notice: https://ted.europa.eu/en/noti
- ce/-/detail/869734-2025
-URL:https://ted.europa.eu/en/notice/-/detail/869734-2025
-END:VEVENT
-BEGIN:VEVENT
-UID:389719-2026@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260627
-DTEND;VALUE=DATE:20260628
-SUMMARY:Watch for re-tender: Maintenance préventive et corrective des adou
- cisseurs et osmoseur des établissements du GHT de la Bourgogne Méridiona
- le
-DESCRIPTION:Contract ends (estimate): 2026-12-27 (start + duration)\nBuyer:
-  Centre hospitalier de Mâcon\, Mâcon cedex\nIncumbent: VEOLIA EAU - Comp
- agnie Générale des Eaux\, KALITEO\nAwarded value: EUR 216 k\nFramework a
- greement\nAward notice: https://ted.europa.eu/en/notice/-/detail/389719-20
- 26
-URL:https://ted.europa.eu/en/notice/-/detail/389719-2026
-END:VEVENT
-BEGIN:VEVENT
 UID:210480-2026@retender-radar
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20260629
@@ -7187,6 +7103,19 @@ DESCRIPTION:Contract ends (estimate): 2027-10-01 (start + duration)\nBuyer:
 URL:https://ted.europa.eu/en/notice/-/detail/856358-2026
 END:VEVENT
 BEGIN:VEVENT
+UID:892182-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270401
+DTEND;VALUE=DATE:20270402
+SUMMARY:Watch for re-tender: Fourniture et maintenance des installations de
+  vidéosurveillance de l'aéroport de Calvi Sainte Catherine
+DESCRIPTION:Contract ends (estimate): 2027-10-01 (start + duration)\nBuyer:
+  Etablissement Public du Commerce et de l'Industrie de Corse\, Bastia\nInc
+ umbent: MFI\nAwarded value: EUR 250 k\nFramework agreement\nAward notice: 
+ https://ted.europa.eu/en/notice/-/detail/892182-2026
+URL:https://ted.europa.eu/en/notice/-/detail/892182-2026
+END:VEVENT
+BEGIN:VEVENT
 UID:659471-2025@retender-radar
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270404
@@ -7985,6 +7914,19 @@ DESCRIPTION:Contract ends (estimate): 2027-11-17 (start + duration)\nBuyer:
 URL:https://ted.europa.eu/en/notice/-/detail/810892-2026
 END:VEVENT
 BEGIN:VEVENT
+UID:904632-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270517
+DTEND;VALUE=DATE:20270518
+SUMMARY:Watch for re-tender: Entretien et réparations des véhicules de la
+  communauté d’agglomération Gaillac Graulhet
+DESCRIPTION:Contract ends (estimate): 2027-11-17 (start + duration)\nBuyer:
+  Communauté d'agglomération Gaillac Graulhet\, Técou\nIncumbent: BARRIA
+ C VI 81\, VIALATTE PNEUS SAS\nAwarded value: EUR 420 k\nFramework agreemen
+ t\nAward notice: https://ted.europa.eu/en/notice/-/detail/904632-2026
+URL:https://ted.europa.eu/en/notice/-/detail/904632-2026
+END:VEVENT
+BEGIN:VEVENT
 UID:811408-2026@retender-radar
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270518
@@ -8307,6 +8249,18 @@ DESCRIPTION:Contract ends (estimate): 2027-12-01 (start + duration)\nBuyer:
 URL:https://ted.europa.eu/en/notice/-/detail/881250-2026
 END:VEVENT
 BEGIN:VEVENT
+UID:901676-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270601
+DTEND;VALUE=DATE:20270602
+SUMMARY:Watch for re-tender: ENTRETIEN DE L'ECLAIRAGE PUBLIC
+DESCRIPTION:Contract ends (estimate): 2027-12-01 (start + duration)\nBuyer:
+  VILLE DE SAINTE-MAXIME\, Sainte-Maxime\nIncumbent: DALKIA ELECTROTECHNICS
+ \nAwarded value: EUR 789 k\nFramework agreement\nAward notice: https://ted
+ .europa.eu/en/notice/-/detail/901676-2026
+URL:https://ted.europa.eu/en/notice/-/detail/901676-2026
+END:VEVENT
+BEGIN:VEVENT
 UID:771005-2024@retender-radar
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270602
@@ -8332,6 +8286,20 @@ DESCRIPTION:Contract ends (estimate): 2027-12-02 (start + duration)\nBuyer:
  ded value: EUR 300 k\nFramework agreement\nAward notice: https://ted.europ
  a.eu/en/notice/-/detail/848632-2025
 URL:https://ted.europa.eu/en/notice/-/detail/848632-2025
+END:VEVENT
+BEGIN:VEVENT
+UID:896059-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270602
+DTEND;VALUE=DATE:20270603
+SUMMARY:Watch for re-tender: ACCORD-CADRE A BONS DE COMMANDE POUR LA LOCATI
+ ON ET LA MAINTENANCE DE SYSTEMES NUMERIQUES CONNECTES DE REPROGRAPHIE POUR
+  LES BESOINS DE LA VILLE DE DUCOS
+DESCRIPTION:Contract ends (estimate): 2027-12-02 (start + duration)\nBuyer:
+  Ville de Ducos (972)\, Ducos\nIncumbent: LA BUREAUTIQUE SOLUTIONS SAS\, A
+ NTILLES TELEPHONE\, EXODIS SA\nAwarded value: EUR 720 k\nFramework agreeme
+ nt\nAward notice: https://ted.europa.eu/en/notice/-/detail/896059-2026
+URL:https://ted.europa.eu/en/notice/-/detail/896059-2026
 END:VEVENT
 BEGIN:VEVENT
 UID:4670-2026@retender-radar
@@ -8400,6 +8368,20 @@ DESCRIPTION:Contract ends (estimate): 2027-12-07 (start + duration)\nBuyer:
  8 k\nFramework agreement\nAward notice: https://ted.europa.eu/en/notice/-/
  detail/876344-2026
 URL:https://ted.europa.eu/en/notice/-/detail/876344-2026
+END:VEVENT
+BEGIN:VEVENT
+UID:897995-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270607
+DTEND;VALUE=DATE:20270608
+SUMMARY:Watch for re-tender: Entretien et dépannage des portes\, portails\
+ , barrières\, rideaux métalliques et autres ensembles motorisés install
+ és dans les bâtiments communaux de Neuilly-sur-Seine - lot n°1 : t
+DESCRIPTION:Contract ends (estimate): 2027-12-07 (start + duration)\nBuyer:
+  Ville de Neuilly-sur-Seine\, Neuilly-sur-Seine\nIncumbent: IMPAIROUSSOT\n
+ Awarded value: EUR 458 k\nFramework agreement\nAward notice: https://ted.e
+ uropa.eu/en/notice/-/detail/897995-2026
+URL:https://ted.europa.eu/en/notice/-/detail/897995-2026
 END:VEVENT
 BEGIN:VEVENT
 UID:818449-2025@retender-radar
@@ -8626,6 +8608,20 @@ DESCRIPTION:Contract ends (estimate): 2027-12-18 (start + duration)\nBuyer:
  ctrotechnics\nAwarded value: EUR 1.0 M\nFramework agreement\nAward notice:
   https://ted.europa.eu/en/notice/-/detail/797293-2024
 URL:https://ted.europa.eu/en/notice/-/detail/797293-2024
+END:VEVENT
+BEGIN:VEVENT
+UID:898589-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270618
+DTEND;VALUE=DATE:20270619
+SUMMARY:Watch for re-tender: Acquisition\, déploiement\, maintenance\, sup
+ port et expertise - Equipements réseaux d'extrémité et éléments assoc
+ iés
+DESCRIPTION:Contract ends (estimate): 2027-12-18 (start + duration)\nBuyer:
+  Département de Vaucluse\, Avignon Cedex 9\nIncumbent: SYAGE\nAwarded val
+ ue: EUR 300 k\nFramework agreement\nAward notice: https://ted.europa.eu/en
+ /notice/-/detail/898589-2026
+URL:https://ted.europa.eu/en/notice/-/detail/898589-2026
 END:VEVENT
 BEGIN:VEVENT
 UID:199833-2025@retender-radar
@@ -9334,6 +9330,19 @@ DESCRIPTION:Contract ends (estimate): 2027-12-31 (end date in notice)\nBuye
 URL:https://ted.europa.eu/en/notice/-/detail/880612-2026
 END:VEVENT
 BEGIN:VEVENT
+UID:900103-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270701
+DTEND;VALUE=DATE:20270702
+SUMMARY:Watch for re-tender: Maintenance multitechnique et accord cadre plo
+ mberie événementielle pour le parc des expositions de ROUEN
+DESCRIPTION:Contract ends (estimate): 2027-12-31 (end date in notice)\nBuye
+ r: ROUEN NORMANDIE EVENEMENTS\, Le Grand Quevilly\nIncumbent: DALKIA\nAwar
+ ded value: EUR 622 k\nAward notice: https://ted.europa.eu/en/notice/-/deta
+ il/900103-2026
+URL:https://ted.europa.eu/en/notice/-/detail/900103-2026
+END:VEVENT
+BEGIN:VEVENT
 UID:91676-2024@retender-radar
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270701
@@ -9798,6 +9807,32 @@ DESCRIPTION:Contract ends (estimate): 2028-01-01 (start + duration)\nBuyer:
 URL:https://ted.europa.eu/en/notice/-/detail/879658-2026
 END:VEVENT
 BEGIN:VEVENT
+UID:900420-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270701
+DTEND;VALUE=DATE:20270702
+SUMMARY:Watch for re-tender: Maintenance des portes automatiques et section
+ nelles des bâtiments de la ville et du CCAS de Montivilliers
+DESCRIPTION:Contract ends (estimate): 2028-01-01 (start + duration)\nBuyer:
+  Maire de Montivilliers\, Montivilliers\nIncumbent: RECORD PORTES AUTOMATI
+ QUES\nAwarded value: EUR 13 k\nAward notice: https://ted.europa.eu/en/noti
+ ce/-/detail/900420-2026
+URL:https://ted.europa.eu/en/notice/-/detail/900420-2026
+END:VEVENT
+BEGIN:VEVENT
+UID:900435-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270701
+DTEND;VALUE=DATE:20270702
+SUMMARY:Watch for re-tender: MARCHE RESERVE POUR LA REFECTION ET L'EMBELLIS
+ SEMENT DES LOGEMENTS AVANT RELOCATION
+DESCRIPTION:Contract ends (estimate): 2028-01-01 (start + duration)\nBuyer:
+  OPHEOR\, Roanne\nIncumbent: INSERBATIVERT\nAwarded value: EUR 1.2 M\nFram
+ ework agreement\nAward notice: https://ted.europa.eu/en/notice/-/detail/90
+ 0435-2026
+URL:https://ted.europa.eu/en/notice/-/detail/900435-2026
+END:VEVENT
+BEGIN:VEVENT
 UID:651510-2026@retender-radar
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270703
@@ -9865,6 +9900,20 @@ DESCRIPTION:Contract ends (estimate): 2028-01-03 (end date in notice)\nBuye
 URL:https://ted.europa.eu/en/notice/-/detail/827816-2026
 END:VEVENT
 BEGIN:VEVENT
+UID:897802-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270703
+DTEND;VALUE=DATE:20270704
+SUMMARY:Watch for re-tender: Maintenances préventives et curatives des sta
+ tions de carburant du Département de la Savoie (y compris fourniture de p
+ ièces détachées)
+DESCRIPTION:Contract ends (estimate): 2028-01-03 (end date in notice)\nBuye
+ r: Département de la Savoie\, Chambery\nIncumbent: GP SERVICES\nAwarded v
+ alue: EUR 240 k\nFramework agreement\nAward notice: https://ted.europa.eu/
+ en/notice/-/detail/897802-2026
+URL:https://ted.europa.eu/en/notice/-/detail/897802-2026
+END:VEVENT
+BEGIN:VEVENT
 UID:72506-2024@retender-radar
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270704
@@ -9877,6 +9926,19 @@ DESCRIPTION:Contract ends (estimate): 2028-01-04 (start + duration)\nBuyer:
  GE ENERGIE SYSTEMES CLEMESSY\nFramework agreement\nAward notice: https://t
  ed.europa.eu/en/notice/-/detail/72506-2024
 URL:https://ted.europa.eu/en/notice/-/detail/72506-2024
+END:VEVENT
+BEGIN:VEVENT
+UID:901517-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270704
+DTEND;VALUE=DATE:20270705
+SUMMARY:Watch for re-tender: Entretien et rénovation des feux tricolores e
+ t de la signalisation renforcée sur la commune de Mougins
+DESCRIPTION:Contract ends (estimate): 2028-01-04 (start + duration)\nBuyer:
+  Commune de Mougins\, Mougins\nIncumbent: INEO RESEAUX SUD\nAwarded value:
+  EUR 640 k\nFramework agreement\nAward notice: https://ted.europa.eu/en/no
+ tice/-/detail/901517-2026
+URL:https://ted.europa.eu/en/notice/-/detail/901517-2026
 END:VEVENT
 BEGIN:VEVENT
 UID:66706-2026@retender-radar
@@ -12283,5 +12345,72 @@ DESCRIPTION:Contract ends (estimate): 2028-06-18 (start + duration (unit gu
  \nFramework agreement\nAward notice: https://ted.europa.eu/en/notice/-/det
  ail/364471-2024
 URL:https://ted.europa.eu/en/notice/-/detail/364471-2024
+END:VEVENT
+BEGIN:VEVENT
+UID:247558-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20271223
+DTEND;VALUE=DATE:20271224
+SUMMARY:Watch for re-tender: Maintenance des ascenseurs des parcs de statio
+ nnement
+DESCRIPTION:Contract ends (estimate): 2028-06-23 (start + duration)\nBuyer:
+  METPARK\, Bordeaux\nIncumbent: TK ELEVATOR FRANCE\nAwarded value: EUR 571
+  k\nFramework agreement\nAward notice: https://ted.europa.eu/en/notice/-/d
+ etail/247558-2026
+URL:https://ted.europa.eu/en/notice/-/detail/247558-2026
+END:VEVENT
+BEGIN:VEVENT
+UID:424980-2024@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20271224
+DTEND;VALUE=DATE:20271225
+SUMMARY:Watch for re-tender: Marché d'exploitation des installations therm
+ iques-.
+DESCRIPTION:Contract ends (estimate): 2028-06-24 (start + duration (unit gu
+ essed))\nBuyer: Commune de Rupt-sur-Moselle\, RUPT-SUR-MOSELLE\nIncumbent:
+  SOLOREC\nAwarded value: EUR 7.6 M\nFramework agreement\nAward notice: htt
+ ps://ted.europa.eu/en/notice/-/detail/424980-2024
+URL:https://ted.europa.eu/en/notice/-/detail/424980-2024
+END:VEVENT
+BEGIN:VEVENT
+UID:434360-2025@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20271225
+DTEND;VALUE=DATE:20271226
+SUMMARY:Watch for re-tender: Contrôles fonctionnels\, entretien\, maintena
+ nce et réparations de jeux d'enfants et équipements de plein air
+DESCRIPTION:Contract ends (estimate): 2028-06-25 (start + duration)\nBuyer:
+  Ville de Chalon-Sur-Saône / Le Grand Chalon / Commune de Gergy\, Chalon-
+ sur-Saône Cedex / Chalon-sur-Saône Cedex / Gergy\nIncumbent: AJ3M\nAward
+ ed value: EUR 507 k\nFramework agreement\nAward notice: https://ted.europa
+ .eu/en/notice/-/detail/434360-2025
+URL:https://ted.europa.eu/en/notice/-/detail/434360-2025
+END:VEVENT
+BEGIN:VEVENT
+UID:451730-2024@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20271225
+DTEND;VALUE=DATE:20271226
+SUMMARY:Watch for re-tender: 23N0154 - Fourniture\, mise en place et entret
+ ien des vélums\, des pergolas de la promenade des Anglais à Nice
+DESCRIPTION:Contract ends (estimate): 2028-06-25 (start + duration)\nBuyer:
+  Métropole Nice Côte d'Azur (06)\, Nice cedex 4\nIncumbent: Nice Décor\
+ nAwarded value: EUR 400 k\nFramework agreement\nAward notice: https://ted.
+ europa.eu/en/notice/-/detail/451730-2024
+URL:https://ted.europa.eu/en/notice/-/detail/451730-2024
+END:VEVENT
+BEGIN:VEVENT
+UID:392012-2024@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20271228
+DTEND;VALUE=DATE:20271229
+SUMMARY:Watch for re-tender: Maintenance et vérification des installations
+  et Systèmes de Sécurité Incendie pour les établissements du Groupemen
+ t Hospitalier de Territoire de la Mayenne et du Haut Anjou
+DESCRIPTION:Contract ends (estimate): 2028-06-28 (start + duration)\nBuyer:
+  Centre Hospitalier de Laval (53)\, Laval Cedex\nIncumbent: SPIE FACILITIE
+ S\nAwarded value: EUR 1.2 M\nAward notice: https://ted.europa.eu/en/notice
+ /-/detail/392012-2024
+URL:https://ted.europa.eu/en/notice/-/detail/392012-2024
 END:VEVENT
 END:VCALENDAR

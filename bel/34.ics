@@ -479,6 +479,19 @@ DESCRIPTION:Contract ends (estimate): 2027-04-21 (end date in notice)\nBuye
 URL:https://ted.europa.eu/en/notice/-/detail/289636-2026
 END:VEVENT
 BEGIN:VEVENT
+UID:900117-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20261030
+DTEND;VALUE=DATE:20261031
+SUMMARY:Watch for re-tender: Leveren van een 4x4 vrachtwagen voor inzet op 
+ het strand
+DESCRIPTION:Contract ends (estimate): 2027-04-30 (end date in notice)\nBuye
+ r: Stad Blankenberge\, Blankenberge\nIncumbent: Marcel Van Dyck - Belgium 
+ nv\nAwarded value: EUR 315 k\nAward notice: https://ted.europa.eu/en/notic
+ e/-/detail/900117-2026
+URL:https://ted.europa.eu/en/notice/-/detail/900117-2026
+END:VEVENT
+BEGIN:VEVENT
 UID:269685-2024@retender-radar
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20261103
@@ -644,6 +657,19 @@ DESCRIPTION:Contract ends (estimate): 2027-06-01 (start + duration)\nBuyer:
  EUR 4.3 M\nFramework agreement\nAward notice: https://ted.europa.eu/en/not
  ice/-/detail/79118-2026
 URL:https://ted.europa.eu/en/notice/-/detail/79118-2026
+END:VEVENT
+BEGIN:VEVENT
+UID:891759-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20261213
+SUMMARY:Watch for re-tender: VEHICULES : Acquisition de véhicules et équi
+ pements
+DESCRIPTION:Contract ends (estimate): 2027-06-12 (start + duration)\nBuyer:
+  Ville de Verviers\, VERVIERS\nIncumbent: EMOCAR S.A. - GROUPE AUTOSPHERE\
+ , SPIRLET Félix\, CAR AVENUE STAR SA\, IVECO Reul pro\nAwarded value: EUR
+  466 k\nAward notice: https://ted.europa.eu/en/notice/-/detail/891759-2026
+URL:https://ted.europa.eu/en/notice/-/detail/891759-2026
 END:VEVENT
 BEGIN:VEVENT
 UID:418868-2024@retender-radar
@@ -823,6 +849,17 @@ DESCRIPTION:Contract ends (estimate): 2027-09-30 (end date in notice)\nBuye
   value: EUR 725 k\nFramework agreement\nAward notice: https://ted.europa.e
  u/en/notice/-/detail/665460-2023
 URL:https://ted.europa.eu/en/notice/-/detail/665460-2023
+END:VEVENT
+BEGIN:VEVENT
+UID:904355-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270330
+DTEND;VALUE=DATE:20270331
+SUMMARY:Watch for re-tender: Installation d'une infrastructure ANPR
+DESCRIPTION:Contract ends (estimate): 2027-09-30 (end date in notice)\nBuye
+ r: Zone de Police Mons-Quévy\, Mons\nIncumbent: not published\nAward noti
+ ce: https://ted.europa.eu/en/notice/-/detail/904355-2026
+URL:https://ted.europa.eu/en/notice/-/detail/904355-2026
 END:VEVENT
 BEGIN:VEVENT
 UID:665265-2025@retender-radar
@@ -1460,5 +1497,60 @@ DESCRIPTION:Contract ends (estimate): 2028-06-16 (end date in notice)\nBuye
  r: WOONBOOG\, Turnhout\nIncumbent: not published\nFramework agreement\nAwa
  rd notice: https://ted.europa.eu/en/notice/-/detail/792984-2024
 URL:https://ted.europa.eu/en/notice/-/detail/792984-2024
+END:VEVENT
+BEGIN:VEVENT
+UID:634050-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20271223
+DTEND;VALUE=DATE:20271224
+SUMMARY:Watch for re-tender: Plateforme de lancement TRIDENT (K-STER)
+DESCRIPTION:Contract ends (estimate): 2028-06-23 (start + duration)\nBuyer:
+  Ministère de la Défense\, Evere\nIncumbent: Exail Robotics Belgium\nAwa
+ rded value: EUR 9.9 M\nAward notice: https://ted.europa.eu/en/notice/-/det
+ ail/634050-2026
+URL:https://ted.europa.eu/en/notice/-/detail/634050-2026
+END:VEVENT
+BEGIN:VEVENT
+UID:502995-2024@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20271225
+DTEND;VALUE=DATE:20271226
+SUMMARY:Watch for re-tender: Raamovereenkomst levering ziekenwagens (rijbew
+ ijs C) en het leveren/plaatsen van de bijzondere medische uitrusting
+DESCRIPTION:Contract ends (estimate): 2028-06-25 (end date in notice)\nBuye
+ r: Brandweerzone Vlaamse Ardennen\, Oudenaarde\nIncumbent: Autographe\nAwa
+ rded value: EUR 2.0 M\nAward notice: https://ted.europa.eu/en/notice/-/det
+ ail/502995-2024
+URL:https://ted.europa.eu/en/notice/-/detail/502995-2024
+END:VEVENT
+BEGIN:VEVENT
+UID:394312-2024@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20271227
+DTEND;VALUE=DATE:20271228
+SUMMARY:Watch for re-tender: 2024-024 - Accord-cadre de fournitures (accomp
+ agnées de services connexes) ayant pour objet la livraison de plusieurs c
+ amions « compacteurs mono-benne à immondices » roulant au di
+DESCRIPTION:Contract ends (estimate): 2028-06-27 (start + duration (unit gu
+ essed))\nBuyer: Tibi - Société coopérative - Intercommunale - Entrepris
+ e publique de Gestion intégrée des Déchets\, Couillet\nIncumbent: ECMA 
+ SOLUTIONS SRL\, MOL CY SA\nFramework agreement\nAward notice: https://ted.
+ europa.eu/en/notice/-/detail/394312-2024
+URL:https://ted.europa.eu/en/notice/-/detail/394312-2024
+END:VEVENT
+BEGIN:VEVENT
+UID:394431-2024@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20271227
+DTEND;VALUE=DATE:20271228
+SUMMARY:Watch for re-tender: 2024-010 - ACCORD-CADRE DE FOURNITURES (ACCOMP
+ AGNÉES DE SERVICES CONNEXES) AYANT POUR OBJET LA LIVRAISON DE PLUSIEURS C
+ AMIONS PORTE-CONTENEURS « DIESEL »
+DESCRIPTION:Contract ends (estimate): 2028-06-27 (start + duration (unit gu
+ essed))\nBuyer: Tibi - Société coopérative - Intercommunale - Entrepris
+ e publique de Gestion intégrée des Déchets\, Couillet\nIncumbent: AB LE
+ NS MOTOR SA\, SONODI TRUCKS SA\, SCANIA BELGIUM SA\nFramework agreement\nA
+ ward notice: https://ted.europa.eu/en/notice/-/detail/394431-2024
+URL:https://ted.europa.eu/en/notice/-/detail/394431-2024
 END:VEVENT
 END:VCALENDAR

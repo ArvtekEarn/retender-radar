@@ -5,32 +5,6 @@ CALSCALE:GREGORIAN
 X-WR-CALNAME:Re-tender Radar: Architectural\, engineering\, construction an
  d inspection services (Netherlands)
 BEGIN:VEVENT
-UID:498329-2026@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260625
-DTEND;VALUE=DATE:20260626
-SUMMARY:Watch for re-tender: Aanvullende opdracht Risico-inventarisatie Gro
- te Gevaren
-DESCRIPTION:Contract ends (estimate): 2026-12-25 (start + duration)\nBuyer:
-  Porthos Offshore Transport and Storage C.V.\, Rotterdam\nIncumbent: Treec
- on B.V.\nAwarded value: EUR 285 k\nAward notice: https://ted.europa.eu/en/
- notice/-/detail/498329-2026
-URL:https://ted.europa.eu/en/notice/-/detail/498329-2026
-END:VEVENT
-BEGIN:VEVENT
-UID:761750-2026@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260627
-DTEND;VALUE=DATE:20260628
-SUMMARY:Watch for re-tender: Integrale ontwikkelvisie stationsgebied Rijswi
- jk
-DESCRIPTION:Contract ends (estimate): 2026-12-27 (start + duration)\nBuyer:
-  Gemeente Rijswijk\, Rijswijk\nIncumbent: Karres en Brands\nAwarded value:
-  EUR 297 k\nAward notice: https://ted.europa.eu/en/notice/-/detail/761750-
- 2026
-URL:https://ted.europa.eu/en/notice/-/detail/761750-2026
-END:VEVENT
-BEGIN:VEVENT
 UID:482253-2024@retender-radar
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20260629
@@ -3792,6 +3766,18 @@ DESCRIPTION:Contract ends (estimate): 2027-12-31 (end date in notice)\nBuye
 URL:https://ted.europa.eu/en/notice/-/detail/87571-2026
 END:VEVENT
 BEGIN:VEVENT
+UID:903251-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270701
+DTEND;VALUE=DATE:20270702
+SUMMARY:Watch for re-tender: Uitvraag adviseur isolatieproject VHF
+DESCRIPTION:Contract ends (estimate): 2027-12-31 (end date in notice)\nBuye
+ r: Gemeente Maastricht\, Maastricht\nIncumbent: Regionaal Energieloket Pro
+ jecten B.V.\nAwarded value: EUR 2.0 M\nAward notice: https://ted.europa.eu
+ /en/notice/-/detail/903251-2026
+URL:https://ted.europa.eu/en/notice/-/detail/903251-2026
+END:VEVENT
+BEGIN:VEVENT
 UID:127224-2024@retender-radar
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270701
@@ -5489,5 +5475,69 @@ DESCRIPTION:Contract ends (estimate): 2028-06-20 (start + duration)\nBuyer:
  derland B.V.\nAwarded value: EUR 2.4 M\nFramework agreement\nAward notice:
   https://ted.europa.eu/en/notice/-/detail/463801-2024
 URL:https://ted.europa.eu/en/notice/-/detail/463801-2024
+END:VEVENT
+BEGIN:VEVENT
+UID:456766-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20271222
+DTEND;VALUE=DATE:20271223
+SUMMARY:Watch for re-tender: Raamovereenkomst advisering sportvelden en spo
+ rtparken
+DESCRIPTION:Contract ends (estimate): 2028-06-22 (start + duration)\nBuyer:
+  gemeente Sittard-Geleen\, Sittard\nIncumbent: Kragten B.V.\nAwarded value
+ : EUR 520 k\nFramework agreement\nAward notice: https://ted.europa.eu/en/n
+ otice/-/detail/456766-2026
+URL:https://ted.europa.eu/en/notice/-/detail/456766-2026
+END:VEVENT
+BEGIN:VEVENT
+UID:377487-2024@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20271224
+DTEND;VALUE=DATE:20271225
+SUMMARY:Watch for re-tender: A04.66 Ingenieursdiensten Stationsplein en Mor
+ spoortterrein Leiden
+DESCRIPTION:Contract ends (estimate): 2028-06-24 (start + duration (unit gu
+ essed))\nBuyer: Gemeente Leiden\, Leiden\nIncumbent: Witteveen+Bos Raadgev
+ ende ingenieurs B.V.\nAwarded value: EUR 4.5 M\nAward notice: https://ted.
+ europa.eu/en/notice/-/detail/377487-2024
+URL:https://ted.europa.eu/en/notice/-/detail/377487-2024
+END:VEVENT
+BEGIN:VEVENT
+UID:409132-2024@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20271224
+DTEND;VALUE=DATE:20271225
+SUMMARY:Watch for re-tender: MIRT- Planning- & Studiefase Nieuw station Rot
+ terdam Stadionpark
+DESCRIPTION:Contract ends (estimate): 2028-06-24 (start + duration)\nBuyer:
+  ProRail B.V.\, Utrecht\nIncumbent: HaskoningDHV Nederland B.V.\nAwarded v
+ alue: EUR 8.5 M\nFramework agreement\nAward notice: https://ted.europa.eu/
+ en/notice/-/detail/409132-2024
+URL:https://ted.europa.eu/en/notice/-/detail/409132-2024
+END:VEVENT
+BEGIN:VEVENT
+UID:440543-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20271225
+DTEND;VALUE=DATE:20271226
+SUMMARY:Watch for re-tender: Verkenning windenergie Rooise en Schijndelse H
+ eide
+DESCRIPTION:Contract ends (estimate): 2028-06-25 (start + duration)\nBuyer:
+  Gemeente Meierijstad\, VEGHEL\nIncumbent: Bosch & Van Rijn B.V.\nAward no
+ tice: https://ted.europa.eu/en/notice/-/detail/440543-2026
+URL:https://ted.europa.eu/en/notice/-/detail/440543-2026
+END:VEVENT
+BEGIN:VEVENT
+UID:360982-2025@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20271226
+DTEND;VALUE=DATE:20271227
+SUMMARY:Watch for re-tender: 22610 | Ontwerpopgave groot onderhoud en verdu
+ urzaming Quintax-Noord\, Belastingdienst te Apeldoorn
+DESCRIPTION:Contract ends (estimate): 2028-06-26 (end date in notice)\nBuye
+ r: Rijksvastgoedbedrijf\, Den Haag\nIncumbent: atelier PRO architekten\nAw
+ arded value: EUR 840 k\nAward notice: https://ted.europa.eu/en/notice/-/de
+ tail/360982-2025
+URL:https://ted.europa.eu/en/notice/-/detail/360982-2025
 END:VEVENT
 END:VCALENDAR

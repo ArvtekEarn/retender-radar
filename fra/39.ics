@@ -5,57 +5,6 @@ CALSCALE:GREGORIAN
 X-WR-CALNAME:Re-tender Radar: Furniture and furnishings\, cleaning products
   (France)
 BEGIN:VEVENT
-UID:740189-2026@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260622
-DTEND;VALUE=DATE:20260623
-SUMMARY:Watch for re-tender: Climatiseurs pour la période de canicule de l
- 'été 2026
-DESCRIPTION:Contract ends (estimate): 2026-12-22 (start + duration)\nBuyer:
-  VILLE de PARIS - DFA - SDA\, PARIS\nIncumbent: CALLIOPE4M\nAwarded value:
-  EUR 400 k\nFramework agreement\nAward notice: https://ted.europa.eu/en/no
- tice/-/detail/740189-2026
-URL:https://ted.europa.eu/en/notice/-/detail/740189-2026
-END:VEVENT
-BEGIN:VEVENT
-UID:861291-2025@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260623
-DTEND;VALUE=DATE:20260624
-SUMMARY:Watch for re-tender: Fourniture\, installation et maintenance de sy
- stème de surveillance des températures des chambres froides
-DESCRIPTION:Contract ends (estimate): 2026-12-23 (start + duration)\nBuyer:
-  CROUS de Lille\, Lille cedex\nIncumbent: APB Conseil\nAwarded value: EUR 
- 200 k\nAward notice: https://ted.europa.eu/en/notice/-/detail/861291-2025
-URL:https://ted.europa.eu/en/notice/-/detail/861291-2025
-END:VEVENT
-BEGIN:VEVENT
-UID:49019-2026@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260624
-DTEND;VALUE=DATE:20260625
-SUMMARY:Watch for re-tender: Fourniture de cloisons\, structures modulaires
-  et mobilier d'exposition neufs pour le Parc des Expositions Chorus-Vannes
-DESCRIPTION:Contract ends (estimate): 2026-12-24 (start + duration)\nBuyer:
-  SPL GMVT\, VANNES\nIncumbent: TENDANCIEL DECOR\, SODEM SYSTEM\, EQUIP CIT
- E\nAwarded value: EUR 290 k\nAward notice: https://ted.europa.eu/en/notice
- /-/detail/49019-2026
-URL:https://ted.europa.eu/en/notice/-/detail/49019-2026
-END:VEVENT
-BEGIN:VEVENT
-UID:846994-2026@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260627
-DTEND;VALUE=DATE:20260628
-SUMMARY:Watch for re-tender: Fourniture\, installation et mise en service d
- 'équipements de restauration collective
-DESCRIPTION:Contract ends (estimate): 2026-12-27 (start + duration)\nBuyer:
-  Ville du Robert (972)\, Le Robert\nIncumbent: EQUIPPRO SAS\nAwarded value
- : EUR 264 k\nAward notice: https://ted.europa.eu/en/notice/-/detail/846994
- -2026
-URL:https://ted.europa.eu/en/notice/-/detail/846994-2026
-END:VEVENT
-BEGIN:VEVENT
 UID:42491-2026@retender-radar
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20260630
@@ -3119,6 +3068,19 @@ DESCRIPTION:Contract ends (estimate): 2027-08-27 (start + duration)\nBuyer:
 URL:https://ted.europa.eu/en/notice/-/detail/712301-2026
 END:VEVENT
 BEGIN:VEVENT
+UID:901489-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270227
+DTEND;VALUE=DATE:20270228
+SUMMARY:Watch for re-tender: Renouvellement de la tribune téléscopique du
+  centre culture de l'Orangerie
+DESCRIPTION:Contract ends (estimate): 2027-08-27 (end date in notice)\nBuye
+ r: Mairie de Roissy-en-France\, Roissy-en-France\nIncumbent: HUGON\nAwarde
+ d value: EUR 312 k\nAward notice: https://ted.europa.eu/en/notice/-/detail
+ /901489-2026
+URL:https://ted.europa.eu/en/notice/-/detail/901489-2026
+END:VEVENT
+BEGIN:VEVENT
 UID:561370-2024@retender-radar
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270303
@@ -4020,6 +3982,19 @@ DESCRIPTION:Contract ends (estimate): 2027-12-16 (start + duration)\nBuyer:
 URL:https://ted.europa.eu/en/notice/-/detail/218777-2025
 END:VEVENT
 BEGIN:VEVENT
+UID:892058-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270617
+DTEND;VALUE=DATE:20270618
+SUMMARY:Watch for re-tender: 2611 - Achat de fournitures et de matériels s
+ colaires\, pédagogiques et de sport pour la commune de Bezons (95870)
+DESCRIPTION:Contract ends (estimate): 2027-12-17 (start + duration)\nBuyer:
+  COMMUNE DE BEZONS\, Bezons\nIncumbent: ALDA\nAwarded value: EUR 900 k\nFr
+ amework agreement\nAward notice: https://ted.europa.eu/en/notice/-/detail/
+ 892058-2026
+URL:https://ted.europa.eu/en/notice/-/detail/892058-2026
+END:VEVENT
+BEGIN:VEVENT
 UID:29633-2026@retender-radar
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270619
@@ -4045,6 +4020,20 @@ DESCRIPTION:Contract ends (estimate): 2027-12-19 (start + duration)\nBuyer:
   GIE 1001 Vies Habitat\, Paris\nIncumbent: SAS PAPONE\nFramework agreement
  \nAward notice: https://ted.europa.eu/en/notice/-/detail/401388-2025
 URL:https://ted.europa.eu/en/notice/-/detail/401388-2025
+END:VEVENT
+BEGIN:VEVENT
+UID:898417-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270621
+DTEND;VALUE=DATE:20270622
+SUMMARY:Watch for re-tender: Acquisition de matériels de cuisine et d'éle
+ ctroménager pour le Département de Vaucluse - Lot n° 2 : Matériels de 
+ cuisine
+DESCRIPTION:Contract ends (estimate): 2027-12-21 (start + duration)\nBuyer:
+  Département de Vaucluse\, Avignon\nIncumbent: MONGIN JAUFFRET - MJPRO\nA
+ warded value: EUR 225 k\nFramework agreement\nAward notice: https://ted.eu
+ ropa.eu/en/notice/-/detail/898417-2026
+URL:https://ted.europa.eu/en/notice/-/detail/898417-2026
 END:VEVENT
 BEGIN:VEVENT
 UID:246536-2026@retender-radar
@@ -4866,6 +4855,20 @@ DESCRIPTION:Contract ends (estimate): 2028-02-12 (start + duration)\nBuyer:
  \, SANOGIA IDF\nAwarded value: EUR 29 M\nFramework agreement\nAward notice
  : https://ted.europa.eu/en/notice/-/detail/186986-2026
 URL:https://ted.europa.eu/en/notice/-/detail/186986-2026
+END:VEVENT
+BEGIN:VEVENT
+UID:901139-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270814
+DTEND;VALUE=DATE:20270815
+SUMMARY:Watch for re-tender: Appel d'offres ouvert en vue d'un accord-cadre
+  à commandes de fourniture de textiles et de linge de maison destinés au
+ x enfants accueillis dans les structures de la Ville de Toulo
+DESCRIPTION:Contract ends (estimate): 2028-02-14 (start + duration)\nBuyer:
+  Ville de Toulon\, Toulon\nIncumbent: GRANJARD SAS\nAwarded value: EUR 21 
+ k\nFramework agreement\nAward notice: https://ted.europa.eu/en/notice/-/de
+ tail/901139-2026
+URL:https://ted.europa.eu/en/notice/-/detail/901139-2026
 END:VEVENT
 BEGIN:VEVENT
 UID:286781-2026@retender-radar

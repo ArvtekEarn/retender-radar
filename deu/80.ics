@@ -4,50 +4,6 @@ PRODID:-//ArvtekEarn//Re-tender Radar//EN
 CALSCALE:GREGORIAN
 X-WR-CALNAME:Re-tender Radar: Education and training services (Germany)
 BEGIN:VEVENT
-UID:54591-2026@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260623
-DTEND;VALUE=DATE:20260624
-SUMMARY:Watch for re-tender: V 65_25_Durchführung von Potenzialanalysen f
- ür Schüler*innen im Land Brandenburg in 2026
-DESCRIPTION:Contract ends (estimate): 2026-12-23 (start + duration)\nBuyer:
-  kobra.net GmbH\, Projektstelle Potenzialanalyse Brandenburg\, Potsdam\nIn
- cumbent: TÜV Rheinland Akademie GmbH / Berlin\, Fortbildungsakademie der 
- Wirtschaft (FAW) gGmbH\, Akademie Cottbus\, SBH Nord GmbH\, Nestor Bildung
- sinstitut GmbH\, ABW GmbH\, Handwerkskammer Frankfurt (Oder)\, Fürstenwal
- der Aus-und Weiterbildungszentrum gGmbH\, Fortbildungsakademie der Wirtsch
- aft (faw) gGmbH Akademie Hennigsdorf\, Handwerkskammer Potsdam\, LEB Brand
- enburg e.V.\, BBZ Berufsbildungszentrum Prignitz GmbH\nAwarded value: EUR 
- 1.4 M\nAward notice: https://ted.europa.eu/en/notice/-/detail/54591-2026
-URL:https://ted.europa.eu/en/notice/-/detail/54591-2026
-END:VEVENT
-BEGIN:VEVENT
-UID:538808-2025@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260627
-DTEND;VALUE=DATE:20260628
-SUMMARY:Watch for re-tender: REZ SW 45ind AA Heidelberg
-DESCRIPTION:Contract ends (estimate): 2026-12-27 (end date in notice)\nBuye
- r: Bundesagentur für Arbeit\, Regionales Einkaufszentrum Südwest\, Frank
- furt/Main\nIncumbent: SRH Berufsbildungswerk Neckargemünd GmbH\nAwarded v
- alue: EUR 0\nFramework agreement\nAward notice: https://ted.europa.eu/en/n
- otice/-/detail/538808-2025
-URL:https://ted.europa.eu/en/notice/-/detail/538808-2025
-END:VEVENT
-BEGIN:VEVENT
-UID:748324-2025@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260627
-DTEND;VALUE=DATE:20260628
-SUMMARY:Watch for re-tender: REZ SW GK AA Stuttgart
-DESCRIPTION:Contract ends (estimate): 2026-12-27 (end date in notice)\nBuye
- r: Bundesagentur für Arbeit\, Regionales Einkaufszentrum Südwest\, Frank
- furt/Main\nIncumbent: Deutsche Angestellten-Akademie\, DAA Deutsche Angest
- ellten-Akademie\nAwarded value: EUR 0\nFramework agreement\nAward notice: 
- https://ted.europa.eu/en/notice/-/detail/748324-2025
-URL:https://ted.europa.eu/en/notice/-/detail/748324-2025
-END:VEVENT
-BEGIN:VEVENT
 UID:327446-2025@retender-radar
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20260628
@@ -434,6 +390,45 @@ DESCRIPTION:Contract ends (estimate): 2026-12-31 (end date in notice)\nBuye
  zige katholische Jugendsozialarbeit Essen GmbH\nAwarded value: EUR 1.1 M\n
  Award notice: https://ted.europa.eu/en/notice/-/detail/767904-2025
 URL:https://ted.europa.eu/en/notice/-/detail/767904-2025
+END:VEVENT
+BEGIN:VEVENT
+UID:891536-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20260701
+DTEND;VALUE=DATE:20260702
+SUMMARY:Watch for re-tender: Services for the further implementation of the
+  Girls Go STEM Project II - Lot 1.5:Southern Europe & Mediterranean
+DESCRIPTION:Contract ends (estimate): 2026-12-31 (end date in notice)\nBuye
+ r: EIT RawMaterials GmbH\, Berlin\nIncumbent: Junior Achievement Young Ent
+ erprise Malta Foundation\nAward notice: https://ted.europa.eu/en/notice/-/
+ detail/891536-2026
+URL:https://ted.europa.eu/en/notice/-/detail/891536-2026
+END:VEVENT
+BEGIN:VEVENT
+UID:891680-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20260701
+DTEND;VALUE=DATE:20260702
+SUMMARY:Watch for re-tender: Services for the further implementation of the
+  Girls Go STEM Project II
+DESCRIPTION:Contract ends (estimate): 2026-12-31 (end date in notice)\nBuye
+ r: EIT RawMaterials GmbH\, Berlin\nIncumbent: Prishtina REA (Consortium)\,
+  Women in Deep Tech\, 2811 UG\, JUNIOR ACHIEVEMENT EUROPE\, Piquant Media 
+ Ltd\nAward notice: https://ted.europa.eu/en/notice/-/detail/891680-2026
+URL:https://ted.europa.eu/en/notice/-/detail/891680-2026
+END:VEVENT
+BEGIN:VEVENT
+UID:893938-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20260701
+DTEND;VALUE=DATE:20260702
+SUMMARY:Watch for re-tender: Services for the further implementation of the
+  Girls Go STEM Project
+DESCRIPTION:Contract ends (estimate): 2026-12-31 (end date in notice)\nBuye
+ r: EIT RawMaterials GmbH\, Berlin\nIncumbent: New Media Warehouse trading 
+ as Synergy Learning\, Titanom Solutions GmbH\nAward notice: https://ted.eu
+ ropa.eu/en/notice/-/detail/893938-2026
+URL:https://ted.europa.eu/en/notice/-/detail/893938-2026
 END:VEVENT
 BEGIN:VEVENT
 UID:628206-2025@retender-radar
@@ -14743,6 +14738,31 @@ DESCRIPTION:Contract ends (estimate): 2027-11-30 (end date in notice)\nBuye
 URL:https://ted.europa.eu/en/notice/-/detail/781578-2025
 END:VEVENT
 BEGIN:VEVENT
+UID:896864-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270530
+DTEND;VALUE=DATE:20270531
+SUMMARY:Watch for re-tender: Los 3_ErwerbsperspektivEN - begleitendes Beruf
+ scoaching (Hattingen)
+DESCRIPTION:Contract ends (estimate): 2027-11-30 (end date in notice)\nBuye
+ r: Ennepe-Ruhr-Kreis\, Schwelm\nIncumbent: gsm GmbH\nAwarded value: EUR 60
+ 0 k\nAward notice: https://ted.europa.eu/en/notice/-/detail/896864-2026
+URL:https://ted.europa.eu/en/notice/-/detail/896864-2026
+END:VEVENT
+BEGIN:VEVENT
+UID:898980-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270530
+DTEND;VALUE=DATE:20270531
+SUMMARY:Watch for re-tender: ErwerbsperspektivEN - begleitendes Berufscoach
+ ing
+DESCRIPTION:Contract ends (estimate): 2027-11-30 (end date in notice)\nBuye
+ r: Ennepe-Ruhr-Kreis - Jobcenter EN - Zentrale Bereiche\, Schwelm\nIncumbe
+ nt: EuBiA NRW GmbH\nAwarded value: EUR 690 k\nFramework agreement\nAward n
+ otice: https://ted.europa.eu/en/notice/-/detail/898980-2026
+URL:https://ted.europa.eu/en/notice/-/detail/898980-2026
+END:VEVENT
+BEGIN:VEVENT
 UID:408008-2026@retender-radar
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270601
@@ -14922,6 +14942,19 @@ DESCRIPTION:Contract ends (estimate): 2027-12-13 (end date in notice)\nBuye
  f\nIncumbent: die kurbel Kath. Jugendwerk Oberhausen gGmbH\nAward notice: 
  https://ted.europa.eu/en/notice/-/detail/672302-2026
 URL:https://ted.europa.eu/en/notice/-/detail/672302-2026
+END:VEVENT
+BEGIN:VEVENT
+UID:896080-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270613
+DTEND;VALUE=DATE:20270614
+SUMMARY:Watch for re-tender: 099_26B451_Simulator\, Ausbildung (Combat Medi
+ cs)-
+DESCRIPTION:Contract ends (estimate): 2027-12-13 (end date in notice)\nBuye
+ r: Bundeswehr-Dienstleistungszentrum München\, München\nIncumbent: Laerd
+ al Medical GmbH\nAward notice: https://ted.europa.eu/en/notice/-/detail/89
+ 6080-2026
+URL:https://ted.europa.eu/en/notice/-/detail/896080-2026
 END:VEVENT
 BEGIN:VEVENT
 UID:817801-2026@retender-radar
@@ -16408,6 +16441,33 @@ DESCRIPTION:Contract ends (estimate): 2028-01-31 (end date in notice)\nBuye
 URL:https://ted.europa.eu/en/notice/-/detail/872302-2026
 END:VEVENT
 BEGIN:VEVENT
+UID:894771-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270731
+DTEND;VALUE=DATE:20270801
+SUMMARY:Watch for re-tender: REZ NORD 45ind JC Region Hannover
+DESCRIPTION:Contract ends (estimate): 2028-01-31 (end date in notice)\nBuye
+ r: Bundesagentur für Arbeit\, Regionales Einkaufszentrum Nord\, Hannover\
+ nIncumbent: Grone Bildungszentren Niedersachsen GmbH-gemeinnützig\, Beruf
+ sfortbildungswerk gemeinnützige Bildungseinrichtung des DGB GmbH (bfw)\nA
+ warded value: EUR 1\nFramework agreement\nAward notice: https://ted.europa
+ .eu/en/notice/-/detail/894771-2026
+URL:https://ted.europa.eu/en/notice/-/detail/894771-2026
+END:VEVENT
+BEGIN:VEVENT
+UID:895815-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270731
+DTEND;VALUE=DATE:20270801
+SUMMARY:Watch for re-tender: REZ NORD 45ind JC im Landkreis Stade
+DESCRIPTION:Contract ends (estimate): 2028-01-31 (end date in notice)\nBuye
+ r: Bundesagentur für Arbeit\, Regionales Einkaufszentrum Nord\, Hannover\
+ nIncumbent: Grone Bildungszentren Niedersachsen GmbH-gemeinnützig\, SGG A
+ cademy GmbH\nAwarded value: EUR 2\nFramework agreement\nAward notice: http
+ s://ted.europa.eu/en/notice/-/detail/895815-2026
+URL:https://ted.europa.eu/en/notice/-/detail/895815-2026
+END:VEVENT
+BEGIN:VEVENT
 UID:750665-2026@retender-radar
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270802
@@ -17177,6 +17237,19 @@ DESCRIPTION:Contract ends (estimate): 2028-02-29 (end date in notice)\nBuye
 URL:https://ted.europa.eu/en/notice/-/detail/889316-2026
 END:VEVENT
 BEGIN:VEVENT
+UID:899227-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270829
+DTEND;VALUE=DATE:20270830
+SUMMARY:Watch for re-tender: REZ NRW 45ind JC Bochum
+DESCRIPTION:Contract ends (estimate): 2028-02-29 (end date in notice)\nBuye
+ r: Bundesagentur für Arbeit\, Regionales Einkaufszentrum NRW\, Düsseldor
+ f\nIncumbent: Grone Bildungszentren NRW GmbH - gemeinnützig\nAwarded valu
+ e: EUR 1\nFramework agreement\nAward notice: https://ted.europa.eu/en/noti
+ ce/-/detail/899227-2026
+URL:https://ted.europa.eu/en/notice/-/detail/899227-2026
+END:VEVENT
+BEGIN:VEVENT
 UID:320348-2024@retender-radar
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270901
@@ -17816,6 +17889,20 @@ DESCRIPTION:Contract ends (estimate): 2028-04-02 (end date in notice)\nBuye
 URL:https://ted.europa.eu/en/notice/-/detail/879172-2026
 END:VEVENT
 BEGIN:VEVENT
+UID:895427-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20271002
+DTEND;VALUE=DATE:20271003
+SUMMARY:Watch for re-tender: REZ Bayern_Akt3mV_AA Würzburg
+DESCRIPTION:Contract ends (estimate): 2028-04-02 (end date in notice)\nBuye
+ r: Bundesagentur für Arbeit\, Regionales Einkaufszentrum Bayern\, (mit Zu
+ ständigkeit für Bayern und Sachsen)\, Nürnberg\nIncumbent: Kolping-Bild
+ ungswerk GmbH\, Berufliche Fortbildungszentren der Bayerischen Wirtschaft 
+ (bfz) gGmbH Würzburg\nAwarded value: EUR 2\nFramework agreement\nAward no
+ tice: https://ted.europa.eu/en/notice/-/detail/895427-2026
+URL:https://ted.europa.eu/en/notice/-/detail/895427-2026
+END:VEVENT
+BEGIN:VEVENT
 UID:631268-2026@retender-radar
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20271006
@@ -18065,6 +18152,20 @@ DESCRIPTION:Contract ends (estimate): 2028-04-26 (end date in notice)\nBuye
  nFramework agreement\nAward notice: https://ted.europa.eu/en/notice/-/deta
  il/888995-2026
 URL:https://ted.europa.eu/en/notice/-/detail/888995-2026
+END:VEVENT
+BEGIN:VEVENT
+UID:901424-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20271027
+DTEND;VALUE=DATE:20271028
+SUMMARY:Watch for re-tender: REZ NRW 45Unt3mV AA Herford\, AA Mönchengladb
+ ach
+DESCRIPTION:Contract ends (estimate): 2028-04-27 (end date in notice)\nBuye
+ r: Bundesagentur für Arbeit\, Regionales Einkaufszentrum NRW\, Düsseldor
+ f\nIncumbent: CompetenzFactory gGmbH\, TTS - Trainings-Team Stiebler GmbH\
+ nAwarded value: EUR 3\nFramework agreement\nAward notice: https://ted.euro
+ pa.eu/en/notice/-/detail/901424-2026
+URL:https://ted.europa.eu/en/notice/-/detail/901424-2026
 END:VEVENT
 BEGIN:VEVENT
 UID:179054-2026@retender-radar
@@ -18698,5 +18799,82 @@ DESCRIPTION:Contract ends (estimate): 2028-06-21 (end date in notice)\nBuye
  arded value: EUR 1\nFramework agreement\nAward notice: https://ted.europa.
  eu/en/notice/-/detail/417106-2026
 URL:https://ted.europa.eu/en/notice/-/detail/417106-2026
+END:VEVENT
+BEGIN:VEVENT
+UID:354162-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20271223
+DTEND;VALUE=DATE:20271224
+SUMMARY:Watch for re-tender: REZ NORD 45ind JC Bremen
+DESCRIPTION:Contract ends (estimate): 2028-06-23 (end date in notice)\nBuye
+ r: Bundesagentur für Arbeit\, Regionales Einkaufszentrum Nord\, Hannover\
+ nIncumbent: Förderungsgesellschaft für Bildung mbH\nAwarded value: EUR 1
+ \nFramework agreement\nAward notice: https://ted.europa.eu/en/notice/-/det
+ ail/354162-2026
+URL:https://ted.europa.eu/en/notice/-/detail/354162-2026
+END:VEVENT
+BEGIN:VEVENT
+UID:874774-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20271223
+DTEND;VALUE=DATE:20271224
+SUMMARY:Watch for re-tender: REZ SW 45Unt3mV AA Bad Kreuznach
+DESCRIPTION:Contract ends (estimate): 2028-06-23 (end date in notice)\nBuye
+ r: Bundesagentur für Arbeit\, Regionales Einkaufszentrum Südwest\, Frank
+ furt/Main\nIncumbent: momentum. IBOI GmbH u. Co. KG\nAwarded value: EUR 1\
+ nFramework agreement\nAward notice: https://ted.europa.eu/en/notice/-/deta
+ il/874774-2026
+URL:https://ted.europa.eu/en/notice/-/detail/874774-2026
+END:VEVENT
+BEGIN:VEVENT
+UID:279762-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20271228
+DTEND;VALUE=DATE:20271229
+SUMMARY:Watch for re-tender: REZ NRW 16h JC Mönchengladbach
+DESCRIPTION:Contract ends (estimate): 2028-06-28 (end date in notice)\nBuye
+ r: Bundesagentur für Arbeit\, Regionales Einkaufszentrum NRW\, Düsseldor
+ f\nIncumbent: gsm GmbH\nAward notice: https://ted.europa.eu/en/notice/-/de
+ tail/279762-2026
+URL:https://ted.europa.eu/en/notice/-/detail/279762-2026
+END:VEVENT
+BEGIN:VEVENT
+UID:379932-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20271228
+DTEND;VALUE=DATE:20271229
+SUMMARY:Watch for re-tender: Erweiterung der Ausbildungsaustattung Ausbildu
+ ngszentrum CIR
+DESCRIPTION:Contract ends (estimate): 2028-06-28 (end date in notice)\nBuye
+ r: Bundesamt für Ausrüstung\, Informationstechnik und Nutzung der Bundes
+ wehr\, Koblenz\nIncumbent: MBDA Deutschland GmbH\nAward notice: https://te
+ d.europa.eu/en/notice/-/detail/379932-2026
+URL:https://ted.europa.eu/en/notice/-/detail/379932-2026
+END:VEVENT
+BEGIN:VEVENT
+UID:429934-2024@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20271228
+DTEND;VALUE=DATE:20271229
+SUMMARY:Watch for re-tender: POA24002 Lernbegleitung für das Nachwuchskrä
+ ftecurriculum "Fit für Führung und Fachkarriere"
+DESCRIPTION:Contract ends (estimate): 2028-06-28 (start + duration (unit gu
+ essed))\nBuyer: Stadt Karlsruhe Hauptamt\, Karlsruhe\nIncumbent: Piri Piri
+  Consulting - Tina Dietrich und Florian Winhart GbR\nAward notice: https:/
+ /ted.europa.eu/en/notice/-/detail/429934-2024
+URL:https://ted.europa.eu/en/notice/-/detail/429934-2024
+END:VEVENT
+BEGIN:VEVENT
+UID:896289-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20271228
+DTEND;VALUE=DATE:20271229
+SUMMARY:Watch for re-tender: REZ SW 45ind AA Limburg-Wetzlar
+DESCRIPTION:Contract ends (estimate): 2028-06-28 (end date in notice)\nBuye
+ r: Bundesagentur für Arbeit\, Regionales Einkaufszentrum Südwest\, Frank
+ furt/Main\nIncumbent: DAA Deutsche Angestellten-Akademie gGmbH\, Bildungsw
+ erk der Hessischen Wirtschaft\nAwarded value: EUR 2\nFramework agreement\n
+ Award notice: https://ted.europa.eu/en/notice/-/detail/896289-2026
+URL:https://ted.europa.eu/en/notice/-/detail/896289-2026
 END:VEVENT
 END:VCALENDAR

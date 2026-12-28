@@ -4,31 +4,6 @@ PRODID:-//ArvtekEarn//Re-tender Radar//EN
 CALSCALE:GREGORIAN
 X-WR-CALNAME:Re-tender Radar: Clothing\, footwear and accessories (Germany)
 BEGIN:VEVENT
-UID:27523-2024@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260621
-DTEND;VALUE=DATE:20260622
-SUMMARY:Watch for re-tender: Sportschuhe Lauf
-DESCRIPTION:Contract ends (estimate): 2026-12-21 (end date in notice)\nBuye
- r: Bundesrepublik Deutschland\, vertreten durch das Beschaffungsamt des BM
- I\, Bonn\nIncumbent: Quambusch Sport + Textil\nFramework agreement\nAward 
- notice: https://ted.europa.eu/en/notice/-/detail/27523-2024
-URL:https://ted.europa.eu/en/notice/-/detail/27523-2024
-END:VEVENT
-BEGIN:VEVENT
-UID:307097-2024@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260627
-DTEND;VALUE=DATE:20260628
-SUMMARY:Watch for re-tender: RV Arbeitsschutzmaterialien
-DESCRIPTION:Contract ends (estimate): 2026-12-27 (start + duration (unit gu
- essed))\nBuyer: StEB Stadtentwässerungsbetriebe Köln\, AöR\, Köln\nInc
- umbent: Fisher Scientific GmbH\, E. W. Neu GmbH\, H. Seybold GmbH & Co. KG
- \nAwarded value: EUR 289 k\nFramework agreement\nAward notice: https://ted
- .europa.eu/en/notice/-/detail/307097-2024
-URL:https://ted.europa.eu/en/notice/-/detail/307097-2024
-END:VEVENT
-BEGIN:VEVENT
 UID:71197-2025@retender-radar
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20260630
@@ -1029,6 +1004,19 @@ DESCRIPTION:Contract ends (estimate): 2027-11-30 (end date in notice)\nBuye
  amework agreement\nAward notice: https://ted.europa.eu/en/notice/-/detail/
  822534-2025
 URL:https://ted.europa.eu/en/notice/-/detail/822534-2025
+END:VEVENT
+BEGIN:VEVENT
+UID:899935-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270601
+DTEND;VALUE=DATE:20270602
+SUMMARY:Watch for re-tender: Warnwetterschutzbekleidung BPOL
+DESCRIPTION:Contract ends (estimate): 2027-12-01 (start + duration)\nBuyer:
+  Bundesrepublik Deutschland\, vertreten durch das Bundesministerium des In
+ nern\, vertreten durch das Beschaffungsamt des BMI\, Bonn\nIncumbent: Watt
+ ana GmbH\nAwarded value: EUR 1\nFramework agreement\nAward notice: https:/
+ /ted.europa.eu/en/notice/-/detail/899935-2026
+URL:https://ted.europa.eu/en/notice/-/detail/899935-2026
 END:VEVENT
 BEGIN:VEVENT
 UID:784008-2023@retender-radar

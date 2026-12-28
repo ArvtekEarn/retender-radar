@@ -4,18 +4,6 @@ PRODID:-//ArvtekEarn//Re-tender Radar//EN
 CALSCALE:GREGORIAN
 X-WR-CALNAME:Re-tender Radar: IT services (Netherlands)
 BEGIN:VEVENT
-UID:797617-2025@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260624
-DTEND;VALUE=DATE:20260625
-SUMMARY:Watch for re-tender: Bijwerkacties VRI's
-DESCRIPTION:Contract ends (estimate): 2026-12-24 (start + duration)\nBuyer:
-  Rijkswaterstaat Centrale Informatievoorziening\, Delft\nIncumbent: Ko Har
- tog Verkeerstechniek B.V.\nAwarded value: EUR 466 k\nAward notice: https:/
- /ted.europa.eu/en/notice/-/detail/797617-2025
-URL:https://ted.europa.eu/en/notice/-/detail/797617-2025
-END:VEVENT
-BEGIN:VEVENT
 UID:70618-2024@retender-radar
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20260629
@@ -1726,6 +1714,18 @@ DESCRIPTION:Contract ends (estimate): 2027-10-15 (end date in notice)\nBuye
 URL:https://ted.europa.eu/en/notice/-/detail/191192-2024
 END:VEVENT
 BEGIN:VEVENT
+UID:896678-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270416
+DTEND;VALUE=DATE:20270417
+SUMMARY:Watch for re-tender: Consolidatie iVRI's gemeente Helmond
+DESCRIPTION:Contract ends (estimate): 2027-10-16 (start + duration)\nBuyer:
+  Gemeente Helmond\, Helmond\nIncumbent: SWARCO Nederland B.V.\nAwarded val
+ ue: EUR 454 k\nAward notice: https://ted.europa.eu/en/notice/-/detail/8966
+ 78-2026
+URL:https://ted.europa.eu/en/notice/-/detail/896678-2026
+END:VEVENT
+BEGIN:VEVENT
 UID:665580-2023@retender-radar
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270417
@@ -2057,6 +2057,32 @@ DESCRIPTION:Contract ends (estimate): 2027-12-10 (start + duration)\nBuyer:
  alue: EUR 2.4 M\nFramework agreement\nAward notice: https://ted.europa.eu/
  en/notice/-/detail/849037-2025
 URL:https://ted.europa.eu/en/notice/-/detail/849037-2025
+END:VEVENT
+BEGIN:VEVENT
+UID:895237-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270611
+DTEND;VALUE=DATE:20270612
+SUMMARY:Watch for re-tender: NEN normdocumenten Bbl
+DESCRIPTION:Contract ends (estimate): 2027-12-11 (start + duration)\nBuyer:
+  Ministerie van Binnenlandse Zaken en Koninkrijksrelaties\, Den Haag\nIncu
+ mbent: Stichting Koninklijk Nederlands Normalisatie Instituut\nAwarded val
+ ue: EUR 2.2 M\nAward notice: https://ted.europa.eu/en/notice/-/detail/8952
+ 37-2026
+URL:https://ted.europa.eu/en/notice/-/detail/895237-2026
+END:VEVENT
+BEGIN:VEVENT
+UID:895850-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270611
+DTEND;VALUE=DATE:20270612
+SUMMARY:Watch for re-tender: NEN Eurocode 2027
+DESCRIPTION:Contract ends (estimate): 2027-12-11 (start + duration)\nBuyer:
+  Ministerie van Binnenlandse Zaken en Koninkrijksrelaties\, Den Haag\nIncu
+ mbent: Stichting Koninklijk Nederlands Normalisatie Instituut\nAwarded val
+ ue: EUR 2.9 M\nAward notice: https://ted.europa.eu/en/notice/-/detail/8958
+ 50-2026
+URL:https://ted.europa.eu/en/notice/-/detail/895850-2026
 END:VEVENT
 BEGIN:VEVENT
 UID:851681-2025@retender-radar
@@ -3821,5 +3847,54 @@ DESCRIPTION:Contract ends (estimate): 2028-06-18 (start + duration)\nBuyer:
  e: EUR 91 M\nFramework agreement\nAward notice: https://ted.europa.eu/en/n
  otice/-/detail/465664-2024
 URL:https://ted.europa.eu/en/notice/-/detail/465664-2024
+END:VEVENT
+BEGIN:VEVENT
+UID:117427-2025@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20271224
+DTEND;VALUE=DATE:20271225
+SUMMARY:Watch for re-tender: Aankondiging vrijwillige transparantie vooraf:
+  Softwarepakket Digi Twin
+DESCRIPTION:Contract ends (estimate): 2028-06-24 (start + duration)\nBuyer:
+  Stichting Breda University of Applied Sciences\, BREDA\nIncumbent: Argale
+ o B.V.\nAwarded value: EUR 400 k\nFramework agreement\nAward notice: https
+ ://ted.europa.eu/en/notice/-/detail/117427-2025
+URL:https://ted.europa.eu/en/notice/-/detail/117427-2025
+END:VEVENT
+BEGIN:VEVENT
+UID:384483-2024@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20271224
+DTEND;VALUE=DATE:20271225
+SUMMARY:Watch for re-tender: Kiezers buiten Nederland
+DESCRIPTION:Contract ends (estimate): 2028-06-24 (start + duration (unit gu
+ essed))\nBuyer: Gemeente Den Haag\, 's-Gravenhage\nIncumbent: SLTN IT Grou
+ p B.V.\nAwarded value: EUR 761 k\nAward notice: https://ted.europa.eu/en/n
+ otice/-/detail/384483-2024
+URL:https://ted.europa.eu/en/notice/-/detail/384483-2024
+END:VEVENT
+BEGIN:VEVENT
+UID:441554-2024@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20271224
+DTEND;VALUE=DATE:20271225
+SUMMARY:Watch for re-tender: EA WOZ- en Belastingapplicatie
+DESCRIPTION:Contract ends (estimate): 2028-06-24 (start + duration)\nBuyer:
+  Gemeente Heerde\, Heerde\nIncumbent: Level Software B.V.\nAwarded value: 
+ EUR 2.0 M\nAward notice: https://ted.europa.eu/en/notice/-/detail/441554-2
+ 024
+URL:https://ted.europa.eu/en/notice/-/detail/441554-2024
+END:VEVENT
+BEGIN:VEVENT
+UID:556968-2024@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20271226
+DTEND;VALUE=DATE:20271227
+SUMMARY:Watch for re-tender: Managed Security Services
+DESCRIPTION:Contract ends (estimate): 2028-06-26 (start + duration)\nBuyer:
+  De Dienst voor het kadaster en de openbare registers (het Kadaster)\, Ape
+ ldoorn\nIncumbent: Thales Nederland\nAwarded value: EUR 2.9 M\nAward notic
+ e: https://ted.europa.eu/en/notice/-/detail/556968-2024
+URL:https://ted.europa.eu/en/notice/-/detail/556968-2024
 END:VEVENT
 END:VCALENDAR

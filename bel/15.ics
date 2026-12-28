@@ -850,6 +850,19 @@ DESCRIPTION:Contract ends (estimate): 2027-12-01 (start + duration)\nBuyer:
 URL:https://ted.europa.eu/en/notice/-/detail/843472-2026
 END:VEVENT
 BEGIN:VEVENT
+UID:898336-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270617
+DTEND;VALUE=DATE:20270618
+SUMMARY:Watch for re-tender: Fourniture de biscuits ordinaires et diététi
+ ques
+DESCRIPTION:Contract ends (estimate): 2027-12-17 (start + duration)\nBuyer:
+  Intercommunale de Soins Spécialisés de Liège\, Liège\nIncumbent: Tren
+ dyFoods Belgium SA\, Revogan\nAwarded value: EUR 109 k\nAward notice: http
+ s://ted.europa.eu/en/notice/-/detail/898336-2026
+URL:https://ted.europa.eu/en/notice/-/detail/898336-2026
+END:VEVENT
+BEGIN:VEVENT
 UID:156852-2024@retender-radar
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270701

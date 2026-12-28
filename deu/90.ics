@@ -5,45 +5,6 @@ CALSCALE:GREGORIAN
 X-WR-CALNAME:Re-tender Radar: Sewage\, refuse\, cleaning and environmental 
  services (Germany)
 BEGIN:VEVENT
-UID:817575-2025@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260621
-DTEND;VALUE=DATE:20260622
-SUMMARY:Watch for re-tender: Ex-Post: RegioEntsorgung AöR: Sammlung und Ve
- rwertung von Alttextilien
-DESCRIPTION:Contract ends (estimate): 2026-12-21 (end date in notice)\nBuye
- r: RegioEntsorgung AöR\, Eschweiler\nIncumbent: Knebel Textilrecycling Gm
- bH\nAwarded value: EUR 125 k\nAward notice: https://ted.europa.eu/en/notic
- e/-/detail/817575-2025
-URL:https://ted.europa.eu/en/notice/-/detail/817575-2025
-END:VEVENT
-BEGIN:VEVENT
-UID:491353-2026@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260624
-DTEND;VALUE=DATE:20260625
-SUMMARY:Watch for re-tender: Reinigung von schimmelbelastetem Archiv- und S
- chriftgut
-DESCRIPTION:Contract ends (estimate): 2026-12-24 (start + duration)\nBuyer:
-  Brandenburgisches Oberlandesgericht\, Brandenburg an der Havel\nIncumbent
- : ProServ.Clean GmbH\nAwarded value: EUR 320 k\nAward notice: https://ted.
- europa.eu/en/notice/-/detail/491353-2026
-URL:https://ted.europa.eu/en/notice/-/detail/491353-2026
-END:VEVENT
-BEGIN:VEVENT
-UID:3488-2025@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260627
-DTEND;VALUE=DATE:20260628
-SUMMARY:Watch for re-tender: Transport und Verwertung Schwimmschlamm und Ro
- hschlamm ASN 190805
-DESCRIPTION:Contract ends (estimate): 2026-12-27 (start + duration (unit gu
- essed))\nBuyer: Berliner Wasserbetriebe\, Berlin\nIncumbent: Veolia Klärs
- chlammverwertung Deutschland GmbH\nAward notice: https://ted.europa.eu/en/
- notice/-/detail/3488-2025
-URL:https://ted.europa.eu/en/notice/-/detail/3488-2025
-END:VEVENT
-BEGIN:VEVENT
 UID:232021-2025@retender-radar
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20260629
@@ -15774,6 +15735,18 @@ DESCRIPTION:Contract ends (estimate): 2027-08-31 (end date in notice)\nBuye
 URL:https://ted.europa.eu/en/notice/-/detail/84023-2025
 END:VEVENT
 BEGIN:VEVENT
+UID:902488-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270303
+DTEND;VALUE=DATE:20270304
+SUMMARY:Watch for re-tender: VG - Werke - Kanalinspektionsarbeiten
+DESCRIPTION:Contract ends (estimate): 2027-08-31 (end date in notice)\nBuye
+ r: Verbandsgemeinde Wittlich-Land\, Wittlich\nIncumbent: HP Enders Umwelts
+ ervice GmbH\nAward notice: https://ted.europa.eu/en/notice/-/detail/902488
+ -2026
+URL:https://ted.europa.eu/en/notice/-/detail/902488-2026
+END:VEVENT
+BEGIN:VEVENT
 UID:96529-2025@retender-radar
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270303
@@ -26322,6 +26295,71 @@ DESCRIPTION:Contract ends (estimate): 2027-12-31 (end date in notice)\nBuye
 URL:https://ted.europa.eu/en/notice/-/detail/885710-2026
 END:VEVENT
 BEGIN:VEVENT
+UID:891549-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270701
+DTEND;VALUE=DATE:20270702
+SUMMARY:Watch for re-tender: Großräumige Rattenbekämpfung im gesamten St
+ adtgebiet Salzgitter
+DESCRIPTION:Contract ends (estimate): 2027-12-31 (end date in notice)\nBuye
+ r: Stadt Salzgitter\, Salzgitter\nIncumbent: Rockstroh GmbH\nAwarded value
+ : EUR 1.8 M\nAward notice: https://ted.europa.eu/en/notice/-/detail/891549
+ -2026
+URL:https://ted.europa.eu/en/notice/-/detail/891549-2026
+END:VEVENT
+BEGIN:VEVENT
+UID:893767-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270701
+DTEND;VALUE=DATE:20270702
+SUMMARY:Watch for re-tender: Neuvergabe von Unterhalts- und Grundreinigungs
+ arbeiten an städt. Kindertagesstätten\, Schulen\, Sport- und Lehrschwimm
+ hallen Marl
+DESCRIPTION:Contract ends (estimate): 2027-12-31 (end date in notice)\nBuye
+ r: Stadt Marl - Amt für Klimaschutz und Nachhaltigkeit - Zentrale Vergabe
+ stelle\, Marl\nIncumbent: RBH Gebäudereinigungs GmbH\nAward notice: https
+ ://ted.europa.eu/en/notice/-/detail/893767-2026
+URL:https://ted.europa.eu/en/notice/-/detail/893767-2026
+END:VEVENT
+BEGIN:VEVENT
+UID:895702-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270701
+DTEND;VALUE=DATE:20270702
+SUMMARY:Watch for re-tender: Brandschutztechnische Sanierung GS Kirchgraben
+  Albstadt-Ebingen / Baureinigung BA3
+DESCRIPTION:Contract ends (estimate): 2027-12-31 (end date in notice)\nBuye
+ r: Stadt Albstadt\, Amt für Gebäudemanagement und Anlagenbetrieb\, Albst
+ adt\nIncumbent: AS Dienstleistungen GmbH\nAward notice: https://ted.europa
+ .eu/en/notice/-/detail/895702-2026
+URL:https://ted.europa.eu/en/notice/-/detail/895702-2026
+END:VEVENT
+BEGIN:VEVENT
+UID:897318-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270701
+DTEND;VALUE=DATE:20270702
+SUMMARY:Watch for re-tender: Messungen des Bodenwasserhaushalts
+DESCRIPTION:Contract ends (estimate): 2027-12-31 (end date in notice)\nBuye
+ r: Landesamt für Umwelt\, Landwirtschaft und Geologie\, Dresden\nIncumben
+ t: Technische Universität Bergakademie Freiberg\nAwarded value: EUR 38 k\
+ nAward notice: https://ted.europa.eu/en/notice/-/detail/897318-2026
+URL:https://ted.europa.eu/en/notice/-/detail/897318-2026
+END:VEVENT
+BEGIN:VEVENT
+UID:899545-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270701
+DTEND;VALUE=DATE:20270702
+SUMMARY:Watch for re-tender: Reinigung Grundschule und Sporthalle Ludwig Be
+ chstein Arnstadt
+DESCRIPTION:Contract ends (estimate): 2027-12-31 (end date in notice)\nBuye
+ r: Landratsamt Ilm-Kreis\, Arnstadt\nIncumbent: Brillant GmbH european cle
+ an service\, Blank GmbH\, RWS Gebäudeservice GmbH\nAward notice: https://
+ ted.europa.eu/en/notice/-/detail/899545-2026
+URL:https://ted.europa.eu/en/notice/-/detail/899545-2026
+END:VEVENT
+BEGIN:VEVENT
 UID:91841-2025@retender-radar
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270701
@@ -26456,6 +26494,18 @@ DESCRIPTION:Contract ends (estimate): 2028-01-01 (end date in notice)\nBuye
  en MV GmbH & Co. KG\nFramework agreement\nAward notice: https://ted.europa
  .eu/en/notice/-/detail/770284-2023
 URL:https://ted.europa.eu/en/notice/-/detail/770284-2023
+END:VEVENT
+BEGIN:VEVENT
+UID:891417-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270701
+DTEND;VALUE=DATE:20270702
+SUMMARY:Watch for re-tender: Gebäudereinigung Bad 1
+DESCRIPTION:Contract ends (estimate): 2028-01-01 (start + duration)\nBuyer:
+  Bädergesellschaft Bremerhaven mbH\, Bremerhaven\nIncumbent: Bogdol Gebä
+ udemanagement GmbH\nAwarded value: EUR 499 k\nAward notice: https://ted.eu
+ ropa.eu/en/notice/-/detail/891417-2026
+URL:https://ted.europa.eu/en/notice/-/detail/891417-2026
 END:VEVENT
 BEGIN:VEVENT
 UID:506337-2026@retender-radar
@@ -27554,6 +27604,23 @@ DESCRIPTION:Contract ends (estimate): 2028-02-15 (end date in notice)\nBuye
 URL:https://ted.europa.eu/en/notice/-/detail/45194-2024
 END:VEVENT
 BEGIN:VEVENT
+UID:890454-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270815
+DTEND;VALUE=DATE:20270816
+SUMMARY:Watch for re-tender: Untersuchungen der biologischen Qualitätskomp
+ onente Makrozoobenthos nach EG-WRRL für die Oberflächengewässer in den 
+ Dienstgebieten der Betriebsstellen des NLWKN
+DESCRIPTION:Contract ends (estimate): 2028-02-15 (end date in notice)\nBuye
+ r: Niedersächsischen Landesbetrieb für Wasserwirtschaft\, Küsten- und N
+ aturschutz\, Norden\nIncumbent: BioConsult GmbH & Co. KG\, LImnoFaunistisc
+ heErhebungen\, Küfog GmbH\, Institut Dr. Nowak GmbH & Co. KG\, AGROLAB Wa
+ sseranalytik GmbH Zweigniederlassung Leopoldshöhe\, Büro Dirk Drescher\n
+ Awarded value: EUR 309 k\nAward notice: https://ted.europa.eu/en/notice/-/
+ detail/890454-2026
+URL:https://ted.europa.eu/en/notice/-/detail/890454-2026
+END:VEVENT
+BEGIN:VEVENT
 UID:115775-2026@retender-radar
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270816
@@ -28420,6 +28487,31 @@ DESCRIPTION:Contract ends (estimate): 2028-02-29 (end date in notice)\nBuye
  ebäudereinigung GmbH\nAward notice: https://ted.europa.eu/en/notice/-/det
  ail/872814-2026
 URL:https://ted.europa.eu/en/notice/-/detail/872814-2026
+END:VEVENT
+BEGIN:VEVENT
+UID:896507-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270829
+DTEND;VALUE=DATE:20270830
+SUMMARY:Watch for re-tender: Nassschlammtransport
+DESCRIPTION:Contract ends (estimate): 2028-02-29 (end date in notice)\nBuye
+ r: Zweckverband Wasser/Abwasser Mittleres Elstertal\, Gera\nIncumbent: SSD
+  Entsorgung & Rohrreinigung GmbH\nAwarded value: EUR 161 k\nFramework agre
+ ement\nAward notice: https://ted.europa.eu/en/notice/-/detail/896507-2026
+URL:https://ted.europa.eu/en/notice/-/detail/896507-2026
+END:VEVENT
+BEGIN:VEVENT
+UID:898385-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270829
+DTEND;VALUE=DATE:20270830
+SUMMARY:Watch for re-tender: Grund- und Unterhaltsreinigung Schwerin Werder
+ straße
+DESCRIPTION:Contract ends (estimate): 2028-02-29 (end date in notice)\nBuye
+ r: Staatliches Bau- und Liegenschaftsamt Schwerin\, Schwerin\nIncumbent: P
+ iepenbrock Dienstleistungen GmbH + Co. KG\nAwarded value: EUR 239 k\nAward
+  notice: https://ted.europa.eu/en/notice/-/detail/898385-2026
+URL:https://ted.europa.eu/en/notice/-/detail/898385-2026
 END:VEVENT
 BEGIN:VEVENT
 UID:90279-2025@retender-radar
@@ -31710,6 +31802,19 @@ DESCRIPTION:Contract ends (estimate): 2028-03-31 (end date in notice)\nBuye
 URL:https://ted.europa.eu/en/notice/-/detail/861661-2026
 END:VEVENT
 BEGIN:VEVENT
+UID:897232-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20271001
+DTEND;VALUE=DATE:20271002
+SUMMARY:Watch for re-tender: Entsorgungs- und Laborleistungen aus dem Proje
+ kt GEN2.0 - PS-Rathenau
+DESCRIPTION:Contract ends (estimate): 2028-03-31 (end date in notice)\nBuye
+ r: Hamburger Energiewerke GmbH\, Hamburg\nIncumbent: BAUER Resources GmbH\
+ nAwarded value: EUR 1.8 M\nFramework agreement\nAward notice: https://ted.
+ europa.eu/en/notice/-/detail/897232-2026
+URL:https://ted.europa.eu/en/notice/-/detail/897232-2026
+END:VEVENT
+BEGIN:VEVENT
 UID:89822-2026@retender-radar
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20271001
@@ -34683,5 +34788,112 @@ DESCRIPTION:Contract ends (estimate): 2028-06-16 (start + duration)\nBuyer:
  eurbüro Düffel GmbH\nFramework agreement\nAward notice: https://ted.euro
  pa.eu/en/notice/-/detail/389652-2025
 URL:https://ted.europa.eu/en/notice/-/detail/389652-2025
+END:VEVENT
+BEGIN:VEVENT
+UID:450114-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20271222
+DTEND;VALUE=DATE:20271223
+SUMMARY:Watch for re-tender: Gebäudereinigungsleistungen im Bereich des LB
+ M Diez
+DESCRIPTION:Contract ends (estimate): 2028-06-22 (start + duration)\nBuyer:
+  LBM Rheinland-Pfalz Zentrale\, Koblenz\nIncumbent: LV-Reinigungsteam GmbH
+ \, Eichenauer GmbH & Co.KG\, Limbach GmbH\nAwarded value: EUR 212 k\nAward
+  notice: https://ted.europa.eu/en/notice/-/detail/450114-2026
+URL:https://ted.europa.eu/en/notice/-/detail/450114-2026
+END:VEVENT
+BEGIN:VEVENT
+UID:406151-2025@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20271223
+DTEND;VALUE=DATE:20271224
+SUMMARY:Watch for re-tender: Glasreinigung
+DESCRIPTION:Contract ends (estimate): 2028-06-23 (start + duration)\nBuyer:
+  Universitätsklinikum Aachen AöR\, Aachen\nIncumbent: Royal Facility Ser
+ vice GmbH\nAward notice: https://ted.europa.eu/en/notice/-/detail/406151-2
+ 025
+URL:https://ted.europa.eu/en/notice/-/detail/406151-2025
+END:VEVENT
+BEGIN:VEVENT
+UID:450562-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20271225
+DTEND;VALUE=DATE:20271226
+SUMMARY:Watch for re-tender: Rahmenvereinbarung zur Entsorgung und Weiterve
+ rtrieb von Altgeräten
+DESCRIPTION:Contract ends (estimate): 2028-06-25 (start + duration)\nBuyer:
+  Land Niedersachsen vertreten durch IT.Niedersachsen FG 24 - Zentrale Verg
+ abestelle IT\, Hannover\nIncumbent: JuRec-IT Social & Green Remarketing Gm
+ bH\nAwarded value: EUR 1\nFramework agreement\nAward notice: https://ted.e
+ uropa.eu/en/notice/-/detail/450562-2026
+URL:https://ted.europa.eu/en/notice/-/detail/450562-2026
+END:VEVENT
+BEGIN:VEVENT
+UID:591989-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20271225
+DTEND;VALUE=DATE:20271226
+SUMMARY:Watch for re-tender: Glasreinigung
+DESCRIPTION:Contract ends (estimate): 2028-06-25 (start + duration)\nBuyer:
+  Stadtverwaltung Ingelheim am Rhein\, Ingelheim am Rhein\nIncumbent: Zekir
+ ovski GmbH\nAwarded value: EUR 76 k\nAward notice: https://ted.europa.eu/e
+ n/notice/-/detail/591989-2026
+URL:https://ted.europa.eu/en/notice/-/detail/591989-2026
+END:VEVENT
+BEGIN:VEVENT
+UID:476539-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20271226
+DTEND;VALUE=DATE:20271227
+SUMMARY:Watch for re-tender: BEREITSTELLUNG VON REINIGUNGSDIENSTLEISTUNGEN 
+ UND -MATERIAL
+DESCRIPTION:Contract ends (estimate): 2028-06-26 (start + duration)\nBuyer:
+  European Insurance and Occupational Pensions Authority\, Frankfurt\nIncum
+ bent: DEKU Dienstleistungen GmbH\nAwarded value: EUR 400 k\nFramework agre
+ ement\nAward notice: https://ted.europa.eu/en/notice/-/detail/476539-2026
+URL:https://ted.europa.eu/en/notice/-/detail/476539-2026
+END:VEVENT
+BEGIN:VEVENT
+UID:441395-2025@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20271227
+DTEND;VALUE=DATE:20271228
+SUMMARY:Watch for re-tender: GWRA 2025-2029
+DESCRIPTION:Contract ends (estimate): 2028-06-27 (start + duration)\nBuyer:
+  ALSTOM Transportation Germany GmbH\, Hennigsdorf\nIncumbent: Delta Umwelt
+ -Technik GmbH Gesellschaft für innovative Umwelttechnik Verfahrensentwick
+ lung und Anwendung\nAwarded value: EUR 1.6 M\nAward notice: https://ted.eu
+ ropa.eu/en/notice/-/detail/441395-2025
+URL:https://ted.europa.eu/en/notice/-/detail/441395-2025
+END:VEVENT
+BEGIN:VEVENT
+UID:362467-2024@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20271228
+DTEND;VALUE=DATE:20271229
+SUMMARY:Watch for re-tender: Stadt Cottbus OV 53-2024 Reinigungsleistungen 
+ Schulen - 9 Lose
+DESCRIPTION:Contract ends (estimate): 2028-06-28 (end date in notice)\nBuye
+ r: Stadtverwaltung Cottbus\, Cottbus\nIncumbent: Servitos Dienstleistungen
+  GmbH\, Willert Dienstleistungs GmbH\, Allgemeine Gebäudereinigungs- GmbH
+  & Co. Dienstleistungs- KG\, Oppitz-Dienstleistungen GmbH\nAwarded value: 
+ EUR 569 k\nAward notice: https://ted.europa.eu/en/notice/-/detail/362467-2
+ 024
+URL:https://ted.europa.eu/en/notice/-/detail/362467-2024
+END:VEVENT
+BEGIN:VEVENT
+UID:457862-2025@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20271228
+DTEND;VALUE=DATE:20271229
+SUMMARY:Watch for re-tender: Unterhalts- und Grundreinigung in den Objekten
+  des Landkreis Potsdam-Mittelmark
+DESCRIPTION:Contract ends (estimate): 2028-06-28 (end date in notice)\nBuye
+ r: Landkreis Potsdam-Mittelmark\, Bad Belzig\nIncumbent: Rudolf Weber Geb
+ äudereinigung und Gebäudedienste GmbH + Co. KG\, 2M Gruppe GmbH\, Götz-
+ Gebäudemanagement Nord GmbH\, Breitling Gebäudeservice GmbH\, GSD Dienst
+ leistung\nAward notice: https://ted.europa.eu/en/notice/-/detail/457862-20
+ 25
+URL:https://ted.europa.eu/en/notice/-/detail/457862-2025
 END:VEVENT
 END:VCALENDAR

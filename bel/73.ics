@@ -347,6 +347,20 @@ DESCRIPTION:Contract ends (estimate): 2027-12-03 (start + duration)\nBuyer:
 URL:https://ted.europa.eu/en/notice/-/detail/763612-2024
 END:VEVENT
 BEGIN:VEVENT
+UID:894784-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270603
+DTEND;VALUE=DATE:20270604
+SUMMARY:Watch for re-tender: Réalisation d’analyses de double matériali
+ té et la formulation de recommandations en vue de préparer des accords s
+ ectoriels volontaires visant à soutenir une transition durable
+DESCRIPTION:Contract ends (estimate): 2027-12-03 (start + duration)\nBuyer:
+  SPF Chancellerie du Premier Ministre\, Brussel\nIncumbent: Impactgenie\nA
+ warded value: EUR 12 k\nAward notice: https://ted.europa.eu/en/notice/-/de
+ tail/894784-2026
+URL:https://ted.europa.eu/en/notice/-/detail/894784-2026
+END:VEVENT
+BEGIN:VEVENT
 UID:754505-2024@retender-radar
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270606

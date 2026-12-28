@@ -42,6 +42,20 @@ DESCRIPTION:Contract ends (estimate): 2027-09-28 (start + duration)\nBuyer:
 URL:https://ted.europa.eu/en/notice/-/detail/656481-2025
 END:VEVENT
 BEGIN:VEVENT
+UID:891001-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270701
+DTEND;VALUE=DATE:20270702
+SUMMARY:Watch for re-tender: Marché de services pour la désignation d'un 
+ prestataire pour le monitoring\, le contrôle\, la maintenance et le dépa
+ nnage des centraux incendie
+DESCRIPTION:Contract ends (estimate): 2027-12-31 (end date in notice)\nBuye
+ r: SRL Centr'Habitat\, La Louvière\nIncumbent: RELAITRON SA\nAwarded valu
+ e: EUR 854 k\nAward notice: https://ted.europa.eu/en/notice/-/detail/89100
+ 1-2026
+URL:https://ted.europa.eu/en/notice/-/detail/891001-2026
+END:VEVENT
+BEGIN:VEVENT
 UID:765210-2023@retender-radar
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270829

@@ -1451,4 +1451,45 @@ DESCRIPTION:Contract ends (estimate): 2028-06-20 (start + duration (unit gu
  eu/en/notice/-/detail/370922-2024
 URL:https://ted.europa.eu/en/notice/-/detail/370922-2024
 END:VEVENT
+BEGIN:VEVENT
+UID:450847-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20271223
+DTEND;VALUE=DATE:20271224
+SUMMARY:Watch for re-tender: Acquisition de prestations logistiques pour le
+  soutien des services d'exploitation opérationnelle de la navigation aér
+ ienne
+DESCRIPTION:Contract ends (estimate): 2028-06-23 (start + duration)\nBuyer:
+  Direction de la Technique et de l'Innovation\, TOULOUSE\nIncumbent: GT Lo
+ gistics\nAwarded value: EUR 6.0 M\nFramework agreement\nAward notice: http
+ s://ted.europa.eu/en/notice/-/detail/450847-2026
+URL:https://ted.europa.eu/en/notice/-/detail/450847-2026
+END:VEVENT
+BEGIN:VEVENT
+UID:420348-2024@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20271225
+DTEND;VALUE=DATE:20271226
+SUMMARY:Watch for re-tender: Prestations agence de voyages spécialisée en
+  voyages d'affaires et prestations annexes
+DESCRIPTION:Contract ends (estimate): 2028-06-25 (start + duration)\nBuyer:
+  Région Ile de France\, Saint-Ouen-sur-Seine\nIncumbent: Jancarthier\nAwa
+ rded value: EUR 2.8 M\nFramework agreement\nAward notice: https://ted.euro
+ pa.eu/en/notice/-/detail/420348-2024
+URL:https://ted.europa.eu/en/notice/-/detail/420348-2024
+END:VEVENT
+BEGIN:VEVENT
+UID:619084-2024@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20271228
+DTEND;VALUE=DATE:20271229
+SUMMARY:Watch for re-tender: voyages de la mémoire : Visite des sites d'AU
+ SCHWITZ-BIRKENAU OU MAJDANEK\, CAEN\, VERDUN par les collégiens des Alpes
+ -Maritimes et organisation d'approfondissement des connaissance
+DESCRIPTION:Contract ends (estimate): 2028-06-28 (start + duration)\nBuyer:
+  CD des A-M - Direction de l’Éducation\, de la Jeunesse et des Sports\,
+  Nice\nIncumbent: STEAM EVASION\nAwarded value: EUR 6.7 M\nAward notice: h
+ ttps://ted.europa.eu/en/notice/-/detail/619084-2024
+URL:https://ted.europa.eu/en/notice/-/detail/619084-2024
+END:VEVENT
 END:VCALENDAR

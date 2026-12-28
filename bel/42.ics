@@ -4,32 +4,6 @@ PRODID:-//ArvtekEarn//Re-tender Radar//EN
 CALSCALE:GREGORIAN
 X-WR-CALNAME:Re-tender Radar: Industrial machinery (Belgium)
 BEGIN:VEVENT
-UID:680432-2026@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260623
-DTEND;VALUE=DATE:20260624
-SUMMARY:Watch for re-tender: Levering bandenkraan met onderhoudscontract op
-  8 jaar
-DESCRIPTION:Contract ends (estimate): 2026-12-23 (end date in notice)\nBuye
- r: Stad Dilsen-Stokkem\, Dilsen-Stokkem\nIncumbent: Van Roy Steven\nAwarde
- d value: EUR 290 k\nAward notice: https://ted.europa.eu/en/notice/-/detail
- /680432-2026
-URL:https://ted.europa.eu/en/notice/-/detail/680432-2026
-END:VEVENT
-BEGIN:VEVENT
-UID:605370-2026@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260624
-DTEND;VALUE=DATE:20260625
-SUMMARY:Watch for re-tender: Marché de fournitures de 3 équipements techn
- ologiques et pédagogiques pour le Centre Wallonie Bois - DNSH
-DESCRIPTION:Contract ends (estimate): 2026-12-24 (start + duration)\nBuyer:
-  Office Wallon de la formation professionnelle et de l'emploi\, Charleroi\
- nIncumbent: ROGIERS\, VAN BELLE JEAN\nAwarded value: EUR 309 k\nAward noti
- ce: https://ted.europa.eu/en/notice/-/detail/605370-2026
-URL:https://ted.europa.eu/en/notice/-/detail/605370-2026
-END:VEVENT
-BEGIN:VEVENT
 UID:22381-2026@retender-radar
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20260629
@@ -240,6 +214,19 @@ DESCRIPTION:Contract ends (estimate): 2027-09-21 (end date in notice)\nBuye
  e: EUR 349 k\nFramework agreement\nAward notice: https://ted.europa.eu/en/
  notice/-/detail/706655-2026
 URL:https://ted.europa.eu/en/notice/-/detail/706655-2026
+END:VEVENT
+BEGIN:VEVENT
+UID:896510-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270510
+DTEND;VALUE=DATE:20270511
+SUMMARY:Watch for re-tender: Levering en installatie van een afvalwaterzuiv
+ eringsinstallatie BBEPP
+DESCRIPTION:Contract ends (estimate): 2027-11-10 (start + duration)\nBuyer:
+  Bio Base Europe Pilot Plant vzw\, Sint-Kruis-Winkel\nIncumbent: Trevi Nv\
+ nAwarded value: EUR 2.3 M\nAward notice: https://ted.europa.eu/en/notice/-
+ /detail/896510-2026
+URL:https://ted.europa.eu/en/notice/-/detail/896510-2026
 END:VEVENT
 BEGIN:VEVENT
 UID:888595-2026@retender-radar

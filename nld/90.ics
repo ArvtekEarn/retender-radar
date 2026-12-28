@@ -5,18 +5,6 @@ CALSCALE:GREGORIAN
 X-WR-CALNAME:Re-tender Radar: Sewage\, refuse\, cleaning and environmental 
  services (Netherlands)
 BEGIN:VEVENT
-UID:44064-2025@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260623
-DTEND;VALUE=DATE:20260624
-SUMMARY:Watch for re-tender: EA schoonmaak dienstverlening RN
-DESCRIPTION:Contract ends (estimate): 2026-12-23 (start + duration)\nBuyer:
-  Reclassering Nederland\, UTRECHT\nIncumbent: Gom Schoonhouden\nAwarded va
- lue: EUR 4.3 M\nAward notice: https://ted.europa.eu/en/notice/-/detail/440
- 64-2025
-URL:https://ted.europa.eu/en/notice/-/detail/44064-2025
-END:VEVENT
-BEGIN:VEVENT
 UID:375684-2024@retender-radar
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20260630
@@ -5300,5 +5288,29 @@ DESCRIPTION:Contract ends (estimate): 2028-06-19 (end date in notice)\nBuye
  EUR 206 k\nAward notice: https://ted.europa.eu/en/notice/-/detail/591403-2
  026
 URL:https://ted.europa.eu/en/notice/-/detail/591403-2026
+END:VEVENT
+BEGIN:VEVENT
+UID:382207-2024@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20271224
+DTEND;VALUE=DATE:20271225
+SUMMARY:Watch for re-tender: GFT verwerking- RNV
+DESCRIPTION:Contract ends (estimate): 2028-06-24 (start + duration (unit gu
+ essed))\nBuyer: Inkoopsamenwerking Noord Veluwe (ISNV)\, Ermelo\nIncumbent
+ : Renewi Nederland B.V.\nAwarded value: EUR 1\nAward notice: https://ted.e
+ uropa.eu/en/notice/-/detail/382207-2024
+URL:https://ted.europa.eu/en/notice/-/detail/382207-2024
+END:VEVENT
+BEGIN:VEVENT
+UID:226586-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20271225
+DTEND;VALUE=DATE:20271226
+SUMMARY:Watch for re-tender: SMP (Soortenmanagementplan)
+DESCRIPTION:Contract ends (estimate): 2028-06-25 (start + duration)\nBuyer:
+  Gemeente Westerveld\, Diever\nIncumbent: Ecogroen B.V.\nAwarded value: EU
+ R 276 k\nAward notice: https://ted.europa.eu/en/notice/-/detail/226586-202
+ 6
+URL:https://ted.europa.eu/en/notice/-/detail/226586-2026
 END:VEVENT
 END:VCALENDAR

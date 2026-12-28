@@ -4,48 +4,6 @@ PRODID:-//ArvtekEarn//Re-tender Radar//EN
 CALSCALE:GREGORIAN
 X-WR-CALNAME:Re-tender Radar: Industrial machinery (France)
 BEGIN:VEVENT
-UID:287829-2026@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260623
-DTEND;VALUE=DATE:20260624
-SUMMARY:Watch for re-tender: Acquisition de Cobots (robots manipulateurs co
- opératifs) avec un système de convoyage mobile\, de simulation et de loc
- alisation pour l'université de technologie de Compiègne
-DESCRIPTION:Contract ends (estimate): 2026-12-23 (start + duration)\nBuyer:
-  Université de Technologie de Compiègne\, Compiegne\nIncumbent: Robotnik
-  Automation SL\nAwarded value: EUR 277 k\nAward notice: https://ted.europa
- .eu/en/notice/-/detail/287829-2026
-URL:https://ted.europa.eu/en/notice/-/detail/287829-2026
-END:VEVENT
-BEGIN:VEVENT
-UID:866102-2025@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260626
-DTEND;VALUE=DATE:20260627
-SUMMARY:Watch for re-tender: Accord cadre pour la fourniture des pompes pou
- r eau potable et eaux usées\, des pompes doseuses\, des pompes vide-caves
- \, des ballons de régulation et de protection ainsi que des sta
-DESCRIPTION:Contract ends (estimate): 2026-12-26 (start + duration)\nBuyer:
-  Régie du SDDEA\, TROYES\nIncumbent: HALLIER\nAwarded value: EUR 7.9 M\nF
- ramework agreement\nAward notice: https://ted.europa.eu/en/notice/-/detail
- /866102-2025
-URL:https://ted.europa.eu/en/notice/-/detail/866102-2025
-END:VEVENT
-BEGIN:VEVENT
-UID:603570-2024@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260627
-DTEND;VALUE=DATE:20260628
-SUMMARY:Watch for re-tender: MARCHE 2024-013 : ACQUISITION\, INSTALLATION E
- T MISE EN SERVICE D’UN CRYOSTAT OPTIQUE A CIRCUIT FERME D’HELIUM ET D
- ’UN ENSEMBLE DE NANO-POSITIONNEURS PIEZO-ELECTRIQUES 3 AXES
-DESCRIPTION:Contract ends (estimate): 2026-12-27 (start + duration)\nBuyer:
-  INSA de Toulouse\, Toulouse cedex 4\nIncumbent: QUANTUM DESIGN SARL\nAwar
- ded value: EUR 154 k\nFramework agreement\nAward notice: https://ted.europ
- a.eu/en/notice/-/detail/603570-2024
-URL:https://ted.europa.eu/en/notice/-/detail/603570-2024
-END:VEVENT
-BEGIN:VEVENT
 UID:181368-2026@retender-radar
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20260630
@@ -1314,6 +1272,18 @@ DESCRIPTION:Contract ends (estimate): 2027-11-27 (start + duration)\nBuyer:
 URL:https://ted.europa.eu/en/notice/-/detail/770315-2026
 END:VEVENT
 BEGIN:VEVENT
+UID:902749-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270601
+DTEND;VALUE=DATE:20270602
+SUMMARY:Watch for re-tender: Fourniture d'un Reachstacker
+DESCRIPTION:Contract ends (estimate): 2027-12-01 (end date in notice)\nBuye
+ r: SPL Cherbourg Port\, Cherbourg en Cotentin\nIncumbent: MPI\nAwarded val
+ ue: EUR 522 k\nAward notice: https://ted.europa.eu/en/notice/-/detail/9027
+ 49-2026
+URL:https://ted.europa.eu/en/notice/-/detail/902749-2026
+END:VEVENT
+BEGIN:VEVENT
 UID:855212-2026@retender-radar
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270606
@@ -1355,6 +1325,19 @@ DESCRIPTION:Contract ends (estimate): 2027-12-08 (start + duration)\nBuyer:
 URL:https://ted.europa.eu/en/notice/-/detail/483203-2026
 END:VEVENT
 BEGIN:VEVENT
+UID:893594-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270609
+DTEND;VALUE=DATE:20270610
+SUMMARY:Watch for re-tender: LOCATION AVEC MAINTENANCE DE MATERIEL DE LAVER
+ IE (MACHINE A LAVER ET SECHE-LINGE)
+DESCRIPTION:Contract ends (estimate): 2027-12-09 (start + duration)\nBuyer:
+  Plate-forme commissariat sud (Toulon)\, TOULON CEDEX 09\nIncumbent: SAS A
+ QUASUD\nAwarded value: EUR 200 k\nFramework agreement\nAward notice: https
+ ://ted.europa.eu/en/notice/-/detail/893594-2026
+URL:https://ted.europa.eu/en/notice/-/detail/893594-2026
+END:VEVENT
+BEGIN:VEVENT
 UID:337730-2025@retender-radar
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270611
@@ -1367,6 +1350,19 @@ DESCRIPTION:Contract ends (estimate): 2027-12-11 (start + duration)\nBuyer:
  UR 11 M\nFramework agreement\nAward notice: https://ted.europa.eu/en/notic
  e/-/detail/337730-2025
 URL:https://ted.europa.eu/en/notice/-/detail/337730-2025
+END:VEVENT
+BEGIN:VEVENT
+UID:898977-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270617
+DTEND;VALUE=DATE:20270618
+SUMMARY:Watch for re-tender: Acquisition d'un système semi automatisé de 
+ lavage de biberons - Plateforme PhenoICMice de l'Institut du cerveau.
+DESCRIPTION:Contract ends (estimate): 2027-12-17 (start + duration)\nBuyer:
+  INSERM DELEGATION REGIONALE PARIS IDF Centre Est\, PARIS\nIncumbent: TECN
+ IPLAST France\nAwarded value: EUR 205 k\nAward notice: https://ted.europa.
+ eu/en/notice/-/detail/898977-2026
+URL:https://ted.europa.eu/en/notice/-/detail/898977-2026
 END:VEVENT
 BEGIN:VEVENT
 UID:14195-2026@retender-radar
@@ -1420,6 +1416,19 @@ DESCRIPTION:Contract ends (estimate): 2027-12-31 (end date in notice)\nBuye
  r: DALKIA (54)\, Pulnoy\nIncumbent: ELM LEBLANC SAS\nAwarded value: EUR 55
  0 k\nAward notice: https://ted.europa.eu/en/notice/-/detail/847114-2026
 URL:https://ted.europa.eu/en/notice/-/detail/847114-2026
+END:VEVENT
+BEGIN:VEVENT
+UID:895534-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270701
+DTEND;VALUE=DATE:20270702
+SUMMARY:Watch for re-tender: GRAND EST-ATTRIBUTION-LOT 3-1 : CONDENSEURS SU
+ R LES FUMEES DE CHAUDIERES PAILLE ET DE CHAUDIÈRES GAZ (FOURNITURE\, TRAV
+ AUX D'INSTALLATION ET MISE EN SERVICE) DANS LE CADRE DE LA CO
+DESCRIPTION:Contract ends (estimate): 2027-12-31 (end date in notice)\nBuye
+ r: DALKIA (54)\, Pulnoy\nIncumbent: SEG A/S\nAwarded value: EUR 206 k\nAwa
+ rd notice: https://ted.europa.eu/en/notice/-/detail/895534-2026
+URL:https://ted.europa.eu/en/notice/-/detail/895534-2026
 END:VEVENT
 BEGIN:VEVENT
 UID:285225-2024@retender-radar
@@ -1793,5 +1802,58 @@ DESCRIPTION:Contract ends (estimate): 2028-06-15 (start + duration)\nBuyer:
  warded value: EUR 1.5 M\nFramework agreement\nAward notice: https://ted.eu
  ropa.eu/en/notice/-/detail/438310-2024
 URL:https://ted.europa.eu/en/notice/-/detail/438310-2024
+END:VEVENT
+BEGIN:VEVENT
+UID:374963-2024@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20271223
+DTEND;VALUE=DATE:20271224
+SUMMARY:Watch for re-tender: Fourniture d’armoires de manœuvre et machin
+ es pour les ascenseurs sur le réseau RATP pour une durée maximale de 48 
+ mois
+DESCRIPTION:Contract ends (estimate): 2028-06-23 (start + duration)\nBuyer:
+  RATP\, Paris\nIncumbent: RATP MAINTENANCE SERVICES\nAwarded value: EUR 2.
+ 5 M\nFramework agreement\nAward notice: https://ted.europa.eu/en/notice/-/
+ detail/374963-2024
+URL:https://ted.europa.eu/en/notice/-/detail/374963-2024
+END:VEVENT
+BEGIN:VEVENT
+UID:425302-2024@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20271224
+DTEND;VALUE=DATE:20271225
+SUMMARY:Watch for re-tender: Supply of fisheries winches for the new region
+ al research vessel of the French oceanographic fleet
+DESCRIPTION:Contract ends (estimate): 2028-06-24 (start + duration)\nBuyer:
+  Ifremer\, Plouzane\nIncumbent: BOPP TREUILS JEB\nAwarded value: EUR 600 k
+ \nFramework agreement\nAward notice: https://ted.europa.eu/en/notice/-/det
+ ail/425302-2024
+URL:https://ted.europa.eu/en/notice/-/detail/425302-2024
+END:VEVENT
+BEGIN:VEVENT
+UID:511074-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20271225
+DTEND;VALUE=DATE:20271226
+SUMMARY:Watch for re-tender: ACQUISITION\, LIVRAISON\, MISE EN SERVICE DE S
+ URGELATEURS A PLASMAS ET PRESTATIONS ASSOCIEES POUR LES SITES DE LILLE ET 
+ DE BOIS-GUILLAUME DE L’EFS HAUTS DE FRANCE - NORMANDIE
+DESCRIPTION:Contract ends (estimate): 2028-06-25 (start + duration)\nBuyer:
+  ETABLISSEMENT FRANCAIS DU SANG HAUTS-DE-FRANCE – NORMANDIE\, LOOS CEDEX
+ \nIncumbent: FROILABO\nAwarded value: EUR 410 k\nFramework agreement\nAwar
+ d notice: https://ted.europa.eu/en/notice/-/detail/511074-2026
+URL:https://ted.europa.eu/en/notice/-/detail/511074-2026
+END:VEVENT
+BEGIN:VEVENT
+UID:837613-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20271227
+DTEND;VALUE=DATE:20271228
+SUMMARY:Watch for re-tender: FR-26-69 : REMPLACEMENT COMPLET DE 10 ASCENSEU
+ RS SUR VITRY LE FRANÇOIS / PARGNY SUR SAULX
+DESCRIPTION:Contract ends (estimate): 2028-06-27 (start + duration)\nBuyer:
+  Le Foyer Rémois (51)\, REIMS\nIncumbent: OTIS\nAwarded value: EUR 715 k\
+ nAward notice: https://ted.europa.eu/en/notice/-/detail/837613-2026
+URL:https://ted.europa.eu/en/notice/-/detail/837613-2026
 END:VEVENT
 END:VCALENDAR

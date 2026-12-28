@@ -4,175 +4,6 @@ PRODID:-//ArvtekEarn//Re-tender Radar//EN
 CALSCALE:GREGORIAN
 X-WR-CALNAME:Re-tender Radar: Electrical machinery and lighting (Germany)
 BEGIN:VEVENT
-UID:455485-2026@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260621
-DTEND;VALUE=DATE:20260622
-SUMMARY:Watch for re-tender: Lieferung einer Elektronenstrahl-Lithografiean
- lage (E-Beam-System)
-DESCRIPTION:Contract ends (estimate): 2026-12-21 (end date in notice)\nBuye
- r: Kurt-Schwabe-Institut für Mess- und Sensortechnik Meinsberg e.V.\, Wal
- dheim\nIncumbent: Raith GmbH\nAwarded value: EUR 1.1 M\nAward notice: http
- s://ted.europa.eu/en/notice/-/detail/455485-2026
-URL:https://ted.europa.eu/en/notice/-/detail/455485-2026
-END:VEVENT
-BEGIN:VEVENT
-UID:704337-2026@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260622
-DTEND;VALUE=DATE:20260623
-SUMMARY:Watch for re-tender: Stromerzeugeraggregate u.a. - 6003100804 - VB3
- 38
-DESCRIPTION:Contract ends (estimate): 2026-12-22 (end date in notice)\nBuye
- r: Bundesamt für Infrastruktur\, Umweltschutz und Dienstleistungen der Bu
- ndeswehr\, Bonn\nIncumbent: not published\nAward notice: https://ted.europ
- a.eu/en/notice/-/detail/704337-2026
-URL:https://ted.europa.eu/en/notice/-/detail/704337-2026
-END:VEVENT
-BEGIN:VEVENT
-UID:561659-2025@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260623
-DTEND;VALUE=DATE:20260624
-SUMMARY:Watch for re-tender: GUW Wiederitzsch\, VE 02 - Lieferung Technisch
- e Ausrüstung
-DESCRIPTION:Contract ends (estimate): 2026-12-23 (end date in notice)\nBuye
- r: Leipziger Verkehrsbetriebe (LVB) GmbH\, Bereich Einkauf und Logistik\, 
- Leipzig\nIncumbent: Siemens Mobility GmbH\nAward notice: https://ted.europ
- a.eu/en/notice/-/detail/561659-2025
-URL:https://ted.europa.eu/en/notice/-/detail/561659-2025
-END:VEVENT
-BEGIN:VEVENT
-UID:584808-2026@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260623
-DTEND;VALUE=DATE:20260624
-SUMMARY:Watch for re-tender: Kreis Groß-Gerau\, Berta-v-Suttner-Sch. Mörf
- elden-Walldorf\, Sanierung Hallenbeleuchtung\, Erneuerung SIBE-Anlage
-DESCRIPTION:Contract ends (estimate): 2026-12-23 (end date in notice)\nBuye
- r: Kommunales Vergabezentrum Kreis Groß-Gerau für den Kreis Groß-Gerau\
- , Groß-Gerau\nIncumbent: not published\nAward notice: https://ted.europa.
- eu/en/notice/-/detail/584808-2026
-URL:https://ted.europa.eu/en/notice/-/detail/584808-2026
-END:VEVENT
-BEGIN:VEVENT
-UID:585409-2026@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260623
-DTEND;VALUE=DATE:20260624
-SUMMARY:Watch for re-tender: Kreis Groß-Gerau\, Sporthalle Martin-Buber-Sc
- hule\, Sanierung Hallenbeleuchtung\, Erneuerung SIBE-Anlage
-DESCRIPTION:Contract ends (estimate): 2026-12-23 (end date in notice)\nBuye
- r: Kommunales Vergabezentrum Kreis Groß-Gerau für den Kreis Groß-Gerau\
- , Groß-Gerau\nIncumbent: not published\nAward notice: https://ted.europa.
- eu/en/notice/-/detail/585409-2026
-URL:https://ted.europa.eu/en/notice/-/detail/585409-2026
-END:VEVENT
-BEGIN:VEVENT
-UID:586291-2026@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260623
-DTEND;VALUE=DATE:20260624
-SUMMARY:Watch for re-tender: Kreis Groß-Gerau\, Berufliche Schulen Groß-G
- erau\,Sanierung der Beleuchtung
-DESCRIPTION:Contract ends (estimate): 2026-12-23 (end date in notice)\nBuye
- r: Kommunales Vergabezentrum Kreis Groß-Gerau für den Kreis Groß-Gerau\
- , Groß-Gerau\nIncumbent: not published\nAward notice: https://ted.europa.
- eu/en/notice/-/detail/586291-2026
-URL:https://ted.europa.eu/en/notice/-/detail/586291-2026
-END:VEVENT
-BEGIN:VEVENT
-UID:664230-2026@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260623
-DTEND;VALUE=DATE:20260624
-SUMMARY:Watch for re-tender: Kreis Groß-Gerau\, Martin-Niemöller-Schule R
- iedstadt\, Sanierung Hallenbeleuchtung\, Erneuerung SIBE-Anlage
-DESCRIPTION:Contract ends (estimate): 2026-12-23 (end date in notice)\nBuye
- r: Kommunales Vergabezentrum Kreis Groß-Gerau für den Kreis Groß-Gerau\
- , Groß-Gerau\nIncumbent: Rudolf Fritz GmbH\nAward notice: https://ted.eur
- opa.eu/en/notice/-/detail/664230-2026
-URL:https://ted.europa.eu/en/notice/-/detail/664230-2026
-END:VEVENT
-BEGIN:VEVENT
-UID:665121-2026@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260623
-DTEND;VALUE=DATE:20260624
-SUMMARY:Watch for re-tender: Kreis Groß-Gerau\, Mittelpunktschule Trebur\,
-  Sanierung Hallenbeleuchtung sowie Erneuerung der SIBE-Anlage
-DESCRIPTION:Contract ends (estimate): 2026-12-23 (end date in notice)\nBuye
- r: Kommunales Vergabezentrum Kreis Groß-Gerau für den Kreis Groß-Gerau\
- , Groß-Gerau\nIncumbent: Rudolf Fritz GmbH\nAward notice: https://ted.eur
- opa.eu/en/notice/-/detail/665121-2026
-URL:https://ted.europa.eu/en/notice/-/detail/665121-2026
-END:VEVENT
-BEGIN:VEVENT
-UID:767335-2026@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260623
-DTEND;VALUE=DATE:20260624
-SUMMARY:Watch for re-tender: Kreis Groß-Gerau\, Sanierung der Hallenbeleuc
- htung - Sporthalle Martin-Buber-Schule
-DESCRIPTION:Contract ends (estimate): 2026-12-23 (end date in notice)\nBuye
- r: Kommunales Vergabezentrum Kreis Groß-Gerau\, für den Kreis Groß-Gera
- u\, Groß-Gerau\nIncumbent: Bauer Elektroanlagen GmbH Frankfurt\nAwarded v
- alue: EUR 247 k\nAward notice: https://ted.europa.eu/en/notice/-/detail/76
- 7335-2026
-URL:https://ted.europa.eu/en/notice/-/detail/767335-2026
-END:VEVENT
-BEGIN:VEVENT
-UID:793339-2026@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260623
-DTEND;VALUE=DATE:20260624
-SUMMARY:Watch for re-tender: Kreis Groß-Gerau\, Sanierung der Beleuchtung 
- - Berufliche Schulen Groß-Gerau
-DESCRIPTION:Contract ends (estimate): 2026-12-23 (end date in notice)\nBuye
- r: Kommunales Vergabezentrum Kreis Groß-Gerau\, für den Kreis Groß-Gera
- u\, Groß-Gerau\nIncumbent: Bauer Elektroanlagen GmbH Frankfurt\nAward not
- ice: https://ted.europa.eu/en/notice/-/detail/793339-2026
-URL:https://ted.europa.eu/en/notice/-/detail/793339-2026
-END:VEVENT
-BEGIN:VEVENT
-UID:799242-2026@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260623
-DTEND;VALUE=DATE:20260624
-SUMMARY:Watch for re-tender: Kreis Groß-Gerau\, Sanierung der Hallenbeleuc
- htung - Berta-von-Suttner-Schule Mörfelden-Walldorf
-DESCRIPTION:Contract ends (estimate): 2026-12-23 (end date in notice)\nBuye
- r: Kommunales Vergabezentrum Kreis Groß-Gerau\, für den Kreis Groß-Gera
- u\, Groß-Gerau\nIncumbent: Bauer Elektroanlagen GmbH Frankfurt\nAward not
- ice: https://ted.europa.eu/en/notice/-/detail/799242-2026
-URL:https://ted.europa.eu/en/notice/-/detail/799242-2026
-END:VEVENT
-BEGIN:VEVENT
-UID:687291-2026@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260625
-DTEND;VALUE=DATE:20260626
-SUMMARY:Watch for re-tender: Vollständige Erneuerung der betriebsinternen 
- Funkanlage auf Digitalfunk in der Justizvollzugsanstalt Werl
-DESCRIPTION:Contract ends (estimate): 2026-12-25 (start + duration)\nBuyer:
-  Justizvollzugsanstalt Werl\, Werl\nIncumbent: telent GmbH\nAwarded value:
-  EUR 415 k\nAward notice: https://ted.europa.eu/en/notice/-/detail/687291-
- 2026
-URL:https://ted.europa.eu/en/notice/-/detail/687291-2026
-END:VEVENT
-BEGIN:VEVENT
-UID:445940-2026@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260626
-DTEND;VALUE=DATE:20260627
-SUMMARY:Watch for re-tender: Beam Pipes and Adapter Pipes for the Super FRS
-DESCRIPTION:Contract ends (estimate): 2026-12-26 (start + duration)\nBuyer:
-  FAIR - Facility for Antiproton and Ion Research in Europe GmbH\, Darmstad
- t\nIncumbent: T.E.E.S.srl\nAwarded value: EUR 197 k\nAward notice: https:/
- /ted.europa.eu/en/notice/-/detail/445940-2026
-URL:https://ted.europa.eu/en/notice/-/detail/445940-2026
-END:VEVENT
-BEGIN:VEVENT
 UID:39367-2025@retender-radar
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20260630
@@ -730,6 +561,18 @@ DESCRIPTION:Contract ends (estimate): 2027-01-10 (end date in notice)\nBuye
  r: enercity Netz GmbH\, Hannover\nIncumbent: not published\nAward notice: 
  https://ted.europa.eu/en/notice/-/detail/633453-2025
 URL:https://ted.europa.eu/en/notice/-/detail/633453-2025
+END:VEVENT
+BEGIN:VEVENT
+UID:890210-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20260711
+DTEND;VALUE=DATE:20260712
+SUMMARY:Watch for re-tender: Generatoren 100 kVA
+DESCRIPTION:Contract ends (estimate): 2027-01-11 (start + duration)\nBuyer:
+  Deutsche Gesellschaft für Internationale Zusammenarbeit (GIZ) GmbH\, Esc
+ hborn\nIncumbent: QP International GmbH\nAward notice: https://ted.europa.
+ eu/en/notice/-/detail/890210-2026
+URL:https://ted.europa.eu/en/notice/-/detail/890210-2026
 END:VEVENT
 BEGIN:VEVENT
 UID:421138-2026@retender-radar
@@ -2139,6 +1982,21 @@ DESCRIPTION:Contract ends (estimate): 2027-08-03 (start + duration)\nBuyer:
 URL:https://ted.europa.eu/en/notice/-/detail/537542-2026
 END:VEVENT
 BEGIN:VEVENT
+UID:904551-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270204
+DTEND;VALUE=DATE:20270205
+SUMMARY:Watch for re-tender: Blockheizkraftwerke (BHKW) verschiedener Leist
+ ungsgrößen
+DESCRIPTION:Contract ends (estimate): 2027-08-04 (start + duration)\nBuyer:
+  Deutsche Gesellschaft für Internationale Zusammenarbeit (GIZ) GmbH\, Esc
+ hborn\nIncumbent: SOKRATHERM GmbH Energie- und Wärmetechnik\, TEDOM a.s.\
+ , Viessmann LLC\, Ligret Trading LLC\, ENTALPICA HOLDING S.R.L.\, KWK Serv
+ ice GmbH\, RSE s.r.o.\nAward notice: https://ted.europa.eu/en/notice/-/det
+ ail/904551-2026
+URL:https://ted.europa.eu/en/notice/-/detail/904551-2026
+END:VEVENT
+BEGIN:VEVENT
 UID:626663-2025@retender-radar
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270206
@@ -2287,6 +2145,18 @@ DESCRIPTION:Contract ends (estimate): 2027-09-07 (start + duration)\nBuyer:
 URL:https://ted.europa.eu/en/notice/-/detail/673199-2026
 END:VEVENT
 BEGIN:VEVENT
+UID:901280-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270308
+DTEND;VALUE=DATE:20270309
+SUMMARY:Watch for re-tender: Batteriesysteme je 60 kWh
+DESCRIPTION:Contract ends (estimate): 2027-09-08 (start + duration)\nBuyer:
+  Deutsche Gesellschaft für Internationale Zusammenarbeit (GIZ) GmbH\, Esc
+ hborn\nIncumbent: SOLAR23 GmbH\nAward notice: https://ted.europa.eu/en/not
+ ice/-/detail/901280-2026
+URL:https://ted.europa.eu/en/notice/-/detail/901280-2026
+END:VEVENT
+BEGIN:VEVENT
 UID:511635-2026@retender-radar
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270313
@@ -2311,6 +2181,18 @@ DESCRIPTION:Contract ends (estimate): 2027-09-13 (end date in notice)\nBuye
  ronik GmbH\nAward notice: https://ted.europa.eu/en/notice/-/detail/615205-
  2026
 URL:https://ted.europa.eu/en/notice/-/detail/615205-2026
+END:VEVENT
+BEGIN:VEVENT
+UID:904832-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270314
+DTEND;VALUE=DATE:20270315
+SUMMARY:Watch for re-tender: Batteriesysteme (BESS) je 200 kWh
+DESCRIPTION:Contract ends (estimate): 2027-09-14 (start + duration)\nBuyer:
+  Deutsche Gesellschaft für Internationale Zusammenarbeit (GIZ) GmbH\, Esc
+ hborn\nIncumbent: Yandalux Solar GmbH\nAward notice: https://ted.europa.eu
+ /en/notice/-/detail/904832-2026
+URL:https://ted.europa.eu/en/notice/-/detail/904832-2026
 END:VEVENT
 BEGIN:VEVENT
 UID:734090-2026@retender-radar
@@ -2706,6 +2588,18 @@ DESCRIPTION:Contract ends (estimate): 2027-11-30 (start + duration)\nBuyer:
 URL:https://ted.europa.eu/en/notice/-/detail/853495-2026
 END:VEVENT
 BEGIN:VEVENT
+UID:890784-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270530
+DTEND;VALUE=DATE:20270531
+SUMMARY:Watch for re-tender: Lieferung Netzersatzanlagen PW 09\, PW20\, PW2
+ 1 und PW22 in Chemnitz
+DESCRIPTION:Contract ends (estimate): 2027-11-30 (end date in notice)\nBuye
+ r: Entsorgungsbetrieb der Stadt Chemnitz\, Chemnitz\nIncumbent: not publis
+ hed\nAward notice: https://ted.europa.eu/en/notice/-/detail/890784-2026
+URL:https://ted.europa.eu/en/notice/-/detail/890784-2026
+END:VEVENT
+BEGIN:VEVENT
 UID:800346-2025@retender-radar
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270601
@@ -2893,6 +2787,17 @@ DESCRIPTION:Contract ends (estimate): 2027-12-21 (start + duration)\nBuyer:
  t: JHengineering\nAwarded value: EUR 287 k\nAward notice: https://ted.euro
  pa.eu/en/notice/-/detail/731755-2026
 URL:https://ted.europa.eu/en/notice/-/detail/731755-2026
+END:VEVENT
+BEGIN:VEVENT
+UID:901136-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270621
+DTEND;VALUE=DATE:20270622
+SUMMARY:Watch for re-tender: Beschaffung von Batteriespeichersystemen
+DESCRIPTION:Contract ends (estimate): 2027-12-21 (start + duration)\nBuyer:
+  EWR GmbH\, Remscheid\nIncumbent: WIRSOL Aufdach GmbH\nAwarded value: EUR 
+ 13 M\nAward notice: https://ted.europa.eu/en/notice/-/detail/901136-2026
+URL:https://ted.europa.eu/en/notice/-/detail/901136-2026
 END:VEVENT
 BEGIN:VEVENT
 UID:360817-2024@retender-radar
@@ -3730,5 +3635,29 @@ DESCRIPTION:Contract ends (estimate): 2028-06-11 (start + duration)\nBuyer:
  hborn\nIncumbent: Vodafone GmbH\nAwarded value: EUR 1\nFramework agreement
  \nAward notice: https://ted.europa.eu/en/notice/-/detail/424120-2026
 URL:https://ted.europa.eu/en/notice/-/detail/424120-2026
+END:VEVENT
+BEGIN:VEVENT
+UID:436357-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20271223
+DTEND;VALUE=DATE:20271224
+SUMMARY:Watch for re-tender: Datenlogger Oberer Neckar
+DESCRIPTION:Contract ends (estimate): 2028-06-23 (start + duration)\nBuyer:
+  Wasserstraßen-Neubauamt Heidelberg\, Heidelberg\nIncumbent: Prologs Hand
+ elsgesellschaft mbH\nAwarded value: EUR 549 k\nAward notice: https://ted.e
+ uropa.eu/en/notice/-/detail/436357-2026
+URL:https://ted.europa.eu/en/notice/-/detail/436357-2026
+END:VEVENT
+BEGIN:VEVENT
+UID:433532-2025@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20271225
+DTEND;VALUE=DATE:20271226
+SUMMARY:Watch for re-tender: RV Lieferung von SF6-freien MS-Schaltanlagen
+DESCRIPTION:Contract ends (estimate): 2028-06-25 (start + duration)\nBuyer:
+  Netzgesellschaft Potsdam GmbH\, Potsdam\nIncumbent: Siemens AG\nAwarded v
+ alue: EUR 4.0 M\nFramework agreement\nAward notice: https://ted.europa.eu/
+ en/notice/-/detail/433532-2025
+URL:https://ted.europa.eu/en/notice/-/detail/433532-2025
 END:VEVENT
 END:VCALENDAR

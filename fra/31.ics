@@ -4,21 +4,6 @@ PRODID:-//ArvtekEarn//Re-tender Radar//EN
 CALSCALE:GREGORIAN
 X-WR-CALNAME:Re-tender Radar: Electrical machinery and lighting (France)
 BEGIN:VEVENT
-UID:213577-2026@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260625
-DTEND;VALUE=DATE:20260626
-SUMMARY:Watch for re-tender: Livraison\, installation\, mise en service et 
- formation à l’utilisation d’une scie de découpe de précision pour l
- e C2N du CNRS
-DESCRIPTION:Contract ends (estimate): 2026-12-25 (start + duration)\nBuyer:
-  Centre National de la Recherche Scientifique Délégation Ile de France G
- if sur Yvette\, Gif sur yvette\nIncumbent: DISCO HI-TEC EUROPE GmbH\nAward
- ed value: EUR 440 k\nAward notice: https://ted.europa.eu/en/notice/-/detai
- l/213577-2026
-URL:https://ted.europa.eu/en/notice/-/detail/213577-2026
-END:VEVENT
-BEGIN:VEVENT
 UID:299503-2026@retender-radar
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20260629
@@ -1042,6 +1027,20 @@ DESCRIPTION:Contract ends (estimate): 2027-07-01 (start + duration)\nBuyer:
 URL:https://ted.europa.eu/en/notice/-/detail/670476-2025
 END:VEVENT
 BEGIN:VEVENT
+UID:904841-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270102
+DTEND;VALUE=DATE:20270103
+SUMMARY:Watch for re-tender: Acquisition\, livraison\, installation et mise
+  en service d’un lot de trois équipements de dépôt de résines photo-
+  ou électro-sensibles par centrifugation sur substrats. (Tournettes
+DESCRIPTION:Contract ends (estimate): 2027-07-02 (start + duration)\nBuyer:
+  CNRS Délégation Régionale Hauts-de-France\, Lille Cedex\nIncumbent: IN
+ NODYS SARL\nAwarded value: EUR 321 k\nAward notice: https://ted.europa.eu/
+ en/notice/-/detail/904841-2026
+URL:https://ted.europa.eu/en/notice/-/detail/904841-2026
+END:VEVENT
+BEGIN:VEVENT
 UID:813184-2025@retender-radar
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270105
@@ -1092,6 +1091,19 @@ DESCRIPTION:Contract ends (estimate): 2027-07-17 (start + duration)\nBuyer:
  lue: EUR 200 k\nFramework agreement\nAward notice: https://ted.europa.eu/e
  n/notice/-/detail/518990-2026
 URL:https://ted.europa.eu/en/notice/-/detail/518990-2026
+END:VEVENT
+BEGIN:VEVENT
+UID:903427-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270118
+DTEND;VALUE=DATE:20270119
+SUMMARY:Watch for re-tender: Acquisition\, livraison\, installation et mise
+  en service d’un équipement de mesure à effet Hall
+DESCRIPTION:Contract ends (estimate): 2027-07-18 (start + duration)\nBuyer:
+  CNRS Délégation Régionale Hauts-de-France\, Lille\nIncumbent: EUMETRYS
+  SAS\nAwarded value: EUR 155 k\nAward notice: https://ted.europa.eu/en/not
+ ice/-/detail/903427-2026
+URL:https://ted.europa.eu/en/notice/-/detail/903427-2026
 END:VEVENT
 BEGIN:VEVENT
 UID:506689-2026@retender-radar
@@ -1260,6 +1272,19 @@ DESCRIPTION:Contract ends (estimate): 2027-08-25 (start + duration)\nBuyer:
   CEA Grenoble\, Grenoble\nIncumbent: Park Systems France\nAwarded value: E
  UR 1\nAward notice: https://ted.europa.eu/en/notice/-/detail/846058-2026
 URL:https://ted.europa.eu/en/notice/-/detail/846058-2026
+END:VEVENT
+BEGIN:VEVENT
+UID:898495-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270302
+DTEND;VALUE=DATE:20270303
+SUMMARY:Watch for re-tender: Réalisation et fourniture de blocs d'aimants 
+ permanents en samarium-cobalt pour SOLEIL II
+DESCRIPTION:Contract ends (estimate): 2027-08-30 (start + duration)\nBuyer:
+  SYNCHROTRON SOLEIL\, SAINT-AUBIN\nIncumbent: Hangzhou Permanent Magnet Gr
+ oup Co.\, Ltd\nAwarded value: EUR 347 k\nAward notice: https://ted.europa.
+ eu/en/notice/-/detail/898495-2026
+URL:https://ted.europa.eu/en/notice/-/detail/898495-2026
 END:VEVENT
 BEGIN:VEVENT
 UID:665900-2025@retender-radar
@@ -1508,6 +1533,17 @@ DESCRIPTION:Contract ends (estimate): 2027-10-19 (start + duration)\nBuyer:
  warded value: EUR 200 k\nFramework agreement\nAward notice: https://ted.eu
  ropa.eu/en/notice/-/detail/873562-2026
 URL:https://ted.europa.eu/en/notice/-/detail/873562-2026
+END:VEVENT
+BEGIN:VEVENT
+UID:889954-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270427
+DTEND;VALUE=DATE:20270428
+SUMMARY:Watch for re-tender: 2026YMOU-EMOTOR2-CL
+DESCRIPTION:Contract ends (estimate): 2027-10-27 (end date in notice)\nBuye
+ r: ONERA\, CHATILLON\nIncumbent: OCCITEM\nAwarded value: EUR 621 k\nAward 
+ notice: https://ted.europa.eu/en/notice/-/detail/889954-2026
+URL:https://ted.europa.eu/en/notice/-/detail/889954-2026
 END:VEVENT
 BEGIN:VEVENT
 UID:296352-2026@retender-radar
@@ -2191,6 +2227,19 @@ DESCRIPTION:Contract ends (estimate): 2028-04-12 (start + duration)\nBuyer:
 URL:https://ted.europa.eu/en/notice/-/detail/247162-2024
 END:VEVENT
 BEGIN:VEVENT
+UID:893907-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20271016
+DTEND;VALUE=DATE:20271017
+SUMMARY:Watch for re-tender: Fourniture d'un banc humide automatisé à sol
+ vant pour le décapage BEOL pour le CEA Grenoble
+DESCRIPTION:Contract ends (estimate): 2028-04-16 (start + duration)\nBuyer:
+  CEA Grenoble\, Grenoble\nIncumbent: SCREEN Semiconductor Solutions Co Ltd
+ \nAwarded value: EUR 1\nAward notice: https://ted.europa.eu/en/notice/-/de
+ tail/893907-2026
+URL:https://ted.europa.eu/en/notice/-/detail/893907-2026
+END:VEVENT
+BEGIN:VEVENT
 UID:335575-2024@retender-radar
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20271019
@@ -2370,5 +2419,62 @@ DESCRIPTION:Contract ends (estimate): 2028-06-20 (start + duration)\nBuyer:
   ELECTRIQUE\nAwarded value: EUR 975 k\nFramework agreement\nAward notice: 
  https://ted.europa.eu/en/notice/-/detail/410246-2025
 URL:https://ted.europa.eu/en/notice/-/detail/410246-2025
+END:VEVENT
+BEGIN:VEVENT
+UID:758085-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20271223
+DTEND;VALUE=DATE:20271224
+SUMMARY:Watch for re-tender: Acquisition\, livraison\, installation et mise
+  en service d’une machine de micro-usinage laser
+DESCRIPTION:Contract ends (estimate): 2028-06-23 (start + duration)\nBuyer:
+  CNRS Délégation Régionale Hauts-de-France\, Lille Cedex\nIncumbent: LA
+ SEA\nAwarded value: EUR 602 k\nAward notice: https://ted.europa.eu/en/noti
+ ce/-/detail/758085-2026
+URL:https://ted.europa.eu/en/notice/-/detail/758085-2026
+END:VEVENT
+BEGIN:VEVENT
+UID:416956-2024@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20271225
+DTEND;VALUE=DATE:20271226
+SUMMARY:Watch for re-tender: Le présent accord-cadre a pour objet de défi
+ nir les termes et conditions pour la fourniture et l'acheminement d'élect
+ ricité (lot n°1) et de gaz naturel alimentant les points de li
+DESCRIPTION:Contract ends (estimate): 2028-06-25 (start + duration (unit gu
+ essed))\nBuyer: SPLETH\, Balaruc-Les-Bains\nIncumbent: VOLTERRES\, LBE BUS
+ INESS\, REGIE MUNICIPALE D'ELECTRICITE DE TARASCON SUR ARIEGE\nAwarded val
+ ue: EUR 2.8 M\nFramework agreement\nAward notice: https://ted.europa.eu/en
+ /notice/-/detail/416956-2024
+URL:https://ted.europa.eu/en/notice/-/detail/416956-2024
+END:VEVENT
+BEGIN:VEVENT
+UID:450747-2025@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20271225
+DTEND;VALUE=DATE:20271226
+SUMMARY:Watch for re-tender: Achat de matériel scénique pour la salle de 
+ spectacle de la Mégisserie.
+DESCRIPTION:Contract ends (estimate): 2028-06-25 (end date in notice)\nBuye
+ r: Communauté de Communes Porte Océane du Limousin\, SAINT-JUNIEN\nIncum
+ bent: Alterlite\, SARL STS Massif Central\nAwarded value: EUR 410 k\nFrame
+ work agreement\nAward notice: https://ted.europa.eu/en/notice/-/detail/450
+ 747-2025
+URL:https://ted.europa.eu/en/notice/-/detail/450747-2025
+END:VEVENT
+BEGIN:VEVENT
+UID:411543-2024@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20271227
+DTEND;VALUE=DATE:20271228
+SUMMARY:Watch for re-tender: Fourniture de produits\, matériels et accesso
+ ires électriques pour l'entretien des bâtiments du département des Alpe
+ s-Maritimes
+DESCRIPTION:Contract ends (estimate): 2028-06-27 (start + duration)\nBuyer:
+  CG des Alpes-Maritimes - Direction de la Construction et du Patrimoine (0
+ 6)\, Nice\nIncumbent: SONEPAR FRANCE DISTRIBUTION\nAwarded value: EUR 920 
+ k\nFramework agreement\nAward notice: https://ted.europa.eu/en/notice/-/de
+ tail/411543-2024
+URL:https://ted.europa.eu/en/notice/-/detail/411543-2024
 END:VEVENT
 END:VCALENDAR

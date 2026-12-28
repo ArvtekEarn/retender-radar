@@ -5,33 +5,6 @@ CALSCALE:GREGORIAN
 X-WR-CALNAME:Re-tender Radar: Architectural\, engineering\, construction an
  d inspection services (Belgium)
 BEGIN:VEVENT
-UID:5768-2026@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260624
-DTEND;VALUE=DATE:20260625
-SUMMARY:Watch for re-tender: Uitvoeren van FANG ELISA assays in het kader v
- an EBO-BOOST studie
-DESCRIPTION:Contract ends (estimate): 2026-12-24 (start + duration)\nBuyer:
-  Instituut voor Tropische Geneeskunde\, Antwerpen\nIncumbent: IQVIA Labora
- tories LLC\nAwarded value: EUR 229 k\nAward notice: https://ted.europa.eu/
- en/notice/-/detail/5768-2026
-URL:https://ted.europa.eu/en/notice/-/detail/5768-2026
-END:VEVENT
-BEGIN:VEVENT
-UID:282833-2026@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260627
-DTEND;VALUE=DATE:20260628
-SUMMARY:Watch for re-tender: Studieopdracht Nieuwerkerken\, Tegeltijstraat 
- ea
-DESCRIPTION:Contract ends (estimate): 2026-12-27 (start + duration)\nBuyer:
-  Fluvius System Operator cv (Klassieke Sectoren) / Gemeentebestuur van Nie
- uwerkerken\, Merelbeke-Melle / Nieuwerkerken\nIncumbent: SWECO\nAwarded va
- lue: EUR 247 k\nAward notice: https://ted.europa.eu/en/notice/-/detail/282
- 833-2026
-URL:https://ted.europa.eu/en/notice/-/detail/282833-2026
-END:VEVENT
-BEGIN:VEVENT
 UID:271706-2025@retender-radar
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20260701
@@ -2578,5 +2551,46 @@ DESCRIPTION:Contract ends (estimate): 2028-06-18 (start + duration)\nBuyer:
  CONNECT CLG\, CONSEIL DES COMMUNES ET REGIONS D'EUROPE\nAwarded value: EUR
   5.1 M\nAward notice: https://ted.europa.eu/en/notice/-/detail/850994-2025
 URL:https://ted.europa.eu/en/notice/-/detail/850994-2025
+END:VEVENT
+BEGIN:VEVENT
+UID:459189-2025@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20271223
+DTEND;VALUE=DATE:20271224
+SUMMARY:Watch for re-tender: Support to the implementation of the EU-Canada
+  Strategic Partnership on Raw Materials
+DESCRIPTION:Contract ends (estimate): 2028-06-23 (start + duration)\nBuyer:
+  European Commission\, FPI - Service for Foreign Policy Instruments\, Brus
+ sels\nIncumbent: NIRAS AS\, GEOLOGIAN TUTKIMUSKESKUS\nAwarded value: EUR 3
+ .0 M\nAward notice: https://ted.europa.eu/en/notice/-/detail/459189-2025
+URL:https://ted.europa.eu/en/notice/-/detail/459189-2025
+END:VEVENT
+BEGIN:VEVENT
+UID:461567-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20271226
+DTEND;VALUE=DATE:20271227
+SUMMARY:Watch for re-tender: Raamovereenkomst voor het uitvoeren van archeo
+ logisch vooronderzoek met ingreep in de bodem en archeologische opgravinge
+ n voor opdrachten in Vlaanderen
+DESCRIPTION:Contract ends (estimate): 2028-06-26 (start + duration)\nBuyer:
+  Infrabel nv\, Gent\nIncumbent: Monument Vandekerckhove\nAwarded value: EU
+ R 3.1 M\nFramework agreement\nAward notice: https://ted.europa.eu/en/notic
+ e/-/detail/461567-2026
+URL:https://ted.europa.eu/en/notice/-/detail/461567-2026
+END:VEVENT
+BEGIN:VEVENT
+UID:469354-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20271226
+DTEND;VALUE=DATE:20271227
+SUMMARY:Watch for re-tender: AC Engineering - Accord-cadre prestations inte
+ llectuelles en ingénierie ferroviaire - Génie Civil
+DESCRIPTION:Contract ends (estimate): 2028-06-26 (start + duration)\nBuyer:
+  TUC RAIL sa\, Saint-Gilles\nIncumbent: TPF Engineering\, TRACTEBEL ENGINE
+ ERING\, Técnica y Proyectos\, MOVARES EUROPE\nAwarded value: EUR 1.0 M\nF
+ ramework agreement\nAward notice: https://ted.europa.eu/en/notice/-/detail
+ /469354-2026
+URL:https://ted.europa.eu/en/notice/-/detail/469354-2026
 END:VEVENT
 END:VCALENDAR

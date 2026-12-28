@@ -5,19 +5,6 @@ CALSCALE:GREGORIAN
 X-WR-CALNAME:Re-tender Radar: Administration\, defence and social security 
  services (France)
 BEGIN:VEVENT
-UID:36665-2026@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260622
-DTEND;VALUE=DATE:20260623
-SUMMARY:Watch for re-tender: RELANCE Prestation de service concernant le fo
- nctionnement de la fourrière automobile communautaire
-DESCRIPTION:Contract ends (estimate): 2026-12-22 (start + duration)\nBuyer:
-  Agglopolys (41)\, BLOIS\nIncumbent: SARL Michel GUENIOT\nAwarded value: E
- UR 585 k\nAward notice: https://ted.europa.eu/en/notice/-/detail/36665-202
- 6
-URL:https://ted.europa.eu/en/notice/-/detail/36665-2026
-END:VEVENT
-BEGIN:VEVENT
 UID:122314-2026@retender-radar
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20260701
@@ -1491,6 +1478,20 @@ DESCRIPTION:Contract ends (estimate): 2028-03-01 (end date in notice)\nBuye
 URL:https://ted.europa.eu/en/notice/-/detail/210402-2026
 END:VEVENT
 BEGIN:VEVENT
+UID:891985-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270901
+DTEND;VALUE=DATE:20270902
+SUMMARY:Watch for re-tender: PRESTATIONS D'INTERVENTION LORS DE PROCEDURES 
+ D'EXPULSION\, DE DEMENAGEMENT ET DE GARDE-MEUBLES SUR LE PATRIMOINE D'ACM 
+ HABITAT
+DESCRIPTION:Contract ends (estimate): 2028-03-01 (start + duration)\nBuyer:
+  ACM HABITAT - OPH Montpellier Méditerranée Métropole\, Montpellier\nIn
+ cumbent: D-MAX SUD OUEST\nAwarded value: EUR 221 k\nFramework agreement\nA
+ ward notice: https://ted.europa.eu/en/notice/-/detail/891985-2026
+URL:https://ted.europa.eu/en/notice/-/detail/891985-2026
+END:VEVENT
+BEGIN:VEVENT
 UID:170735-2024@retender-radar
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270913
@@ -1759,5 +1760,33 @@ DESCRIPTION:Contract ends (estimate): 2028-06-12 (start + duration (unit gu
  ed value: EUR 150 k\nFramework agreement\nAward notice: https://ted.europa
  .eu/en/notice/-/detail/361709-2024
 URL:https://ted.europa.eu/en/notice/-/detail/361709-2024
+END:VEVENT
+BEGIN:VEVENT
+UID:484708-2025@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20271223
+DTEND;VALUE=DATE:20271224
+SUMMARY:Watch for re-tender: Suivi-animation de l'opération programmée d'
+ amélioration de l'habitat - renouvellement urbain (OPAH-RU) de Sillé-le-
+ Guillaume
+DESCRIPTION:Contract ends (estimate): 2028-06-23 (start + duration)\nBuyer:
+  Commune de Sillé le Guillaume\, Sillé le Guillaume\nIncumbent: SOLIHA P
+ ays de la Loire\nAwarded value: EUR 277 k\nAward notice: https://ted.europ
+ a.eu/en/notice/-/detail/484708-2025
+URL:https://ted.europa.eu/en/notice/-/detail/484708-2025
+END:VEVENT
+BEGIN:VEVENT
+UID:431693-2025@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20271225
+DTEND;VALUE=DATE:20271226
+SUMMARY:Watch for re-tender: Marché de prestations de nettoyage des partie
+ s communes\, de sortie des containers d’ordures ménagères et de tri s
+ électif\, d’enlèvement des encombrants des immeubles de Loge.GBM
+DESCRIPTION:Contract ends (estimate): 2028-06-25 (start + duration)\nBuyer:
+  Loge.GBM (25)\, Besançon\nIncumbent: ART CLEAN SERVICES\nAwarded value: 
+ EUR 2.1 M\nAward notice: https://ted.europa.eu/en/notice/-/detail/431693-2
+ 025
+URL:https://ted.europa.eu/en/notice/-/detail/431693-2025
 END:VEVENT
 END:VCALENDAR

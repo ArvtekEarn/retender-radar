@@ -4,77 +4,6 @@ PRODID:-//ArvtekEarn//Re-tender Radar//EN
 CALSCALE:GREGORIAN
 X-WR-CALNAME:Re-tender Radar: Construction work (Netherlands)
 BEGIN:VEVENT
-UID:700053-2026@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260622
-DTEND;VALUE=DATE:20260623
-SUMMARY:Watch for re-tender: Renovatie Pathologie Amsterdam UMC
-DESCRIPTION:Contract ends (estimate): 2026-12-22 (end date in notice)\nBuye
- r: Stichting Amsterdam UMC\, AMSTERDAM\nIncumbent: Hanab Installation Tech
- nology B.V.\nAwarded value: EUR 5.0 M\nAward notice: https://ted.europa.eu
- /en/notice/-/detail/700053-2026
-URL:https://ted.europa.eu/en/notice/-/detail/700053-2026
-END:VEVENT
-BEGIN:VEVENT
-UID:385124-2026@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260623
-DTEND;VALUE=DATE:20260624
-SUMMARY:Watch for re-tender: Dakrenovatie
-DESCRIPTION:Contract ends (estimate): 2026-12-23 (end date in notice)\nBuye
- r: Stichting Het Nieuwe Instituut\, Rotterdam\nIncumbent: Janssen de Jong 
- OnderhoudPlus B.V.\nAwarded value: EUR 2.4 M\nAward notice: https://ted.eu
- ropa.eu/en/notice/-/detail/385124-2026
-URL:https://ted.europa.eu/en/notice/-/detail/385124-2026
-END:VEVENT
-BEGIN:VEVENT
-UID:4587-2026@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260623
-DTEND;VALUE=DATE:20260624
-SUMMARY:Watch for re-tender: Relinen riool 2026-2029
-DESCRIPTION:Contract ends (estimate): 2026-12-23 (start + duration)\nBuyer:
-  Gemeente Peel en Maas\, PANNINGEN\nIncumbent: Wegenbouw Van de Kreeke N.V
- .\, Renotec N.V.\nAwarded value: EUR 11 M\nFramework agreement\nAward noti
- ce: https://ted.europa.eu/en/notice/-/detail/4587-2026
-URL:https://ted.europa.eu/en/notice/-/detail/4587-2026
-END:VEVENT
-BEGIN:VEVENT
-UID:6621-2026@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260623
-DTEND;VALUE=DATE:20260624
-SUMMARY:Watch for re-tender: Repareren riolen 2026-2029
-DESCRIPTION:Contract ends (estimate): 2026-12-23 (start + duration)\nBuyer:
-  Gemeente Peel en Maas\, PANNINGEN\nIncumbent: Wegenbouw Van de Kreeke N.V
- .\nAwarded value: EUR 4.9 M\nFramework agreement\nAward notice: https://te
- d.europa.eu/en/notice/-/detail/6621-2026
-URL:https://ted.europa.eu/en/notice/-/detail/6621-2026
-END:VEVENT
-BEGIN:VEVENT
-UID:618374-2025@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260626
-DTEND;VALUE=DATE:20260627
-SUMMARY:Watch for re-tender: Opwaardering Leeghwaterpark
-DESCRIPTION:Contract ends (estimate): 2026-12-26 (end date in notice)\nBuye
- r: Gemeente Purmerend\, Purmerend\nIncumbent: not published\nAward notice:
-  https://ted.europa.eu/en/notice/-/detail/618374-2025
-URL:https://ted.europa.eu/en/notice/-/detail/618374-2025
-END:VEVENT
-BEGIN:VEVENT
-UID:613910-2026@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260627
-DTEND;VALUE=DATE:20260628
-SUMMARY:Watch for re-tender: Bouwteampartner MFA Ouddorp
-DESCRIPTION:Contract ends (estimate): 2026-12-27 (start + duration)\nBuyer:
-  Gemeente Goeree-Overflakkee\, Middelharnis\nIncumbent: Bouwbedrijf Schrij
- ver B.V.\nAwarded value: EUR 8.5 M\nAward notice: https://ted.europa.eu/en
- /notice/-/detail/613910-2026
-URL:https://ted.europa.eu/en/notice/-/detail/613910-2026
-END:VEVENT
-BEGIN:VEVENT
 UID:28924-2025@retender-radar
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20260630
@@ -4586,6 +4515,19 @@ DESCRIPTION:Contract ends (estimate): 2027-12-17 (end date in notice)\nBuye
 URL:https://ted.europa.eu/en/notice/-/detail/555776-2026
 END:VEVENT
 BEGIN:VEVENT
+UID:899376-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270617
+DTEND;VALUE=DATE:20270618
+SUMMARY:Watch for re-tender: Renovatie bestuurscentrum Meierijstad (Elektro
+  en Werktuigbouwkundig)
+DESCRIPTION:Contract ends (estimate): 2027-12-17 (start + duration)\nBuyer:
+  Gemeente Meierijstad\, VEGHEL\nIncumbent: Gabriels Elektro\nAwarded value
+ : EUR 3.0 M\nAward notice: https://ted.europa.eu/en/notice/-/detail/899376
+ -2026
+URL:https://ted.europa.eu/en/notice/-/detail/899376-2026
+END:VEVENT
+BEGIN:VEVENT
 UID:106046-2026@retender-radar
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270618
@@ -4646,6 +4588,19 @@ DESCRIPTION:Contract ends (estimate): 2027-12-21 (end date in notice)\nBuye
  rg Bouw B.V.\nAwarded value: EUR 25 M\nFramework agreement\nAward notice: 
  https://ted.europa.eu/en/notice/-/detail/2021-2025
 URL:https://ted.europa.eu/en/notice/-/detail/2021-2025
+END:VEVENT
+BEGIN:VEVENT
+UID:897547-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270623
+DTEND;VALUE=DATE:20270624
+SUMMARY:Watch for re-tender: Renovatie bestuurscentrum Meierijstad Bouwkund
+ ig
+DESCRIPTION:Contract ends (estimate): 2027-12-23 (start + duration)\nBuyer:
+  Gemeente Meierijstad\, VEGHEL\nIncumbent: Aannemingsbedrijf Nico de Bont 
+ B.V.\nAwarded value: EUR 4.8 M\nAward notice: https://ted.europa.eu/en/not
+ ice/-/detail/897547-2026
+URL:https://ted.europa.eu/en/notice/-/detail/897547-2026
 END:VEVENT
 BEGIN:VEVENT
 UID:542353-2026@retender-radar
@@ -5192,6 +5147,18 @@ DESCRIPTION:Contract ends (estimate): 2028-01-01 (start + duration)\nBuyer:
  M\nFramework agreement\nAward notice: https://ted.europa.eu/en/notice/-/de
  tail/285725-2026
 URL:https://ted.europa.eu/en/notice/-/detail/285725-2026
+END:VEVENT
+BEGIN:VEVENT
+UID:904562-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270701
+DTEND;VALUE=DATE:20270702
+SUMMARY:Watch for re-tender: Grootschalige ammoniarecycling uit droogdamp
+DESCRIPTION:Contract ends (estimate): 2028-01-01 (end date in notice)\nBuye
+ r: Slibverwerking Noord-Brabant\, MOERDIJK\nIncumbent: Colsen Internationa
+ l B.V.\nAwarded value: EUR 8.8 M\nAward notice: https://ted.europa.eu/en/n
+ otice/-/detail/904562-2026
+URL:https://ted.europa.eu/en/notice/-/detail/904562-2026
 END:VEVENT
 BEGIN:VEVENT
 UID:95632-2025@retender-radar

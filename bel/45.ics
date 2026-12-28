@@ -4,44 +4,6 @@ PRODID:-//ArvtekEarn//Re-tender Radar//EN
 CALSCALE:GREGORIAN
 X-WR-CALNAME:Re-tender Radar: Construction work (Belgium)
 BEGIN:VEVENT
-UID:409219-2026@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260621
-DTEND;VALUE=DATE:20260622
-SUMMARY:Watch for re-tender: Visé - Stations de Pompage n°2 de Cheratte
-DESCRIPTION:Contract ends (estimate): 2026-12-21 (end date in notice)\nBuye
- r: AIDE\, Saint-Nicolas\nIncumbent: SM TEGEC-SOCOGETRA\nAwarded value: EUR
-  9.2 M\nAward notice: https://ted.europa.eu/en/notice/-/detail/409219-2026
-URL:https://ted.europa.eu/en/notice/-/detail/409219-2026
-END:VEVENT
-BEGIN:VEVENT
-UID:432878-2024@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260627
-DTEND;VALUE=DATE:20260628
-SUMMARY:Watch for re-tender: Réhabilitation patrimoniale de l'abbaye de Fo
- rest en pôle culturel avec la construction d'un bâtiment neuf (biblioth
- èque)
-DESCRIPTION:Contract ends (estimate): 2026-12-27 (end date in notice)\nBuye
- r: Commune de Forest\, Forest\\Vorst\nIncumbent: SM Artes TWT - Woudenberg
-  - Roegiers\nAwarded value: EUR 18 M\nAward notice: https://ted.europa.eu/
- en/notice/-/detail/432878-2024
-URL:https://ted.europa.eu/en/notice/-/detail/432878-2024
-END:VEVENT
-BEGIN:VEVENT
-UID:530752-2025@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260627
-DTEND;VALUE=DATE:20260628
-SUMMARY:Watch for re-tender: Laakdal\, wijk Stokberg: Grondige renovatie va
- n een 34-tal woningen
-DESCRIPTION:Contract ends (estimate): 2026-12-27 (end date in notice)\nBuye
- r: LeefGoed BV\, Geel\nIncumbent: Bouwonderneming Lamers NV\nAwarded value
- : EUR 5.3 M\nAward notice: https://ted.europa.eu/en/notice/-/detail/530752
- -2025
-URL:https://ted.europa.eu/en/notice/-/detail/530752-2025
-END:VEVENT
-BEGIN:VEVENT
 UID:712972-2026@retender-radar
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20260628
@@ -460,6 +422,19 @@ DESCRIPTION:Contract ends (estimate): 2027-02-05 (start + duration)\nBuyer:
 URL:https://ted.europa.eu/en/notice/-/detail/799434-2024
 END:VEVENT
 BEGIN:VEVENT
+UID:901445-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20260805
+DTEND;VALUE=DATE:20260806
+SUMMARY:Watch for re-tender: EUR Weerbare Westhoek in Werkelijkheid – Slo
+ op woning met bijgebouwen en loods te Westpoeselstraat 1A in Lo-Reninge
+DESCRIPTION:Contract ends (estimate): 2027-02-05 (start + duration)\nBuyer:
+  Vlaamse Landmaatschappij\, Brussel\nIncumbent: Casteleyn & Zonen\nAwarded
+  value: EUR 42 k\nAward notice: https://ted.europa.eu/en/notice/-/detail/9
+ 01445-2026
+URL:https://ted.europa.eu/en/notice/-/detail/901445-2026
+END:VEVENT
+BEGIN:VEVENT
 UID:35296-2025@retender-radar
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20260806
@@ -557,6 +532,20 @@ DESCRIPTION:Contract ends (estimate): 2027-02-18 (start + duration)\nBuyer:
   Toerisme Vlaanderen\, Brussel\nIncumbent: Croes NV\nAwarded value: EUR 12
  6 k\nAward notice: https://ted.europa.eu/en/notice/-/detail/881376-2026
 URL:https://ted.europa.eu/en/notice/-/detail/881376-2026
+END:VEVENT
+BEGIN:VEVENT
+UID:901532-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20260818
+DTEND;VALUE=DATE:20260819
+SUMMARY:Watch for re-tender: RÉNOVATION DU SIÈGE SOCIAL DE L'AIDE À SAIN
+ T-NICOLAS - DÉSAMIANTAGE ET DÉMOLITIONS
+DESCRIPTION:Contract ends (estimate): 2027-02-18 (start + duration)\nBuyer:
+  Association Intercommunale pour le Démergement et l'Epuration des commun
+ es de la province de Liège\, Saint-Nicolas\nIncumbent: ENTREPRISES DI MAT
+ TEO & FILS\nAwarded value: EUR 545 k\nAward notice: https://ted.europa.eu/
+ en/notice/-/detail/901532-2026
+URL:https://ted.europa.eu/en/notice/-/detail/901532-2026
 END:VEVENT
 BEGIN:VEVENT
 UID:30149-2026@retender-radar
@@ -672,6 +661,19 @@ DESCRIPTION:Contract ends (estimate): 2027-03-01 (end date in notice)\nBuye
  : EUR 6.6 M\nAward notice: https://ted.europa.eu/en/notice/-/detail/64195-
  2026
 URL:https://ted.europa.eu/en/notice/-/detail/64195-2026
+END:VEVENT
+BEGIN:VEVENT
+UID:900041-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20260902
+DTEND;VALUE=DATE:20260903
+SUMMARY:Watch for re-tender: EUR Weerbare Westhoek in Werkelijkheid - Water
+ buffering Alveringem
+DESCRIPTION:Contract ends (estimate): 2027-03-02 (start + duration)\nBuyer:
+  Vlaamse Landmaatschappij\, Brussel\nIncumbent: DESOT NV\nAwarded value: E
+ UR 216 k\nAward notice: https://ted.europa.eu/en/notice/-/detail/900041-20
+ 26
+URL:https://ted.europa.eu/en/notice/-/detail/900041-2026
 END:VEVENT
 BEGIN:VEVENT
 UID:332299-2026@retender-radar
@@ -2082,6 +2084,19 @@ DESCRIPTION:Contract ends (estimate): 2027-07-31 (start + duration)\nBuyer:
 URL:https://ted.europa.eu/en/notice/-/detail/443326-2025
 END:VEVENT
 BEGIN:VEVENT
+UID:903713-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
+SUMMARY:Watch for re-tender: 23023/1 & TRV3011 - Tervuren-Vossem\, Afkoppel
+ ing Stationsstraat
+DESCRIPTION:Contract ends (estimate): 2027-07-31 (start + duration)\nBuyer:
+  Aquafin NV\, Aartselaar\nIncumbent: TM Rega Infra - Vermetten Wegenbouw\n
+ Awarded value: EUR 5.3 M\nAward notice: https://ted.europa.eu/en/notice/-/
+ detail/903713-2026
+URL:https://ted.europa.eu/en/notice/-/detail/903713-2026
+END:VEVENT
+BEGIN:VEVENT
 UID:421704-2025@retender-radar
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270201
@@ -2157,6 +2172,19 @@ DESCRIPTION:Contract ends (estimate): 2027-08-05 (start + duration (unit gu
  rded value: EUR 516 k\nAward notice: https://ted.europa.eu/en/notice/-/det
  ail/475760-2024
 URL:https://ted.europa.eu/en/notice/-/detail/475760-2024
+END:VEVENT
+BEGIN:VEVENT
+UID:893385-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270206
+DTEND;VALUE=DATE:20270207
+SUMMARY:Watch for re-tender: Rénovation énergétique de 92 logements en s
+ ite occupé\, cite Belle-vue
+DESCRIPTION:Contract ends (estimate): 2027-08-06 (start + duration)\nBuyer:
+  Immobilière Sociale Toit & moi srl\, Ghlin\nIncumbent: Etablissements Je
+ an Wust\nAwarded value: EUR 7.8 M\nAward notice: https://ted.europa.eu/en/
+ notice/-/detail/893385-2026
+URL:https://ted.europa.eu/en/notice/-/detail/893385-2026
 END:VEVENT
 BEGIN:VEVENT
 UID:830281-2026@retender-radar
@@ -2494,6 +2522,18 @@ DESCRIPTION:Contract ends (estimate): 2027-09-16 (start + duration)\nBuyer:
 URL:https://ted.europa.eu/en/notice/-/detail/656159-2026
 END:VEVENT
 BEGIN:VEVENT
+UID:902472-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270316
+DTEND;VALUE=DATE:20270317
+SUMMARY:Watch for re-tender: Uitvoeren van wegenis- en rioleringswerken in 
+ de De Limburg Stirumlaan op het grondgebied van de gemeente Wemmel.
+DESCRIPTION:Contract ends (estimate): 2027-09-16 (start + duration)\nBuyer:
+  Farys\, Gent\nIncumbent: WINDEY\nAwarded value: EUR 11 M\nAward notice: h
+ ttps://ted.europa.eu/en/notice/-/detail/902472-2026
+URL:https://ted.europa.eu/en/notice/-/detail/902472-2026
+END:VEVENT
+BEGIN:VEVENT
 UID:657324-2026@retender-radar
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270321
@@ -2719,6 +2759,19 @@ DESCRIPTION:Contract ends (estimate): 2027-10-16 (start + duration)\nBuyer:
   value: EUR 9.1 M\nFramework agreement\nAward notice: https://ted.europa.e
  u/en/notice/-/detail/719236-2026
 URL:https://ted.europa.eu/en/notice/-/detail/719236-2026
+END:VEVENT
+BEGIN:VEVENT
+UID:891976-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270418
+DTEND;VALUE=DATE:20270419
+SUMMARY:Watch for re-tender: Rénovation énergétique de 112 logements en 
+ site occupé\, cite Jean Jaures à Colfontaine (SWL : 125.799)
+DESCRIPTION:Contract ends (estimate): 2027-10-18 (start + duration)\nBuyer:
+  Immobilière Sociale Toit & moi srl\, Ghlin\nIncumbent: Etablissements Je
+ an Wust\nAwarded value: EUR 7.2 M\nAward notice: https://ted.europa.eu/en/
+ notice/-/detail/891976-2026
+URL:https://ted.europa.eu/en/notice/-/detail/891976-2026
 END:VEVENT
 BEGIN:VEVENT
 UID:570239-2026@retender-radar
@@ -3401,6 +3454,19 @@ DESCRIPTION:Contract ends (estimate): 2028-02-28 (end date in notice)\nBuye
 URL:https://ted.europa.eu/en/notice/-/detail/688876-2026
 END:VEVENT
 BEGIN:VEVENT
+UID:903037-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270828
+DTEND;VALUE=DATE:20270829
+SUMMARY:Watch for re-tender: Uitvoeren van wegenis-\, riolerings- en spoorw
+ erken in de Poperingestraat\, Dikkelindestraat\, Kolegemstraat\, Radijsstr
+ aat en Hakkenijstraat op het grondgebied van de stad Gent.
+DESCRIPTION:Contract ends (estimate): 2028-02-28 (start + duration)\nBuyer:
+  Farys\, Gent\nIncumbent: WILLEMEN INFRA\nAwarded value: EUR 9.7 M\nAward 
+ notice: https://ted.europa.eu/en/notice/-/detail/903037-2026
+URL:https://ted.europa.eu/en/notice/-/detail/903037-2026
+END:VEVENT
+BEGIN:VEVENT
 UID:67764-2026@retender-radar
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270829
@@ -3509,6 +3575,19 @@ DESCRIPTION:Contract ends (estimate): 2028-03-09 (end date in notice)\nBuye
  r: INASEP\, Naninne\nIncumbent: A.M. WANTY-BALTEAU\nAwarded value: EUR 7.6
   M\nAward notice: https://ted.europa.eu/en/notice/-/detail/680918-2026
 URL:https://ted.europa.eu/en/notice/-/detail/680918-2026
+END:VEVENT
+BEGIN:VEVENT
+UID:899724-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270911
+DTEND;VALUE=DATE:20270912
+SUMMARY:Watch for re-tender: CSC 57/53/5/25/056 - Ligne 130A Charleroi-Sud 
+ – Erquelinnes : Pose du second tablier des ponts n°7 situé au km 112.9
+ 94\, n°9 situé au km 111.331 et n°11 situé au km 108.367 sur la 
+DESCRIPTION:Contract ends (estimate): 2028-03-11 (start + duration)\nBuyer:
+  Infrabel sa\, Liège\nIncumbent: SSM SOCOGETRA - MBB\nAwarded value: EUR 
+ 6.4 M\nAward notice: https://ted.europa.eu/en/notice/-/detail/899724-2026
+URL:https://ted.europa.eu/en/notice/-/detail/899724-2026
 END:VEVENT
 BEGIN:VEVENT
 UID:405475-2026@retender-radar
@@ -3751,6 +3830,20 @@ DESCRIPTION:Contract ends (estimate): 2028-04-10 (start + duration)\nBuyer:
 URL:https://ted.europa.eu/en/notice/-/detail/675073-2026
 END:VEVENT
 BEGIN:VEVENT
+UID:893283-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20271015
+DTEND;VALUE=DATE:20271016
+SUMMARY:Watch for re-tender: RENOVATION ENERGETIQUE ET REMISE AUX NORMES DE
+  SALUBRITE ET DE SECURITE DE 94 LOGEMENTS PUBLICS EN SITE OCCUPE A 7021 HA
+ VRE (LOT 21)
+DESCRIPTION:Contract ends (estimate): 2028-04-15 (start + duration)\nBuyer:
+  Immobilière Sociale Toit & moi srl\, Ghlin\nIncumbent: ENTREPRISES GENER
+ ALES DHERTE\nAwarded value: EUR 8.4 M\nAward notice: https://ted.europa.eu
+ /en/notice/-/detail/893283-2026
+URL:https://ted.europa.eu/en/notice/-/detail/893283-2026
+END:VEVENT
+BEGIN:VEVENT
 UID:342580-2025@retender-radar
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20271017
@@ -3813,6 +3906,20 @@ DESCRIPTION:Contract ends (estimate): 2028-04-26 (end date in notice)\nBuye
  UR 30 M\nAward notice: https://ted.europa.eu/en/notice/-/detail/633174-202
  5
 URL:https://ted.europa.eu/en/notice/-/detail/633174-2025
+END:VEVENT
+BEGIN:VEVENT
+UID:893460-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20271027
+DTEND;VALUE=DATE:20271028
+SUMMARY:Watch for re-tender: Rénovation énergétique et remise aux normes
+  de salubrité et de sécurité de 49 logements publics en site occupé à
+  7021 Havré
+DESCRIPTION:Contract ends (estimate): 2028-04-27 (start + duration)\nBuyer:
+  Immobilière Sociale Toit & moi srl\, Ghlin\nIncumbent: C.B.D.\nAwarded v
+ alue: EUR 3.8 M\nAward notice: https://ted.europa.eu/en/notice/-/detail/89
+ 3460-2026
+URL:https://ted.europa.eu/en/notice/-/detail/893460-2026
 END:VEVENT
 BEGIN:VEVENT
 UID:304614-2026@retender-radar
@@ -4015,5 +4122,18 @@ DESCRIPTION:Contract ends (estimate): 2028-06-19 (start + duration)\nBuyer:
  UL NV\, LS CABLE & SYSTEM LTD.\nAward notice: https://ted.europa.eu/en/not
  ice/-/detail/532553-2024
 URL:https://ted.europa.eu/en/notice/-/detail/532553-2024
+END:VEVENT
+BEGIN:VEVENT
+UID:33314-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20271224
+DTEND;VALUE=DATE:20271225
+SUMMARY:Watch for re-tender: Bouwen van de nieuwe Hoofdkazerne en multidisc
+ iplinair belevingscentrum van de Hulpverleningszone Fluvia te Kortrijk.
+DESCRIPTION:Contract ends (estimate): 2028-06-24 (start + duration)\nBuyer:
+  Brandweer Fluvia\, Kortrijk\nIncumbent: ALGEMENE ONDERNEMINGEN ROBERT WYC
+ KAERT NV\nAwarded value: EUR 17 M\nAward notice: https://ted.europa.eu/en/
+ notice/-/detail/33314-2026
+URL:https://ted.europa.eu/en/notice/-/detail/33314-2026
 END:VEVENT
 END:VCALENDAR

@@ -4,48 +4,6 @@ PRODID:-//ArvtekEarn//Re-tender Radar//EN
 CALSCALE:GREGORIAN
 X-WR-CALNAME:Re-tender Radar: Radio\, TV\, communication equipment (France)
 BEGIN:VEVENT
-UID:15104-2026@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260622
-DTEND;VALUE=DATE:20260623
-SUMMARY:Watch for re-tender: Amélioration\, extension et maintenance du pa
- rc de vidéoprotection sur la commune de Châtel-Guyon
-DESCRIPTION:Contract ends (estimate): 2026-12-22 (start + duration)\nBuyer:
-  Communauté d'Agglomération Riom Limagne et Volcans / Communauté d'Aggl
- omération Riom Limagne et Volcans / Commune de Châtel-Guyon\, Riom cedex
-  / Riom / Chatel Guyon\nIncumbent: EIFFAGE ENERGIE SYSTEMES - INFRA LOIRE 
- AUVERGNE\nAwarded value: EUR 275 k\nFramework agreement\nAward notice: htt
- ps://ted.europa.eu/en/notice/-/detail/15104-2026
-URL:https://ted.europa.eu/en/notice/-/detail/15104-2026
-END:VEVENT
-BEGIN:VEVENT
-UID:860884-2025@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260623
-DTEND;VALUE=DATE:20260624
-SUMMARY:Watch for re-tender: Fourniture\, installation et maintenance de sy
- stèmes de vidéoprotections et d'alarmes intrusion
-DESCRIPTION:Contract ends (estimate): 2026-12-23 (start + duration)\nBuyer:
-  EPT 10 Paris Est Marne et Bois\, JOINVILLE LE PONT\nIncumbent: GREEN CUBE
-  TECHNOLOGIES\nAwarded value: EUR 500 k\nFramework agreement\nAward notice
- : https://ted.europa.eu/en/notice/-/detail/860884-2025
-URL:https://ted.europa.eu/en/notice/-/detail/860884-2025
-END:VEVENT
-BEGIN:VEVENT
-UID:59803-2026@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260624
-DTEND;VALUE=DATE:20260625
-SUMMARY:Watch for re-tender: Fourniture et installation de matériels et d
- ’équipements informatiques pour les DATA Centers de Numih France répar
- tis en 2 lots pour répondre à l'ensemble des besoins de l'acheteu
-DESCRIPTION:Contract ends (estimate): 2026-12-24 (start + duration)\nBuyer:
-  Numih France -GIP Mipih\, Toulouse Cedex 1\nIncumbent: SCC SA\, BTB GENIE
-  ELECTRIQUE & SERVICE\nAwarded value: EUR 4.0 M\nFramework agreement\nAwar
- d notice: https://ted.europa.eu/en/notice/-/detail/59803-2026
-URL:https://ted.europa.eu/en/notice/-/detail/59803-2026
-END:VEVENT
-BEGIN:VEVENT
 UID:122308-2026@retender-radar
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20260701

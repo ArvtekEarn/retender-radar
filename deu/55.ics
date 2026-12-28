@@ -5,18 +5,6 @@ CALSCALE:GREGORIAN
 X-WR-CALNAME:Re-tender Radar: Hotel\, restaurant and catering services (Ger
  many)
 BEGIN:VEVENT
-UID:214055-2024@retender-radar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20260627
-DTEND;VALUE=DATE:20260628
-SUMMARY:Watch for re-tender: Bewirtschaftung der Betriebskantine
-DESCRIPTION:Contract ends (estimate): 2026-12-27 (start + duration (unit gu
- essed))\nBuyer: Stadtentwässerungsbetriebe Köln\, AöR\, Köln\nIncumben
- t: Manzke Catering\nAwarded value: EUR 604 k\nAward notice: https://ted.eu
- ropa.eu/en/notice/-/detail/214055-2024
-URL:https://ted.europa.eu/en/notice/-/detail/214055-2024
-END:VEVENT
-BEGIN:VEVENT
 UID:728747-2025@retender-radar
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20260630
@@ -1471,6 +1459,19 @@ DESCRIPTION:Contract ends (estimate): 2027-07-31 (end date in notice)\nBuye
 URL:https://ted.europa.eu/en/notice/-/detail/87875-2025
 END:VEVENT
 BEGIN:VEVENT
+UID:895807-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
+SUMMARY:Watch for re-tender: Mittagsverpflegung in 6 Kindertageseinrichtung
+ en der Stadt Detmold
+DESCRIPTION:Contract ends (estimate): 2027-07-31 (end date in notice)\nBuye
+ r: Stadt Detmold - Fachbereich 2 - Jugend\, Schule\, Sport\, Detmold\nIncu
+ mbent: Exclusiv Catering GmbH\nAwarded value: EUR 1\nAward notice: https:/
+ /ted.europa.eu/en/notice/-/detail/895807-2026
+URL:https://ted.europa.eu/en/notice/-/detail/895807-2026
+END:VEVENT
+BEGIN:VEVENT
 UID:556144-2026@retender-radar
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270207
@@ -2488,6 +2489,19 @@ DESCRIPTION:Contract ends (estimate): 2028-03-31 (end date in notice)\nBuye
 URL:https://ted.europa.eu/en/notice/-/detail/73264-2026
 END:VEVENT
 BEGIN:VEVENT
+UID:894982-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20271001
+DTEND;VALUE=DATE:20271002
+SUMMARY:Watch for re-tender: Mittagsverpflegung an städtischen Kindertages
+ einrichtungen im Cook & Freeze Verfahren
+DESCRIPTION:Contract ends (estimate): 2028-03-31 (end date in notice)\nBuye
+ r: Landeshauptstadt München\, Direktorium\, Vergabestelle 1\, SG 2\, Mün
+ chen\nIncumbent: apetito\nAwarded value: EUR 1\nFramework agreement\nAward
+  notice: https://ted.europa.eu/en/notice/-/detail/894982-2026
+URL:https://ted.europa.eu/en/notice/-/detail/894982-2026
+END:VEVENT
+BEGIN:VEVENT
 UID:267159-2026@retender-radar
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20271007
@@ -2651,5 +2665,29 @@ DESCRIPTION:Contract ends (estimate): 2028-05-31 (end date in notice)\nBuye
  ded value: EUR 1.6 M\nAward notice: https://ted.europa.eu/en/notice/-/deta
  il/262084-2024
 URL:https://ted.europa.eu/en/notice/-/detail/262084-2024
+END:VEVENT
+BEGIN:VEVENT
+UID:496128-2025@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20271223
+DTEND;VALUE=DATE:20271224
+SUMMARY:Watch for re-tender: Vergabe von Verpflegungsleistungen für kommun
+ ale Kindertagesstätten\, Schulen und Horte
+DESCRIPTION:Contract ends (estimate): 2028-06-23 (start + duration)\nBuyer:
+  Gemeinde Kolkwitz\, Kolkwitz\nIncumbent: RWS Cateringservice GmbH\nAward 
+ notice: https://ted.europa.eu/en/notice/-/detail/496128-2025
+URL:https://ted.europa.eu/en/notice/-/detail/496128-2025
+END:VEVENT
+BEGIN:VEVENT
+UID:475443-2026@retender-radar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20271225
+DTEND;VALUE=DATE:20271226
+SUMMARY:Watch for re-tender: Stadt Neuenstein - Vergabe der Essensbelieferu
+ ng für die Kita- und Schulverpflegung
+DESCRIPTION:Contract ends (estimate): 2028-06-25 (start + duration)\nBuyer:
+  Stadt Neuenstein\, Neuenstein\nIncumbent: Meyer Menü Neckarsulm GmbH & c
+ o.KG\nAward notice: https://ted.europa.eu/en/notice/-/detail/475443-2026
+URL:https://ted.europa.eu/en/notice/-/detail/475443-2026
 END:VEVENT
 END:VCALENDAR
